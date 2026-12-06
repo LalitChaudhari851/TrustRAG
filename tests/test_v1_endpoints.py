@@ -227,8 +227,9 @@ def test_internal_error_sanitizes_keys():
 # 3. THREAD ISOLATION TESTS
 # ==============================================================================
 
-def test_thread_isolation_between_users():
+def test_thread_isolation_between_users(monkeypatch):
     """Verifies User A's thread cannot be read, updated, or deleted by User B."""
+    monkeypatch.setattr("app.api.routes.chat.search_enterprise_knowledge", lambda *args, **kwargs: [])
     # 1. User A creates Thread A
     user_a_headers = {"X-User-ID": "alice-123"}
     user_b_headers = {"X-User-ID": "bob-456"}
@@ -329,8 +330,10 @@ def test_delete_thread_purges_checkpointer_and_verifies_threads_list(tmp_path, m
 
 def test_feedback_storage():
     """Verifies thumbs up/down feedback is saved into SQLite feedback table."""
+    from app.models.feedback_db import add_thread_message
+    message_id = add_thread_message("thread-charlie", "user-charlie", "assistant", "Documented answer.")
     payload = {
-        "message_id": "msg-alpha-99",
+        "message_id": message_id,
         "rating": "up",
         "comment": "Accurate response with exact commands."
     }
@@ -342,7 +345,7 @@ def test_feedback_storage():
 
     # Verify directly in SQLite
     with get_connection() as conn:
-        row = conn.execute("SELECT * FROM feedback WHERE message_id = ?", ("msg-alpha-99",)).fetchone()
+        row = conn.execute("SELECT * FROM feedback WHERE message_id = ?", (message_id,)).fetchone()
         assert row is not None
         assert row["rating"] == "up"
         assert row["user_id"] == "user-charlie"

@@ -1,4 +1,5 @@
 import sqlite3
+from contextlib import closing
 import os
 import json
 import uuid
@@ -23,7 +24,7 @@ def get_connection() -> sqlite3.Connection:
 
 
 def init_feedback_db():
-    with get_connection() as conn:
+    with closing(get_connection()) as conn, conn:
         conn.execute("""
         CREATE TABLE IF NOT EXISTS threads (
             id TEXT PRIMARY KEY,
@@ -57,6 +58,7 @@ def init_feedback_db():
         """)
         conn.execute("CREATE INDEX IF NOT EXISTS idx_threads_user ON threads(user_id);")
         conn.execute("CREATE INDEX IF NOT EXISTS idx_messages_thread ON thread_messages(thread_id);")
+        conn.execute("CREATE INDEX IF NOT EXISTS idx_messages_recent ON thread_messages(thread_id, user_id, created_at DESC);")
         conn.execute("CREATE INDEX IF NOT EXISTS idx_feedback_msg ON feedback(message_id);")
         conn.commit()
 
@@ -64,7 +66,8 @@ def init_feedback_db():
 def upsert_thread(thread_id: str, user_id: str, title: Optional[str] = None) -> Dict[str, Any]:
     now = datetime.now(timezone.utc).isoformat()
     default_title = (title or "New Conversation")[:60]
-    with get_connection() as conn:
+    with closing(get_connection()) as conn, conn:
+        conn.execute("BEGIN IMMEDIATE")
         row = conn.execute("SELECT * FROM threads WHERE id = ?", (thread_id,)).fetchone()
         if row:
             if row["user_id"] != user_id:
@@ -89,7 +92,8 @@ def add_thread_message(thread_id: str, user_id: str, role: str, content: str, so
     now = datetime.now(timezone.utc).isoformat()
     sources_json = json.dumps(sources) if sources else None
 
-    with get_connection() as conn:
+    with closing(get_connection()) as conn, conn:
+        conn.execute("BEGIN IMMEDIATE")
         row = conn.execute("SELECT user_id, title FROM threads WHERE id = ?", (thread_id,)).fetchone()
         if not row:
             # Create thread on first message
@@ -112,7 +116,7 @@ def add_thread_message(thread_id: str, user_id: str, role: str, content: str, so
 
 
 def get_user_threads(user_id: str) -> List[Dict[str, Any]]:
-    with get_connection() as conn:
+    with closing(get_connection()) as conn, conn:
         rows = conn.execute(
             "SELECT id, title, created_at, updated_at FROM threads WHERE user_id = ? ORDER BY updated_at DESC",
             (user_id,)
@@ -120,8 +124,20 @@ def get_user_threads(user_id: str) -> List[Dict[str, Any]]:
         return [dict(r) for r in rows]
 
 
+def recent_messages(thread_id: str, user_id: str) -> list[dict]:
+    """Fetch only the turns and text the responder can use."""
+    with closing(get_connection()) as conn, conn:
+        rows = conn.execute(
+            """SELECT role, substr(content, 1, 1000) AS content FROM thread_messages
+               WHERE thread_id = ? AND user_id = ?
+               ORDER BY created_at DESC, rowid DESC LIMIT 6""",
+            (thread_id, user_id),
+        ).fetchall()
+    return [dict(row) for row in reversed(rows)]
+
+
 def get_thread_detail(thread_id: str, user_id: str) -> Optional[Dict[str, Any]]:
-    with get_connection() as conn:
+    with closing(get_connection()) as conn, conn:
         thread = conn.execute("SELECT id, user_id, title, created_at, updated_at FROM threads WHERE id = ?", (thread_id,)).fetchone()
         if not thread:
             return None
@@ -149,13 +165,15 @@ def get_thread_detail(thread_id: str, user_id: str) -> Optional[Dict[str, Any]]:
 
 
 def delete_user_thread(thread_id: str, user_id: str) -> bool:
-    with get_connection() as conn:
+    with closing(get_connection()) as conn, conn:
+        conn.execute("BEGIN IMMEDIATE")
         thread = conn.execute("SELECT user_id FROM threads WHERE id = ?", (thread_id,)).fetchone()
         if not thread:
             return False
         if thread["user_id"] != user_id:
             raise PermissionError("Access denied: thread owned by another user.")
 
+        conn.execute("DELETE FROM feedback WHERE message_id IN (SELECT id FROM thread_messages WHERE thread_id = ?)", (thread_id,))
         conn.execute("DELETE FROM thread_messages WHERE thread_id = ?", (thread_id,))
         conn.execute("DELETE FROM threads WHERE id = ?", (thread_id,))
         conn.commit()
@@ -165,10 +183,14 @@ def delete_user_thread(thread_id: str, user_id: str) -> bool:
 def save_feedback(message_id: str, user_id: str, rating: str, comment: Optional[str] = None) -> str:
     fb_id = f"fb-{uuid.uuid4().hex[:12]}"
     now = datetime.now(timezone.utc).isoformat()
-    with get_connection() as conn:
-        conn.execute(
-            "INSERT INTO feedback (id, message_id, user_id, rating, comment, created_at) VALUES (?, ?, ?, ?, ?, ?)",
-            (fb_id, message_id, user_id, rating, comment, now)
+    with closing(get_connection()) as conn, conn:
+        inserted = conn.execute(
+            """INSERT INTO feedback (id, message_id, user_id, rating, comment, created_at)
+               SELECT ?, id, user_id, ?, ?, ? FROM thread_messages
+               WHERE id = ? AND user_id = ? AND role = 'assistant'""",
+            (fb_id, rating, comment, now, message_id, user_id),
         )
+        if not inserted.rowcount:
+            raise LookupError("Assistant message unavailable.")
         conn.commit()
     return fb_id

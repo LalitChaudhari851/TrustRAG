@@ -1,4 +1,26 @@
-# Enterprise Agentic RAG: LangGraph · Guardrails · LLM Gateway · RAGAS Evals
+# TrustRAG architecture
+
+## Current serving path
+
+```mermaid
+flowchart LR
+    UI[Streamlit] --> API[FastAPI]
+    API --> Auth[Identity and request limits]
+    Auth --> Guard[Configured query guard]
+    Guard --> Route[Social or technical query]
+    Route -->|technical| Index[Qdrant dense or hybrid retrieval]
+    Index --> Rank[Passage selection and optional reranking]
+    Rank --> Ground[Numbered technical evidence]
+    Ground --> LLM[Portkey generation]
+    Route -->|social| LLM
+    API --> ChatDB[(SQLite threads and feedback)]
+```
+
+The product routes use `app/agents/pipeline.py`. The synchronous route is stateless. Streaming loads up to six recent messages for the current owner and stores the completed response. PostgreSQL checkpoint support belongs to the separate LangGraph workflow. The readiness report describes the trust boundary and the measured release criteria. [Engineering report](DOCS/PRODUCTION_READINESS.md)
+
+## Historical design
+
+The earlier design below provides context for the LangGraph and evaluation components. Its models, storage choices and routing differ from the current serving path.
 
 ```mermaid
 graph LR

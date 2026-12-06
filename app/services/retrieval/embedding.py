@@ -1,3 +1,4 @@
+import os
 import time
 import logfire
 from langchain_google_genai import GoogleGenerativeAIEmbeddings
@@ -5,7 +6,7 @@ from app.config import settings
 
 BATCH_SIZE = 64
 _GEMINI_DIM = 3072
-_FALLBACK_DIM = 768  # all-mpnet-base-v2
+
 
 _active_model = None
 _model_type: str | None = None  # "gemini" or "fallback"
@@ -34,7 +35,7 @@ def _probe_gemini():
 def _load_fallback():
     from sentence_transformers import SentenceTransformer
     logfire.info("Loading sentence-transformers fallback (all-mpnet-base-v2, 768-dim).")
-    return SentenceTransformer("all-mpnet-base-v2")
+    return SentenceTransformer(settings.DENSE_EMBEDDING_MODEL)
 
 
 def _init():
@@ -43,7 +44,11 @@ def _init():
     if _active_model is not None:
         return
 
-    gemini = _probe_gemini()
+    if settings.EMBEDDING_BACKEND not in {"auto", "local", "gemini"}:
+        raise ValueError("EMBEDDING_BACKEND must be local, gemini, or auto.")
+    gemini = None if settings.EMBEDDING_BACKEND == "local" else _probe_gemini()
+    if settings.EMBEDDING_BACKEND == "gemini" and gemini is None:
+        raise RuntimeError("Configured Gemini embedding backend unavailable.")
     if gemini:
         _active_model = gemini
         _model_type = "gemini"
@@ -60,10 +65,15 @@ def warmup_embeddings() -> None:
 
 # ── Public helpers ─────────────────────────────────────────────────────────────
 
+def get_embedding_identity() -> str:
+    _init()
+    return "gemini-embedding-2-preview" if _model_type == "gemini" else settings.DENSE_EMBEDDING_MODEL
+
+
 def get_embedding_dim() -> int:
     """Return the vector dimension for the active model. Call after _init()."""
     _init()
-    return _GEMINI_DIM if _model_type == "gemini" else _FALLBACK_DIM
+    return _GEMINI_DIM if _model_type == "gemini" else _active_model.get_sentence_embedding_dimension()
 
 
 # ── Batch embedding with retry ─────────────────────────────────────────────────
@@ -98,7 +108,7 @@ def embed_query(query: str) -> list[float]:
     _init()
     if _model_type == "gemini":
         return _active_model.embed_query(query)
-    return _active_model.encode([query])[0].tolist()
+    return _active_model.encode([query], show_progress_bar=False)[0].tolist()
 
 
 def embed_texts(texts: list[str]) -> list[list[float]]:
@@ -120,7 +130,7 @@ def _get_sparse_model():
     if _sparse_model is None:
         from fastembed import SparseTextEmbedding
         logfire.info("Loading FastEmbed BM25 sparse text embedding model (Qdrant/bm25)...")
-        _sparse_model = SparseTextEmbedding(model_name="Qdrant/bm25")
+        _sparse_model = SparseTextEmbedding(model_name="Qdrant/bm25", specific_model_path=os.getenv("BM25_MODEL_PATH"))
     return _sparse_model
 
 
@@ -149,7 +159,7 @@ def embed_sparse_query(query: str):
     """
     from qdrant_client.http import models
     model = _get_sparse_model()
-    with logfire.span("Sparse Embed Query", query=query[:60]):
+    with logfire.span("Sparse Embed Query", query_chars=len(query)):
         query_embeddings = list(model.query_embed(query))
         emb = query_embeddings[0]
         return models.SparseVector(

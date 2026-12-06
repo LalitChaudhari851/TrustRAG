@@ -79,7 +79,7 @@ def chat_stream(payload: ChatStreamRequest, request: Request, response: Response
             err = map_exception_to_error_event(exc)
             yield format_sse_event("error", err)
 
-    return StreamingResponse(
+    stream_response = StreamingResponse(
         event_generator(),
         media_type="text/event-stream",
         headers={
@@ -89,3 +89,8 @@ def chat_stream(payload: ChatStreamRequest, request: Request, response: Response
             "X-Request-ID": request_id
         }
     )
+    if not payload.thread_id:
+        stream_response.headers["X-Thread-ID"] = thread_id
+    if cookie := response.headers.get("set-cookie"):
+        stream_response.headers.append("set-cookie", cookie)
+    return stream_response

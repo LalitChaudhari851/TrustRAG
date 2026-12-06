@@ -42,7 +42,10 @@ def get_checkpointer():
             logfire.info("✅ Postgres checkpointer setup complete.")
             return _checkpointer
         except Exception as e:
-            logfire.error(f"❌ Failed to initialize Postgres checkpointer: {e}. Falling back to SQLite.")
+            if _postgres_pool is not None:
+                _postgres_pool.close()
+                _postgres_pool = None
+            raise RuntimeError("Configured checkpoint database unavailable.") from e
 
     # SQLite Fallback (Default for local single-worker development)
     db_path = getattr(settings, "SQLITE_DB_PATH", "checkpoints.db")

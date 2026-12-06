@@ -17,11 +17,13 @@ index/model manifests, bootstrap 95% confidence intervals, and explicit unverifi
 from __future__ import annotations
 
 import argparse
+import hashlib
 import datetime
 import json
 import os
 import sys
 import time
+from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
 if hasattr(sys.stdout, "reconfigure"):
@@ -37,7 +39,7 @@ from qdrant_client import QdrantClient
 from qdrant_client.http import models
 
 from app.config import settings
-from app.services.retrieval.qdrant_service import search_enterprise_knowledge
+from app.services.retrieval.qdrant_service import client as app_index, search_enterprise_knowledge
 from app.services.retrieval.ranking_service import rerank_documents
 from evals.retrieval_dataset_schema import (
     RetrievalEvalRecord,
@@ -65,26 +67,22 @@ TRUE_FILTER = models.Filter(
 
 def get_corpus_manifest(client: QdrantClient, collection_name: str) -> Dict[str, Any]:
     """Retrieves index and corpus configuration metadata."""
-    try:
-        col_info = client.get_collection(collection_name)
-        total_pts = col_info.points_count
-        true_cnt = client.count(collection_name=collection_name, count_filter=TRUE_FILTER, exact=True).count
-    except Exception as e:
-        total_pts = "Unknown"
-        true_cnt = "Unknown"
+    col_info = client.get_collection(collection_name)
+    total_pts = col_info.points_count
+    true_cnt = client.count(collection_name=collection_name, count_filter=TRUE_FILTER, exact=True).count
 
     return {
         "collection_name": collection_name,
         "total_points": total_pts,
         "true_data_points": true_cnt,
-        "dense_model": "sentence-transformers/all-mpnet-base-v2 (768-dim, Cosine)",
+        "dense_model": f"Configured backend: {settings.EMBEDDING_BACKEND}, local model: {settings.DENSE_EMBEDDING_MODEL}",
         "sparse_model": "FastEmbed BM25 (Modifier.IDF)",
         "reranker_model": "ms-marco-TinyBERT-L-2-v2 (FlashRank locally cached)",
         "reranker_thresholds": {
             "floor": settings.RERANKER_MIN_SCORE,
             "margin": settings.RERANKER_RELATIVE_MARGIN,
         },
-        "chunking": "Section-aware token splitting (max 512 tokens / chunk)",
+        "chunking": "Index build version not recorded in collection metadata",
     }
 
 
@@ -166,19 +164,23 @@ def run_experiment_suite(
         records = [r for r in records if r.split == split_filter]
 
     # Check verification status banner
-    has_unverified = any(r.verification_status == "unverified_synthetic" for r in records)
+    has_unverified = any(r.verification_status != "verified_human" for r in records)
 
-    q_client = client or QdrantClient(url=settings.QDRANT_URL, api_key=settings.QDRANT_API_KEY)
+    if any(r.verification_status == "rejected" for r in records):
+        raise ValueError("Dataset contains rejected records.")
+    if not records:
+        raise ValueError("No records selected for evaluation.")
+    q_client = client if client is not None else app_index
     manifest = get_corpus_manifest(q_client, settings.QDRANT_COLLECTION)
 
     # Validate chunk IDs before running
     qdrant_check = validate_records_against_qdrant(records, q_client, settings.QDRANT_COLLECTION)
     if not qdrant_check["all_verified"]:
-        print(f"WARNING: {len(qdrant_check['missing'])} chunk UUIDs missing from Qdrant: {qdrant_check['missing']}")
+        raise ValueError(f"Corpus mismatch: {len(qdrant_check['missing'])} labeled evidence IDs are missing.")
 
     corpora_configs = [
-        ("full_corpus", None, "Full Corpus (Production Realism with 5,871 Distractor Points)"),
-        ("true_only_corpus", TRUE_FILTER, "True-Only Corpus (Isolated 197 True Knowledge Units)"),
+        ("full_corpus", None, f"Full index ({manifest['total_points']} points)"),
+        ("true_only_corpus", TRUE_FILTER, f"Target corpus ({manifest['true_data_points']} points)"),
     ]
 
     pipeline_configs = [
@@ -234,11 +236,13 @@ def run_experiment_suite(
     run_meta = {
         "timestamp": datetime.datetime.now(datetime.timezone.utc).isoformat(),
         "dataset_path": dataset_path,
+        "dataset_sha256": hashlib.sha256(Path(dataset_path).read_bytes()).hexdigest(),
+        "evidence_ids_checked": qdrant_check["total_checked"],
         "dataset_split": split_filter or "all (dev + test)",
         "total_queries": len(records),
         "has_unverified_records": has_unverified,
         "verification_banner": (
-            "NOTICE: ALL EVALUATED RECORDS ARE UNVERIFIED SYNTHETIC SEED CANDIDATES. "
+            "NOTICE: THE EVALUATION INCLUDES UNVERIFIED RECORDS. "
             "RESULTS REFLECT INITIAL SEED PERFORMANCE AND MUST NOT BE CITED AS A VERIFIED BENCHMARK."
             if has_unverified else "Verified Human Benchmark"
         ),
@@ -260,6 +264,7 @@ def generate_markdown_report(run_meta: Dict[str, Any]) -> str:
         lines.append(f"> {run_meta['verification_banner']}\n")
 
     meta = run_meta["corpus_manifest"]
+    lines.append("Metrics at depth 10 score the passages actually returned (at most five here). They do not measure first-stage recall at depth 10.\n")
     lines.append("## 1. Evaluation & Environment Manifest\n")
     lines.append("| Manifest Property | Configuration |")
     lines.append("| :--- | :--- |")

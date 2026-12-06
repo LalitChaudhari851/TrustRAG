@@ -23,14 +23,16 @@ from slowapi.errors import RateLimitExceeded
 from slowapi import _rate_limit_exceeded_handler
 
 from app.config import settings
-from app.agents.graph import rag_agent
+from app.api.auth import get_current_user
+from app.models.api_schemas import ChatStreamRequest
 from app.guardrails import initialize_rails, guard
 from app.services.retrieval.embedding import _init as init_embeddings
 from app.agents.persistence import get_checkpointer, close_checkpointer
 from app.models.feedback_db import init_feedback_db
 from app.api.ratelimit import limiter
 
-from pydantic import BaseModel
+from pydantic import Field
+from fastapi import Header, HTTPException
 from typing import Optional
 from contextlib import asynccontextmanager
 
@@ -51,7 +53,7 @@ def check_models_availability():
             logfire.warning(f"⚠️ {msg}")
             warnings.append(msg)
     except Exception as e:
-        msg = f"Could not query Groq models list at startup: {e}"
+        msg = "Could not query the model catalog at startup."
         logfire.warning(f"⚠️ {msg}")
         warnings.append(msg)
     return {
@@ -73,8 +75,15 @@ async def lifespan(app: FastAPI):
         logfire.warning(
             f"⚠️ Active GUARD_MODE '{active_guard_mode}' differs from code default '{CODE_DEFAULT_GUARD_MODE}'"
         )
+    if active_guard_mode not in {"single_call", "nemo", "combined"}:
+        raise RuntimeError("Unsupported GUARD_MODE.")
+    if settings.AUTH_MODE not in {"none", "apikey"}:
+        raise RuntimeError("AUTH_MODE must be none or apikey.")
+    if settings.AUTH_MODE == "apikey" and not settings.API_KEYS:
+        raise RuntimeError("AUTH_MODE=apikey requires a nonempty API_KEYS allowlist.")
     app.state.model_check = check_models_availability()
-    initialize_rails()
+    if active_guard_mode in {"nemo", "combined"}:
+        initialize_rails()
     init_embeddings()
     get_checkpointer()
     init_feedback_db()
@@ -100,7 +109,10 @@ app.add_middleware(
 
 @app.middleware("http")
 async def add_request_id_and_logging(request: Request, call_next):
-    request_id = request.headers.get("x-request-id") or str(uuid.uuid4())
+    try:
+        request_id = str(uuid.UUID(request.headers.get("x-request-id", "")))
+    except ValueError:
+        request_id = str(uuid.uuid4())
     response = await call_next(request)
     response.headers["X-Request-ID"] = request_id
     return response
@@ -116,14 +128,11 @@ app.include_router(feedback_router)
 app.include_router(threads_router)
 
 
-class QueryRequest(BaseModel):
-    q: str
-    thread_id: Optional[str] = "default_user"
-    retrieval_mode: Optional[str] = None
+class QueryRequest(ChatStreamRequest):
     return_trace: Optional[bool] = False
-    reranker_margin: Optional[float] = None
-    reranker_min_score: Optional[float] = None
-    candidate_limit: Optional[int] = None
+    reranker_margin: Optional[float] = Field(None, ge=0, le=1)
+    reranker_min_score: Optional[float] = Field(None, ge=0, le=1)
+    candidate_limit: Optional[int] = Field(None, ge=1, le=100)
     
     
 @app.get("/")
@@ -131,10 +140,26 @@ def home():
     return {"message": "Enterprise LangGraph RAG API is live."}
 
 
+@app.get("/ready")
+def ready():
+    """Check that the configured index exists and matches the running embedding backend."""
+    from app.services.retrieval.qdrant_service import client
+    from app.services.retrieval.embedding import get_embedding_dim
+    try:
+        collection = client.get_collection(settings.QDRANT_COLLECTION)
+        vectors = collection.config.params.vectors
+        dense = vectors.get("dense") if isinstance(vectors, dict) else vectors
+        if not collection.points_count or not dense or dense.size != get_embedding_dim():
+            raise ValueError("Index and embedding configuration mismatch.")
+    except Exception as exc:
+        raise HTTPException(503, "Knowledge index unavailable or incompatible.") from exc
+    return {"status": "ready"}
+
+
 @app.get("/config")
-def get_server_config():
+def get_server_config(request: Request, response: Response):
     """Returns the live active runtime configuration for audit and eval verification."""
-    from app.config import settings
+    get_current_user(request, response)
     from app.guardrails.single_call import get_active_guard_model
     model_check = getattr(app.state, "model_check", {}) if hasattr(app, "state") else {}
     return {
@@ -152,57 +177,48 @@ def get_server_config():
 
 
 @app.get("/graph")
-def get_graph_image():
+def get_graph_image(request: Request, response: Response):
     """
     Returns the Mermaid image of the agent's workflow.
     """
+    get_current_user(request, response)
+    from app.agents.graph import rag_agent
     try:
         png_bytes = rag_agent.get_graph().draw_mermaid_png()
         return Response(content=png_bytes, media_type="image/png")
     except Exception as e:
-        return {"error": f"Could not generate graph image: {e}"}
+        raise HTTPException(503, "Workflow diagram unavailable.") from e
     
     
 from app.agents.pipeline import execute_rag_pipeline
 
 
 @app.post("/query")
-def query(request: QueryRequest, http_request: Request):
-    """
-    Executes the shared LangGraph RAG flow with memory using a POST request.
-    """
-    q = request.q
-    thread_id = request.thread_id
-    trace_req = bool(request.return_trace or (http_request.headers.get("x-eval-trace", "").lower() == "true"))
-
-    margin_header = http_request.headers.get("x-reranker-margin") if http_request else None
-    margin_override = request.reranker_margin if request.reranker_margin is not None else (float(margin_header) if margin_header else None)
-
-    floor_header = http_request.headers.get("x-reranker-min-score") if http_request else None
-    floor_override = request.reranker_min_score if request.reranker_min_score is not None else (float(floor_header) if floor_header else None)
-
-    cand_header = http_request.headers.get("x-candidate-limit") if http_request else None
-    cand_override = request.candidate_limit if request.candidate_limit is not None else (int(cand_header) if cand_header else None)
-
+@limiter.limit(settings.RATE_LIMIT_PER_MINUTE)
+def query(
+    payload: QueryRequest, request: Request, response: Response,
+    x_reranker_margin: Optional[float] = Header(None, ge=0, le=1),
+    x_reranker_min_score: Optional[float] = Header(None, ge=0, le=1),
+    x_candidate_limit: Optional[int] = Header(None, ge=1, le=100),
+):
+    """Run one stateless question against the shared corpus."""
+    user_id = get_current_user(request, response)
+    q = payload.q
+    thread_id = payload.thread_id or str(uuid.uuid4())
+    trace_req = payload.return_trace or request.headers.get("x-eval-trace", "").lower() == "true"
     try:
         return execute_rag_pipeline(
             q=q,
             thread_id=thread_id,
-            retrieval_mode=request.retrieval_mode,
+            user_id=user_id,
+            retrieval_mode=payload.retrieval_mode,
             stream=False,
             guard_fn=guard,
             return_trace=trace_req,
-            reranker_margin=margin_override,
-            reranker_min_score=floor_override,
-            candidate_limit=cand_override,
+            reranker_margin=payload.reranker_margin if payload.reranker_margin is not None else x_reranker_margin,
+            reranker_min_score=payload.reranker_min_score if payload.reranker_min_score is not None else x_reranker_min_score,
+            candidate_limit=payload.candidate_limit if payload.candidate_limit is not None else x_candidate_limit,
         )
     except Exception as e:
         logfire.error(f"❌ Backend Execution Failed: {e}")
-        return {
-            "question": q,
-            "answer": "I apologize, but I encountered an internal error while processing your request. Please try again later.",
-            "thought_process": ["Error encountered during execution."],
-            "status": "error",
-            "sources": [],
-            "model_used": None
-        }
+        raise HTTPException(503, "Question processing is temporarily unavailable.") from e

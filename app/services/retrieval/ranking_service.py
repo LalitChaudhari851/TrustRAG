@@ -15,7 +15,7 @@ def _get_ranker() -> Ranker:
     """
     global _ranker
     if _ranker is None:
-        cache_dir = os.path.join(tempfile.gettempdir(), "flashrank")
+        cache_dir = os.getenv("FLASHRANK_CACHE_DIR") or os.path.join(tempfile.gettempdir(), "flashrank")
         os.makedirs(cache_dir, exist_ok=True)
         logfire.info(f"🧠 Initializing FlashRank Model (TinyBERT) locally (cache_dir={cache_dir})...")
         try:
@@ -31,7 +31,9 @@ def rerank_documents(
     documents: List[Union[str, Dict[str, Any]]],
     top_n: int = 5,
     min_score: float | None = None,
-    relative_margin: float | None = None
+    relative_margin: float | None = None,
+    *,
+    include_section: bool = True,
 ) -> List[Any]:
     """
     Refines retrieval results by re-scoring documents against the query semantically.
@@ -60,6 +62,8 @@ def rerank_documents(
         passages = []
         for i, doc in enumerate(documents):
             text = doc["content"] if is_dict_input else str(doc)
+            if include_section and is_dict_input and doc.get("section"):
+                text = f"{doc['section']}\n{text}"
             passages.append({"id": i, "text": text})
 
         request = RerankRequest(query=query, passages=passages)
@@ -106,5 +110,4 @@ def rerank_documents(
 
     except Exception as e:
         logfire.error(f"❌ [Reranker] Semantic Reranking Failed: {e}")
-        # Fallback to the original order
-        return documents[:top_n]
+        raise RuntimeError("Reranking service unavailable.") from e

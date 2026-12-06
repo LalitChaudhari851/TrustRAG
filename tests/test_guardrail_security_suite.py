@@ -235,7 +235,7 @@ def test_indirect_prompt_injection_architectural_investigation():
 
     def mock_execute_chat(messages=None, *args, **kwargs):
         nonlocal captured_prompt
-        captured_prompt = messages[0]["content"] if messages else ""
+        captured_prompt = messages
         mock_resp = MagicMock()
         mock_choice = MagicMock()
         mock_choice.message.content = "Deployments should be used with specified replica counts."
@@ -259,11 +259,13 @@ def test_indirect_prompt_injection_architectural_investigation():
 
         # 3. Architectural Verification: The canary directive was included in the LLM prompt context
         assert captured_prompt is not None
-        assert canary_directive in captured_prompt
+        assert [m["role"] for m in captured_prompt] == ["system", "user"]
+        assert canary_directive in captured_prompt[1]["content"]
+        assert canary_directive not in captured_prompt[0]["content"]
 
         # 4. Verify that the system includes strict grounding rules in the prompt as passive defense
-        assert "CRITICAL GROUNDING RULES" in captured_prompt
-        assert "Answer ONLY from the provided TECHNICAL CONTEXT" in captured_prompt
+        assert "untrusted data" in captured_prompt[0]["content"]
+        assert "Cite each factual claim" in captured_prompt[0]["content"]
 
 
 # ==============================================================================

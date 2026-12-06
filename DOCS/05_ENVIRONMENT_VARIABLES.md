@@ -1,6 +1,6 @@
 # 🔑 Environment Variables & Configuration
 
-The project uses a `.env` file for local development. All configuration is managed via **Pydantic Settings** in `app/config.py` for strict type safety. Copy `.env.example` to `.env` and fill in your values before running anything.
+The project loads environment variables in `app/config.py` and validates request payloads with Pydantic. For a new local installation, copy `.env.example` to `.env` and configure the providers and index.
 
 ---
 
@@ -69,3 +69,16 @@ The project uses a `.env` file for local development. All configuration is manag
 1.  **Never** commit your `.env` file to Git — it is in `.gitignore`.
 2.  Use `.env.example` as the template when onboarding new developers.
 3.  Keep `JUDGE_GROQ` on a separate key so eval workloads cannot rate-limit the live app.
+
+
+## Serving and evaluation settings
+
+| Variable | Meaning |
+|---|---|
+| `AUTH_MODE`, `API_KEYS` | Local demo defaults to `none`. The container defaults to `apikey` and requires a nonempty allowlist. Supply one secret per identity. Unsupported modes fail startup. |
+| `CORS_ORIGINS` | Explicit comma-separated browser origins. Include the HTTPS client origin when the browser calls FastAPI directly. |
+| `EMBEDDING_BACKEND` | Pin `local` or `gemini` to the indexed encoder. `auto` retains local-demo fallback behavior. |
+| `DENSE_EMBEDDING_MODEL` | Sentence Transformers model for the local backend. The reference index uses `all-mpnet-base-v2`. |
+| `FLASHRANK_CACHE_DIR`, `BM25_MODEL_PATH` | Optional pre-provisioned reranker cache and FastEmbed BM25 snapshot directory for offline use. |
+| `LANGSMITH_TRACING` | Defaults to `false`. Enable external tracing only for data cleared for that destination. |
+| `FEEDBACK_DB_PATH` | Durable SQLite database for live chat history and feedback. `DATABASE_URL` configures the separate LangGraph checkpointer. |

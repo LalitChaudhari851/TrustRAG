@@ -9,6 +9,37 @@ from app.services.retrieval.embedding import embed_query, embed_sparse_query
 LOCAL_QDRANT_PATH = "data/local_qdrant"
 
 
+def _init_local_client(target_path: str = LOCAL_QDRANT_PATH) -> QdrantClient:
+    """
+    Initializes a local embedded Qdrant client and ensures the collection metadata
+    is properly recognized even after service restarts.
+    """
+    qc = QdrantClient(path=target_path)
+    collection_name = getattr(settings, "QDRANT_COLLECTION", "enterprise_rag_v2")
+    try:
+        if not qc.collection_exists(collection_name):
+            col_dir = os.path.join(target_path, "collection", collection_name)
+            if os.path.exists(col_dir):
+                logfire.info(f"Re-registering local collection '{collection_name}' in metadata...")
+                qc.create_collection(
+                    collection_name=collection_name,
+                    vectors_config={
+                        "dense": models.VectorParams(
+                            size=768,
+                            distance=models.Distance.COSINE,
+                        )
+                    },
+                    sparse_vectors_config={
+                        "sparse": models.SparseVectorParams(
+                            modifier=models.Modifier.IDF
+                        )
+                    },
+                )
+    except Exception as e:
+        logfire.warning(f"Local collection metadata check: {e}")
+    return qc
+
+
 def get_qdrant_client() -> QdrantClient:
     """
     Initializes Qdrant client with automatic failover to local embedded storage
@@ -17,10 +48,13 @@ def get_qdrant_client() -> QdrantClient:
     url = getattr(settings, "QDRANT_URL", None)
     api_key = getattr(settings, "QDRANT_API_KEY", None)
 
+    if url == ":memory:":
+        return QdrantClient(":memory:")
+
     if not url or url.lower() in ("local", ":memory:", "none") or os.path.exists(url):
         target = url if (url and os.path.exists(url)) else LOCAL_QDRANT_PATH
         logfire.info(f"Using local embedded Qdrant storage at '{target}'")
-        return QdrantClient(path=target)
+        return _init_local_client(target)
 
     try:
         remote_client = QdrantClient(url=url, api_key=api_key, timeout=3.0)
@@ -28,11 +62,13 @@ def get_qdrant_client() -> QdrantClient:
         logfire.info(f"Connected to remote Qdrant cluster at {url}")
         return remote_client
     except Exception as e:
+        if settings.AUTH_MODE != "none":
+            raise RuntimeError("Configured Qdrant service unavailable.") from e
         logfire.warning(
             f"⚠️ Remote Qdrant cluster '{url}' unreachable ({e}). "
             f"Failing over to local embedded storage at '{LOCAL_QDRANT_PATH}'."
         )
-        return QdrantClient(path=LOCAL_QDRANT_PATH)
+        return _init_local_client(LOCAL_QDRANT_PATH)
 
 
 # Initialize Qdrant Client (with automatic resilient fallback)
@@ -75,6 +111,8 @@ def search_enterprise_knowledge(
         try:
             sparse_vector = embed_sparse_query(query)
         except Exception as e:
+            if hybrid is True or settings.AUTH_MODE != "none":
+                raise RuntimeError("Sparse embedding unavailable.") from e
             logfire.warning(f"Failed to generate sparse query embedding: {e}. Falling back to dense-only.")
             use_hybrid = False
     embed_latency_ms = (time.perf_counter() - t_embed_start) * 1000.0
@@ -147,52 +185,5 @@ def search_enterprise_knowledge(
 
     except Exception as e:
         logfire.error(f"❌ Qdrant Search Failed on {collection}: {e}")
-        # If remote search failed, attempt one fallback retry on local storage
-        try:
-            logfire.warning(f"Retrying query against local embedded storage '{LOCAL_QDRANT_PATH}'...")
-            local_client = QdrantClient(path=LOCAL_QDRANT_PATH)
-            if use_hybrid and sparse_vector is not None:
-                response = local_client.query_points(
-                    collection_name=collection,
-                    prefetch=[
-                        models.Prefetch(query=dense_vector, using="dense", limit=limit, filter=query_filter),
-                        models.Prefetch(query=sparse_vector, using="sparse", limit=limit, filter=query_filter),
-                    ],
-                    query=models.FusionQuery(fusion=models.Fusion.RRF),
-                    limit=limit,
-                    with_payload=True,
-                )
-            else:
-                response = local_client.query_points(
-                    collection_name=collection,
-                    query=dense_vector,
-                    using="dense",
-                    limit=limit,
-                    query_filter=query_filter,
-                    with_payload=True,
-                )
-            results = []
-            for res in response.points:
-                payload = res.payload or {}
-                results.append({
-                    "id": str(res.id),
-                    "content": payload.get("text", ""),
-                    "source": payload.get("source", "Unknown"),
-                    "source_type": payload.get("source_type", ""),
-                    "page": payload.get("page"),
-                    "total_pages": payload.get("total_pages"),
-                    "slide": payload.get("slide"),
-                    "slide_title": payload.get("slide_title"),
-                    "section": payload.get("section"),
-                    "chunk_index": payload.get("chunk_index"),
-                    "score": res.score,
-                    "latency_stage": {
-                        "embed_ms": embed_latency_ms,
-                        "qdrant_ms": (time.perf_counter() - t_qdrant_start) * 1000.0,
-                    }
-                })
-            logfire.info(f"✅ Local fallback search succeeded with {len(results)} points.")
-            return results
-        except Exception as fallback_err:
-            logfire.error(f"❌ Local fallback search also failed: {fallback_err}")
-            return []
+        # A failed search must not be reported as evidence that the answer is absent.
+        raise RuntimeError("Knowledge index query failed.") from e

@@ -1,5 +1,9 @@
 import os
 import sys
+import time
+import tempfile
+from pathlib import Path
+from filelock import FileLock
 import uuid
 import json
 import hashlib
@@ -14,6 +18,7 @@ from app.services.retrieval.embedding import (
     embed_texts,
     embed_sparse_texts,
     get_embedding_dim,
+    get_embedding_identity,
 )
 from app.ingestion.loaders.pdf import parse_pdf
 from app.ingestion.loaders.html import parse_html
@@ -26,10 +31,9 @@ logfire.configure(service_name="enterprise-ingestion-service")
 PROCESSED_DATA_DIR = "processed_data"
 PROJECT_UUID_NAMESPACE = uuid.UUID(settings.PROJECT_UUID_NAMESPACE)
 
-from app.services.retrieval.qdrant_service import get_qdrant_client
+from app.services.retrieval.qdrant_service import client as qdrant_client
 
-# Global Qdrant Client for ingestion (with automatic local failover)
-qdrant_client = get_qdrant_client()
+
 
 
 def compute_point_id(filename: str, chunk_index: int, text: str) -> str:
@@ -44,8 +48,8 @@ def compute_point_id(filename: str, chunk_index: int, text: str) -> str:
 def save_processed_locally(data: dict, source_type: str, filename: str) -> str:
     """Save parsed chunk metadata as JSON in processed_data/<source_type>/."""
     folder = os.path.join(PROCESSED_DATA_DIR, source_type)
-    os.makedirs(folder, exist_ok=True)
     dest = os.path.join(folder, f"{filename}.json")
+    os.makedirs(os.path.dirname(dest), exist_ok=True)
     with open(dest, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
     return dest
@@ -99,6 +103,7 @@ def ensure_collection_exists(
         logfire.info(f"Payload index check: {e}")
 
 
+SUPPORTED_EXTENSIONS = {".txt", ".md", ".markdown", ".pdf", ".docx", ".pptx", ".html", ".htm"}
 MANIFEST_FILE = os.path.join(PROCESSED_DATA_DIR, "ingestion_manifest.json")
 
 
@@ -113,9 +118,10 @@ def load_manifest() -> dict:
 
 
 def save_manifest(manifest: dict) -> None:
-    os.makedirs(PROCESSED_DATA_DIR, exist_ok=True)
-    with open(MANIFEST_FILE, "w", encoding="utf-8") as f:
-        json.dump(manifest, f, indent=2)
+    folder = os.path.dirname(os.path.abspath(MANIFEST_FILE))
+    with tempfile.NamedTemporaryFile(mode="w", dir=folder, encoding="utf-8", delete=False) as temp:
+        json.dump(manifest, temp, indent=2)
+    os.replace(temp.name, MANIFEST_FILE)
 
 
 def get_file_hash(file_path: str) -> str:
@@ -137,21 +143,25 @@ def process_file(
     collection_name: Optional[str] = None,
     force_reindex: bool = False
 ) -> List[Dict[str, Any]]:
-    """
-    Parse document into page/slide/section units → split units → delete existing points for file → embed → upsert.
-    Resumable via local manifest tracking:
-    - file hash
-    - chunking/cleaning config version
-    - embedding model
-    - collection name
-    Changing any of these triggers re-ingestion.
-    """
+    """Serialize manifest updates and concurrent replacements in a shared local workspace."""
+    os.makedirs(os.path.dirname(os.path.abspath(MANIFEST_FILE)), exist_ok=True)
+    with FileLock(MANIFEST_FILE + ".lock"):
+        return _index_file(file_path, filename, source_type, client, collection_name, force_reindex)
+
+
+def _index_file(file_path, filename, source_type, client, collection_name, force_reindex):
     target_client = client or qdrant_client
     target_collection = collection_name or settings.QDRANT_COLLECTION
-    embedding_model_name = settings.DENSE_EMBEDDING_MODEL
+    embedding_model_name = get_embedding_identity()
 
     file_hash = get_file_hash(file_path)
-    manifest_key = f"{target_collection}:{filename}:{file_hash}:{CHUNKING_CONFIG_VERSION}:{embedding_model_name}"
+    manifest_key = json.dumps([target_collection, source_type, filename])
+    source_conditions = [
+        models.FieldCondition(key="source", match=models.MatchValue(value=filename)),
+        models.FieldCondition(key="source_type", match=models.MatchValue(value=source_type)),
+    ]
+    revision = hashlib.sha256(json.dumps([file_hash, CHUNKING_CONFIG_VERSION, embedding_model_name]).encode()).hexdigest()
+    revision_condition = models.FieldCondition(key="revision", match=models.MatchValue(value=revision))
     manifest = load_manifest()
 
     if not force_reindex and manifest_key in manifest:
@@ -162,6 +172,8 @@ def process_file(
             and entry.get("config_version") == CHUNKING_CONFIG_VERSION
             and entry.get("embedding_model") == embedding_model_name
             and entry.get("collection") == target_collection
+            and target_client.count(target_collection, count_filter=models.Filter(must=source_conditions + [revision_condition])).count == entry.get("chunks_count")
+            and not target_client.count(target_collection, count_filter=models.Filter(must=source_conditions, must_not=[revision_condition])).count
         ):
             logfire.info(f"⏩ Resumable Ingest: Skipping {filename} (cached for collection='{target_collection}', config='{CHUNKING_CONFIG_VERSION}', model='{embedding_model_name}').")
             return []
@@ -174,7 +186,7 @@ def process_file(
                 units = parse_pdf(file_path)
             elif ext in ("html", "htm"):
                 units = parse_html(file_path)
-            elif ext == "txt":
+            elif ext in ("txt", "md", "markdown"):
                 units = parse_text(file_path)
             elif ext == "docx":
                 units = parse_docx(file_path)
@@ -184,45 +196,11 @@ def process_file(
                 logfire.warning(f"Skipping unsupported file type: {filename}")
                 return []
 
-            if not units or not split_units(units, chunk_size=1200, chunk_overlap=200):
-                logfire.warning(f"No extractable text units/chunks from {filename} — caching in manifest as 0 chunks.")
-                manifest[manifest_key] = {
-                    "filename": filename,
-                    "hash": file_hash,
-                    "config_version": CHUNKING_CONFIG_VERSION,
-                    "embedding_model": embedding_model_name,
-                    "collection": target_collection,
-                    "status": "completed_empty",
-                    "chunks_count": 0,
-                    "source_type": source_type
-                }
-                save_manifest(manifest)
+            chunks = split_units(units, chunk_size=1200, chunk_overlap=200) if units else []
+            if not chunks:
+                if target_client.count(target_collection, count_filter=models.Filter(must=source_conditions)).count:
+                    raise ValueError("Replacement contains no extractable text. Existing index retained.")
                 return []
-            chunks = split_units(units, chunk_size=1200, chunk_overlap=200)
-
-            # 3. Save processed metadata locally
-            processed_data = {
-                "filename": filename,
-                "source_type": source_type,
-                "chunks": chunks,
-            }
-            save_processed_locally(processed_data, source_type, filename)
-
-            # 4. Clean out existing points for this source file to avoid stale chunks
-            logfire.info(f"Purging existing points in '{target_collection}' for source='{filename}'")
-            target_client.delete(
-                collection_name=target_collection,
-                points_selector=models.FilterSelector(
-                    filter=models.Filter(
-                        must=[
-                            models.FieldCondition(
-                                key="source",
-                                match=models.MatchValue(value=filename)
-                            )
-                        ]
-                    )
-                )
-            )
 
             # 5. Embed (Dense + BM25 Sparse)
             texts = [c["text"] for c in chunks]
@@ -231,10 +209,12 @@ def process_file(
 
             # 6. Build PointStructs with deterministic UUID5 IDs
             points = []
-            for c, dense_vec, sparse_vec in zip(chunks, dense_vectors, sparse_vectors):
-                pid = compute_point_id(filename, c["chunk_index"], c["text"])
+            for c, dense_vec, sparse_vec in zip(chunks, dense_vectors, sparse_vectors, strict=True):
+                identity = filename if source_type == "true" else json.dumps([source_type, filename])
+                pid = compute_point_id(identity, c["chunk_index"], c["text"])
                 payload = {
                     "text": c["text"],
+                    "revision": revision,
                     "source": filename,
                     "source_type": source_type,
                     "chunk_index": c["chunk_index"],
@@ -258,6 +238,10 @@ def process_file(
                     )
                 )
 
+            # Invalidate the previous cache entry before the first index mutation.
+            manifest.pop(manifest_key, None)
+            save_manifest(manifest)
+
             # 7. Upsert into Qdrant in batches with per-batch logging
             BATCH_SIZE = 50
             total_batches = (len(points) + BATCH_SIZE - 1) // BATCH_SIZE
@@ -269,6 +253,7 @@ def process_file(
                         target_client.upsert(
                             collection_name=target_collection,
                             points=batch_points,
+                            wait=True,
                         )
                         break
                     except Exception as upsert_err:
@@ -279,6 +264,16 @@ def process_file(
                 b_num = (b_idx // BATCH_SIZE) + 1
                 logfire.info(f"  [Batch {b_num}/{total_batches}] Upserted {len(batch_points)} points for {filename} to '{target_collection}'")
 
+            # Remove only obsolete chunks after every replacement batch is acknowledged.
+            target_client.delete(
+                collection_name=target_collection,
+                points_selector=models.Filter(
+                    must=source_conditions,
+                    must_not=[revision_condition],
+                ),
+                wait=True,
+            )
+            save_processed_locally({"filename": filename, "source_type": source_type, "chunks": chunks}, source_type, filename)
             # 8. Record in manifest
             manifest[manifest_key] = {
                 "filename": filename,
@@ -305,18 +300,16 @@ def process_directory(
     client: Optional[QdrantClient] = None,
     collection_name: Optional[str] = None
 ) -> None:
-    """Process every file in a directory."""
-    with logfire.span("Scanning Directory", path=dir_path, source=source_type):
-        files = [f for f in os.listdir(dir_path) if os.path.isfile(os.path.join(dir_path, f))]
-        logfire.info(f"Found {len(files)} files in {dir_path}.")
-        for filename in files:
-            process_file(
-                os.path.join(dir_path, filename),
-                filename,
-                source_type,
-                client=client,
-                collection_name=collection_name
-            )
+    """Use relative paths so identically named files in nested folders stay distinct."""
+    root = Path(dir_path)
+    for folder, directories, files in os.walk(root, followlinks=False):
+        directories.sort()
+        for filename in sorted(files):
+            path = Path(folder) / filename
+            if path.is_symlink() or path.suffix.lower() not in SUPPORTED_EXTENSIONS:
+                continue
+            process_file(str(path), path.relative_to(root).as_posix(), source_type,
+                         client=client, collection_name=collection_name)
 
 
 def run_universal_ingestion(
@@ -337,7 +330,7 @@ def run_universal_ingestion(
             if os.path.isdir(os.path.join(base_dir, d))
         ]
 
-        if not subdirs:
+        if explicit_source_type or not subdirs:
             if explicit_source_type:
                 source_type = explicit_source_type
             else:
@@ -349,7 +342,12 @@ def run_universal_ingestion(
                 )
             process_directory(base_dir, source_type, client=qdrant_client, collection_name=col_name)
         else:
-            for subdir in subdirs:
+            for path in sorted(Path(base_dir).iterdir()):
+                if path.is_file() and not path.is_symlink() and path.suffix.lower() in SUPPORTED_EXTENSIONS:
+                    process_file(str(path), path.name, "general", client=qdrant_client, collection_name=col_name)
+            for subdir in sorted(subdirs):
+                if Path(base_dir, subdir).is_symlink():
+                    continue
                 source_type = (
                     "true" if "true" in subdir.lower()
                     else "noisy" if "noisy" in subdir.lower()

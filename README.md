@@ -1,50 +1,15 @@
-# TrustRAG: Enterprise-Grade Agentic RAG Platform
+# TrustRAG
 
-Answers grounded in your technical documentation (Kubernetes, Redis, Databricks, systems and networking), with sources. Built with **LangGraph**, **FastAPI**, **Qdrant Hybrid Search**, **Portkey / LiteLLM Gateway**, and dual-layer **Safety Guardrails** (NVIDIA NeMo & Single-Call Guard). 
+TrustRAG answers questions about an indexed technical documentation collection. FastAPI serves synchronous queries and a streaming chat API. The Streamlit client shows the retrieved passages, citation numbers, and conversation history.
 
-The system distinguishes between technical target documentation and noisy enterprise background files using native hybrid search (Dense + Sparse BM25 RRF), cross-encoder semantic reranking, intent-aware query planning, and persistent multi-turn conversational memory.
+**Deployment scope.** The supported configuration is a single application instance serving people authorized to read the same corpus. Use API keys for individual identities, HTTPS at the ingress, and persistent storage for chat. Anonymous mode is for a trusted local demo. The December assessment includes paired retrieval results and outstanding release gates. [Engineering report](DOCS/PRODUCTION_READINESS.md)
 
----
+## Request flow
 
-## Key Features
-
-- **Agentic Orchestration**: LangGraph state graph with cyclic reasoning, standalone query bypass, multi-step planning, and multi-turn conversational persistence.
-- **Dual-Layer Safety Guardrails**: Switchable between **NVIDIA NeMo Guardrails** (Colang flows) and an optimized **Single-Call JSON Guard** with automated repair and strict fail-closed safety (100% attack detection, saving 58.2% tokens).
-- **Resilient LLM Gateway**: Portkey / LiteLLM routing with automatic, dynamic fallback across secondary Groq keys and models to eliminate 429 rate-limit outages.
-- **Native Hybrid Search & Reranking**: Qdrant Cloud dense vector search (`all-mpnet-base-v2` or Gemini 3072-dim) combined with FastEmbed BM25 sparse lexical search via Reciprocal Rank Fusion (RRF), followed by local **FlashRank (TinyBERT)** cross-encoder reranking.
-- **Heterogeneous Document Ingestion**: Ingests `.pdf`, `.docx`, `.pptx`, `.html`, `.md`, and `.txt` locally on-device with section-aware chunking, small-fragment merging, and SHA-256 deduplication.
-- **Persistent Conversational Memory**: SQLite checkpointer with Write-Ahead Logging (WAL) enabled for local concurrency, and drop-in connection-pooled `PostgresSaver` support for cloud scale.
-- **Full Distributed Observability**: End-to-end distributed tracing across all agent nodes and LLM requests via **Pydantic Logfire** and **LangSmith**.
-- **Rigorous Evaluation Suite**: 50-question golden retrieval benchmark, 22-case guardrail benchmark, paired candidate-pool ablations ($K=15$ vs $K=25$), and verified audit logs documented in [RESULTS.md](RESULTS.md) and [Final Evaluation Report](evals/results/final_report_20261027_004500/final_evaluation_report.md).
-
----
-
-## Agent Intelligence Flow
-
-```mermaid
-graph TD
-    User((User)) --> UI[Streamlit UI / Client]
-    UI --> API[FastAPI /query Endpoint]
-    API --> Guard{Safety Guardrails\nNeMo / Single-Call}
-    Guard -->|Blocked / Malicious| UI
-    Guard -->|Allowed| Planner{Query Planner Node}
-    Planner -->|Social Chit-Chat| Responder[Responder Node]
-    Planner -->|Technical Query| Retriever[Retriever Node\nQdrant Dense + Sparse RRF]
-    Retriever --> Reranker[FlashRank Local Reranker\nTinyBERT Cross-Encoder]
-    Reranker --> Responder
-    Responder --> UI
-    Responder -.-> Memory[(Persistent Checkpointer\nSQLite WAL / Postgres)]
-```
-
-> [!NOTE]
-> **Checkpointer Architecture & Concurrency:**
-> By default, conversation states are saved to a persistent SQLite database (`checkpoints.db`) with Write-Ahead Logging (WAL) enabled (`PRAGMA journal_mode=WAL;`). SQLite is intended for local single-worker development. For multi-worker or containerized production autoscaling, set `DATABASE_URL=postgresql://...` to enable connection-pooled `PostgresSaver`.
->
-> **Security Notice (Demo Limitation):** `thread_id` in `/query` requests is client-supplied. In an enterprise production deployment, bind thread IDs to authenticated JWT session tokens.
->
-> **Maintenance & Thread Pruning:** Run `python scripts/prune_checkpoints.py --days 14` to prune old conversations and reclaim disk space.
-
----
+1. The API checks identity and input limits. The guard examines every question, including greetings.
+2. Social queries skip retrieval. Technical queries use Qdrant dense or hybrid search. The streaming route can include a bounded previous user turn to resolve explicit follow-up references.
+3. TinyBERT scores the section title and passage together. The application applies its existing score floor and relative margin. The generator receives numbered evidence and instructions to cite it or abstain. Citation numbers can be mapped back to chunk IDs.
+4. The streaming route stores turns and feedback in SQLite. The synchronous query route is stateless. The repository also contains a LangGraph workflow used by the graph visualization and separate experiments.
 
 ## Project Structure
 
@@ -58,7 +23,7 @@ graph TD
 │   ├── guardrails/      # NeMo Guardrails (Colang) & Single-Call fail-closed guard
 │   ├── ingestion/       # Document loaders (PDF, DOCX, PPTX, HTML, TXT) & chunkers
 │   ├── services/        # Embeddings (Gemini / sentence-transformers) & Qdrant hybrid retrieval
-│   ├── config.py        # Centralized Pydantic settings & environment configuration
+│   ├── config.py        # Environment configuration
 │   └── main.py          # FastAPI server & /query endpoint
 ├── DATA/                # True technical documentation & noisy corpus
 ├── DOCS/                # Complete architectural & operational guides (11 comprehensive docs)
@@ -66,7 +31,7 @@ graph TD
 ├── ui/                  # Trust RAG Streamlit web interface with real-time reasoning logs
 ├── evals/results/       # Machine-readable evaluation outputs & token measurement logs
 ├── scripts/             # CLI evaluation, secret purging, and inspection utilities
-└── requirements.txt     # Pinned Python dependencies
+└── requirements.txt     # Local development and evaluation dependencies
 ```
 
 ---
@@ -75,7 +40,7 @@ graph TD
 
 | Layer | Technology | Purpose |
 |-------|------------|---------|
-| **Orchestration** | LangGraph & LangChain | Cyclic state graph, conditional edges, & conversational routing |
+| **Orchestration** | Shared FastAPI pipeline and separate LangGraph workflow | Guard checks, conversational routing, retrieval and evidence-grounded generation |
 | **LLMs & Gateway** | Groq (`openai/gpt-oss-120b`, `qwen/qwen3.8-27b`) via **Portkey / LiteLLM** | High-throughput generation with Tenacity retry resilience |
 | **Safety Guardrails** | NVIDIA NeMo Guardrails & Single-Call Guard | Prompt injection, jailbreak, and off-topic defense with fail-closed JSON repair |
 | **Vector DB** | Qdrant Cloud | Native hybrid search: dense vectors + sparse lexical BM25 (RRF fusion) |
@@ -124,11 +89,11 @@ GUARDRAIL_MODEL="openai/gpt-oss-20b"   # Dedicated guardrail model verified on G
 > - `nemo`: NVIDIA NeMo Guardrails multi-step Colang flow adapter with explicit positive allow verification.
 > - `combined` (**Opt-in Defense in Depth**): Sequential execution enforcing strict AND semantics (Stage 1 `single_call` -> Stage 2 `nemo`). Short-circuits immediately if Stage 1 blocks or errors.
 > - **Combined Mode Cost**: Running in `combined` mode costs roughly Stage-1 tokens plus NeMo's multi-call dialog tokens; the exact live token overhead is **not measured** in offline evaluation.
-> - **Greeting Guard Overhead**: Every message (including conversational greetings such as "hi") passes through Gate 1 guardrails first to guarantee prompt-injection resistance before reaching the chitchat generator, incurring guard model tokens on greetings.
+> - **Greeting Guard Overhead**: Every message (including conversational greetings such as "hi") passes through Gate 1 guardrails first before reaching the chitchat generator, incurring guard model tokens on greetings.
 
 ```env
 # Retrieval & Routing
-RETRIEVAL_MODE="rrf"                   # "tinybert", "rrf", or "fusion"
+RETRIEVAL_MODE="tinybert"                   # "tinybert", "rrf", or "fusion"
 QUERY_REWRITE="followup_only"          # "followup_only" or "always"
 
 # Portkey LLM Gateway
@@ -140,7 +105,7 @@ QDRANT_CLUSTER_ENDPOINT="https://your-cluster.cloud.qdrant.io:6333"
 
 # Observability
 LOGFIRE_TOKEN="..."
-LANGSMITH_TRACING=true
+LANGSMITH_TRACING=false
 LANGSMITH_API_KEY="..."
 LANGSMITH_PROJECT="TrustRAG"
 
@@ -153,8 +118,10 @@ BACKEND_URL="http://localhost:8000"
 Parses documents from `DATA/`, performs section-level chunking, and indexes dense + sparse vectors into Qdrant:
 
 ```powershell
-python -m app.ingestion.processor DATA --wipe
+python -m app.ingestion.processor DATA
 ```
+
+When using the embedded index, finish ingestion before starting the API. Embedded Qdrant takes an exclusive process lock. A Qdrant server is required for concurrent ingestion and serving. Set `EMBEDDING_BACKEND` to match the model used at ingestion.
 
 ### 4. Launch the application
 
@@ -173,7 +140,7 @@ Open **[http://localhost:8501](http://localhost:8501)** in your browser.
 The TrustRAG interactive UI provides grounded question answering, numbered source citation cards, safety alerts, and developer inspection:
 
 - **Active Model Configuration**: The demo and UI run by default on `GROQ_MODEL=qwen/qwen3.8-27b` (reasoning engine) and `GUARDRAIL_MODEL=openai/gpt-oss-20b` (dedicated safety guardrail), with startup model catalog validation against Groq to prevent silent fallback.
-- **Local Feedback Storage**: User thumbs up/down feedback is stored locally in SQLite (`feedback/feedback.db` via `POST /v1/feedback`) to keep telemetry on-premises.
+- **Local Feedback Storage**: User thumbs up/down feedback is stored locally in SQLite (`feedback.db` via `POST /v1/feedback`) to keep telemetry on-premises.
 - **SSE Token Streaming**: The UI connects to `POST /v1/chat/stream` with real-time token rendering (`st.write_stream`) and stage progression (`guard` -> `retrieval` -> `generating`).
 
 #### Interface Layout
@@ -244,5 +211,5 @@ The TrustRAG interactive UI provides grounded question answering, numbered sourc
 
 ---
 
-*Built for High-Scale Enterprise Document Intelligence with Verifiable Safety.*
+See the [December engineering report](DOCS/PRODUCTION_READINESS.md) for the tested scope, deployment settings and outstanding release gates.
 

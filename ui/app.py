@@ -86,23 +86,39 @@ def truncate_snippet(text: str, max_chars: int = 400) -> str:
 # Feedback helper – single store via /v1/feedback API (Point 9)
 # ---------------------------------------------------------------------------
 
+def reset_chat_identity():
+    st.session_state.session_id = f"thread-{uuid.uuid4().hex}"
+    st.session_state.messages = []
+    st.session_state.feedback_given = {}
+    st.session_state.retry_prompt = None
+    st.session_state.confirm_clear = False
+
+
+def api_headers():
+    if key := st.session_state.get("access_key"):
+        return {"X-API-Key": key}
+    return {"X-User-ID": st.session_state.session_id}
+
+
 def record_feedback(message_id: str, rating: str, comment: str = ""):
     """Post feedback to the API endpoint (SQLite-backed)."""
     try:
-        requests.post(
+        res = requests.post(
             f"{BASE_URL}/v1/feedback",
+            headers=api_headers(),
             json={"message_id": message_id, "rating": rating, "comment": comment},
             timeout=5,
         )
-    except Exception:
-        pass  # Non-critical – don't block UI
+        res.raise_for_status()
+    except requests.RequestException:
+        st.error("Feedback could not be saved.")
+        st.stop()
 
 
-@st.cache_data(ttl=60)
 def fetch_server_config() -> dict:
     """Fetch live server config from backend for runtime transparency."""
     try:
-        resp = requests.get(f"{BASE_URL}/config", timeout=2)
+        resp = requests.get(f"{BASE_URL}/config", headers=api_headers(), timeout=2)
         if resp.status_code == 200:
             return resp.json()
     except Exception:
@@ -180,6 +196,10 @@ if "confirm_clear" not in st.session_state:
 
 with st.sidebar:
     st.title("🛡️ TrustRAG")
+    if os.getenv("AUTH_MODE", "none").lower() == "apikey":
+        st.text_input("Your API key", type="password", key="access_key", on_change=reset_chat_identity)
+        if not st.session_state.access_key:
+            st.stop()
     st.caption("Grounded answers with sources.")
     st.markdown("---")
 
@@ -206,12 +226,16 @@ with st.sidebar:
             if st.button("Yes, Clear", type="primary", use_container_width=True):
                 # Call DELETE /v1/threads/{id} to remove server-side state
                 try:
-                    requests.delete(
+                    deleted = requests.delete(
                         f"{BASE_URL}/v1/threads/{st.session_state.session_id}",
+                        headers=api_headers(),
                         timeout=5,
                     )
-                except Exception:
-                    pass
+                    if deleted.status_code != 404:
+                        deleted.raise_for_status()
+                except requests.RequestException:
+                    st.error("Server history could not be cleared.")
+                    st.stop()
                 st.session_state.messages = []
                 st.session_state.session_id = f"thread-{uuid.uuid4().hex[:12]}"
                 st.session_state.feedback_given = {}
@@ -280,6 +304,9 @@ for idx, message in enumerate(st.session_state.messages):
             )
             st.markdown(display_text)
 
+        if message.get("invalid_citation_numbers"):
+            st.warning("Some citation numbers in this answer have no matching source.")
+
         # Sources as numbered cards (Point 2 – safe rendering)
         sources = message.get("sources", [])
         if sources:
@@ -347,7 +374,7 @@ for idx, message in enumerate(st.session_state.messages):
                         st.write(f"• {step}")
 
         # Thumbs Up / Down → API feedback (Point 9)
-        if role == "assistant" and state != "rate_limited":
+        if role == "assistant" and message.get("message_id"):
             fb_key = f"fb_{idx}"
             if fb_key not in st.session_state.feedback_given:
                 fcol1, fcol2, _ = st.columns([0.06, 0.06, 0.88])
@@ -407,25 +434,24 @@ if user_query:
             "state_type": "normal",
             "latency_ms": None,
             "ttft_ms": None,
-            "message_id": f"msg-{uuid.uuid4().hex[:12]}",
+            "message_id": None,
         }
 
         # Attempt streaming endpoint first (/v1/chat/stream)
         stream_url = f"{BASE_URL}/v1/chat/stream"
-        streaming_success = False
-
+        fallback_to_query = False
+        meta["stream_finished"] = False
         try:
             stream_payload = {
                 "q": user_query,
                 "thread_id": st.session_state.session_id,
             }
-            stream_headers = {"X-User-ID": st.session_state.session_id}
+            stream_headers = api_headers()
             res = requests.post(stream_url, json=stream_payload, headers=stream_headers, stream=True, timeout=90)
 
             if res.status_code == 200 and "text/event-stream" in res.headers.get(
                 "content-type", ""
             ):
-                streaming_success = True
                 meta["first_token_seen"] = False
 
                 def token_stream():
@@ -474,9 +500,11 @@ if user_query:
                                 yield delta
 
                             elif current_event == "done":
+                                meta["stream_finished"] = True
                                 meta["message_id"] = data.get(
                                     "message_id", meta["message_id"]
                                 )
+                                meta["invalid_citation_numbers"] = data.get("invalid_citation_numbers", [])
                                 meta["model_used"] = data.get("model_used")
                                 meta["guard_mode"] = data.get("guard_mode")
                                 meta["guard_model_used"] = data.get("guard_model_used")
@@ -488,6 +516,7 @@ if user_query:
                                     meta["state_type"] = "blocked"
 
                             elif current_event == "error":
+                                meta["stream_finished"] = True
                                 err_code = data.get("code", "internal")
                                 err_msg = data.get("message", "An error occurred.")
                                 if err_code in ("rate_limited", "quota_exhausted"):
@@ -502,20 +531,33 @@ if user_query:
 
                 st.write_stream(token_stream())
 
-        except Exception:
-            streaming_success = False
+                if not meta["stream_finished"]:
+                    raise requests.RequestException("Stream ended before completion.")
+            elif res.status_code in (404, 405):
+                fallback_to_query = True
+            else:
+                res.raise_for_status()
+                raise requests.RequestException("Unexpected response format.")
+        except requests.RequestException:
+            meta["state_type"] = "error"
+            meta["answer_text"] = "The chat request did not complete. Please check your connection and credentials."
+            st.error(meta["answer_text"])
+        finally:
+            if "res" in locals():
+                res.close()
 
-        # Fallback to /query
-        if not streaming_success:
+        if fallback_to_query:
             try:
                 status_box.update(label="⚡ Processing...", state="running")
                 query_url = f"{BASE_URL}/query"
                 q_payload = {"q": user_query, "thread_id": st.session_state.session_id}
-                res = requests.post(query_url, json=q_payload, headers={"X-User-ID": st.session_state.session_id}, timeout=90)
+                res = requests.post(query_url, json=q_payload, headers=api_headers(), timeout=90)
+                res.raise_for_status()
                 data = res.json()
 
                 meta["answer_text"] = data.get("answer", "No response generated.")
                 meta["sources"] = data.get("sources", [])
+                meta["invalid_citation_numbers"] = data.get("invalid_citation_numbers", [])
                 thought_process = data.get("thought_process", [])
                 meta["model_used"] = data.get("model_used")
                 meta["guard_mode"] = data.get("guard_mode")
@@ -537,7 +579,8 @@ if user_query:
                 meta["answer_text"] = f"Unable to reach reasoning backend: {e}"
                 st.error(meta["answer_text"])
 
-        status_box.update(label="✅ Processing Complete", state="complete", expanded=False)
+        failed = meta["state_type"] == "error"
+        status_box.update(label="Request failed" if failed else "Processing complete", state="error" if failed else "complete", expanded=False)
 
         st.session_state.messages.append({
             "role": "assistant",
@@ -552,5 +595,6 @@ if user_query:
             "state_type": meta["state_type"],
             "message_id": meta["message_id"],
             "question_text": user_query,
+            "invalid_citation_numbers": meta.get("invalid_citation_numbers", []),
         })
         st.rerun()

@@ -2,6 +2,10 @@
 
 The Ingestion Engine is a modular, high-performance pipeline designed to convert raw enterprise data into a searchable vector format.
 
+## Index updates
+
+The indexer accepts PDF, Office, HTML, Markdown and plain text. It walks nested document directories, preserves source-relative names and splits each parsed document once. The dense encoder used for ingestion must match serving. Replacements upsert all new chunks before removing older revisions. A shared manifest lock serializes local writers, and an atomic manifest replacement records a completed revision. A failed parse, embedding or upsert can be retried. Readers can observe mixed revisions during a large in-place update. A separate collection and an alias switch are required for snapshot publication.
+
 ## 🔄 The Pipeline Flow
 ```mermaid
 graph LR

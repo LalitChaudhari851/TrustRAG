@@ -18,6 +18,12 @@ from app.services.retrieval.ranking_service import rerank_documents
 from app.agents.nodes.responder import generate_node
 
 
+@pytest.fixture(autouse=True)
+def isolated_ingest_metadata(tmp_path, monkeypatch):
+    monkeypatch.setattr("app.ingestion.processor.PROCESSED_DATA_DIR", str(tmp_path))
+    monkeypatch.setattr("app.ingestion.processor.get_embedding_identity", lambda: "fixture")
+
+
 def test_project_uuid5_namespace_is_not_dns():
     """Verify we are using a project-specific namespace, not uuid.NAMESPACE_DNS."""
     assert PROJECT_UUID_NAMESPACE != uuid.NAMESPACE_DNS

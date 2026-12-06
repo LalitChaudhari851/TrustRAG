@@ -1,6 +1,6 @@
-# 🤖 Enterprise Agentic RAG: System Overview
+# TrustRAG system overview
 
-A production-grade, state-of-the-art RAG system built for speed, scalability, and deep observability. This platform leverages **LangGraph** to handle complex reasoning and a fully local, cloud-agnostic stack for document intelligence.
+The live API uses the shared pipeline in `app/agents/pipeline.py`. The streaming route persists conversation turns and the synchronous route processes one question. The LangGraph diagram below describes the separate graph implementation. See the [current serving architecture and deployment scope](PRODUCTION_READINESS.md).
 
 ---
 

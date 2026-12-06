@@ -1,11 +1,12 @@
 from typing import List, Optional, Literal, Dict, Any
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, StringConstraints
+from typing import Annotated
 
 
 class ChatStreamRequest(BaseModel):
-    q: str = Field(..., description="User query prompt")
-    thread_id: Optional[str] = Field(None, description="Conversation thread UUID. Auto-generated if not provided.")
-    retrieval_mode: Optional[str] = Field(None, description="Retrieval mode: tinybert | rrf | fusion")
+    q: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=8000)]
+    thread_id: Optional[str] = Field(None, min_length=1, max_length=128, description="Conversation thread UUID. Auto-generated if not provided.")
+    retrieval_mode: Optional[Literal["tinybert", "rrf", "fusion"]] = None
 
 
 class SourceItem(BaseModel):
@@ -39,7 +40,7 @@ class ErrorPayload(BaseModel):
 class FeedbackRequest(BaseModel):
     message_id: str = Field(..., description="ID of the assistant message being rated")
     rating: Literal["up", "down"] = Field(..., description="Feedback rating: up or down")
-    comment: Optional[str] = Field(None, description="Optional textual comment or critique")
+    comment: Optional[str] = Field(None, max_length=4000, description="Optional textual comment or critique")
 
 
 class FeedbackResponse(BaseModel):
