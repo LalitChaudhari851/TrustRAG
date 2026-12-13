@@ -9,10 +9,12 @@ RUN useradd --create-home --uid 10001 trustrag
 WORKDIR /app
 
 # Copy requirements first so pip install is a cached layer.
-# Re-runs only when requirements.txt changes, not on every code change.
-COPY requirements-prod.txt .
+# The image includes the in-process LiteLLM SDK from the production requirements.
+RUN python -m pip install --no-cache-dir pip==26.2 setuptools==84.1.0
 RUN pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu torch==2.14.1
+COPY requirements-prod.txt .
 RUN pip install --no-cache-dir --prefer-binary -r requirements-prod.txt
+RUN python -m pip check
 
 # Copy only the app package — everything else (evals/, ui/, DATA/, DOCS/) stays out
 COPY app/ ./app/

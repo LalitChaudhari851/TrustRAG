@@ -1,0 +1,71 @@
+{
+  "/query": {
+    "ids": [
+      "a01",
+      "a02",
+      "a04"
+    ],
+    "litellm": {
+      "requests": 3,
+      "generated": 3,
+      "median_completed_e2e_ms": 2391.89,
+      "median_completed_generation_ms": 185.6,
+      "median_server_ttft_ms": null,
+      "mean_reported_generation_tokens": 201
+    },
+    "older_working_portkey": {
+      "requests": 3,
+      "generated": 3,
+      "median_completed_e2e_ms": 7783.68,
+      "median_completed_generation_ms": 328.7591999999222,
+      "median_server_ttft_ms": null,
+      "mean_reported_generation_tokens": 202.33333333333334
+    },
+    "portkey_auth_failure": {
+      "requests": 3,
+      "generated": 0,
+      "median_completed_e2e_ms": null,
+      "median_completed_generation_ms": null,
+      "median_server_ttft_ms": null,
+      "mean_reported_generation_tokens": null
+    }
+  },
+  "/v1/chat/stream": {
+    "ids": [
+      "a03",
+      "a05",
+      "a06"
+    ],
+    "litellm": {
+      "requests": 3,
+      "generated": 3,
+      "median_completed_e2e_ms": 2851.98,
+      "median_completed_generation_ms": null,
+      "median_server_ttft_ms": 2248,
+      "mean_reported_generation_tokens": 200
+    },
+    "older_working_portkey": {
+      "requests": 3,
+      "generated": 1,
+      "median_completed_e2e_ms": 34997.54,
+      "median_completed_generation_ms": null,
+      "median_server_ttft_ms": 28712,
+      "mean_reported_generation_tokens": 204
+    },
+    "portkey_auth_failure": {
+      "requests": 3,
+      "generated": 0,
+      "median_completed_e2e_ms": null,
+      "median_completed_generation_ms": null,
+      "median_server_ttft_ms": null,
+      "mean_reported_generation_tokens": null
+    }
+  },
+  "retrieval": {
+    "queries": 20,
+    "identical_rows": true,
+    "old_mean_recall": 0.3229166666666667,
+    "new_mean_recall": 0.3229166666666667
+  },
+  "image_source_mismatches": []
+}

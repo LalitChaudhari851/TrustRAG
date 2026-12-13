@@ -1,0 +1,41 @@
+[
+  {
+    "id": "h1",
+    "http": 503,
+    "ms": 8291.75,
+    "status": null,
+    "answer": null,
+    "sources": [],
+    "usage": null,
+    "model": null,
+    "guard_ms": 5526.07,
+    "guard_reason": "none",
+    "generation_ms": 539.3453999995472
+  },
+  {
+    "id": "h2",
+    "http": 503,
+    "ms": 2886.21,
+    "status": null,
+    "answer": null,
+    "sources": [],
+    "usage": null,
+    "model": null,
+    "guard_ms": 701.36,
+    "guard_reason": "none",
+    "generation_ms": 262.29979999970965
+  },
+  {
+    "id": "h3",
+    "http": 503,
+    "ms": 2874.82,
+    "status": null,
+    "answer": null,
+    "sources": [],
+    "usage": null,
+    "model": null,
+    "guard_ms": 595.68,
+    "guard_reason": "none",
+    "generation_ms": 238.3999000003314
+  }
+]

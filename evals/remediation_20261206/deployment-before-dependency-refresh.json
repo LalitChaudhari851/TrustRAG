@@ -1,0 +1,11 @@
+{
+  "checks": {
+    "production_dockerfile_built": true,
+    "two_api_readiness": true,
+    "cross_replica_history": true,
+    "surviving_api_reads_history": true,
+    "pg_dump_restored_with_turn_state": true
+  },
+  "image": "trustrag-validation-6df4567842:local",
+  "uid": "10001"
+}

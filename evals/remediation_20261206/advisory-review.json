@@ -1,0 +1,3425 @@
+[
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-22wc-j8c9-7gxg",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "4.3.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-144395"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-386w-3w6q-9c53",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "3.13.2"
+          },
+          {
+            "fixed": "4.2.12"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-144405"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-567q-5qvw-pf92",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "3.22.0"
+          },
+          {
+            "fixed": "4.2.1"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-112907"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-57mc-wxv7-332q",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "4.3.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-144339"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-5qxg-3g64-7g62",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "4.3.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-144338"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-6627-m3xw-93mp",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "3.30.0"
+          },
+          {
+            "fixed": "4.2.1"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-112908"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-69hj-f68j-2879",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "4.2.1"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-112909"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-6hxh-7x44-pwfg",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "4.3.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-144389"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-6w8w-m5rc-xhvp",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "4.3.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-144403"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-7mx6-8qvh-pvc4",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "4.3.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-144382"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-8f2v-28m2-26xx",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "4.3.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-144388"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-8gxc-gmm5-cjc4",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "4.3.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-144383"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-8mx5-7m5m-r77g",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "3.10.0"
+          },
+          {
+            "fixed": "4.2.1"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-112910"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-9c4x-gm8v-wgc4",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "3.30.0"
+          },
+          {
+            "fixed": "4.2.1"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-112911"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-9j6q-wvj5-jgjg",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "3.32.6"
+          },
+          {
+            "fixed": "4.2.1"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-112912"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-9vhv-jxww-xfm5",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "3.20.4"
+          },
+          {
+            "fixed": "4.2.1"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-112913"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-c7vg-7rqj-fjhq",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "4.3.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-144340"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-cwqr-hh33-gh44",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "3.20.4"
+          },
+          {
+            "fixed": "4.2.1"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-112915"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-cx2x-xp53-fq3w",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "4.3.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-144335"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-f37p-fqrx-f498",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "4.3.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-144392"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-f65c-c2qh-wf3m",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "4.3.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-144333"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-fff3-xpx8-wvvv",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "4.3.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-144394"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-fmp2-7mgr-gp5h",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "4.3.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-144334"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-fq56-3cx3-fjxp",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "3.22.0"
+          },
+          {
+            "fixed": "4.2.1"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-112935"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-gqj6-5294-r46r",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "4.3.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-144381"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-h4mc-mqxc-5vrm",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "4.3.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-144384"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-hjx8-83j4-9x3q",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "4.3.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-144353"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-j77v-qg7h-37qr",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "4.3.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-144387"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-j8f7-rjxc-mr56",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "3.20.4"
+          },
+          {
+            "fixed": "4.0.9"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-112936"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-jcqr-c9r9-vgjh",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "4.3.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-144342"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-jw9g-h6rh-jp8v",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "4.3.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-144393"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-m462-7rxw-wvpg",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "3.30.0"
+          },
+          {
+            "fixed": "4.2.1"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-112938"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-q5j8-xrw5-8mhf",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "4.3.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-144391"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-qg3h-xpfc-449f",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "4.3.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-144336"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-qhq2-c99f-cqjv",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "4.3.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-144404"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-rfpc-qcw5-3pc4",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "3.22.0"
+          },
+          {
+            "fixed": "4.2.1"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-112939"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-v4x8-3wr5-3wq8",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "3.20.4"
+          },
+          {
+            "fixed": "4.2.1"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-112940"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-v72p-9mx4-gh3c",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "4.3.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-144352"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-vggp-mrgc-7g8j",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "4.3.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-144385"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "filelock",
+    "version": "3.32.7",
+    "id": "GHSA-x3f4-g3q6-f985",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "4.3.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-144386"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "langgraph",
+    "version": "1.2.12",
+    "id": "GHSA-3fx2-cqw9-xr3c",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "1.2.3"
+          },
+          {
+            "fixed": "1.2.14"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-118667"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "opentelemetry-api",
+    "version": "1.44.0",
+    "id": "GHSA-mf5v-w3w3-f6cg",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "1.45.2"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-126360"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "opentelemetry-api",
+    "version": "1.44.0",
+    "id": "GHSA-xcq7-p3pf-p88h",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "1.45.1"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-114603"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-22hg-r758-rrw9",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "7.2.0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112390",
+      "CVE-2026-112390"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-24rc-8hj2-v98c",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "9.1.0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-96638",
+      "CVE-2026-96638"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-254f-3936-288h",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "5.1.0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112391",
+      "CVE-2026-112391"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-27h8-gf7j-v5hc",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112392",
+      "CVE-2026-112392",
+      "PYSEC-2026-4326"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-332p-7hrc-92wf",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "2.0.0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112393",
+      "CVE-2026-112393"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-3j72-p6qg-6xp7",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-96642",
+      "CVE-2026-96642",
+      "PYSEC-2026-4341"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-4558-3h8r-v8xp",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112394",
+      "CVE-2026-112394",
+      "PYSEC-2026-4327"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-462x-pgg6-55fp",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "8.2.0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112395",
+      "CVE-2026-112395"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-4rm8-3hmm-39fg",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-96641",
+      "CVE-2026-96641",
+      "PYSEC-2026-4340"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-4rr5-89j8-mwwm",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "11.3.0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112396",
+      "CVE-2026-112396",
+      "PYSEC-2026-4328"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-58r4-6rv3-gfh8",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112397",
+      "CVE-2026-112397",
+      "PYSEC-2026-4329"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-5x8w-8jj5-q52h",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112398",
+      "CVE-2026-112398",
+      "PYSEC-2026-4330"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-5xm2-6676-qcp9",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "8.1.0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112399",
+      "CVE-2026-112399"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-654x-cwwv-5j9c",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "11.2.1"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-114501",
+      "CVE-2026-114501",
+      "PYSEC-2026-4336"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-65qm-jvmh-6pqg",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "9.2.0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112400",
+      "CVE-2026-112400"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-74r2-7ff9-mjj2",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "5.4.0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112401",
+      "CVE-2026-112401"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-78g4-xqwv-q3g8",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "11.1.0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-7mwm-ghpf-9vrm",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112402",
+      "CVE-2026-112402",
+      "PYSEC-2026-4331"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-8g5g-8vmr-9782",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112403",
+      "CVE-2026-112403",
+      "PYSEC-2026-4332"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-9v9v-9qvf-h2hj",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-96644",
+      "CVE-2026-96644",
+      "PYSEC-2026-4343"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-c6hw-5grf-ff96",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "8.1.0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112404",
+      "CVE-2026-112404"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-cp9v-662q-vvx9",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "12.0.0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112405",
+      "CVE-2026-112405",
+      "PYSEC-2026-4333"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-f2g6-542v-9j58",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "5.1.0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112406",
+      "CVE-2026-112406"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-fc9g-5qg7-mf45",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "9.2.0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112891",
+      "CVE-2026-112891"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-g4qv-2jxx-769h",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "11.0.0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-96643",
+      "CVE-2026-96643",
+      "PYSEC-2026-4342"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-g7cr-3p24-7wf7",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "9.4.0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-96778",
+      "CVE-2026-96778"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-g842-9rc4-69pw",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-96637",
+      "CVE-2026-96637",
+      "PYSEC-2026-4338"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-gg2r-wvfm-q9rx",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "4.1.0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112892",
+      "CVE-2026-112892"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-j4m9-6w36-pw47",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "10.0.0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112893",
+      "CVE-2026-112893"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-jg86-v3jv-hrpm",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "5.1.0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112894",
+      "CVE-2026-112894"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-mrfp-p49p-3hf2",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "5.1.0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-96640",
+      "CVE-2026-96640"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-p4wg-p73j-c528",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "5.1.0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112895",
+      "CVE-2026-112895"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-p8hx-v2p6-rp84",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-96636",
+      "CVE-2026-96636",
+      "PYSEC-2026-4337"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-pchr-8j38-3x4p",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112896",
+      "CVE-2026-112896",
+      "PYSEC-2026-4334"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-q45j-58j2-45rg",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "5.3.0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112897",
+      "CVE-2026-112897"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-rfgq-q3w2-pmv2",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "9.1.0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112898",
+      "CVE-2026-112898"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-v9pv-5gc8-w2m6",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "11.0.0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-96639",
+      "CVE-2026-96639",
+      "PYSEC-2026-4339"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-vx6w-vv9f-6gvg",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "2.3.0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112899",
+      "CVE-2026-112899"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-w889-685w-c8fh",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "2.6.0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112900",
+      "CVE-2026-112900"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-wqgw-9xfh-qf2g",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-128066",
+      "CVE-2026-128066"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-xcvg-w56q-r89m",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-128067",
+      "CVE-2026-128067"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-xgh8-jp6q-p5x8",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112901",
+      "CVE-2026-112901",
+      "PYSEC-2026-4335"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "GHSA-xvh5-g6gv-559v",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "5.4.0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112902",
+      "CVE-2026-112902",
+      "PYSEC-2026-4363"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "PYSEC-2026-4326",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112392",
+      "CVE-2026-112392",
+      "GHSA-27h8-gf7j-v5hc"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "PYSEC-2026-4327",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112394",
+      "CVE-2026-112394",
+      "GHSA-4558-3h8r-v8xp"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "PYSEC-2026-4328",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "11.3.0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112396",
+      "CVE-2026-112396",
+      "GHSA-4rr5-89j8-mwwm"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "PYSEC-2026-4329",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112397",
+      "CVE-2026-112397",
+      "GHSA-58r4-6rv3-gfh8"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "PYSEC-2026-4330",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112398",
+      "CVE-2026-112398",
+      "GHSA-5x8w-8jj5-q52h"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "PYSEC-2026-4331",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112402",
+      "CVE-2026-112402",
+      "GHSA-7mwm-ghpf-9vrm"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "PYSEC-2026-4332",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112403",
+      "CVE-2026-112403",
+      "GHSA-8g5g-8vmr-9782"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "PYSEC-2026-4333",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "12.0.0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112405",
+      "CVE-2026-112405",
+      "GHSA-cp9v-662q-vvx9"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "PYSEC-2026-4334",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112896",
+      "CVE-2026-112896",
+      "GHSA-pchr-8j38-3x4p"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "PYSEC-2026-4335",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112901",
+      "CVE-2026-112901",
+      "GHSA-xgh8-jp6q-p5x8"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "PYSEC-2026-4336",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "11.2.1"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-114501",
+      "CVE-2026-114501",
+      "GHSA-654x-cwwv-5j9c"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "PYSEC-2026-4337",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-96636",
+      "CVE-2026-96636",
+      "GHSA-p8hx-v2p6-rp84"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "PYSEC-2026-4338",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-96637",
+      "CVE-2026-96637",
+      "GHSA-g842-9rc4-69pw"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "PYSEC-2026-4339",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "11.0.0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-96639",
+      "CVE-2026-96639",
+      "GHSA-v9pv-5gc8-w2m6"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "PYSEC-2026-4340",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-96641",
+      "CVE-2026-96641",
+      "GHSA-4rm8-3hmm-39fg"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "PYSEC-2026-4341",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-96642",
+      "CVE-2026-96642",
+      "GHSA-3j72-p6qg-6xp7"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "PYSEC-2026-4342",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "11.0.0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-96643",
+      "CVE-2026-96643",
+      "GHSA-g4qv-2jxx-769h"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "PYSEC-2026-4343",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-96644",
+      "CVE-2026-96644",
+      "GHSA-9v9v-9qvf-h2hj"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pillow",
+    "version": "12.3.0",
+    "id": "PYSEC-2026-4363",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "13.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-pillow-2026-112902",
+      "CVE-2026-112902",
+      "GHSA-xvh5-g6gv-559v"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pip",
+    "version": "24.0",
+    "id": "GHSA-4xh5-x5gv-qwph",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "25.3"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2025-8869",
+      "PYSEC-2026-1795"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pip",
+    "version": "24.0",
+    "id": "GHSA-58qw-9mgm-455v",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "26.1"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-3219",
+      "PYSEC-2026-2875"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pip",
+    "version": "24.0",
+    "id": "GHSA-6vgw-5pg2-w6jp",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "26.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-1703",
+      "PYSEC-2026-1796"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pip",
+    "version": "24.0",
+    "id": "GHSA-jp4c-xjxw-mgf9",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "26.1"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-6357",
+      "PYSEC-2026-2876"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pip",
+    "version": "24.0",
+    "id": "GHSA-qwm4-qh6w-59xr",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "26.2.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-13346",
+      "PYSEC-2026-3721"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pip",
+    "version": "24.0",
+    "id": "GHSA-wf93-45jw-7689",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "26.1.2"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-8643",
+      "PYSEC-2026-196"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pip",
+    "version": "24.0",
+    "id": "PYSEC-2026-1795",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "25.3"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2025-8869",
+      "GHSA-4xh5-x5gv-qwph"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pip",
+    "version": "24.0",
+    "id": "PYSEC-2026-1796",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "26.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-1703",
+      "GHSA-6vgw-5pg2-w6jp"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pip",
+    "version": "24.0",
+    "id": "PYSEC-2026-196",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "26.1.2"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-8643",
+      "GHSA-wf93-45jw-7689"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pip",
+    "version": "24.0",
+    "id": "PYSEC-2026-2875",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "26.1"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-3219",
+      "GHSA-58qw-9mgm-455v"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pip",
+    "version": "24.0",
+    "id": "PYSEC-2026-2876",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "26.1"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-6357",
+      "GHSA-jp4c-xjxw-mgf9"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pip",
+    "version": "24.0",
+    "id": "PYSEC-2026-3721",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "26.2"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-13346",
+      "GHSA-qwm4-qh6w-59xr"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pypdf",
+    "version": "6.19.0",
+    "id": "GHSA-39mj-jf6j-2qj3",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "6.20.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-113794"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pypdf",
+    "version": "6.19.0",
+    "id": "GHSA-42gh-23hr-vphw",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "6.21.3"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-119206"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pypdf",
+    "version": "6.19.0",
+    "id": "GHSA-4vqv-7265-gm2w",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "6.21.3"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-119207"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pypdf",
+    "version": "6.19.0",
+    "id": "GHSA-5849-834g-hvw5",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "6.21.4"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-119203"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pypdf",
+    "version": "6.19.0",
+    "id": "GHSA-5hx5-vpf9-5wcv",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "6.21.1"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-113786"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pypdf",
+    "version": "6.19.0",
+    "id": "GHSA-62m5-6wh8-28x7",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "6.21.3"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-119208"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pypdf",
+    "version": "6.19.0",
+    "id": "GHSA-6c7f-9265-g8fw",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "6.21.2"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-115572"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pypdf",
+    "version": "6.19.0",
+    "id": "GHSA-6vvc-x485-93v7",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "6.21.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-113789"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pypdf",
+    "version": "6.19.0",
+    "id": "GHSA-7mh2-4gg2-979f",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "6.20.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-113795"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pypdf",
+    "version": "6.19.0",
+    "id": "GHSA-9mx8-4j7g-633p",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "6.20.1"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-113793"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pypdf",
+    "version": "6.19.0",
+    "id": "GHSA-cgf9-327m-v77c",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "6.21.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-113791"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pypdf",
+    "version": "6.19.0",
+    "id": "GHSA-cggf-277g-3q54",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "6.21.4"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-119204"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pypdf",
+    "version": "6.19.0",
+    "id": "GHSA-f54x-cmq8-qg57",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "6.21.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-113790"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pypdf",
+    "version": "6.19.0",
+    "id": "GHSA-gmh7-3g9r-mjh5",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "6.21.2"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-115580"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pypdf",
+    "version": "6.19.0",
+    "id": "GHSA-jr96-gvgh-j3r4",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "6.21.2"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-115585"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pypdf",
+    "version": "6.19.0",
+    "id": "GHSA-mfr5-77xh-9j7h",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "6.21.4"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-119205"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pypdf",
+    "version": "6.19.0",
+    "id": "GHSA-qfv9-64jg-mh7p",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "6.20.1"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-113792"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "pypdf",
+    "version": "6.19.0",
+    "id": "GHSA-x3rh-gjgm-fmqc",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "6.21.3"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "CVE-2026-119209"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "setuptools",
+    "version": "79.0.1",
+    "id": "GHSA-h35f-9h28-mq5c",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "83.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-setuptools-2026-59890",
+      "CVE-2026-59890",
+      "PYSEC-2026-3447"
+    ],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "setuptools",
+    "version": "79.0.1",
+    "id": "GHSA-xmj3-9gf7-h52w",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "38.2.2"
+          },
+          {
+            "fixed": "84.1.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [],
+    "status": "affected_by_published_range"
+  },
+  {
+    "package": "setuptools",
+    "version": "79.0.1",
+    "id": "PYSEC-2026-3447",
+    "withdrawn": false,
+    "ranges": [
+      {
+        "type": "ECOSYSTEM",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "83.0.0"
+          }
+        ]
+      }
+    ],
+    "explicit_version": true,
+    "aliases": [
+      "BIT-setuptools-2026-59890",
+      "CVE-2026-59890",
+      "GHSA-h35f-9h28-mq5c"
+    ],
+    "status": "affected_by_published_range"
+  }
+]

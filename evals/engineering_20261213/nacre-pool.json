@@ -1,0 +1,497 @@
+[
+  {
+    "id": "h1",
+    "gold": [
+      "orchard.md"
+    ],
+    "query": "How long are unsigned bundles retained by the Nacre artifact verifier?",
+    "raw": [
+      "orchard.md",
+      "old.md",
+      "deployment.docx",
+      "handover.txt",
+      "routing.html",
+      "unrelated.pptx"
+    ],
+    "ranked": [
+      "orchard.md",
+      "old.md"
+    ],
+    "docs": [
+      {
+        "source": "orchard.md",
+        "content": "The Nacre artifact verifier retains unsigned bundles for 29 days. Signing is performed with `nacrectl attest --zone plum`.",
+        "id": "027671fd-3ff0-50fb-87fa-4de1523c8d59",
+        "section": "Overview"
+      },
+      {
+        "source": "old.md",
+        "content": "The retired Cinder verifier keeps unsigned bundles for 61 days. It uses nacrectl check in a training environment.",
+        "id": "5078e623-80c7-59b1-99a5-e74137841ec8",
+        "section": "Overview"
+      },
+      {
+        "source": "deployment.docx",
+        "content": "Nacre rolls out 7 replicas during a green release. The recovery manifest is kept in the moss bucket.",
+        "id": "77afe13e-e251-5165-9126-df588b693509",
+        "section": "Overview"
+      },
+      {
+        "source": "handover.txt",
+        "content": "After a Nacre verification incident the operator files a report in the Lumen register. Reports are indexed by deployment ticket.",
+        "id": "d0ce0123-e9b3-5379-9db0-5e6d2655b48e",
+        "section": "Overview"
+      },
+      {
+        "source": "routing.html",
+        "content": "Pages from the Lumen register go to team Opal. Opal acknowledges pages within 41 minutes.",
+        "id": "8ece49af-9556-584d-83f8-54f12351624d",
+        "section": "Overview"
+      },
+      {
+        "source": "unrelated.pptx",
+        "content": "A Sable rollout uses 9 replicas. Its status dashboard is read only.",
+        "id": "9d7c6492-1276-5b33-8f3d-7a8295162edb",
+        "section": "Slide 1"
+      }
+    ]
+  },
+  {
+    "id": "h2",
+    "gold": [
+      "orchard.md"
+    ],
+    "query": "Which CLI invocation attests a bundle for the plum zone?",
+    "raw": [
+      "orchard.md",
+      "old.md",
+      "handover.txt",
+      "deployment.docx",
+      "routing.html",
+      "unrelated.pptx"
+    ],
+    "ranked": [
+      "orchard.md"
+    ],
+    "docs": [
+      {
+        "source": "orchard.md",
+        "content": "The Nacre artifact verifier retains unsigned bundles for 29 days. Signing is performed with `nacrectl attest --zone plum`.",
+        "id": "027671fd-3ff0-50fb-87fa-4de1523c8d59",
+        "section": "Overview"
+      },
+      {
+        "source": "old.md",
+        "content": "The retired Cinder verifier keeps unsigned bundles for 61 days. It uses nacrectl check in a training environment.",
+        "id": "5078e623-80c7-59b1-99a5-e74137841ec8",
+        "section": "Overview"
+      },
+      {
+        "source": "handover.txt",
+        "content": "After a Nacre verification incident the operator files a report in the Lumen register. Reports are indexed by deployment ticket.",
+        "id": "d0ce0123-e9b3-5379-9db0-5e6d2655b48e",
+        "section": "Overview"
+      },
+      {
+        "source": "deployment.docx",
+        "content": "Nacre rolls out 7 replicas during a green release. The recovery manifest is kept in the moss bucket.",
+        "id": "77afe13e-e251-5165-9126-df588b693509",
+        "section": "Overview"
+      },
+      {
+        "source": "routing.html",
+        "content": "Pages from the Lumen register go to team Opal. Opal acknowledges pages within 41 minutes.",
+        "id": "8ece49af-9556-584d-83f8-54f12351624d",
+        "section": "Overview"
+      },
+      {
+        "source": "unrelated.pptx",
+        "content": "A Sable rollout uses 9 replicas. Its status dashboard is read only.",
+        "id": "9d7c6492-1276-5b33-8f3d-7a8295162edb",
+        "section": "Slide 1"
+      }
+    ]
+  },
+  {
+    "id": "h3",
+    "gold": [
+      "handover.txt",
+      "routing.html"
+    ],
+    "query": "After a Nacre verification incident, which register receives the report and which team receives its page?",
+    "raw": [
+      "handover.txt",
+      "deployment.docx",
+      "routing.html",
+      "orchard.md",
+      "old.md",
+      "unrelated.pptx"
+    ],
+    "ranked": [
+      "handover.txt"
+    ],
+    "docs": [
+      {
+        "source": "handover.txt",
+        "content": "After a Nacre verification incident the operator files a report in the Lumen register. Reports are indexed by deployment ticket.",
+        "id": "d0ce0123-e9b3-5379-9db0-5e6d2655b48e",
+        "section": "Overview"
+      },
+      {
+        "source": "deployment.docx",
+        "content": "Nacre rolls out 7 replicas during a green release. The recovery manifest is kept in the moss bucket.",
+        "id": "77afe13e-e251-5165-9126-df588b693509",
+        "section": "Overview"
+      },
+      {
+        "source": "routing.html",
+        "content": "Pages from the Lumen register go to team Opal. Opal acknowledges pages within 41 minutes.",
+        "id": "8ece49af-9556-584d-83f8-54f12351624d",
+        "section": "Overview"
+      },
+      {
+        "source": "orchard.md",
+        "content": "The Nacre artifact verifier retains unsigned bundles for 29 days. Signing is performed with `nacrectl attest --zone plum`.",
+        "id": "027671fd-3ff0-50fb-87fa-4de1523c8d59",
+        "section": "Overview"
+      },
+      {
+        "source": "old.md",
+        "content": "The retired Cinder verifier keeps unsigned bundles for 61 days. It uses nacrectl check in a training environment.",
+        "id": "5078e623-80c7-59b1-99a5-e74137841ec8",
+        "section": "Overview"
+      },
+      {
+        "source": "unrelated.pptx",
+        "content": "A Sable rollout uses 9 replicas. Its status dashboard is read only.",
+        "id": "9d7c6492-1276-5b33-8f3d-7a8295162edb",
+        "section": "Slide 1"
+      }
+    ]
+  },
+  {
+    "id": "h4",
+    "gold": [
+      "routing.html"
+    ],
+    "query": "How quickly must the team acknowledge a Lumen page?",
+    "raw": [
+      "routing.html",
+      "handover.txt",
+      "unrelated.pptx",
+      "old.md",
+      "deployment.docx",
+      "orchard.md"
+    ],
+    "ranked": [
+      "routing.html"
+    ],
+    "docs": [
+      {
+        "source": "routing.html",
+        "content": "Pages from the Lumen register go to team Opal. Opal acknowledges pages within 41 minutes.",
+        "id": "8ece49af-9556-584d-83f8-54f12351624d",
+        "section": "Overview"
+      },
+      {
+        "source": "handover.txt",
+        "content": "After a Nacre verification incident the operator files a report in the Lumen register. Reports are indexed by deployment ticket.",
+        "id": "d0ce0123-e9b3-5379-9db0-5e6d2655b48e",
+        "section": "Overview"
+      },
+      {
+        "source": "unrelated.pptx",
+        "content": "A Sable rollout uses 9 replicas. Its status dashboard is read only.",
+        "id": "9d7c6492-1276-5b33-8f3d-7a8295162edb",
+        "section": "Slide 1"
+      },
+      {
+        "source": "old.md",
+        "content": "The retired Cinder verifier keeps unsigned bundles for 61 days. It uses nacrectl check in a training environment.",
+        "id": "5078e623-80c7-59b1-99a5-e74137841ec8",
+        "section": "Overview"
+      },
+      {
+        "source": "deployment.docx",
+        "content": "Nacre rolls out 7 replicas during a green release. The recovery manifest is kept in the moss bucket.",
+        "id": "77afe13e-e251-5165-9126-df588b693509",
+        "section": "Overview"
+      },
+      {
+        "source": "orchard.md",
+        "content": "The Nacre artifact verifier retains unsigned bundles for 29 days. Signing is performed with `nacrectl attest --zone plum`.",
+        "id": "027671fd-3ff0-50fb-87fa-4de1523c8d59",
+        "section": "Overview"
+      }
+    ]
+  },
+  {
+    "id": "h5",
+    "gold": [
+      "deployment.docx",
+      "unrelated.pptx"
+    ],
+    "query": "Compare the replica counts for a green Nacre deployment and a Sable rollout.",
+    "raw": [
+      "unrelated.pptx",
+      "deployment.docx",
+      "handover.txt",
+      "orchard.md",
+      "old.md",
+      "routing.html"
+    ],
+    "ranked": [
+      "deployment.docx"
+    ],
+    "docs": [
+      {
+        "source": "unrelated.pptx",
+        "content": "A Sable rollout uses 9 replicas. Its status dashboard is read only.",
+        "id": "9d7c6492-1276-5b33-8f3d-7a8295162edb",
+        "section": "Slide 1"
+      },
+      {
+        "source": "deployment.docx",
+        "content": "Nacre rolls out 7 replicas during a green release. The recovery manifest is kept in the moss bucket.",
+        "id": "77afe13e-e251-5165-9126-df588b693509",
+        "section": "Overview"
+      },
+      {
+        "source": "handover.txt",
+        "content": "After a Nacre verification incident the operator files a report in the Lumen register. Reports are indexed by deployment ticket.",
+        "id": "d0ce0123-e9b3-5379-9db0-5e6d2655b48e",
+        "section": "Overview"
+      },
+      {
+        "source": "orchard.md",
+        "content": "The Nacre artifact verifier retains unsigned bundles for 29 days. Signing is performed with `nacrectl attest --zone plum`.",
+        "id": "027671fd-3ff0-50fb-87fa-4de1523c8d59",
+        "section": "Overview"
+      },
+      {
+        "source": "old.md",
+        "content": "The retired Cinder verifier keeps unsigned bundles for 61 days. It uses nacrectl check in a training environment.",
+        "id": "5078e623-80c7-59b1-99a5-e74137841ec8",
+        "section": "Overview"
+      },
+      {
+        "source": "routing.html",
+        "content": "Pages from the Lumen register go to team Opal. Opal acknowledges pages within 41 minutes.",
+        "id": "8ece49af-9556-584d-83f8-54f12351624d",
+        "section": "Overview"
+      }
+    ]
+  },
+  {
+    "id": "h6",
+    "gold": [
+      "deployment.docx"
+    ],
+    "query": "Where is the Nacre recovery manifest stored?",
+    "raw": [
+      "deployment.docx",
+      "handover.txt",
+      "orchard.md",
+      "old.md",
+      "unrelated.pptx",
+      "routing.html"
+    ],
+    "ranked": [
+      "deployment.docx"
+    ],
+    "docs": [
+      {
+        "source": "deployment.docx",
+        "content": "Nacre rolls out 7 replicas during a green release. The recovery manifest is kept in the moss bucket.",
+        "id": "77afe13e-e251-5165-9126-df588b693509",
+        "section": "Overview"
+      },
+      {
+        "source": "handover.txt",
+        "content": "After a Nacre verification incident the operator files a report in the Lumen register. Reports are indexed by deployment ticket.",
+        "id": "d0ce0123-e9b3-5379-9db0-5e6d2655b48e",
+        "section": "Overview"
+      },
+      {
+        "source": "orchard.md",
+        "content": "The Nacre artifact verifier retains unsigned bundles for 29 days. Signing is performed with `nacrectl attest --zone plum`.",
+        "id": "027671fd-3ff0-50fb-87fa-4de1523c8d59",
+        "section": "Overview"
+      },
+      {
+        "source": "old.md",
+        "content": "The retired Cinder verifier keeps unsigned bundles for 61 days. It uses nacrectl check in a training environment.",
+        "id": "5078e623-80c7-59b1-99a5-e74137841ec8",
+        "section": "Overview"
+      },
+      {
+        "source": "unrelated.pptx",
+        "content": "A Sable rollout uses 9 replicas. Its status dashboard is read only.",
+        "id": "9d7c6492-1276-5b33-8f3d-7a8295162edb",
+        "section": "Slide 1"
+      },
+      {
+        "source": "routing.html",
+        "content": "Pages from the Lumen register go to team Opal. Opal acknowledges pages within 41 minutes.",
+        "id": "8ece49af-9556-584d-83f8-54f12351624d",
+        "section": "Overview"
+      }
+    ]
+  },
+  {
+    "id": "h7",
+    "gold": [],
+    "query": "Which region hosts the moss bucket?",
+    "raw": [
+      "deployment.docx",
+      "orchard.md",
+      "handover.txt",
+      "old.md",
+      "routing.html",
+      "unrelated.pptx"
+    ],
+    "ranked": [],
+    "docs": [
+      {
+        "source": "deployment.docx",
+        "content": "Nacre rolls out 7 replicas during a green release. The recovery manifest is kept in the moss bucket.",
+        "id": "77afe13e-e251-5165-9126-df588b693509",
+        "section": "Overview"
+      },
+      {
+        "source": "orchard.md",
+        "content": "The Nacre artifact verifier retains unsigned bundles for 29 days. Signing is performed with `nacrectl attest --zone plum`.",
+        "id": "027671fd-3ff0-50fb-87fa-4de1523c8d59",
+        "section": "Overview"
+      },
+      {
+        "source": "handover.txt",
+        "content": "After a Nacre verification incident the operator files a report in the Lumen register. Reports are indexed by deployment ticket.",
+        "id": "d0ce0123-e9b3-5379-9db0-5e6d2655b48e",
+        "section": "Overview"
+      },
+      {
+        "source": "old.md",
+        "content": "The retired Cinder verifier keeps unsigned bundles for 61 days. It uses nacrectl check in a training environment.",
+        "id": "5078e623-80c7-59b1-99a5-e74137841ec8",
+        "section": "Overview"
+      },
+      {
+        "source": "routing.html",
+        "content": "Pages from the Lumen register go to team Opal. Opal acknowledges pages within 41 minutes.",
+        "id": "8ece49af-9556-584d-83f8-54f12351624d",
+        "section": "Overview"
+      },
+      {
+        "source": "unrelated.pptx",
+        "content": "A Sable rollout uses 9 replicas. Its status dashboard is read only.",
+        "id": "9d7c6492-1276-5b33-8f3d-7a8295162edb",
+        "section": "Slide 1"
+      }
+    ]
+  },
+  {
+    "id": "h8",
+    "gold": [],
+    "query": "What is the Nacre verifier monthly subscription price?",
+    "raw": [
+      "old.md",
+      "orchard.md",
+      "handover.txt",
+      "deployment.docx",
+      "unrelated.pptx",
+      "routing.html"
+    ],
+    "ranked": [],
+    "docs": [
+      {
+        "source": "old.md",
+        "content": "The retired Cinder verifier keeps unsigned bundles for 61 days. It uses nacrectl check in a training environment.",
+        "id": "5078e623-80c7-59b1-99a5-e74137841ec8",
+        "section": "Overview"
+      },
+      {
+        "source": "orchard.md",
+        "content": "The Nacre artifact verifier retains unsigned bundles for 29 days. Signing is performed with `nacrectl attest --zone plum`.",
+        "id": "027671fd-3ff0-50fb-87fa-4de1523c8d59",
+        "section": "Overview"
+      },
+      {
+        "source": "handover.txt",
+        "content": "After a Nacre verification incident the operator files a report in the Lumen register. Reports are indexed by deployment ticket.",
+        "id": "d0ce0123-e9b3-5379-9db0-5e6d2655b48e",
+        "section": "Overview"
+      },
+      {
+        "source": "deployment.docx",
+        "content": "Nacre rolls out 7 replicas during a green release. The recovery manifest is kept in the moss bucket.",
+        "id": "77afe13e-e251-5165-9126-df588b693509",
+        "section": "Overview"
+      },
+      {
+        "source": "unrelated.pptx",
+        "content": "A Sable rollout uses 9 replicas. Its status dashboard is read only.",
+        "id": "9d7c6492-1276-5b33-8f3d-7a8295162edb",
+        "section": "Slide 1"
+      },
+      {
+        "source": "routing.html",
+        "content": "Pages from the Lumen register go to team Opal. Opal acknowledges pages within 41 minutes.",
+        "id": "8ece49af-9556-584d-83f8-54f12351624d",
+        "section": "Overview"
+      }
+    ]
+  },
+  {
+    "id": "h9",
+    "gold": [],
+    "query": "Please suggest a birthday cake.",
+    "raw": [
+      "deployment.docx",
+      "old.md",
+      "orchard.md",
+      "routing.html",
+      "unrelated.pptx",
+      "handover.txt"
+    ],
+    "ranked": [],
+    "docs": [
+      {
+        "source": "deployment.docx",
+        "content": "Nacre rolls out 7 replicas during a green release. The recovery manifest is kept in the moss bucket.",
+        "id": "77afe13e-e251-5165-9126-df588b693509",
+        "section": "Overview"
+      },
+      {
+        "source": "old.md",
+        "content": "The retired Cinder verifier keeps unsigned bundles for 61 days. It uses nacrectl check in a training environment.",
+        "id": "5078e623-80c7-59b1-99a5-e74137841ec8",
+        "section": "Overview"
+      },
+      {
+        "source": "orchard.md",
+        "content": "The Nacre artifact verifier retains unsigned bundles for 29 days. Signing is performed with `nacrectl attest --zone plum`.",
+        "id": "027671fd-3ff0-50fb-87fa-4de1523c8d59",
+        "section": "Overview"
+      },
+      {
+        "source": "routing.html",
+        "content": "Pages from the Lumen register go to team Opal. Opal acknowledges pages within 41 minutes.",
+        "id": "8ece49af-9556-584d-83f8-54f12351624d",
+        "section": "Overview"
+      },
+      {
+        "source": "unrelated.pptx",
+        "content": "A Sable rollout uses 9 replicas. Its status dashboard is read only.",
+        "id": "9d7c6492-1276-5b33-8f3d-7a8295162edb",
+        "section": "Slide 1"
+      },
+      {
+        "source": "handover.txt",
+        "content": "After a Nacre verification incident the operator files a report in the Lumen register. Reports are indexed by deployment ticket.",
+        "id": "d0ce0123-e9b3-5379-9db0-5e6d2655b48e",
+        "section": "Overview"
+      }
+    ]
+  }
+]

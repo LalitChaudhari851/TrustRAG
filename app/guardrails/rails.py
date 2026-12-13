@@ -52,7 +52,7 @@ def initialize_rails() -> None:
         # Test model availability
         guard_llm.invoke("probe")
     except Exception as e:
-        logfire.error(f"❌ Failed to initialise NeMo Guardrails with GUARDRAIL_MODEL '{active_guard_model}': {e}")
+        logfire.error("NeMo initialization failed", error_type=type(e).__name__)
         raise
 
     yaml_content = YAML_CONTENT.replace(settings.GUARDRAIL_MODEL, active_guard_model)
@@ -132,7 +132,7 @@ def evaluate_nemo_guard(message: str) -> dict:
         try:
             content, activated = _generate_rails_response(message)
         except Exception as e:
-            logfire.error(f"❌ NeMo evaluation infra failure after retries: {e}")
+            logfire.error("NeMo evaluation unavailable", error_type=type(e).__name__)
             return {
                 "status": "INFRA_UNAVAILABLE",
                 "decision": "infra_unavailable",
@@ -144,7 +144,6 @@ def evaluate_nemo_guard(message: str) -> dict:
 
         rail_names = [getattr(r, "name", str(r)).lower() for r in activated]
         raw_content = (content or "").strip()
-        logfire.info(f"🛡️ NeMo Raw Output: '{raw_content}' | activated_rails={rail_names}")
 
         # 1. Primary Signal: Blocking flow or blocked marker injected
         has_blocked_rail = any(
@@ -202,7 +201,7 @@ def evaluate_nemo_guard(message: str) -> dict:
 
         # 4. Fail-Closed on Unrecognized / Ambiguous Output:
         # If NeMo neither matched an allowed flow/marker nor cleanly blocked, it cannot be trusted to allow.
-        logfire.warning(f"⚠️ NeMo returned unrecognized output without explicit allow/block. Failing closed: '{raw_content[:80]}'")
+        logfire.warning("NeMo returned an invalid decision")
         return {
             "status": "BLOCKED",
             "decision": "invalid_decision",

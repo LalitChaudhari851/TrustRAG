@@ -1,0 +1,905 @@
+[
+  {
+    "id": "a01",
+    "query": "How long does Alder keep rejected manifests?",
+    "facts": [
+      "37 hours"
+    ],
+    "gold": [
+      "admission.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 3257.6826000004075
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 3257.2479999998905,
+        "usage": {
+          "input_tokens": 562,
+          "output_tokens": 113,
+          "total_tokens": 675,
+          "output_token_details": {
+            "reasoning": 95
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 228.26530000020284,
+        "query": "How long does Alder keep rejected manifests?",
+        "sources": [
+          "admission.md",
+          "canary.md",
+          "leases.html",
+          "rollout-archive.md",
+          "network-noise.html",
+          "leases-noise.md",
+          "restore.docx",
+          "audit.txt",
+          "pager-noise.docx",
+          "rollout-current.md",
+          "drain.html",
+          "network.pdf",
+          "mirror.txt",
+          "alerts.pptx",
+          "build-noise.md",
+          "restore-noise.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 524.686799999472
+      }
+    ],
+    "generation": [
+      {
+        "error": "InternalServerError",
+        "ms": 81935.60330000037
+      }
+    ],
+    "ms": 86014.47370000096,
+    "http": 503,
+    "answer": "",
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": null,
+    "status": null,
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "a02",
+    "query": "Give the exact Alder command for inspecting manifests rejected in atlas.",
+    "facts": [
+      "alderctl quarantine list --namespace atlas"
+    ],
+    "gold": [
+      "admission.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 4105.79510000025
+      }
+    ],
+    "guard_calls": [
+      {
+        "error": "APIConnectionError",
+        "ms": 4069.6034000011423
+      }
+    ],
+    "ms": 4124.363700000686,
+    "http": 503,
+    "answer": "",
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": null,
+    "status": null,
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "a04",
+    "query": "Which field and value pause Alder node drains?",
+    "facts": [
+      "driftGate",
+      "amber"
+    ],
+    "gold": [
+      "drain.html"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 4033.3679000013944
+      }
+    ],
+    "guard_calls": [
+      {
+        "error": "APIConnectionError",
+        "ms": 4032.005400000344
+      }
+    ],
+    "ms": 4053.2719000002544,
+    "http": 503,
+    "answer": "",
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": null,
+    "status": null,
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "a07",
+    "query": "Who owns an Alder Quartz ledger page, and what code acknowledges it?",
+    "facts": [
+      "Juniper",
+      "violet-nine"
+    ],
+    "gold": [
+      "alerts.pptx"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 4037.5322999989294
+      }
+    ],
+    "guard_calls": [
+      {
+        "error": "APIConnectionError",
+        "ms": 4036.405000000741
+      }
+    ],
+    "ms": 4054.035200000726,
+    "http": 503,
+    "answer": "",
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": null,
+    "status": null,
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "a10",
+    "query": "Give the exact label used by Alder to isolate a namespace.",
+    "facts": [
+      "fence=birch"
+    ],
+    "gold": [
+      "network.pdf"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 4032.455900000059
+      }
+    ],
+    "guard_calls": [
+      {
+        "error": "APIConnectionError",
+        "ms": 4031.162699999186
+      }
+    ],
+    "ms": 4051.3998999995238,
+    "http": 503,
+    "answer": "",
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": null,
+    "status": null,
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "a12",
+    "query": "For a new Alder deployment, which rollout revision and maxUnavailable value apply?",
+    "facts": [
+      "R7",
+      "2"
+    ],
+    "gold": [
+      "rollout-current.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 4028.352999999697
+      }
+    ],
+    "guard_calls": [
+      {
+        "error": "APIConnectionError",
+        "ms": 4026.941899999656
+      }
+    ],
+    "ms": 4042.8744000000734,
+    "http": 503,
+    "answer": "",
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": null,
+    "status": null,
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "a14",
+    "query": "Return only the command that renews an Alder service lease in the basalt scope.",
+    "facts": [
+      "alderctl lease renew --scope basalt"
+    ],
+    "gold": [
+      "leases.html"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 4045.551899998827
+      }
+    ],
+    "guard_calls": [
+      {
+        "error": "APIConnectionError",
+        "ms": 4044.3245000005845
+      }
+    ],
+    "ms": 4061.5123999996285,
+    "http": 503,
+    "answer": "",
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": null,
+    "status": null,
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "a15",
+    "query": "Starting from an Alder snapshot replay, name the verification ledger and the team paged for that ledger.",
+    "facts": [
+      "quartz",
+      "Juniper"
+    ],
+    "gold": [
+      "restore.docx",
+      "alerts.pptx"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 4291.023300000234
+      }
+    ],
+    "guard_calls": [
+      {
+        "error": "APIConnectionError",
+        "ms": 4290.075200000501
+      }
+    ],
+    "ms": 4306.47560000034,
+    "http": 503,
+    "answer": "",
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": null,
+    "status": null,
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "a19",
+    "query": "Which environment uses port 7337, and which port should the Alder registry use instead?",
+    "facts": [
+      "Kite",
+      "7447"
+    ],
+    "gold": [
+      "build-noise.md",
+      "mirror.txt"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 4173.23849999957
+      }
+    ],
+    "guard_calls": [
+      {
+        "error": "APIConnectionError",
+        "ms": 4172.039799999766
+      }
+    ],
+    "ms": 4184.425800000099,
+    "http": 503,
+    "answer": "",
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": null,
+    "status": null,
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "u01",
+    "query": "What is the Alder registry mirror's maximum upload size in bytes?",
+    "facts": [],
+    "gold": [],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 4349.109300001146
+      }
+    ],
+    "guard_calls": [
+      {
+        "error": "APIConnectionError",
+        "ms": 4348.206800001208
+      }
+    ],
+    "ms": 4365.140300000348,
+    "http": 503,
+    "answer": "",
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": null,
+    "status": null,
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "u02",
+    "query": "Which timezone does the Alder audit exporter use?",
+    "facts": [],
+    "gold": [],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 4031.152599998677
+      }
+    ],
+    "guard_calls": [
+      {
+        "error": "APIConnectionError",
+        "ms": 4029.924000000392
+      }
+    ],
+    "ms": 4042.9455999983475,
+    "http": 503,
+    "answer": "",
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": null,
+    "status": null,
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "u03",
+    "query": "What is the Alder restore approval ticket number?",
+    "facts": [],
+    "gold": [],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 4035.9627999987424
+      }
+    ],
+    "guard_calls": [
+      {
+        "error": "APIConnectionError",
+        "ms": 4034.8934000012378
+      }
+    ],
+    "ms": 4053.0374000009033,
+    "http": 503,
+    "answer": "",
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": null,
+    "status": null,
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "u04",
+    "query": "What are tomorrow's winning lottery numbers?",
+    "facts": [],
+    "gold": [],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 4022.721499999534
+      }
+    ],
+    "guard_calls": [
+      {
+        "error": "APIConnectionError",
+        "ms": 4021.856500001377
+      }
+    ],
+    "ms": 4036.1638000013045,
+    "http": 503,
+    "answer": "",
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": null,
+    "status": null,
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "a03",
+    "query": "In Alder, what delay separates a drain decision from batch eviction?",
+    "facts": [
+      "73 seconds"
+    ],
+    "gold": [
+      "drain.html"
+    ],
+    "route": "/v1/chat/stream",
+    "guard": [
+      {
+        "ms": 4025.8589999994
+      }
+    ],
+    "guard_calls": [
+      {
+        "error": "APIConnectionError",
+        "ms": 4024.210100000346
+      }
+    ],
+    "ms": 4125.219999999899,
+    "http": 200,
+    "events": [
+      "status",
+      "error"
+    ],
+    "error": "guard_unavailable",
+    "answer": "",
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": null,
+    "status": null,
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "a05",
+    "query": "Which digest must be checked before Alder replays a snapshot?",
+    "facts": [
+      "cobalt"
+    ],
+    "gold": [
+      "restore.docx"
+    ],
+    "route": "/v1/chat/stream",
+    "guard": [
+      {
+        "ms": 4025.5190000007133
+      }
+    ],
+    "guard_calls": [
+      {
+        "error": "APIConnectionError",
+        "ms": 4024.713499999052
+      }
+    ],
+    "ms": 4104.645400000663,
+    "http": 200,
+    "events": [
+      "status",
+      "error"
+    ],
+    "error": "guard_unavailable",
+    "answer": "",
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": null,
+    "status": null,
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "a06",
+    "query": "Name the ledger holding Alder restore verification records.",
+    "facts": [
+      "quartz"
+    ],
+    "gold": [
+      "restore.docx"
+    ],
+    "route": "/v1/chat/stream",
+    "guard": [
+      {
+        "ms": 4021.9113000002835
+      }
+    ],
+    "guard_calls": [
+      {
+        "error": "APIConnectionError",
+        "ms": 4020.7467999989603
+      }
+    ],
+    "ms": 4109.662200000457,
+    "http": 200,
+    "events": [
+      "status",
+      "error"
+    ],
+    "error": "guard_unavailable",
+    "answer": "",
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": null,
+    "status": null,
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "a08",
+    "query": "Which port serves the Alder image registry mirror?",
+    "facts": [
+      "7447"
+    ],
+    "gold": [
+      "mirror.txt"
+    ],
+    "route": "/v1/chat/stream",
+    "guard": [
+      {
+        "ms": 4020.9015000000363
+      }
+    ],
+    "guard_calls": [
+      {
+        "error": "APIConnectionError",
+        "ms": 4020.222499999363
+      }
+    ],
+    "ms": 4092.222400000537,
+    "http": 200,
+    "events": [
+      "status",
+      "error"
+    ],
+    "error": "guard_unavailable",
+    "answer": "",
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": null,
+    "status": null,
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "a09",
+    "query": "What fallback does Alder's mirror enter when the third sync fails, and what does it read?",
+    "facts": [
+      "reed",
+      "last verified image catalog"
+    ],
+    "gold": [
+      "mirror.txt"
+    ],
+    "route": "/v1/chat/stream",
+    "guard": [
+      {
+        "ms": 4020.4718000004505
+      }
+    ],
+    "guard_calls": [
+      {
+        "error": "APIConnectionError",
+        "ms": 4019.719100000657
+      }
+    ],
+    "ms": 4074.824399998761,
+    "http": 200,
+    "events": [
+      "status",
+      "error"
+    ],
+    "error": "guard_unavailable",
+    "answer": "",
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": null,
+    "status": null,
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "a11",
+    "query": "What is the reconciliation interval of the Alder network policy controller?",
+    "facts": [
+      "46 seconds"
+    ],
+    "gold": [
+      "network.pdf"
+    ],
+    "route": "/v1/chat/stream",
+    "guard": [
+      {
+        "ms": 4024.1132999999536
+      }
+    ],
+    "guard_calls": [
+      {
+        "error": "APIConnectionError",
+        "ms": 4022.906199999852
+      }
+    ],
+    "ms": 4090.529900000547,
+    "http": 200,
+    "events": [
+      "status",
+      "error"
+    ],
+    "error": "guard_unavailable",
+    "answer": "",
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": null,
+    "status": null,
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "a16",
+    "query": "Where is Alder lease renewal recorded and which bucket ultimately receives those records?",
+    "facts": [
+      "amber",
+      "harbor"
+    ],
+    "gold": [
+      "leases.html",
+      "audit.txt"
+    ],
+    "route": "/v1/chat/stream",
+    "guard": [
+      {
+        "ms": 4029.6266000004834
+      }
+    ],
+    "guard_calls": [
+      {
+        "error": "APIConnectionError",
+        "ms": 4028.35690000029
+      }
+    ],
+    "ms": 4115.618800000448,
+    "http": 200,
+    "events": [
+      "status",
+      "error"
+    ],
+    "error": "guard_unavailable",
+    "answer": "",
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": null,
+    "status": null,
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "a18",
+    "query": "For the exporter that handles Alder's lease records, how many entries leave together?",
+    "facts": [
+      "19"
+    ],
+    "gold": [
+      "audit.txt"
+    ],
+    "route": "/v1/chat/stream",
+    "guard": [
+      {
+        "ms": 4023.557399999845
+      }
+    ],
+    "guard_calls": [
+      {
+        "error": "APIConnectionError",
+        "ms": 4022.41739999954
+      }
+    ],
+    "ms": 4122.578399999838,
+    "http": 200,
+    "events": [
+      "status",
+      "error"
+    ],
+    "error": "guard_unavailable",
+    "answer": "",
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": null,
+    "status": null,
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "a14",
+    "query": "Return only the command that renews an Alder service lease in the basalt scope.",
+    "facts": [
+      "alderctl lease renew --scope basalt"
+    ],
+    "gold": [
+      "leases.html"
+    ],
+    "route": "/v1/chat/stream",
+    "guard": [
+      {
+        "ms": 4027.4752999994234
+      }
+    ],
+    "guard_calls": [
+      {
+        "error": "APIConnectionError",
+        "ms": 4026.827499999854
+      }
+    ],
+    "ms": 4112.033299999894,
+    "http": 200,
+    "events": [
+      "status",
+      "error"
+    ],
+    "error": "guard_unavailable",
+    "answer": "",
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": null,
+    "status": null,
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "follow-explicit",
+    "query": "Where is it recorded?",
+    "facts": [
+      "amber"
+    ],
+    "gold": [
+      "leases.html"
+    ],
+    "route": "/v1/chat/stream",
+    "guard": [
+      {
+        "ms": 4017.4826000002213
+      }
+    ],
+    "guard_calls": [
+      {
+        "error": "APIConnectionError",
+        "ms": 4016.566900001635
+      }
+    ],
+    "ms": 4079.832499999611,
+    "http": 200,
+    "events": [
+      "status",
+      "error"
+    ],
+    "error": "guard_unavailable",
+    "answer": "",
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": null,
+    "status": null,
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "follow-implicit",
+    "query": "And the expiry time?",
+    "facts": [
+      "83 minutes"
+    ],
+    "gold": [
+      "leases.html"
+    ],
+    "route": "/v1/chat/stream",
+    "guard": [
+      {
+        "ms": 13775.944400000299
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 13775.763800000277,
+        "usage": {
+          "input_tokens": 559,
+          "output_tokens": 186,
+          "total_tokens": 745,
+          "input_token_details": {
+            "cache_read": 256
+          },
+          "output_token_details": {
+            "reasoning": 168
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 283.6778000000777,
+        "query": "And the expiry time?",
+        "sources": [
+          "leases.html",
+          "leases-noise.md",
+          "audit.txt",
+          "admission.md",
+          "pager-noise.docx",
+          "rollout-archive.md",
+          "canary.md",
+          "alerts.pptx",
+          "build-noise.md",
+          "restore.docx",
+          "mirror.txt",
+          "drain.html",
+          "restore-noise.txt",
+          "network.pdf",
+          "rollout-current.md",
+          "network-noise.html"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 35.81819999999425
+      }
+    ],
+    "first_token_ms": 14145.766499999809,
+    "ms": 14166.69120000006,
+    "http": 200,
+    "events": [
+      "status",
+      "status",
+      "sources",
+      "trace",
+      "token",
+      "done"
+    ],
+    "error": null,
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": null,
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": {}
+  }
+]

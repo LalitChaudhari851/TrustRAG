@@ -1,0 +1,11 @@
+{
+  "initial_exceptions": [],
+  "turn_exceptions": [],
+  "post_count": 1,
+  "used_stream_route": true,
+  "answer_preserved": true,
+  "roles": [
+    "user",
+    "assistant"
+  ]
+}

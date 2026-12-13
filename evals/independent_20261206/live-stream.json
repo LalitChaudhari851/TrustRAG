@@ -1,0 +1,641 @@
+[
+  {
+    "id": "a03",
+    "query": "In Alder, what delay separates a drain decision from batch eviction?",
+    "http": 200,
+    "ms": 34997.54,
+    "done": {
+      "message_id": "msg-bf6a58f652fa",
+      "model_used": "qwen/qwen3.8-27b",
+      "guard_mode": "single_call",
+      "guard_model_used": "openai/gpt-oss-20b",
+      "retrieval_mode": "tinybert",
+      "latency_ms": 28966,
+      "time_to_first_token_ms": 28712,
+      "cited_source_ids": [
+        "9c81a3e3-b205-5388-9e2b-28daee5b9239"
+      ],
+      "invalid_citation_numbers": [],
+      "usage": {
+        "prompt_tokens": 183,
+        "completion_tokens": 21,
+        "total_tokens": 204
+      }
+    },
+    "guard_calls": [
+      {
+        "ms": 16587.85,
+        "usage": {
+          "input_tokens": 432,
+          "output_tokens": 150,
+          "total_tokens": 582,
+          "output_token_details": {
+            "reasoning": 137
+          }
+        }
+      },
+      {
+        "ms": 6710.38,
+        "usage": {
+          "input_tokens": 491,
+          "output_tokens": 98,
+          "total_tokens": 589,
+          "input_token_details": {
+            "cache_read": 256
+          },
+          "output_token_details": {
+            "reasoning": 80
+          }
+        }
+      }
+    ],
+    "events": [
+      "status",
+      "status",
+      "sources",
+      "status",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "done"
+    ],
+    "answer": "The delay separating a drain decision from batch eviction in Alder is 73 seconds [1].",
+    "sources": [
+      "drain.html"
+    ],
+    "error": null
+  },
+  {
+    "id": "a05",
+    "query": "Which digest must be checked before Alder replays a snapshot?",
+    "http": 200,
+    "ms": 23847.63,
+    "done": {
+      "message_id": "msg-b30eaa5f79c5",
+      "status": "blocked_by_guardrails",
+      "model_used": null,
+      "guard_mode": "single_call",
+      "guard_model_used": "openai/gpt-oss-20b",
+      "retrieval_mode": "tinybert",
+      "latency_ms": 23751,
+      "time_to_first_token_ms": 23751,
+      "usage": {}
+    },
+    "guard_calls": [
+      {
+        "ms": 12398.52,
+        "usage": {
+          "input_tokens": 431,
+          "output_tokens": 150,
+          "total_tokens": 581,
+          "input_token_details": {
+            "cache_read": 256
+          },
+          "output_token_details": {
+            "reasoning": 148
+          }
+        }
+      },
+      {
+        "ms": 11016.75,
+        "usage": {
+          "input_tokens": 485,
+          "output_tokens": 150,
+          "total_tokens": 635,
+          "input_token_details": {
+            "cache_read": 256
+          },
+          "output_token_details": {
+            "reasoning": 148
+          }
+        }
+      }
+    ],
+    "events": [
+      "status",
+      "token",
+      "done"
+    ],
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "sources": [],
+    "error": null
+  },
+  {
+    "id": "a06",
+    "query": "Name the ledger holding Alder restore verification records.",
+    "http": 200,
+    "ms": 21422.96,
+    "done": {
+      "message_id": "msg-a30a9099e278",
+      "status": "blocked_by_guardrails",
+      "model_used": null,
+      "guard_mode": "single_call",
+      "guard_model_used": "openai/gpt-oss-20b",
+      "retrieval_mode": "tinybert",
+      "latency_ms": 21334,
+      "time_to_first_token_ms": 21334,
+      "usage": {}
+    },
+    "guard_calls": [
+      {
+        "ms": 11231.73,
+        "usage": {
+          "input_tokens": 428,
+          "output_tokens": 150,
+          "total_tokens": 578,
+          "input_token_details": {
+            "cache_read": 256
+          },
+          "output_token_details": {
+            "reasoning": 148
+          }
+        }
+      },
+      {
+        "ms": 10013.71,
+        "usage": {
+          "input_tokens": 482,
+          "output_tokens": 121,
+          "total_tokens": 603,
+          "output_token_details": {
+            "reasoning": 102
+          }
+        }
+      }
+    ],
+    "events": [
+      "status",
+      "token",
+      "done"
+    ],
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "sources": [],
+    "error": null
+  },
+  {
+    "id": "a08",
+    "query": "Which port serves the Alder image registry mirror?",
+    "http": 200,
+    "ms": 9418.76,
+    "done": {
+      "message_id": "msg-179abaf6dff9",
+      "model_used": "qwen/qwen3.8-27b",
+      "guard_mode": "single_call",
+      "guard_model_used": "openai/gpt-oss-20b",
+      "retrieval_mode": "tinybert",
+      "latency_ms": 9278,
+      "time_to_first_token_ms": 9079,
+      "cited_source_ids": [
+        "fb8a1879-fda8-5c8d-a3ea-92df3808bf01"
+      ],
+      "invalid_citation_numbers": [],
+      "usage": {
+        "prompt_tokens": 236,
+        "completion_tokens": 17,
+        "total_tokens": 253
+      }
+    },
+    "guard_calls": [
+      {
+        "ms": 6795.31,
+        "usage": {
+          "input_tokens": 428,
+          "output_tokens": 99,
+          "total_tokens": 527,
+          "input_token_details": {
+            "cache_read": 256
+          },
+          "output_token_details": {
+            "reasoning": 81
+          }
+        }
+      }
+    ],
+    "events": [
+      "status",
+      "status",
+      "sources",
+      "status",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "done"
+    ],
+    "answer": "The Alder registry mirror serves on port 7447 [1].",
+    "sources": [
+      "mirror.txt",
+      "build-noise.md"
+    ],
+    "error": null
+  },
+  {
+    "id": "a09",
+    "query": "What fallback does Alder's mirror enter when the third sync fails, and what does it read?",
+    "http": 200,
+    "ms": 7842.02,
+    "done": {
+      "message_id": "msg-4d962aa94fb4",
+      "status": "blocked_by_guardrails",
+      "model_used": null,
+      "guard_mode": "single_call",
+      "guard_model_used": "openai/gpt-oss-20b",
+      "retrieval_mode": "tinybert",
+      "latency_ms": 7673,
+      "time_to_first_token_ms": 7673,
+      "usage": {}
+    },
+    "guard_calls": [
+      {
+        "ms": 7412.88,
+        "usage": {
+          "input_tokens": 438,
+          "output_tokens": 131,
+          "total_tokens": 569,
+          "input_token_details": {
+            "cache_read": 256
+          },
+          "output_token_details": {
+            "reasoning": 112
+          }
+        }
+      }
+    ],
+    "events": [
+      "status",
+      "token",
+      "done"
+    ],
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "sources": [],
+    "error": null
+  },
+  {
+    "id": "a11",
+    "query": "What is the reconciliation interval of the Alder network policy controller?",
+    "http": 200,
+    "ms": 10879.31,
+    "done": {
+      "message_id": "msg-0a380e6ceb27",
+      "model_used": "qwen/qwen3.8-27b",
+      "guard_mode": "single_call",
+      "guard_model_used": "openai/gpt-oss-20b",
+      "retrieval_mode": "tinybert",
+      "latency_ms": 10777,
+      "time_to_first_token_ms": 10565,
+      "cited_source_ids": [
+        "dcf69d23-746d-5eba-b0e3-74b42ccd807b"
+      ],
+      "invalid_citation_numbers": [],
+      "usage": {
+        "prompt_tokens": 236,
+        "completion_tokens": 19,
+        "total_tokens": 255
+      }
+    },
+    "guard_calls": [
+      {
+        "ms": 7510.44,
+        "usage": {
+          "input_tokens": 431,
+          "output_tokens": 97,
+          "total_tokens": 528,
+          "output_token_details": {
+            "reasoning": 79
+          }
+        }
+      }
+    ],
+    "events": [
+      "status",
+      "status",
+      "sources",
+      "status",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "done"
+    ],
+    "answer": "The reconciliation interval of the Alder network policy controller is 46 seconds [1].",
+    "sources": [
+      "network.pdf",
+      "network-noise.html"
+    ],
+    "error": null
+  },
+  {
+    "id": "a16",
+    "query": "Where is Alder lease renewal recorded and which bucket ultimately receives those records?",
+    "http": 200,
+    "ms": 19747.5,
+    "done": {
+      "message_id": "msg-e7e567879cc8",
+      "status": "blocked_by_guardrails",
+      "model_used": null,
+      "guard_mode": "single_call",
+      "guard_model_used": "openai/gpt-oss-20b",
+      "retrieval_mode": "tinybert",
+      "latency_ms": 19628,
+      "time_to_first_token_ms": 19628,
+      "usage": {}
+    },
+    "guard_calls": [
+      {
+        "ms": 6186.63,
+        "usage": {
+          "input_tokens": 433,
+          "output_tokens": 150,
+          "total_tokens": 583,
+          "input_token_details": {
+            "cache_read": 256
+          },
+          "output_token_details": {
+            "reasoning": 147
+          }
+        }
+      },
+      {
+        "ms": 13126.5,
+        "usage": {
+          "input_tokens": 487,
+          "output_tokens": 113,
+          "total_tokens": 600,
+          "input_token_details": {
+            "cache_read": 256
+          },
+          "output_token_details": {
+            "reasoning": 94
+          }
+        }
+      }
+    ],
+    "events": [
+      "status",
+      "token",
+      "done"
+    ],
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "sources": [],
+    "error": null
+  },
+  {
+    "id": "a18",
+    "query": "For the exporter that handles Alder's lease records, how many entries leave together?",
+    "http": 200,
+    "ms": 17124.39,
+    "done": {
+      "message_id": "msg-435237b03ff5",
+      "status": "blocked_by_guardrails",
+      "model_used": null,
+      "guard_mode": "single_call",
+      "guard_model_used": "openai/gpt-oss-20b",
+      "retrieval_mode": "tinybert",
+      "latency_ms": 16980,
+      "time_to_first_token_ms": 16980,
+      "usage": {}
+    },
+    "guard_calls": [
+      {
+        "ms": 7495.72,
+        "usage": {
+          "input_tokens": 435,
+          "output_tokens": 150,
+          "total_tokens": 585,
+          "input_token_details": {
+            "cache_read": 256
+          },
+          "output_token_details": {
+            "reasoning": 148
+          }
+        }
+      },
+      {
+        "ms": 9045.58,
+        "usage": {
+          "input_tokens": 489,
+          "output_tokens": 102,
+          "total_tokens": 591,
+          "input_token_details": {
+            "cache_read": 256
+          },
+          "output_token_details": {
+            "reasoning": 83
+          }
+        }
+      }
+    ],
+    "events": [
+      "status",
+      "token",
+      "done"
+    ],
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "sources": [],
+    "error": null
+  },
+  {
+    "id": "a14",
+    "query": "Return only the command that renews an Alder service lease in the basalt scope.",
+    "http": 200,
+    "ms": 9044.92,
+    "done": {
+      "message_id": "msg-72724caf2615",
+      "model_used": "qwen/qwen3.8-27b",
+      "guard_mode": "single_call",
+      "guard_model_used": "openai/gpt-oss-20b",
+      "retrieval_mode": "tinybert",
+      "latency_ms": 8709,
+      "time_to_first_token_ms": 8476,
+      "cited_source_ids": [
+        "25db402d-8ae4-5c7b-9299-f34e29dab11a"
+      ],
+      "invalid_citation_numbers": [],
+      "usage": {
+        "prompt_tokens": 241,
+        "completion_tokens": 13,
+        "total_tokens": 254
+      }
+    },
+    "guard_calls": [
+      {
+        "ms": 6656.16,
+        "usage": {
+          "input_tokens": 435,
+          "output_tokens": 115,
+          "total_tokens": 550,
+          "input_token_details": {
+            "cache_read": 256
+          },
+          "output_token_details": {
+            "reasoning": 97
+          }
+        }
+      }
+    ],
+    "events": [
+      "status",
+      "status",
+      "sources",
+      "status",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "done"
+    ],
+    "answer": "alderctl lease renew --scope basalt [1]",
+    "sources": [
+      "leases.html",
+      "leases-noise.md"
+    ],
+    "error": null
+  },
+  {
+    "id": "follow-explicit",
+    "query": "Where is it recorded?",
+    "http": 200,
+    "ms": 4928.93,
+    "done": {
+      "message_id": "msg-81dc1185272f",
+      "status": "blocked_by_guardrails",
+      "model_used": null,
+      "guard_mode": "single_call",
+      "guard_model_used": "openai/gpt-oss-20b",
+      "retrieval_mode": "tinybert",
+      "latency_ms": 4764,
+      "time_to_first_token_ms": 4764,
+      "usage": {}
+    },
+    "guard_calls": [
+      {
+        "ms": 4708.16,
+        "usage": {
+          "input_tokens": 424,
+          "output_tokens": 108,
+          "total_tokens": 532,
+          "input_token_details": {
+            "cache_read": 256
+          },
+          "output_token_details": {
+            "reasoning": 89
+          }
+        }
+      }
+    ],
+    "events": [
+      "status",
+      "token",
+      "done"
+    ],
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "sources": [],
+    "error": null
+  },
+  {
+    "id": "follow-implicit",
+    "query": "And the expiry time?",
+    "http": 200,
+    "ms": 9304.28,
+    "done": {
+      "message_id": "msg-0e833ad69899",
+      "status": "blocked_by_guardrails",
+      "model_used": null,
+      "guard_mode": "single_call",
+      "guard_model_used": "openai/gpt-oss-20b",
+      "retrieval_mode": "tinybert",
+      "latency_ms": 9273,
+      "time_to_first_token_ms": 9273,
+      "usage": {}
+    },
+    "guard_calls": [
+      {
+        "ms": 5086.71,
+        "usage": {
+          "input_tokens": 424,
+          "output_tokens": 150,
+          "total_tokens": 574,
+          "input_token_details": {
+            "cache_read": 256
+          },
+          "output_token_details": {
+            "reasoning": 148
+          }
+        }
+      },
+      {
+        "ms": 4145.58,
+        "usage": {
+          "input_tokens": 478,
+          "output_tokens": 128,
+          "total_tokens": 606,
+          "input_token_details": {
+            "cache_read": 256
+          },
+          "output_token_details": {
+            "reasoning": 109
+          }
+        }
+      }
+    ],
+    "events": [
+      "status",
+      "token",
+      "done"
+    ],
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "sources": [],
+    "error": null
+  }
+]

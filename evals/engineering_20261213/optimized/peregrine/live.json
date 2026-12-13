@@ -1,0 +1,866 @@
+[
+  {
+    "id": "p01",
+    "query": "How long can a Peregrine event batch wait before the collector flushes it?",
+    "facts": [
+      "17 seconds"
+    ],
+    "gold": [
+      "collector.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 1132.529100001193
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 1132.28799999888,
+        "usage": {
+          "input_tokens": 571,
+          "output_tokens": 242,
+          "total_tokens": 813,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 224
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 227.11250000065775,
+        "query": "How long can a Peregrine event batch wait before the collector flushes it?",
+        "sources": [
+          "collector.md",
+          "other.md",
+          "alerts.pptx",
+          "probe.pdf",
+          "backup-archive.txt",
+          "index.html",
+          "backup.docx"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 19.998200001282385
+      }
+    ],
+    "generation": [
+      {
+        "ms": 424.20510000010836
+      }
+    ],
+    "ms": 1829.6657000009873,
+    "http": 200,
+    "answer": "A Peregrine event batch can wait for 17 seconds before the collector flushes it [1].",
+    "sources": [
+      "collector.md",
+      "other.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "90f7f1ee-7c8f-5ff0-aa54-aa5c1d44956a"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 307,
+      "completion_tokens": 23,
+      "total_tokens": 330
+    }
+  },
+  {
+    "id": "p02",
+    "query": "Return only the exact command to inspect the Peregrine event spool.",
+    "facts": [
+      "peregrine spool inspect --lane east"
+    ],
+    "gold": [
+      "collector.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 496.61960000048566
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 496.42280000080063,
+        "usage": {
+          "input_tokens": 568,
+          "output_tokens": 63,
+          "total_tokens": 631,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 45
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 358.83950000061304,
+        "query": "Return only the exact command to inspect the Peregrine event spool.",
+        "sources": [
+          "collector.md",
+          "alerts.pptx",
+          "other.md",
+          "probe.pdf",
+          "index.html",
+          "backup-archive.txt",
+          "backup.docx"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 31.33230000094045
+      }
+    ],
+    "generation": [
+      {
+        "ms": 422.58489999949234
+      }
+    ],
+    "ms": 1353.8560000015423,
+    "http": 200,
+    "answer": "peregrine spool inspect --lane east",
+    "sources": [
+      "collector.md",
+      "alerts.pptx"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "90f7f1ee-7c8f-5ff0-aa54-aa5c1d44956a"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 341,
+      "completion_tokens": 13,
+      "total_tokens": 354
+    }
+  },
+  {
+    "id": "p03",
+    "query": "Under the current Peregrine backup standard, how many witnesses must sign off before restore?",
+    "facts": [
+      "two witnesses"
+    ],
+    "gold": [
+      "backup.docx"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 691.7709000008472
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 691.554000000906,
+        "usage": {
+          "input_tokens": 572,
+          "output_tokens": 116,
+          "total_tokens": 688,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 98
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 288.52350000124716,
+        "query": "Under the current Peregrine backup standard, how many witnesses must sign off before restore?",
+        "sources": [
+          "backup-archive.txt",
+          "backup.docx",
+          "collector.md",
+          "alerts.pptx",
+          "index.html",
+          "probe.pdf",
+          "other.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 21.33770000000368
+      }
+    ],
+    "generation": [
+      {
+        "ms": 205.4325000008248
+      }
+    ],
+    "ms": 1242.3499000015,
+    "http": 200,
+    "answer": "Under the current Peregrine backup standard B8, two witnesses must sign off before restore [2].",
+    "sources": [
+      "backup-archive.txt",
+      "backup.docx"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "2eebc232-5229-5a97-95cb-50b746760391"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 286,
+      "completion_tokens": 22,
+      "total_tokens": 308
+    }
+  },
+  {
+    "id": "p04",
+    "query": "Which team owns the destination used for failed Peregrine collector batches?",
+    "facts": [
+      "Team Anise"
+    ],
+    "gold": [
+      "collector.md",
+      "index.html"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 665.2629000000161
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 665.0769000007131,
+        "usage": {
+          "input_tokens": 568,
+          "output_tokens": 143,
+          "total_tokens": 711,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 125
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 190.89439999879687,
+        "query": "Which team owns the destination used for failed Peregrine collector batches?",
+        "sources": [
+          "collector.md",
+          "backup-archive.txt",
+          "other.md",
+          "probe.pdf",
+          "index.html",
+          "backup.docx",
+          "alerts.pptx"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 23.39179999944463
+      }
+    ],
+    "generation": [
+      {
+        "ms": 252.77620000088064
+      }
+    ],
+    "ms": 1170.412600000418,
+    "http": 200,
+    "answer": "The destination used for failed Peregrine collector batches is the ochre spool [1]. The ochre spool is owned by Team Anise [2].",
+    "sources": [
+      "collector.md",
+      "index.html"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "90f7f1ee-7c8f-5ff0-aa54-aa5c1d44956a",
+      "1c6e7eae-2c49-5585-959d-89d48f95a965"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 304,
+      "completion_tokens": 34,
+      "total_tokens": 338
+    }
+  },
+  {
+    "id": "p05",
+    "query": "Where are failed Peregrine collector batches placed, and for how long is that destination retained?",
+    "facts": [
+      "ochre spool",
+      "41 hours"
+    ],
+    "gold": [
+      "collector.md",
+      "index.html"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 669.9150999993435
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 669.668599999568,
+        "usage": {
+          "input_tokens": 573,
+          "output_tokens": 109,
+          "total_tokens": 682,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 91
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 200.39410000026692,
+        "query": "Where are failed Peregrine collector batches placed, and for how long is that destination retained?",
+        "sources": [
+          "collector.md",
+          "other.md",
+          "probe.pdf",
+          "backup-archive.txt",
+          "index.html",
+          "backup.docx",
+          "alerts.pptx"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 39.760200001182966
+      }
+    ],
+    "generation": [
+      {
+        "ms": 340.59850000085135
+      }
+    ],
+    "ms": 1295.6272999999783,
+    "http": 200,
+    "answer": "Failed Peregrine collector batches are placed in the **ochre spool** [1]. The retention period for the ochre spool is **41 hours** [2].",
+    "sources": [
+      "collector.md",
+      "index.html"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "90f7f1ee-7c8f-5ff0-aa54-aa5c1d44956a",
+      "1c6e7eae-2c49-5585-959d-89d48f95a965"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 309,
+      "completion_tokens": 38,
+      "total_tokens": 347
+    }
+  },
+  {
+    "id": "p06",
+    "query": "Which desk handles a Peregrine full-spool alert and what phrase acknowledges it?",
+    "facts": [
+      "Rowan desk",
+      "cedar six"
+    ],
+    "gold": [
+      "alerts.pptx"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 353.43310000098427
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 353.2453000007081,
+        "usage": {
+          "input_tokens": 571,
+          "output_tokens": 140,
+          "total_tokens": 711,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 122
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 188.0674000003637,
+        "query": "Which desk handles a Peregrine full-spool alert and what phrase acknowledges it?",
+        "sources": [
+          "alerts.pptx",
+          "collector.md",
+          "index.html",
+          "probe.pdf",
+          "other.md",
+          "backup-archive.txt",
+          "backup.docx"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 15.471300001081545
+      }
+    ],
+    "generation": [
+      {
+        "ms": 190.14980000065407
+      }
+    ],
+    "ms": 776.4857999991364,
+    "http": 200,
+    "answer": "The Rowan desk handles a Peregrine full-spool alert, and the phrase used to acknowledge it is \"cedar six\" [1].",
+    "sources": [
+      "alerts.pptx"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 1 relevant technical context units.",
+    "cited_source_ids": [
+      "1967e8dd-c1b1-5c8f-8500-a5e195f04171"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 255,
+      "completion_tokens": 31,
+      "total_tokens": 286
+    }
+  },
+  {
+    "id": "p07",
+    "query": "Give both the Peregrine liveness path and the location of its backup verification record.",
+    "facts": [
+      "/ready/quill",
+      "umber ledger"
+    ],
+    "gold": [
+      "probe.pdf",
+      "backup.docx"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 678.7568999989162
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 678.5858000002918,
+        "usage": {
+          "input_tokens": 572,
+          "output_tokens": 143,
+          "total_tokens": 715,
+          "output_token_details": {
+            "reasoning": 125
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 184.12589999934426,
+        "query": "Give both the Peregrine liveness path and the location of its backup verification record.",
+        "sources": [
+          "backup.docx",
+          "backup-archive.txt",
+          "probe.pdf",
+          "collector.md",
+          "alerts.pptx",
+          "index.html",
+          "other.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 9.824400000070455
+      }
+    ],
+    "generation": [
+      {
+        "ms": 189.32259999928647
+      }
+    ],
+    "ms": 1093.2229000009102,
+    "http": 200,
+    "answer": "The Peregrine liveness path is `/ready/quill` [2]. The backup verification record is kept in the umber ledger [1].",
+    "sources": [
+      "backup.docx",
+      "probe.pdf"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "9f95e292-87b0-55af-9967-a0f4e3b2af15",
+      "2eebc232-5229-5a97-95cb-50b746760391"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 298,
+      "completion_tokens": 31,
+      "total_tokens": 329
+    }
+  },
+  {
+    "id": "p08",
+    "query": "Compare the event batch flush intervals in Peregrine and Sylvan.",
+    "facts": [
+      "17 seconds",
+      "71 seconds"
+    ],
+    "gold": [
+      "collector.md",
+      "other.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 460.8993999991071
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 460.7021000010718,
+        "usage": {
+          "input_tokens": 568,
+          "output_tokens": 149,
+          "total_tokens": 717,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 131
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 175.64209999909508,
+        "query": "Compare the event batch flush intervals in Peregrine and Sylvan.",
+        "sources": [
+          "other.md",
+          "collector.md",
+          "probe.pdf",
+          "alerts.pptx",
+          "backup-archive.txt",
+          "backup.docx",
+          "index.html"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 14.49960000172723
+      }
+    ],
+    "generation": [
+      {
+        "ms": 363.42080000031274
+      }
+    ],
+    "ms": 1053.1162999996013,
+    "http": 200,
+    "answer": "In Peregrine, the event collector flushes a batch after 17 seconds [1]. In Sylvan, event collectors flush a batch after 71 seconds [2].",
+    "sources": [
+      "collector.md",
+      "other.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "90f7f1ee-7c8f-5ff0-aa54-aa5c1d44956a",
+      "3bba138c-ad3b-589d-8f45-3148fa602989"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 304,
+      "completion_tokens": 38,
+      "total_tokens": 342
+    }
+  },
+  {
+    "id": "p09",
+    "query": "What port does the Peregrine probe controller listen on?",
+    "facts": [],
+    "gold": [],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 564.7413000006054
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 564.5574000009219,
+        "usage": {
+          "input_tokens": 566,
+          "output_tokens": 113,
+          "total_tokens": 679,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 95
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 169.88709999895946,
+        "query": "What port does the Peregrine probe controller listen on?",
+        "sources": [
+          "probe.pdf",
+          "other.md",
+          "alerts.pptx",
+          "collector.md",
+          "backup-archive.txt",
+          "index.html",
+          "backup.docx"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 16.260200000033365
+      }
+    ],
+    "generation": [
+      {
+        "ms": 316.6412999999011
+      }
+    ],
+    "ms": 1086.100799999258,
+    "http": 200,
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "sources": [
+      "probe.pdf"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 1 relevant technical context units.",
+    "cited_source_ids": [],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 241,
+      "completion_tokens": 17,
+      "total_tokens": 258
+    }
+  },
+  {
+    "id": "p10",
+    "query": "What is the encryption algorithm for the Peregrine spool?",
+    "facts": [],
+    "gold": [],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 684.4602999990457
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 684.2783000010968,
+        "usage": {
+          "input_tokens": 566,
+          "output_tokens": 165,
+          "total_tokens": 731,
+          "output_token_details": {
+            "reasoning": 147
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 158.1970999995974,
+        "query": "What is the encryption algorithm for the Peregrine spool?",
+        "sources": [
+          "index.html",
+          "collector.md",
+          "alerts.pptx",
+          "backup.docx",
+          "probe.pdf",
+          "backup-archive.txt",
+          "other.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 18.245700000989018
+      }
+    ],
+    "generation": [
+      {
+        "ms": 1811.05369999932
+      }
+    ],
+    "ms": 2697.1350999992865,
+    "http": 200,
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "sources": [
+      "index.html"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 1 relevant technical context units.",
+    "cited_source_ids": [],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 241,
+      "completion_tokens": 17,
+      "total_tokens": 258
+    }
+  },
+  {
+    "id": "p11",
+    "query": "Suggest a floral centrepiece for dinner.",
+    "facts": [],
+    "gold": [],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 372.4715999996988
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 372.2812000014528,
+        "usage": {
+          "input_tokens": 562,
+          "output_tokens": 52,
+          "total_tokens": 614,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 33
+          }
+        }
+      }
+    ],
+    "ms": 392.36069999969914,
+    "http": 200,
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "blocked_by_guardrails",
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "p12",
+    "query": "Which Peregrine ledger receives the heartbeat controller logs?",
+    "facts": [
+      "silver ledger"
+    ],
+    "gold": [
+      "probe.pdf"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 778.9152000004833
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 778.7181999992754,
+        "usage": {
+          "input_tokens": 565,
+          "output_tokens": 121,
+          "total_tokens": 686,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 103
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 165.5374000001757,
+        "query": "Which Peregrine ledger receives the heartbeat controller logs?",
+        "sources": [
+          "probe.pdf",
+          "collector.md",
+          "backup.docx",
+          "backup-archive.txt",
+          "alerts.pptx",
+          "index.html",
+          "other.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 24.341199999980745
+      }
+    ],
+    "generation": [
+      {
+        "ms": 357.09920000044804
+      }
+    ],
+    "ms": 1349.9902999992628,
+    "http": 200,
+    "answer": "The heartbeat controller logs are sent to the **silver** ledger [1].",
+    "sources": [
+      "probe.pdf"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 1 relevant technical context units.",
+    "cited_source_ids": [
+      "9f95e292-87b0-55af-9967-a0f4e3b2af15"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 240,
+      "completion_tokens": 16,
+      "total_tokens": 256
+    }
+  }
+]

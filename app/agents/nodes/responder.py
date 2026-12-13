@@ -2,15 +2,12 @@ import time
 import logfire
 from app.agents.state import AgentState
 from app.config import settings
-from app.gateway import portkey_client, extract_cache_status
-from app.gateway.client import PORTKEY_CONFIG
+from app import gateway
 
 
 def generate_node(state: AgentState):
     """
     Synthesizes a response using both Documentation Context AND Conversation History.
-    Uses the native Portkey client (not LangChain) so we can read the
-    x-portkey-cache-status response header and surface Cache: Hit in the UI.
     """
     query = state["current_query"]
 
@@ -88,34 +85,21 @@ def generate_node(state: AgentState):
         }
 
         try:
-            from app.gateway import execute_gateway_chat
-            response = execute_gateway_chat(**create_params)
+            response = gateway.execute_gateway_chat(**create_params)
 
             content = response.choices[0].message.content
             model_returned = getattr(response, "model", None) or settings.GROQ_MODEL
-            cache_status = extract_cache_status(response)
-            is_cache_hit = cache_status == "HIT"
-
-            if is_cache_hit:
-                logfire.info("⚡ Gateway Cache Hit — response served from Portkey cache.")
-                plan_update = state["plan"] + ["Cache: Hit ⚡"]
-                status = "Cache hit — instant response."
-            else:
-                logfire.info("✅ Response synthesised via LLM.")
-                plan_update = state["plan"]
-                status = "Response generated."
-
             return {
                 "final_answer": content,
-                "status": status,
-                "plan": plan_update,
+                "status": "Response generated.",
+                "plan": state["plan"],
                 "messages": [{"role": "assistant", "content": content}],
                 "model_used": model_returned
             }
 
         except Exception as e:
             err_msg = str(e).lower()
-            logfire.error(f"LLM Generation failed after retries: {e}")
+            logfire.error("Generation failed", error_type=type(e).__name__)
             if "429" in err_msg or "rate limit" in err_msg:
                 fallback_reply = "I apologize, but our reasoning service is currently experiencing very high demand (rate limit reached). Please wait a few moments and try again."
             else:

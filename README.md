@@ -2,14 +2,16 @@
 
 TrustRAG answers questions about an indexed technical documentation collection. FastAPI serves synchronous queries and a streaming chat API. The Streamlit client shows the retrieved passages, citation numbers, and conversation history.
 
-**Deployment scope.** The supported configuration is a single application instance serving people authorized to read the same corpus. Use API keys for individual identities, HTTPS at the ingress, and persistent storage for chat. Anonymous mode is for a trusted local demo. The December assessment includes paired retrieval results and outstanding release gates. [Engineering report](DOCS/PRODUCTION_READINESS.md)
+**Deployment scope.** Shared mode serves users cleared for the same corpus. Restricted mode enforces source-level grants for each authenticated principal. Configure PostgreSQL for shared chat state across API instances, HTTPS at ingress and a managed vector store for distributed deployment. Anonymous mode is intended for a trusted local demo. [Access and recovery configuration](DOCS/DOCUMENT_ACCESS_AND_RECOVERY.md) · [Measured results and release gates](OPTIMIZATION_AND_READINESS.md)
 
 ## Request flow
 
 1. The API checks identity and input limits. The guard examines every question, including greetings.
-2. Social queries skip retrieval. Technical queries use Qdrant dense or hybrid search. The streaming route can include a bounded previous user turn to resolve explicit follow-up references.
-3. TinyBERT scores the section title and passage together. The application applies its existing score floor and relative margin. The generator receives numbered evidence and instructions to cite it or abstain. Citation numbers can be mapped back to chunk IDs.
-4. The streaming route stores turns and feedback in SQLite. The synchronous query route is stateless. The repository also contains a LangGraph workflow used by the graph visualization and separate experiments.
+2. Social queries skip retrieval. Technical queries use Qdrant dense or hybrid search. The streaming route can include a bounded prior user turn for explicit and elliptical follow-ups.
+3. TinyBERT scores the section title and passage together. The default selector applies its score floor and relative margin, then checks for a complementary source on relationship questions. It can reuse an authorized candidate for a missing literal before requesting one additional search. The generator receives numbered evidence and instructions to cite supported facts and flag unresolved parts.
+
+See [the final engineering evaluation](FINAL_OPTIMIZATION_REPORT.md) for the regression and holdout measurements, release blockers and reproduction commands. The [serving contract](DOCS/RETRIEVAL_AND_SAFETY.md) covers guard outages, command streaming, authorization and privacy.
+4. Streaming persists incoming turns, linked replies and failure state in SQLite or the configured PostgreSQL chat database. The synchronous query route is stateless. The repository also contains a LangGraph workflow used by the graph visualization and separate experiments.
 
 ## Project Structure
 
@@ -19,7 +21,7 @@ TrustRAG answers questions about an indexed technical documentation collection. 
 │   │   ├── nodes/       # Node implementations & prompt routines
 │   │   ├── graph.py     # StateGraph definition & compilation
 │   │   └── persistence.py # SQLite WAL / Postgres checkpointer singletons
-│   ├── gateway/         # Portkey & LiteLLM client with dynamic key fallback
+│   ├── gateway/         # LiteLLM client for direct Groq generation
 │   ├── guardrails/      # NeMo Guardrails (Colang) & Single-Call fail-closed guard
 │   ├── ingestion/       # Document loaders (PDF, DOCX, PPTX, HTML, TXT) & chunkers
 │   ├── services/        # Embeddings (Gemini / sentence-transformers) & Qdrant hybrid retrieval
@@ -41,7 +43,7 @@ TrustRAG answers questions about an indexed technical documentation collection. 
 | Layer | Technology | Purpose |
 |-------|------------|---------|
 | **Orchestration** | Shared FastAPI pipeline and separate LangGraph workflow | Guard checks, conversational routing, retrieval and evidence-grounded generation |
-| **LLMs & Gateway** | Groq (`openai/gpt-oss-120b`, `qwen/qwen3.8-27b`) via **Portkey / LiteLLM** | High-throughput generation with Tenacity retry resilience |
+| **LLMs & Gateway** | Groq (`GROQ_MODEL`) via the **LiteLLM SDK** | High-throughput generation with Tenacity retry resilience |
 | **Safety Guardrails** | NVIDIA NeMo Guardrails & Single-Call Guard | Prompt injection, jailbreak, and off-topic defense with fail-closed JSON repair |
 | **Vector DB** | Qdrant Cloud | Native hybrid search: dense vectors + sparse lexical BM25 (RRF fusion) |
 | **Embeddings** | Gemini (`gemini-embedding-2-preview`) or `all-mpnet-base-v2` + FastEmbed BM25 | 3072-dim or 768-dim dense embeddings + sparse lexical vectors |
@@ -89,15 +91,15 @@ GUARDRAIL_MODEL="openai/gpt-oss-20b"   # Dedicated guardrail model verified on G
 > - `nemo`: NVIDIA NeMo Guardrails multi-step Colang flow adapter with explicit positive allow verification.
 > - `combined` (**Opt-in Defense in Depth**): Sequential execution enforcing strict AND semantics (Stage 1 `single_call` -> Stage 2 `nemo`). Short-circuits immediately if Stage 1 blocks or errors.
 > - **Combined Mode Cost**: Running in `combined` mode costs roughly Stage-1 tokens plus NeMo's multi-call dialog tokens; the exact live token overhead is **not measured** in offline evaluation.
-> - **Greeting Guard Overhead**: Every message (including conversational greetings such as "hi") passes through Gate 1 guardrails first before reaching the chitchat generator, incurring guard model tokens on greetings.
+> - The single-call guard recognizes pure greetings locally. Other requests pass through the model safety check before retrieval. A failed safety service produces a retryable error.
 
 ```env
 # Retrieval & Routing
 RETRIEVAL_MODE="tinybert"                   # "tinybert", "rrf", or "fusion"
 QUERY_REWRITE="followup_only"          # "followup_only" or "always"
 
-# Portkey LLM Gateway
-PORTKEY_API_KEY="pk_..."
+# Optional ordered Groq fallback model IDs
+GROQ_FALLBACK_MODELS=""
 
 # Qdrant Vector Cloud
 QDRANT_API_KEY="..."
@@ -204,7 +206,7 @@ The TrustRAG interactive UI provides grounded question answering, numbered sourc
 | 06 | [Known Gotchas](DOCS/06_KNOWN_GOTCHAS.md) | Non-obvious bugs and architectural decisions |
 | 07 | [FlashRank Reranking](DOCS/07_FLASHRANK_RERANKING.md) | Local semantic reranker deep-dive |
 | 08 | [Guardrails](DOCS/08_GUARDRAILS.md) | NeMo Guardrails & Single-Call architecture |
-| 09 | [LLM Gateway](DOCS/09_LLM_GATEWAY.md) | Portkey routing, fallback, and observability |
+| 09 | [LLM Gateway](DOCS/09_LLM_GATEWAY.md) | Direct Groq routing, fallback, and observability |
 | 10 | [Evals & Benchmarks](DOCS/10_EVALS.md) | RAGAS metrics theory and token budget |
 | 11 | [Evals Pipeline](DOCS/11_EVALS_PIPELINE.md) | Live eval pipeline and Streamlit demo |
 | 12 | [Results & Audit](RESULTS.md) | Full empirical benchmarks, latency, & quota results |

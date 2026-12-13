@@ -13,7 +13,7 @@ def retrieve_node(state: AgentState):
     query = state["current_query"]
 
     with logfire.span("🔍 Knowledge Retrieval"):
-        logfire.info(f"Searching knowledge base for: {query}")
+        logfire.info("Searching knowledge base")
         raw_results = search_enterprise_knowledge(query, limit=15)
         logfire.info(f"Retrieved {len(raw_results)} candidates from Vector DB")
 

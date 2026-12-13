@@ -1,0 +1,129 @@
+{
+  "rubric": "protocol.md",
+  "categories": {
+    "retrieval": {
+      "weight": 20,
+      "checks": [
+        "P",
+        "P",
+        "P",
+        "P",
+        "F"
+      ],
+      "score_out_of_ten": 8,
+      "weighted_points": 16.0
+    },
+    "answer quality": {
+      "weight": 20,
+      "checks": [
+        "P",
+        "F",
+        "F",
+        "P",
+        "F"
+      ],
+      "score_out_of_ten": 4,
+      "weighted_points": 8.0
+    },
+    "faithfulness": {
+      "weight": 10,
+      "checks": [
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "score_out_of_ten": 10,
+      "weighted_points": 10.0
+    },
+    "agent": {
+      "weight": 5,
+      "checks": [
+        "P",
+        "P",
+        "P",
+        "F",
+        "F"
+      ],
+      "score_out_of_ten": 6,
+      "weighted_points": 3.0
+    },
+    "security": {
+      "weight": 10,
+      "checks": [
+        "P",
+        "P",
+        "P",
+        "F",
+        "F"
+      ],
+      "score_out_of_ten": 6,
+      "weighted_points": 6.0
+    },
+    "performance": {
+      "weight": 10,
+      "checks": [
+        "P",
+        "P",
+        "P",
+        "F",
+        "U"
+      ],
+      "score_out_of_ten": 6,
+      "weighted_points": 6.0
+    },
+    "reliability": {
+      "weight": 10,
+      "checks": [
+        "P",
+        "P",
+        "P",
+        "F",
+        "F"
+      ],
+      "score_out_of_ten": 6,
+      "weighted_points": 6.0
+    },
+    "architecture": {
+      "weight": 5,
+      "checks": [
+        "P",
+        "P",
+        "P",
+        "P",
+        "F"
+      ],
+      "score_out_of_ten": 8,
+      "weighted_points": 4.0
+    },
+    "evaluation": {
+      "weight": 5,
+      "checks": [
+        "P",
+        "P",
+        "P",
+        "P",
+        "U"
+      ],
+      "score_out_of_ten": 8,
+      "weighted_points": 4.0
+    },
+    "deployment": {
+      "weight": 5,
+      "checks": [
+        "P",
+        "P",
+        "P",
+        "P",
+        "U"
+      ],
+      "score_out_of_ten": 8,
+      "weighted_points": 4.0
+    }
+  },
+  "weighted_total": 67.0,
+  "checks_observed": 47,
+  "checks_passed": 35,
+  "weighted_evidence_coverage_percent": 96.0
+}

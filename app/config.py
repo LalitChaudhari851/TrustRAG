@@ -4,6 +4,11 @@ from dotenv import load_dotenv
 # Load environment variables
 load_dotenv()
 
+# Keep prompts, passages and responses out of tracing by default.
+for prefix in ("LANGSMITH", "LANGCHAIN"):
+    for field in ("INPUTS", "OUTPUTS"):
+        os.environ.setdefault(f"{prefix}_HIDE_{field}", "true")
+
 class Settings:
     # --- GEMINI EMBEDDINGS ---
     EMBEDDING_BACKEND = os.getenv("EMBEDDING_BACKEND", "auto").lower()
@@ -28,13 +33,8 @@ class Settings:
     RETRIEVAL_MODE = os.getenv("RETRIEVAL_MODE", "tinybert").lower()  # tinybert | rrf | fusion
 
 
-    # --- LLM GATEWAY (PORTKEY) ---
-    PORTKEY_API_KEY = os.getenv("PORTKEY_API_KEY")
-    PORTKEY_CONFIG_ID = os.getenv("PORTKEY_CONFIG_ID")
-    GROQ_SLUG = os.getenv("GROQ_SLUG", "rag")
-    GROQ_SLUG_2 = os.getenv("GROQ_SLUG_2", "brag")
+    GROQ_FALLBACK_MODELS = os.getenv("GROQ_FALLBACK_MODELS", "")
 
-    
     # --- OBSERVABILITY ---
     LANGSMITH_TRACING = os.getenv("LANGSMITH_TRACING", "false")
     LANGSMITH_API_KEY = os.getenv("LANGSMITH_API_KEY")
@@ -53,8 +53,11 @@ class Settings:
     # --- PRODUCT & API LAYER ---
     AUTH_MODE = os.getenv("AUTH_MODE", "none").lower()  # none (local demo) | apikey
     API_KEYS = [k.strip() for k in os.getenv("API_KEYS", "").split(",") if k.strip()]
+    DOCUMENT_ACCESS_MODE = os.getenv("DOCUMENT_ACCESS_MODE", "shared").lower()
+    DOCUMENT_POLICY_FILE = os.getenv("DOCUMENT_POLICY_FILE", "")
     CORS_ORIGINS = [o.strip() for o in os.getenv("CORS_ORIGINS", "http://localhost:3000,http://127.0.0.1:3000").split(",") if o.strip()]
     FEEDBACK_DB_PATH = os.getenv("FEEDBACK_DB_PATH", "feedback.db")
+    CHAT_DATABASE_URL = os.getenv("CHAT_DATABASE_URL", "")
     RATE_LIMIT_PER_MINUTE = os.getenv("RATE_LIMIT_PER_MINUTE", "60/minute")
 
 # Apply LangChain environment variables for automatic tracing

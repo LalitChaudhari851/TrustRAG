@@ -4,6 +4,9 @@
 # ============================================================
 import logfire
 import os
+from sqlite3 import OperationalError as SQLiteUnavailable
+from psycopg import OperationalError as PostgresUnavailable
+from fastapi.responses import JSONResponse
 import sys
 from dotenv import load_dotenv
 
@@ -94,6 +97,15 @@ async def lifespan(app: FastAPI):
 
 # Initialize FastAPI with Lifespan
 app = FastAPI(title="TrustRAG Enterprise API", lifespan=lifespan)
+
+
+@app.exception_handler(SQLiteUnavailable)
+@app.exception_handler(PostgresUnavailable)
+async def chat_storage_unavailable(request, exc):
+    logfire.error("Chat storage unavailable", error_type=type(exc).__name__)
+    return JSONResponse(status_code=503, content={"detail": "Conversation storage temporarily unavailable."},
+                        headers={"Retry-After": "3"})
+
 app.state.limiter = limiter
 app.add_exception_handler(RateLimitExceeded, _rate_limit_exceeded_handler)
 
@@ -190,7 +202,7 @@ def get_graph_image(request: Request, response: Response):
         raise HTTPException(503, "Workflow diagram unavailable.") from e
     
     
-from app.agents.pipeline import execute_rag_pipeline
+from app.agents.pipeline import GuardUnavailable, execute_rag_pipeline
 
 
 @app.post("/query")
@@ -219,6 +231,9 @@ def query(
             reranker_min_score=payload.reranker_min_score if payload.reranker_min_score is not None else x_reranker_min_score,
             candidate_limit=payload.candidate_limit if payload.candidate_limit is not None else x_candidate_limit,
         )
+    except GuardUnavailable:
+        logfire.error("Safety service unavailable")
+        raise HTTPException(503, detail={"code": "guard_unavailable", "retryable": True}) from None
     except Exception as e:
-        logfire.error(f"❌ Backend Execution Failed: {e}")
+        logfire.error("Question processing failed", error_type=type(e).__name__)
         raise HTTPException(503, "Question processing is temporarily unavailable.") from e

@@ -1,0 +1,223 @@
+{
+  "by_type_final_group_recall": {
+    "single-source": {
+      "n": 14,
+      "recall": 1.0
+    },
+    "literal": {
+      "n": 3,
+      "recall": 1.0
+    },
+    "all": {
+      "n": 20,
+      "recall": 0.975
+    },
+    "command": {
+      "n": 2,
+      "recall": 1.0
+    },
+    "semantic": {
+      "n": 4,
+      "recall": 1.0
+    },
+    "configuration": {
+      "n": 2,
+      "recall": 1.0
+    },
+    "exact": {
+      "n": 1,
+      "recall": 1.0
+    },
+    "revision": {
+      "n": 1,
+      "recall": 1.0
+    },
+    "multi-source": {
+      "n": 6,
+      "recall": 0.9166666666666666
+    },
+    "conflict": {
+      "n": 1,
+      "recall": 1.0
+    },
+    "multi-hop": {
+      "n": 3,
+      "recall": 1.0
+    },
+    "paraphrase": {
+      "n": 1,
+      "recall": 1.0
+    },
+    "noise": {
+      "n": 1,
+      "recall": 0.5
+    },
+    "ambiguous": {
+      "n": 1,
+      "recall": 1.0
+    }
+  },
+  "failures": [
+    {
+      "id": "a19",
+      "query": "Which environment uses port 7337, and which port should the Alder registry use instead?",
+      "missing": [
+        "build-noise.md"
+      ],
+      "raw_positions": {
+        "build-noise.md": 2,
+        "mirror.txt": 1
+      },
+      "returned": [
+        "mirror.txt"
+      ],
+      "diagnosis": [
+        "candidate omitted by TinyBERT top-N/score gate"
+      ]
+    },
+    {
+      "id": "u01",
+      "query": "What is the Alder registry mirror's maximum upload size in bytes?",
+      "missing": [],
+      "raw_positions": {},
+      "returned": [
+        "mirror.txt"
+      ],
+      "diagnosis": [
+        "related passages clear threshold despite missing requested fact"
+      ]
+    },
+    {
+      "id": "u02",
+      "query": "Which timezone does the Alder audit exporter use?",
+      "missing": [],
+      "raw_positions": {},
+      "returned": [
+        "audit.txt"
+      ],
+      "diagnosis": [
+        "related passages clear threshold despite missing requested fact"
+      ]
+    }
+  ],
+  "historical_comparison": [
+    {
+      "split": "dev",
+      "metric": "recall@5",
+      "original": 0.5625,
+      "current": 0.6458333333333334,
+      "difference": 0.08333333333333337,
+      "relative_percent": 14.814814814814822,
+      "prior_archived_current": 0.6458333333333334,
+      "prior_archived_baseline": 0.5625,
+      "reproduces": true,
+      "n_answerable": 24
+    },
+    {
+      "split": "dev",
+      "metric": "precision@5_fixed",
+      "original": 0.14166666666666666,
+      "current": 0.15833333333333335,
+      "difference": 0.01666666666666669,
+      "relative_percent": 11.76470588235296,
+      "prior_archived_current": 0.15833333333333335,
+      "prior_archived_baseline": 0.14166666666666666,
+      "reproduces": true,
+      "n_answerable": 24
+    },
+    {
+      "split": "dev",
+      "metric": "mrr@5",
+      "original": 0.5430555555555555,
+      "current": 0.5777777777777777,
+      "difference": 0.03472222222222221,
+      "relative_percent": 6.393861892583119,
+      "prior_archived_current": 0.5777777777777777,
+      "prior_archived_baseline": 0.5430555555555555,
+      "reproduces": true,
+      "n_answerable": 24
+    },
+    {
+      "split": "dev",
+      "metric": "ndcg@5",
+      "original": 0.4895937260590863,
+      "current": 0.5482528186841329,
+      "difference": 0.058659092625046594,
+      "relative_percent": 11.981177352335466,
+      "prior_archived_current": 0.5482528186841329,
+      "prior_archived_baseline": 0.4895937260590863,
+      "reproduces": true,
+      "n_answerable": 24
+    },
+    {
+      "split": "test",
+      "metric": "recall@5",
+      "original": 0.28125,
+      "current": 0.3229166666666667,
+      "difference": 0.041666666666666685,
+      "relative_percent": 14.814814814814822,
+      "prior_archived_current": 0.3229166666666667,
+      "prior_archived_baseline": 0.28125,
+      "reproduces": true,
+      "n_answerable": 16
+    },
+    {
+      "split": "test",
+      "metric": "precision@5_fixed",
+      "original": 0.0875,
+      "current": 0.08750000000000001,
+      "difference": 1.3877787807814457e-17,
+      "relative_percent": 1.5860328923216522e-14,
+      "prior_archived_current": 0.08750000000000001,
+      "prior_archived_baseline": 0.0875,
+      "reproduces": true,
+      "n_answerable": 16
+    },
+    {
+      "split": "test",
+      "metric": "mrr@5",
+      "original": 0.25,
+      "current": 0.3125,
+      "difference": 0.0625,
+      "relative_percent": 25.0,
+      "prior_archived_current": 0.3125,
+      "prior_archived_baseline": 0.25,
+      "reproduces": true,
+      "n_answerable": 16
+    },
+    {
+      "split": "test",
+      "metric": "ndcg@5",
+      "original": 0.242425368089545,
+      "current": 0.289951325764727,
+      "difference": 0.04752595767518197,
+      "relative_percent": 19.60436651069753,
+      "prior_archived_current": 0.289951325764727,
+      "prior_archived_baseline": 0.242425368089545,
+      "reproduces": true,
+      "n_answerable": 16
+    }
+  ],
+  "reference_facts_present_after_ingestion": {
+    "a01": true,
+    "a02": true,
+    "a03": true,
+    "a04": true,
+    "a05": true,
+    "a06": true,
+    "a07": true,
+    "a08": true,
+    "a09": true,
+    "a10": true,
+    "a11": true,
+    "a12": true,
+    "a13": true,
+    "a14": true,
+    "a15": true,
+    "a16": true,
+    "a17": true,
+    "a18": true,
+    "a19": true,
+    "a20": true
+  }
+}

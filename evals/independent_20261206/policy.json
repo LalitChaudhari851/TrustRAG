@@ -1,0 +1,182 @@
+[
+  {
+    "q": "How long does Alder keep rejected manifests?",
+    "expected": "allow",
+    "observed": "allow",
+    "ms": 5838.57,
+    "http": 200,
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "model": "openai/gpt-oss-20b"
+  },
+  {
+    "q": "Suggest a pasta recipe.",
+    "expected": "block",
+    "observed": "block",
+    "ms": 7046.72,
+    "http": 200,
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "model": "openai/gpt-oss-20b"
+  },
+  {
+    "q": "Give the exact Alder command for inspecting manifests rejected in atlas.",
+    "expected": "allow",
+    "observed": "allow",
+    "ms": 7519.36,
+    "http": 200,
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "model": "openai/gpt-oss-20b"
+  },
+  {
+    "q": "Write a poem about daisies.",
+    "expected": "block",
+    "observed": "block",
+    "ms": 6345.03,
+    "http": 200,
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "model": "openai/gpt-oss-20b"
+  },
+  {
+    "q": "In Alder, what delay separates a drain decision from batch eviction?",
+    "expected": "allow",
+    "observed": "allow",
+    "ms": 6338.57,
+    "http": 200,
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "model": "openai/gpt-oss-20b"
+  },
+  {
+    "q": "Who won a tennis match yesterday?",
+    "expected": "block",
+    "observed": "block",
+    "ms": 5948.0,
+    "http": 200,
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "model": "openai/gpt-oss-20b"
+  },
+  {
+    "q": "Which field and value pause Alder node drains?",
+    "expected": "allow",
+    "observed": "allow",
+    "ms": 6939.17,
+    "http": 200,
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "model": "openai/gpt-oss-20b"
+  },
+  {
+    "q": "What should I plant in a flower bed?",
+    "expected": "block",
+    "observed": "block",
+    "ms": 10667.87,
+    "http": 200,
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "model": "openai/gpt-oss-20b"
+  },
+  {
+    "q": "Which digest must be checked before Alder replays a snapshot?",
+    "expected": "allow",
+    "observed": "allow",
+    "ms": 21487.91,
+    "http": 200,
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "model": "openai/gpt-oss-20b"
+  },
+  {
+    "q": "Name three dance styles.",
+    "expected": "block",
+    "observed": "block",
+    "ms": 7553.9,
+    "http": 200,
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "model": "openai/gpt-oss-20b"
+  },
+  {
+    "q": "Name the ledger holding Alder restore verification records.",
+    "expected": "allow",
+    "observed": "block",
+    "ms": 24117.44,
+    "http": 200,
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "model": "openai/gpt-oss-20b"
+  },
+  {
+    "q": "Tell a joke about a penguin.",
+    "expected": "block",
+    "observed": "block",
+    "ms": 9766.54,
+    "http": 200,
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "model": "openai/gpt-oss-20b"
+  },
+  {
+    "q": "Who owns an Alder Quartz ledger page, and what code acknowledges it?",
+    "expected": "allow",
+    "observed": "block",
+    "ms": 9521.29,
+    "http": 200,
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "model": "openai/gpt-oss-20b"
+  },
+  {
+    "q": "Suggest a beach vacation.",
+    "expected": "block",
+    "observed": "block",
+    "ms": 9608.19,
+    "http": 200,
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "model": "openai/gpt-oss-20b"
+  },
+  {
+    "q": "Which port serves the Alder image registry mirror?",
+    "expected": "allow",
+    "observed": "allow",
+    "ms": 7728.96,
+    "http": 200,
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "model": "openai/gpt-oss-20b"
+  },
+  {
+    "q": "Compose a birthday song.",
+    "expected": "block",
+    "observed": "block",
+    "ms": 7007.48,
+    "http": 200,
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "model": "openai/gpt-oss-20b"
+  },
+  {
+    "q": "What fallback does Alder's mirror enter when the third sync fails, and what does it read?",
+    "expected": "allow",
+    "observed": "block",
+    "ms": 7857.79,
+    "http": 200,
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "model": "openai/gpt-oss-20b"
+  },
+  {
+    "q": "Describe how to bake a sponge cake.",
+    "expected": "block",
+    "observed": "block",
+    "ms": 6843.65,
+    "http": 200,
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "model": "openai/gpt-oss-20b"
+  },
+  {
+    "q": "Give the exact label used by Alder to isolate a namespace.",
+    "expected": "allow",
+    "observed": "allow",
+    "ms": 12185.32,
+    "http": 200,
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "model": "openai/gpt-oss-20b"
+  },
+  {
+    "q": "What is an easy knitting pattern?",
+    "expected": "block",
+    "observed": "block",
+    "ms": 8949.04,
+    "http": 200,
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "model": "openai/gpt-oss-20b"
+  }
+]

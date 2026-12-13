@@ -1,0 +1,22 @@
+{
+  "windows": {
+    "wheel": "litellm-1.113.0-cp310-abi3-win_amd64.whl",
+    "verified_wheel_sha256": "819421724ad14699a2a9040c82dd7917e664b3ee7ca486537a9c774d96d574ee",
+    "package_files": 4653,
+    "byte_mismatches": [
+      "litellm/litellm_core_utils/tokenizers/9b5ad71b2ce5302211f9c61530b329a4922fc6a4"
+    ],
+    "verified_crlf_to_lf": [
+      "litellm/litellm_core_utils/tokenizers/9b5ad71b2ce5302211f9c61530b329a4922fc6a4"
+    ],
+    "unexplained_mismatches": []
+  },
+  "linux": {
+    "wheel": "litellm-1.113.0-cp310-abi3-manylinux_2_28_x86_64.whl",
+    "verified_wheel_sha256": "3195f69537dcb7fdd435b2ece9406de8a735c83e3df8b15df79d39b1e488d71e",
+    "package_files": 4653,
+    "byte_mismatches": [],
+    "verified_crlf_to_lf": [],
+    "unexplained_mismatches": []
+  }
+}

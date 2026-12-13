@@ -1,0 +1,16 @@
+{
+  "database_read": {
+    "status": 500,
+    "body": "Internal Server Error"
+  },
+  "broken.pdf": {
+    "exception": "PdfStreamError",
+    "before": 16,
+    "after": 16
+  },
+  "empty.md": {
+    "returned_chunks": 0,
+    "before": 16,
+    "after": 16
+  }
+}

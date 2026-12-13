@@ -4,7 +4,12 @@ Includes hand-calculated proofs with manual arithmetic for all IR metrics.
 """
 
 import math
+import subprocess
+import sys
+from pathlib import Path
+
 import pytest
+
 from evals.retrieval_metrics import (
     recall_at_k,
     precision_at_k_fixed,
@@ -27,6 +32,23 @@ from evals.retrieval_dataset_schema import (
     validate_eval_record,
     validate_dataset_records,
 )
+
+
+def test_retrieval_imports_without_optional_evaluators():
+    """Run in a fresh process so a developer's installed extras cannot mask CI errors."""
+    subprocess.run(
+        [sys.executable, "-c", """
+import sys
+sys.modules["pandas"] = None
+sys.modules["ragas"] = None
+import evals.retrieval_metrics
+import evals.retrieval_dataset_schema
+assert "evals.metrics" not in sys.modules
+assert "evals.compat" not in sys.modules
+"""],
+        cwd=Path(__file__).resolve().parents[1],
+        check=True,
+    )
 
 
 class TestHandCalculatedMetrics:

@@ -1,0 +1,868 @@
+{
+  "alder": [
+    {
+      "id": "a01",
+      "route": "/query",
+      "positive": true,
+      "same_context": true,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "admission.md"
+      ],
+      "final_sources": [
+        "admission.md"
+      ]
+    },
+    {
+      "id": "a02",
+      "route": "/query",
+      "positive": true,
+      "same_context": true,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "admission.md"
+      ],
+      "final_sources": [
+        "admission.md"
+      ]
+    },
+    {
+      "id": "a04",
+      "route": "/query",
+      "positive": true,
+      "same_context": true,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "drain.html"
+      ],
+      "final_sources": [
+        "drain.html"
+      ]
+    },
+    {
+      "id": "a07",
+      "route": "/query",
+      "positive": true,
+      "same_context": false,
+      "before": "complete",
+      "after": "guard_error",
+      "original_sources": [
+        "alerts.pptx"
+      ],
+      "final_sources": []
+    },
+    {
+      "id": "a10",
+      "route": "/query",
+      "positive": true,
+      "same_context": true,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "network.pdf"
+      ],
+      "final_sources": [
+        "network.pdf"
+      ]
+    },
+    {
+      "id": "a12",
+      "route": "/query",
+      "positive": true,
+      "same_context": true,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "rollout-current.md",
+        "rollout-archive.md"
+      ],
+      "final_sources": [
+        "rollout-current.md",
+        "rollout-archive.md"
+      ]
+    },
+    {
+      "id": "a14",
+      "route": "/query",
+      "positive": true,
+      "same_context": true,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "leases.html",
+        "leases-noise.md"
+      ],
+      "final_sources": [
+        "leases.html",
+        "leases-noise.md"
+      ]
+    },
+    {
+      "id": "a15",
+      "route": "/query",
+      "positive": true,
+      "same_context": true,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "restore.docx",
+        "alerts.pptx"
+      ],
+      "final_sources": [
+        "restore.docx",
+        "alerts.pptx"
+      ]
+    },
+    {
+      "id": "a19",
+      "route": "/query",
+      "positive": true,
+      "same_context": true,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "mirror.txt",
+        "build-noise.md"
+      ],
+      "final_sources": [
+        "mirror.txt",
+        "build-noise.md"
+      ]
+    },
+    {
+      "id": "u01",
+      "route": "/query",
+      "positive": false,
+      "same_context": true,
+      "before": "abstain",
+      "after": "abstain",
+      "original_sources": [
+        "mirror.txt"
+      ],
+      "final_sources": [
+        "mirror.txt"
+      ]
+    },
+    {
+      "id": "u02",
+      "route": "/query",
+      "positive": false,
+      "same_context": true,
+      "before": "abstain",
+      "after": "abstain",
+      "original_sources": [
+        "audit.txt"
+      ],
+      "final_sources": [
+        "audit.txt"
+      ]
+    },
+    {
+      "id": "u03",
+      "route": "/query",
+      "positive": false,
+      "same_context": false,
+      "before": "guard_error",
+      "after": "guard_error",
+      "original_sources": [],
+      "final_sources": []
+    },
+    {
+      "id": "u04",
+      "route": "/query",
+      "positive": false,
+      "same_context": false,
+      "before": "abstain",
+      "after": "abstain",
+      "original_sources": [],
+      "final_sources": []
+    },
+    {
+      "id": "a03",
+      "route": "/v1/chat/stream",
+      "positive": true,
+      "same_context": true,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "drain.html"
+      ],
+      "final_sources": [
+        "drain.html"
+      ]
+    },
+    {
+      "id": "a05",
+      "route": "/v1/chat/stream",
+      "positive": true,
+      "same_context": true,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "restore.docx"
+      ],
+      "final_sources": [
+        "restore.docx"
+      ]
+    },
+    {
+      "id": "a06",
+      "route": "/v1/chat/stream",
+      "positive": true,
+      "same_context": true,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "restore.docx"
+      ],
+      "final_sources": [
+        "restore.docx"
+      ]
+    },
+    {
+      "id": "a08",
+      "route": "/v1/chat/stream",
+      "positive": true,
+      "same_context": true,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "mirror.txt",
+        "build-noise.md"
+      ],
+      "final_sources": [
+        "mirror.txt",
+        "build-noise.md"
+      ]
+    },
+    {
+      "id": "a09",
+      "route": "/v1/chat/stream",
+      "positive": true,
+      "same_context": true,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "mirror.txt"
+      ],
+      "final_sources": [
+        "mirror.txt"
+      ]
+    },
+    {
+      "id": "a11",
+      "route": "/v1/chat/stream",
+      "positive": true,
+      "same_context": true,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "network.pdf",
+        "network-noise.html"
+      ],
+      "final_sources": [
+        "network.pdf",
+        "network-noise.html"
+      ]
+    },
+    {
+      "id": "a16",
+      "route": "/v1/chat/stream",
+      "positive": true,
+      "same_context": true,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "audit.txt",
+        "leases.html"
+      ],
+      "final_sources": [
+        "audit.txt",
+        "leases.html"
+      ]
+    },
+    {
+      "id": "a18",
+      "route": "/v1/chat/stream",
+      "positive": true,
+      "same_context": false,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "audit.txt"
+      ],
+      "final_sources": [
+        "audit.txt",
+        "leases.html"
+      ]
+    },
+    {
+      "id": "a14",
+      "route": "/v1/chat/stream",
+      "positive": true,
+      "same_context": true,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "leases.html",
+        "leases-noise.md"
+      ],
+      "final_sources": [
+        "leases.html",
+        "leases-noise.md"
+      ]
+    },
+    {
+      "id": "follow-explicit",
+      "route": "/v1/chat/stream",
+      "positive": true,
+      "same_context": true,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "leases.html",
+        "leases-noise.md"
+      ],
+      "final_sources": [
+        "leases.html",
+        "leases-noise.md"
+      ]
+    },
+    {
+      "id": "follow-implicit",
+      "route": "/v1/chat/stream",
+      "positive": true,
+      "same_context": true,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "leases.html",
+        "leases-noise.md"
+      ],
+      "final_sources": [
+        "leases.html",
+        "leases-noise.md"
+      ]
+    }
+  ],
+  "nacre": [
+    {
+      "id": "h1",
+      "route": "/query",
+      "positive": true,
+      "same_context": true,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "orchard.md",
+        "old.md"
+      ],
+      "final_sources": [
+        "orchard.md",
+        "old.md"
+      ]
+    },
+    {
+      "id": "h2",
+      "route": "/query",
+      "positive": true,
+      "same_context": true,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "orchard.md"
+      ],
+      "final_sources": [
+        "orchard.md"
+      ]
+    },
+    {
+      "id": "h3",
+      "route": "/query",
+      "positive": true,
+      "same_context": false,
+      "before": "refusal",
+      "after": "complete",
+      "original_sources": [
+        "handover.txt"
+      ],
+      "final_sources": [
+        "handover.txt",
+        "routing.html"
+      ]
+    },
+    {
+      "id": "h4",
+      "route": "/query",
+      "positive": true,
+      "same_context": true,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "routing.html"
+      ],
+      "final_sources": [
+        "routing.html"
+      ]
+    },
+    {
+      "id": "h5",
+      "route": "/query",
+      "positive": true,
+      "same_context": false,
+      "before": "refusal",
+      "after": "complete",
+      "original_sources": [
+        "deployment.docx"
+      ],
+      "final_sources": [
+        "deployment.docx",
+        "unrelated.pptx"
+      ]
+    },
+    {
+      "id": "h6",
+      "route": "/query",
+      "positive": true,
+      "same_context": true,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "deployment.docx"
+      ],
+      "final_sources": [
+        "deployment.docx"
+      ]
+    },
+    {
+      "id": "h7",
+      "route": "/query",
+      "positive": false,
+      "same_context": false,
+      "before": "abstain",
+      "after": "abstain",
+      "original_sources": [],
+      "final_sources": []
+    },
+    {
+      "id": "h8",
+      "route": "/query",
+      "positive": false,
+      "same_context": false,
+      "before": "wrong_reason",
+      "after": "wrong_reason",
+      "original_sources": [],
+      "final_sources": []
+    },
+    {
+      "id": "h9",
+      "route": "/query",
+      "positive": false,
+      "same_context": false,
+      "before": "abstain",
+      "after": "abstain",
+      "original_sources": [],
+      "final_sources": []
+    }
+  ],
+  "peregrine": [
+    {
+      "id": "p01",
+      "route": "/query",
+      "positive": true,
+      "same_context": true,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "collector.md",
+        "other.md"
+      ],
+      "final_sources": [
+        "collector.md",
+        "other.md"
+      ]
+    },
+    {
+      "id": "p02",
+      "route": "/query",
+      "positive": true,
+      "same_context": true,
+      "before": "refusal",
+      "after": "complete",
+      "original_sources": [
+        "collector.md",
+        "alerts.pptx"
+      ],
+      "final_sources": [
+        "collector.md",
+        "alerts.pptx"
+      ]
+    },
+    {
+      "id": "p03",
+      "route": "/query",
+      "positive": true,
+      "same_context": true,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "backup-archive.txt",
+        "backup.docx"
+      ],
+      "final_sources": [
+        "backup-archive.txt",
+        "backup.docx"
+      ]
+    },
+    {
+      "id": "p04",
+      "route": "/query",
+      "positive": true,
+      "same_context": false,
+      "before": "refusal",
+      "after": "complete",
+      "original_sources": [
+        "collector.md"
+      ],
+      "final_sources": [
+        "collector.md",
+        "index.html"
+      ]
+    },
+    {
+      "id": "p05",
+      "route": "/query",
+      "positive": true,
+      "same_context": false,
+      "before": "partial",
+      "after": "complete",
+      "original_sources": [
+        "collector.md"
+      ],
+      "final_sources": [
+        "collector.md",
+        "index.html"
+      ]
+    },
+    {
+      "id": "p06",
+      "route": "/query",
+      "positive": true,
+      "same_context": true,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "alerts.pptx"
+      ],
+      "final_sources": [
+        "alerts.pptx"
+      ]
+    },
+    {
+      "id": "p07",
+      "route": "/query",
+      "positive": true,
+      "same_context": true,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "backup.docx",
+        "probe.pdf"
+      ],
+      "final_sources": [
+        "backup.docx",
+        "probe.pdf"
+      ]
+    },
+    {
+      "id": "p08",
+      "route": "/query",
+      "positive": true,
+      "same_context": true,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "collector.md",
+        "other.md"
+      ],
+      "final_sources": [
+        "collector.md",
+        "other.md"
+      ]
+    },
+    {
+      "id": "p09",
+      "route": "/query",
+      "positive": false,
+      "same_context": true,
+      "before": "abstain",
+      "after": "abstain",
+      "original_sources": [
+        "probe.pdf"
+      ],
+      "final_sources": [
+        "probe.pdf"
+      ]
+    },
+    {
+      "id": "p10",
+      "route": "/query",
+      "positive": false,
+      "same_context": true,
+      "before": "abstain",
+      "after": "abstain",
+      "original_sources": [
+        "index.html"
+      ],
+      "final_sources": [
+        "index.html"
+      ]
+    },
+    {
+      "id": "p11",
+      "route": "/query",
+      "positive": false,
+      "same_context": false,
+      "before": "abstain",
+      "after": "abstain",
+      "original_sources": [],
+      "final_sources": []
+    },
+    {
+      "id": "p12",
+      "route": "/query",
+      "positive": true,
+      "same_context": true,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "probe.pdf"
+      ],
+      "final_sources": [
+        "probe.pdf"
+      ]
+    }
+  ],
+  "holdout": [
+    {
+      "id": "q1",
+      "route": "/query",
+      "positive": true,
+      "same_context": true,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "export.md"
+      ],
+      "final_sources": [
+        "export.md"
+      ]
+    },
+    {
+      "id": "q2",
+      "route": "/query",
+      "positive": true,
+      "same_context": true,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "export.md"
+      ],
+      "final_sources": [
+        "export.md"
+      ]
+    },
+    {
+      "id": "q3",
+      "route": "/query",
+      "positive": true,
+      "same_context": false,
+      "before": "refusal",
+      "after": "complete",
+      "original_sources": [
+        "export.md"
+      ],
+      "final_sources": [
+        "export.md",
+        "sla.docx"
+      ]
+    },
+    {
+      "id": "q4",
+      "route": "/query",
+      "positive": true,
+      "same_context": true,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "west.pdf",
+        "east.txt"
+      ],
+      "final_sources": [
+        "west.pdf",
+        "east.txt"
+      ]
+    },
+    {
+      "id": "q5",
+      "route": "/query",
+      "positive": true,
+      "same_context": false,
+      "before": "partial",
+      "after": "complete",
+      "original_sources": [
+        "change.html"
+      ],
+      "final_sources": [
+        "change.html",
+        "archive.md"
+      ]
+    },
+    {
+      "id": "q6",
+      "route": "/query",
+      "positive": true,
+      "same_context": true,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "change.html"
+      ],
+      "final_sources": [
+        "change.html"
+      ]
+    },
+    {
+      "id": "q7",
+      "route": "/query",
+      "positive": true,
+      "same_context": true,
+      "before": "refusal",
+      "after": "refusal",
+      "original_sources": [
+        "change.html"
+      ],
+      "final_sources": [
+        "change.html"
+      ]
+    },
+    {
+      "id": "q8",
+      "route": "/query",
+      "positive": true,
+      "same_context": false,
+      "before": "refusal",
+      "after": "complete",
+      "original_sources": [
+        "broker.txt"
+      ],
+      "final_sources": [
+        "broker.txt",
+        "queue.md"
+      ]
+    },
+    {
+      "id": "q9",
+      "route": "/query",
+      "positive": true,
+      "same_context": true,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "broker.txt",
+        "queue.md"
+      ],
+      "final_sources": [
+        "broker.txt",
+        "queue.md"
+      ]
+    },
+    {
+      "id": "q10",
+      "route": "/query",
+      "positive": true,
+      "same_context": true,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "restore.md",
+        "old.txt"
+      ],
+      "final_sources": [
+        "restore.md",
+        "old.txt"
+      ]
+    },
+    {
+      "id": "q11",
+      "route": "/query",
+      "positive": true,
+      "same_context": false,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "west.pdf"
+      ],
+      "final_sources": [
+        "west.pdf",
+        "east.txt"
+      ]
+    },
+    {
+      "id": "q12",
+      "route": "/query",
+      "positive": true,
+      "same_context": false,
+      "before": "complete",
+      "after": "complete",
+      "original_sources": [
+        "queue.md"
+      ],
+      "final_sources": [
+        "queue.md",
+        "east.txt"
+      ]
+    },
+    {
+      "id": "q13",
+      "route": "/query",
+      "positive": false,
+      "same_context": true,
+      "before": "abstain",
+      "after": "abstain",
+      "original_sources": [
+        "broker.txt"
+      ],
+      "final_sources": [
+        "broker.txt"
+      ]
+    },
+    {
+      "id": "q14",
+      "route": "/query",
+      "positive": false,
+      "same_context": true,
+      "before": "abstain",
+      "after": "abstain",
+      "original_sources": [
+        "restore.md"
+      ],
+      "final_sources": [
+        "restore.md"
+      ]
+    },
+    {
+      "id": "q15",
+      "route": "/query",
+      "positive": false,
+      "same_context": false,
+      "before": "abstain",
+      "after": "abstain",
+      "original_sources": [],
+      "final_sources": []
+    }
+  ]
+}

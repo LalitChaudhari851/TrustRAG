@@ -67,7 +67,7 @@ def test_gateway_retry_on_429_then_success():
             raise RuntimeError("Error code: 429 - rate_limit_exceeded")
         return mock_success_response
 
-    with patch.object(gateway_module.portkey_client.chat.completions, "create", side_effect=mock_create):
+    with patch.object(gateway_module.litellm, "completion", side_effect=mock_create):
         # Override wait times to keep test instantaneous
         with patch.object(settings, "LLM_RETRY_MIN_WAIT", 0.01), patch.object(settings, "LLM_RETRY_MAX_WAIT", 0.05):
             res = execute_gateway_chat(messages=[{"role": "user", "content": "hello"}])
@@ -87,7 +87,7 @@ def test_gateway_exhausted_retry_count_and_no_multiplication():
         call_count += 1
         raise RuntimeError("Error code: 429 - rate_limit_exceeded")
 
-    with patch.object(gateway_module.portkey_client.chat.completions, "create", side_effect=mock_create):
+    with patch.object(gateway_module.litellm, "completion", side_effect=mock_create):
         with patch.object(settings, "LLM_MAX_RETRIES", 3), \
              patch.object(settings, "LLM_RETRY_MIN_WAIT", 0.01), \
              patch.object(settings, "LLM_RETRY_MAX_WAIT", 0.05):
@@ -108,7 +108,7 @@ def test_non_retryable_error_fails_immediately():
         call_count += 1
         raise RuntimeError("Error code: 401 - invalid_api_key")
 
-    with patch.object(gateway_module.portkey_client.chat.completions, "create", side_effect=mock_create):
+    with patch.object(gateway_module.litellm, "completion", side_effect=mock_create):
         with pytest.raises(Exception):
             execute_gateway_chat(messages=[{"role": "user", "content": "hello"}])
 

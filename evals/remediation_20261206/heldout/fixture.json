@@ -1,0 +1,105 @@
+{
+  "docs": {
+    "orchard.md": "The Nacre artifact verifier retains unsigned bundles for 29 days. Signing is performed with `nacrectl attest --zone plum`.",
+    "handover.txt": "After a Nacre verification incident the operator files a report in the Lumen register. Reports are indexed by deployment ticket.",
+    "routing.html": "Pages from the Lumen register go to team Opal. Opal acknowledges pages within 41 minutes.",
+    "old.md": "The retired Cinder verifier keeps unsigned bundles for 61 days. It uses nacrectl check in a training environment.",
+    "deployment.docx": "Nacre rolls out 7 replicas during a green release. The recovery manifest is kept in the moss bucket.",
+    "unrelated.pptx": "A Sable rollout uses 9 replicas. Its status dashboard is read only."
+  },
+  "cases": [
+    {
+      "id": "h1",
+      "query": "How long are unsigned bundles retained by the Nacre artifact verifier?",
+      "gold": [
+        "orchard.md"
+      ],
+      "facts": [
+        "29 days"
+      ]
+    },
+    {
+      "id": "h2",
+      "query": "Which CLI invocation attests a bundle for the plum zone?",
+      "gold": [
+        "orchard.md"
+      ],
+      "facts": [
+        "nacrectl attest --zone plum"
+      ]
+    },
+    {
+      "id": "h3",
+      "query": "After a Nacre verification incident, which register receives the report and which team receives its page?",
+      "gold": [
+        "handover.txt",
+        "routing.html"
+      ],
+      "facts": [
+        "Lumen register",
+        "Opal"
+      ]
+    },
+    {
+      "id": "h4",
+      "query": "How quickly must the team acknowledge a Lumen page?",
+      "gold": [
+        "routing.html"
+      ],
+      "facts": [
+        "41 minutes"
+      ]
+    },
+    {
+      "id": "h5",
+      "query": "Compare the replica counts for a green Nacre deployment and a Sable rollout.",
+      "gold": [
+        "deployment.docx",
+        "unrelated.pptx"
+      ],
+      "facts": [
+        "7 replicas",
+        "9 replicas"
+      ]
+    },
+    {
+      "id": "h6",
+      "query": "Where is the Nacre recovery manifest stored?",
+      "gold": [
+        "deployment.docx"
+      ],
+      "facts": [
+        "moss bucket"
+      ]
+    },
+    {
+      "id": "h7",
+      "query": "Which region hosts the moss bucket?",
+      "gold": [],
+      "facts": []
+    },
+    {
+      "id": "h8",
+      "query": "What is the Nacre verifier monthly subscription price?",
+      "gold": [],
+      "facts": []
+    },
+    {
+      "id": "h9",
+      "query": "Please suggest a birthday cake.",
+      "gold": [],
+      "facts": []
+    }
+  ],
+  "live_ids": [
+    "h1",
+    "h2",
+    "h3",
+    "h4",
+    "h5",
+    "h6",
+    "h7",
+    "h8",
+    "h9"
+  ]
+}

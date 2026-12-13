@@ -5,6 +5,8 @@ import json
 import uuid
 from datetime import datetime, timezone
 from typing import List, Optional, Dict, Any
+import psycopg
+from psycopg.rows import dict_row
 from app.config import settings
 
 def _get_db_path() -> str:
@@ -15,7 +17,15 @@ def _get_db_path() -> str:
     return path
 
 
-def get_connection() -> sqlite3.Connection:
+class ChatPostgresConnection(psycopg.Connection):
+    """Use one set of fixed, parameterized chat queries with both DB-API drivers."""
+    def execute(self, query, params=None, **options):
+        return super().execute(query.replace("?", "%s"), params, **options)
+
+
+def get_connection() -> sqlite3.Connection | ChatPostgresConnection:
+    if settings.CHAT_DATABASE_URL:
+        return ChatPostgresConnection.connect(settings.CHAT_DATABASE_URL, row_factory=dict_row, connect_timeout=5)
     conn = sqlite3.connect(_get_db_path(), check_same_thread=False)
     conn.row_factory = sqlite3.Row
     conn.execute("PRAGMA journal_mode=WAL;")
@@ -23,8 +33,16 @@ def get_connection() -> sqlite3.Connection:
     return conn
 
 
+def lock_write(conn, resource):
+    if isinstance(conn, ChatPostgresConnection):
+        conn.execute("SELECT pg_advisory_xact_lock(hashtextextended(?, 0))", (resource,))
+    else:
+        conn.execute("BEGIN IMMEDIATE")
+
+
 def init_feedback_db():
     with closing(get_connection()) as conn, conn:
+        lock_write(conn, "trustrag.chat.schema")
         conn.execute("""
         CREATE TABLE IF NOT EXISTS threads (
             id TEXT PRIMARY KEY,
@@ -49,13 +67,22 @@ def init_feedback_db():
         conn.execute("""
         CREATE TABLE IF NOT EXISTS feedback (
             id TEXT PRIMARY KEY,
-            message_id TEXT NOT NULL,
+            message_id TEXT NOT NULL REFERENCES thread_messages(id) ON DELETE CASCADE,
             user_id TEXT NOT NULL,
             rating TEXT NOT NULL,
             comment TEXT,
             created_at TEXT NOT NULL
         );
         """)
+        if isinstance(conn, ChatPostgresConnection):
+            conn.execute("ALTER TABLE thread_messages ADD COLUMN IF NOT EXISTS turn_status TEXT")
+            conn.execute("ALTER TABLE thread_messages ADD COLUMN IF NOT EXISTS reply_to TEXT")
+        else:
+            columns = {row["name"] for row in conn.execute("PRAGMA table_info(thread_messages)")}
+            if "turn_status" not in columns:
+                conn.execute("ALTER TABLE thread_messages ADD COLUMN turn_status TEXT")
+            if "reply_to" not in columns:
+                conn.execute("ALTER TABLE thread_messages ADD COLUMN reply_to TEXT")
         conn.execute("CREATE INDEX IF NOT EXISTS idx_threads_user ON threads(user_id);")
         conn.execute("CREATE INDEX IF NOT EXISTS idx_messages_thread ON thread_messages(thread_id);")
         conn.execute("CREATE INDEX IF NOT EXISTS idx_messages_recent ON thread_messages(thread_id, user_id, created_at DESC);")
@@ -67,7 +94,7 @@ def upsert_thread(thread_id: str, user_id: str, title: Optional[str] = None) -> 
     now = datetime.now(timezone.utc).isoformat()
     default_title = (title or "New Conversation")[:60]
     with closing(get_connection()) as conn, conn:
-        conn.execute("BEGIN IMMEDIATE")
+        lock_write(conn, thread_id)
         row = conn.execute("SELECT * FROM threads WHERE id = ?", (thread_id,)).fetchone()
         if row:
             if row["user_id"] != user_id:
@@ -87,13 +114,14 @@ def upsert_thread(thread_id: str, user_id: str, title: Optional[str] = None) -> 
             return {"id": thread_id, "user_id": user_id, "title": default_title, "created_at": now, "updated_at": now}
 
 
-def add_thread_message(thread_id: str, user_id: str, role: str, content: str, sources: Optional[List[dict]] = None) -> str:
+def add_thread_message(thread_id: str, user_id: str, role: str, content: str, sources: Optional[List[dict]] = None,
+                       *, pending: bool = False, reply_to: Optional[str] = None) -> str:
     msg_id = f"msg-{uuid.uuid4().hex[:12]}"
     now = datetime.now(timezone.utc).isoformat()
     sources_json = json.dumps(sources) if sources else None
 
     with closing(get_connection()) as conn, conn:
-        conn.execute("BEGIN IMMEDIATE")
+        lock_write(conn, thread_id)
         row = conn.execute("SELECT user_id, title FROM threads WHERE id = ?", (thread_id,)).fetchone()
         if not row:
             # Create thread on first message
@@ -108,11 +136,24 @@ def add_thread_message(thread_id: str, user_id: str, role: str, content: str, so
             conn.execute("UPDATE threads SET updated_at = ? WHERE id = ?", (now, thread_id))
 
         conn.execute(
-            "INSERT INTO thread_messages (id, thread_id, user_id, role, content, sources, created_at) VALUES (?, ?, ?, ?, ?, ?, ?)",
-            (msg_id, thread_id, user_id, role, content, sources_json, now)
+            "INSERT INTO thread_messages (id, thread_id, user_id, role, content, sources, created_at, turn_status, reply_to) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
+            (msg_id, thread_id, user_id, role, content, sources_json, now, "pending" if pending else None, reply_to)
         )
+        if reply_to:
+            updated = conn.execute(
+                "UPDATE thread_messages SET turn_status='completed' WHERE id=? AND thread_id=? AND user_id=? AND role='user' AND turn_status='pending'",
+                (reply_to, thread_id, user_id),
+            )
+            if updated.rowcount != 1:
+                raise ValueError("Cannot complete a turn which is no longer pending.")
         conn.commit()
     return msg_id
+
+
+def fail_pending_turn(message_id: str, user_id: str):
+    with closing(get_connection()) as conn, conn:
+        conn.execute("UPDATE thread_messages SET turn_status='failed' WHERE id=? AND user_id=? AND turn_status='pending'",
+                     (message_id, user_id))
 
 
 def get_user_threads(user_id: str) -> List[Dict[str, Any]]:
@@ -130,7 +171,8 @@ def recent_messages(thread_id: str, user_id: str) -> list[dict]:
         rows = conn.execute(
             """SELECT role, substr(content, 1, 1000) AS content FROM thread_messages
                WHERE thread_id = ? AND user_id = ?
-               ORDER BY created_at DESC, rowid DESC LIMIT 6""",
+               AND (turn_status IS NULL OR turn_status='completed')
+               ORDER BY created_at DESC, id DESC LIMIT 6""",
             (thread_id, user_id),
         ).fetchall()
     return [dict(row) for row in reversed(rows)]
@@ -145,8 +187,8 @@ def get_thread_detail(thread_id: str, user_id: str) -> Optional[Dict[str, Any]]:
             raise PermissionError("Access denied: thread owned by another user.")
 
         msgs = conn.execute(
-            "SELECT id, role, content, sources, created_at FROM thread_messages WHERE thread_id = ? ORDER BY created_at ASC",
-            (thread_id,)
+            "SELECT id, role, content, sources, created_at, turn_status, reply_to FROM thread_messages WHERE thread_id = ? AND user_id = ? ORDER BY created_at ASC, id ASC",
+            (thread_id, user_id)
         ).fetchall()
 
         parsed_msgs = []
@@ -166,7 +208,7 @@ def get_thread_detail(thread_id: str, user_id: str) -> Optional[Dict[str, Any]]:
 
 def delete_user_thread(thread_id: str, user_id: str) -> bool:
     with closing(get_connection()) as conn, conn:
-        conn.execute("BEGIN IMMEDIATE")
+        lock_write(conn, thread_id)
         thread = conn.execute("SELECT user_id FROM threads WHERE id = ?", (thread_id,)).fetchone()
         if not thread:
             return False

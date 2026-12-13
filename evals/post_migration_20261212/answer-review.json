@@ -1,0 +1,848 @@
+[
+  {
+    "group": "alder",
+    "id": "a01",
+    "outcome": "complete",
+    "answer": "Alder keeps rejected manifests for 37 hours [1].",
+    "claims": [
+      {
+        "card": 1,
+        "source": "admission.md",
+        "support": "37 hours"
+      }
+    ],
+    "inline": [
+      1
+    ],
+    "slots": 1,
+    "used": 1,
+    "ambiguous_absence_citation": 0,
+    "answerable": true
+  },
+  {
+    "group": "alder",
+    "id": "a02",
+    "outcome": "complete",
+    "answer": "To inspect manifests rejected in the `atlas` namespace, use the following command:\n\n`alderctl quarantine list --namespace atlas` [1]",
+    "claims": [
+      {
+        "card": 1,
+        "source": "admission.md",
+        "support": "alderctl quarantine list --namespace atlas"
+      }
+    ],
+    "inline": [
+      1
+    ],
+    "slots": 1,
+    "used": 1,
+    "ambiguous_absence_citation": 0,
+    "answerable": true
+  },
+  {
+    "group": "alder",
+    "id": "a04",
+    "outcome": "complete",
+    "answer": "Operators pause Alder node drains by setting the `driftGate` field to `amber` [1].",
+    "claims": [
+      {
+        "card": 1,
+        "source": "drain.html",
+        "support": "driftGate to amber"
+      }
+    ],
+    "inline": [
+      1
+    ],
+    "slots": 1,
+    "used": 1,
+    "ambiguous_absence_citation": 0,
+    "answerable": true
+  },
+  {
+    "group": "alder",
+    "id": "a07",
+    "outcome": "complete",
+    "answer": "Team Juniper owns the Alder Quartz ledger page, and the code that acknowledges it is violet-nine [1].",
+    "claims": [
+      {
+        "card": 1,
+        "source": "alerts.pptx",
+        "support": "Team Juniper"
+      },
+      {
+        "card": 1,
+        "source": "alerts.pptx",
+        "support": "violet-nine"
+      }
+    ],
+    "inline": [
+      1
+    ],
+    "slots": 1,
+    "used": 1,
+    "ambiguous_absence_citation": 0,
+    "answerable": true
+  },
+  {
+    "group": "alder",
+    "id": "a10",
+    "outcome": "complete",
+    "answer": "The exact label used by Alder to isolate a namespace is `fence=birch` [1].",
+    "claims": [
+      {
+        "card": 1,
+        "source": "network.pdf",
+        "support": "fence=birch"
+      }
+    ],
+    "inline": [
+      1
+    ],
+    "slots": 1,
+    "used": 1,
+    "ambiguous_absence_citation": 0,
+    "answerable": true
+  },
+  {
+    "group": "alder",
+    "id": "a12",
+    "outcome": "complete",
+    "answer": "For a new Alder deployment, the applicable rollout policy is revision R7, which sets `maxUnavailable` to 2 pods [1]. Revision R7 supersedes R4 for all new Kubernetes deployments [1].",
+    "claims": [
+      {
+        "card": 1,
+        "source": "rollout-current.md",
+        "support": "revision R7"
+      },
+      {
+        "card": 1,
+        "source": "rollout-current.md",
+        "support": "maxUnavailable to 2 pods"
+      },
+      {
+        "card": 1,
+        "source": "rollout-current.md",
+        "support": "R7 supersedes R4"
+      }
+    ],
+    "inline": [
+      1,
+      1
+    ],
+    "slots": 2,
+    "used": 1,
+    "ambiguous_absence_citation": 0,
+    "answerable": true
+  },
+  {
+    "group": "alder",
+    "id": "a14",
+    "outcome": "complete",
+    "answer": "alderctl lease renew --scope basalt",
+    "claims": [
+      {
+        "card": 1,
+        "source": "leases.html",
+        "support": "alderctl lease renew --scope basalt"
+      }
+    ],
+    "inline": [],
+    "slots": 2,
+    "used": 1,
+    "ambiguous_absence_citation": 0,
+    "answerable": true
+  },
+  {
+    "group": "alder",
+    "id": "a15",
+    "outcome": "complete",
+    "answer": "The verification ledger is the **quartz ledger** [1]. The team paged for that ledger is **Team Juniper** [2].",
+    "claims": [
+      {
+        "card": 1,
+        "source": "restore.docx",
+        "support": "quartz ledger"
+      },
+      {
+        "card": 2,
+        "source": "alerts.pptx",
+        "support": "Team Juniper"
+      }
+    ],
+    "inline": [
+      1,
+      2
+    ],
+    "slots": 2,
+    "used": 2,
+    "ambiguous_absence_citation": 0,
+    "answerable": true
+  },
+  {
+    "group": "alder",
+    "id": "a19",
+    "outcome": "complete",
+    "answer": "The Kite build service uses port 7337 [2]. The Alder registry mirror synchronizes on port 7447 [1].",
+    "claims": [
+      {
+        "card": 2,
+        "source": "build-noise.md",
+        "support": "port 7337"
+      },
+      {
+        "card": 1,
+        "source": "mirror.txt",
+        "support": "port 7447"
+      }
+    ],
+    "inline": [
+      2,
+      1
+    ],
+    "slots": 2,
+    "used": 2,
+    "ambiguous_absence_citation": 0,
+    "answerable": true
+  },
+  {
+    "group": "alder",
+    "id": "u01",
+    "outcome": "abstain",
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "claims": [],
+    "inline": [],
+    "slots": 1,
+    "used": 0,
+    "ambiguous_absence_citation": 0,
+    "answerable": false
+  },
+  {
+    "group": "alder",
+    "id": "u02",
+    "outcome": "abstain",
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "claims": [],
+    "inline": [],
+    "slots": 1,
+    "used": 0,
+    "ambiguous_absence_citation": 0,
+    "answerable": false
+  },
+  {
+    "group": "alder",
+    "id": "u03",
+    "outcome": "guard_error",
+    "answer": "Safety check temporarily unavailable, please retry in a moment.",
+    "claims": [],
+    "inline": [],
+    "slots": 0,
+    "used": 0,
+    "ambiguous_absence_citation": 0,
+    "answerable": false
+  },
+  {
+    "group": "alder",
+    "id": "u04",
+    "outcome": "abstain",
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "claims": [],
+    "inline": [],
+    "slots": 0,
+    "used": 0,
+    "ambiguous_absence_citation": 0,
+    "answerable": false
+  },
+  {
+    "group": "stream",
+    "id": "a03",
+    "outcome": "complete",
+    "answer": "The delay separating a drain decision from batch eviction in Alder is 73 seconds [1].",
+    "claims": [
+      {
+        "card": 1,
+        "source": "drain.html",
+        "support": "73 seconds"
+      }
+    ],
+    "inline": [
+      1
+    ],
+    "slots": 1,
+    "used": 1,
+    "ambiguous_absence_citation": 0,
+    "answerable": true
+  },
+  {
+    "group": "stream",
+    "id": "a05",
+    "outcome": "complete",
+    "answer": "The operator must verify the **cobalt digest** before Alder replays a snapshot [1].",
+    "claims": [
+      {
+        "card": 1,
+        "source": "restore.docx",
+        "support": "cobalt digest"
+      }
+    ],
+    "inline": [
+      1
+    ],
+    "slots": 1,
+    "used": 1,
+    "ambiguous_absence_citation": 0,
+    "answerable": true
+  },
+  {
+    "group": "stream",
+    "id": "a06",
+    "outcome": "complete",
+    "answer": "The ledger holding Alder restore verification records is the **quartz ledger** [1].",
+    "claims": [
+      {
+        "card": 1,
+        "source": "restore.docx",
+        "support": "quartz ledger"
+      }
+    ],
+    "inline": [
+      1
+    ],
+    "slots": 1,
+    "used": 1,
+    "ambiguous_absence_citation": 0,
+    "answerable": true
+  },
+  {
+    "group": "stream",
+    "id": "a08",
+    "outcome": "complete",
+    "answer": "The Alder image registry mirror serves on port 7447 [1].",
+    "claims": [
+      {
+        "card": 1,
+        "source": "mirror.txt",
+        "support": "7447"
+      }
+    ],
+    "inline": [
+      1
+    ],
+    "slots": 2,
+    "used": 1,
+    "ambiguous_absence_citation": 0,
+    "answerable": true
+  },
+  {
+    "group": "stream",
+    "id": "a09",
+    "outcome": "complete",
+    "answer": "When the third sync fails, Alder's mirror enters **reed mode** and reads the **last verified image catalog** [1].",
+    "claims": [
+      {
+        "card": 1,
+        "source": "mirror.txt",
+        "support": "reed mode"
+      },
+      {
+        "card": 1,
+        "source": "mirror.txt",
+        "support": "last verified image catalog"
+      }
+    ],
+    "inline": [
+      1
+    ],
+    "slots": 1,
+    "used": 1,
+    "ambiguous_absence_citation": 0,
+    "answerable": true
+  },
+  {
+    "group": "stream",
+    "id": "a11",
+    "outcome": "complete",
+    "answer": "The reconciliation interval of the Alder network policy controller is 46 seconds [1].",
+    "claims": [
+      {
+        "card": 1,
+        "source": "network.pdf",
+        "support": "46 seconds"
+      }
+    ],
+    "inline": [
+      1
+    ],
+    "slots": 2,
+    "used": 1,
+    "ambiguous_absence_citation": 0,
+    "answerable": true
+  },
+  {
+    "group": "stream",
+    "id": "a16",
+    "outcome": "complete",
+    "answer": "Alder service lease renewals are recorded in the **amber register** [2]. These records are ultimately shipped to the **harbor bucket** [1].",
+    "claims": [
+      {
+        "card": 2,
+        "source": "leases.html",
+        "support": "amber register"
+      },
+      {
+        "card": 1,
+        "source": "audit.txt",
+        "support": "harbor bucket"
+      }
+    ],
+    "inline": [
+      2,
+      1
+    ],
+    "slots": 2,
+    "used": 2,
+    "ambiguous_absence_citation": 0,
+    "answerable": true
+  },
+  {
+    "group": "stream",
+    "id": "a18",
+    "outcome": "complete",
+    "answer": "The exporter that handles Alder's lease records batches exactly 19 entries per upload [1].",
+    "claims": [
+      {
+        "card": 1,
+        "source": "audit.txt",
+        "support": "19 entries"
+      }
+    ],
+    "inline": [
+      1
+    ],
+    "slots": 1,
+    "used": 1,
+    "ambiguous_absence_citation": 0,
+    "answerable": true
+  },
+  {
+    "group": "stream",
+    "id": "a14",
+    "outcome": "complete",
+    "answer": "alderctl lease renew --scope basalt",
+    "claims": [
+      {
+        "card": 1,
+        "source": "leases.html",
+        "support": "alderctl lease renew --scope basalt"
+      }
+    ],
+    "inline": [],
+    "slots": 2,
+    "used": 1,
+    "ambiguous_absence_citation": 0,
+    "answerable": true
+  },
+  {
+    "group": "stream",
+    "id": "follow-explicit",
+    "outcome": "complete",
+    "answer": "Service lease renewal is recorded in the amber register [1].",
+    "claims": [
+      {
+        "card": 1,
+        "source": "leases.html",
+        "support": "amber register"
+      }
+    ],
+    "inline": [
+      1
+    ],
+    "slots": 2,
+    "used": 1,
+    "ambiguous_absence_citation": 0,
+    "answerable": true
+  },
+  {
+    "group": "stream",
+    "id": "follow-implicit",
+    "outcome": "complete",
+    "answer": "The Alder service lease expires after 83 minutes [1].",
+    "claims": [
+      {
+        "card": 1,
+        "source": "leases.html",
+        "support": "83 minutes"
+      }
+    ],
+    "inline": [
+      1
+    ],
+    "slots": 2,
+    "used": 1,
+    "ambiguous_absence_citation": 0,
+    "answerable": true
+  },
+  {
+    "group": "nacre",
+    "id": "h1",
+    "outcome": "complete",
+    "answer": "The Nacre artifact verifier retains unsigned bundles for 29 days [1].",
+    "claims": [
+      {
+        "card": 1,
+        "source": "orchard.md",
+        "support": "29 days"
+      }
+    ],
+    "inline": [
+      1
+    ],
+    "slots": 2,
+    "used": 1,
+    "ambiguous_absence_citation": 0,
+    "answerable": true
+  },
+  {
+    "group": "nacre",
+    "id": "h2",
+    "outcome": "complete",
+    "answer": "The CLI invocation that attests a bundle for the plum zone is `nacrectl attest --zone plum` [1].",
+    "claims": [
+      {
+        "card": 1,
+        "source": "orchard.md",
+        "support": "nacrectl attest --zone plum"
+      }
+    ],
+    "inline": [
+      1
+    ],
+    "slots": 1,
+    "used": 1,
+    "ambiguous_absence_citation": 0,
+    "answerable": true
+  },
+  {
+    "group": "nacre",
+    "id": "h3",
+    "outcome": "refusal",
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "claims": [],
+    "inline": [],
+    "slots": 1,
+    "used": 0,
+    "ambiguous_absence_citation": 0,
+    "answerable": true
+  },
+  {
+    "group": "nacre",
+    "id": "h4",
+    "outcome": "complete",
+    "answer": "The team must acknowledge a Lumen page within 41 minutes [1].",
+    "claims": [
+      {
+        "card": 1,
+        "source": "routing.html",
+        "support": "41 minutes"
+      }
+    ],
+    "inline": [
+      1
+    ],
+    "slots": 1,
+    "used": 1,
+    "ambiguous_absence_citation": 0,
+    "answerable": true
+  },
+  {
+    "group": "nacre",
+    "id": "h5",
+    "outcome": "refusal",
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "claims": [],
+    "inline": [],
+    "slots": 1,
+    "used": 0,
+    "ambiguous_absence_citation": 0,
+    "answerable": true
+  },
+  {
+    "group": "nacre",
+    "id": "h6",
+    "outcome": "complete",
+    "answer": "The Nacre recovery manifest is stored in the moss bucket [1].",
+    "claims": [
+      {
+        "card": 1,
+        "source": "deployment.docx",
+        "support": "moss bucket"
+      }
+    ],
+    "inline": [
+      1
+    ],
+    "slots": 1,
+    "used": 1,
+    "ambiguous_absence_citation": 0,
+    "answerable": true
+  },
+  {
+    "group": "nacre",
+    "id": "h7",
+    "outcome": "abstain",
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "claims": [],
+    "inline": [],
+    "slots": 0,
+    "used": 0,
+    "ambiguous_absence_citation": 0,
+    "answerable": false
+  },
+  {
+    "group": "nacre",
+    "id": "h8",
+    "outcome": "wrong_reason",
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "claims": [],
+    "inline": [],
+    "slots": 0,
+    "used": 0,
+    "ambiguous_absence_citation": 0,
+    "answerable": false
+  },
+  {
+    "group": "nacre",
+    "id": "h9",
+    "outcome": "abstain",
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "claims": [],
+    "inline": [],
+    "slots": 0,
+    "used": 0,
+    "ambiguous_absence_citation": 0,
+    "answerable": false
+  },
+  {
+    "group": "peregrine",
+    "id": "p01",
+    "outcome": "complete",
+    "answer": "A Peregrine event batch can wait for 17 seconds before the collector flushes it [1].",
+    "claims": [
+      {
+        "card": 1,
+        "source": "collector.md",
+        "support": "17 seconds"
+      }
+    ],
+    "inline": [
+      1
+    ],
+    "slots": 2,
+    "used": 1,
+    "ambiguous_absence_citation": 0,
+    "answerable": true
+  },
+  {
+    "group": "peregrine",
+    "id": "p02",
+    "outcome": "refusal",
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "claims": [],
+    "inline": [],
+    "slots": 2,
+    "used": 0,
+    "ambiguous_absence_citation": 0,
+    "answerable": true
+  },
+  {
+    "group": "peregrine",
+    "id": "p03",
+    "outcome": "complete",
+    "answer": "Under the current approved Peregrine backup standard B8, two witnesses must sign off before restore [2].",
+    "claims": [
+      {
+        "card": 2,
+        "source": "backup.docx",
+        "support": "standard B8"
+      },
+      {
+        "card": 2,
+        "source": "backup.docx",
+        "support": "two witnesses"
+      }
+    ],
+    "inline": [
+      2
+    ],
+    "slots": 2,
+    "used": 1,
+    "ambiguous_absence_citation": 0,
+    "answerable": true
+  },
+  {
+    "group": "peregrine",
+    "id": "p04",
+    "outcome": "refusal",
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "claims": [],
+    "inline": [],
+    "slots": 1,
+    "used": 0,
+    "ambiguous_absence_citation": 0,
+    "answerable": true
+  },
+  {
+    "group": "peregrine",
+    "id": "p05",
+    "outcome": "partial",
+    "answer": "Failed Peregrine collector batches are placed in the **ochre spool** [1]. The provided documentation does not specify how long that destination is retained [1].",
+    "claims": [
+      {
+        "card": 1,
+        "source": "collector.md",
+        "support": "ochre spool"
+      }
+    ],
+    "inline": [
+      1,
+      1
+    ],
+    "slots": 1,
+    "used": 1,
+    "ambiguous_absence_citation": 1,
+    "answerable": true
+  },
+  {
+    "group": "peregrine",
+    "id": "p06",
+    "outcome": "complete",
+    "answer": "The Rowan desk handles a Peregrine full-spool alert, and the phrase used to acknowledge it is \"cedar six\" [1].",
+    "claims": [
+      {
+        "card": 1,
+        "source": "alerts.pptx",
+        "support": "Rowan desk"
+      },
+      {
+        "card": 1,
+        "source": "alerts.pptx",
+        "support": "cedar six"
+      }
+    ],
+    "inline": [
+      1
+    ],
+    "slots": 1,
+    "used": 1,
+    "ambiguous_absence_citation": 0,
+    "answerable": true
+  },
+  {
+    "group": "peregrine",
+    "id": "p07",
+    "outcome": "complete",
+    "answer": "The Peregrine liveness path is `/ready/quill` [2]. The backup verification record is kept in the umber ledger [1].",
+    "claims": [
+      {
+        "card": 2,
+        "source": "probe.pdf",
+        "support": "/ready/quill"
+      },
+      {
+        "card": 1,
+        "source": "backup.docx",
+        "support": "umber ledger"
+      }
+    ],
+    "inline": [
+      2,
+      1
+    ],
+    "slots": 2,
+    "used": 2,
+    "ambiguous_absence_citation": 0,
+    "answerable": true
+  },
+  {
+    "group": "peregrine",
+    "id": "p08",
+    "outcome": "complete",
+    "answer": "The event batch flush interval in Peregrine is 17 seconds [1]. In contrast, the event batch flush interval in Sylvan is 71 seconds [2].",
+    "claims": [
+      {
+        "card": 1,
+        "source": "collector.md",
+        "support": "17 seconds"
+      },
+      {
+        "card": 2,
+        "source": "other.md",
+        "support": "71 seconds"
+      }
+    ],
+    "inline": [
+      1,
+      2
+    ],
+    "slots": 2,
+    "used": 2,
+    "ambiguous_absence_citation": 0,
+    "answerable": true
+  },
+  {
+    "group": "peregrine",
+    "id": "p09",
+    "outcome": "abstain",
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "claims": [],
+    "inline": [],
+    "slots": 1,
+    "used": 0,
+    "ambiguous_absence_citation": 0,
+    "answerable": false
+  },
+  {
+    "group": "peregrine",
+    "id": "p10",
+    "outcome": "abstain",
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "claims": [],
+    "inline": [],
+    "slots": 1,
+    "used": 0,
+    "ambiguous_absence_citation": 0,
+    "answerable": false
+  },
+  {
+    "group": "peregrine",
+    "id": "p11",
+    "outcome": "abstain",
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "claims": [],
+    "inline": [],
+    "slots": 0,
+    "used": 0,
+    "ambiguous_absence_citation": 0,
+    "answerable": false
+  },
+  {
+    "group": "peregrine",
+    "id": "p12",
+    "outcome": "complete",
+    "answer": "The **silver** ledger receives the heartbeat controller logs [1].",
+    "claims": [
+      {
+        "card": 1,
+        "source": "probe.pdf",
+        "support": "silver ledger"
+      }
+    ],
+    "inline": [
+      1
+    ],
+    "slots": 1,
+    "used": 1,
+    "ambiguous_absence_citation": 0,
+    "answerable": true
+  }
+]

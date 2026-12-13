@@ -1,5 +1,7 @@
 # TrustRAG engineering assessment
 
+This assessment records the December 6 baseline. For subsequent deployment changes and validation, see [document access and recovery](DOCUMENT_ACCESS_AND_RECOVERY.md) and the [remediation evaluation](../OPTIMIZATION_AND_READINESS.md).
+
 **Release decision, 6 December 2026.** The changes support an authenticated, single-instance pilot for users cleared to read one shared collection. The retrieval improvement survived the repository's test split. Low multi-hop coverage, frequent retrieval on unanswerable questions, and missing live answer-quality measurements still preclude an enterprise-wide release.
 
 ## System assessment and implementation order

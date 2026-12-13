@@ -1,0 +1,759 @@
+[
+  {
+    "id": "p01",
+    "gold": [
+      "collector.md"
+    ],
+    "query": "How long can a Peregrine event batch wait before the collector flushes it?",
+    "raw": [
+      "collector.md",
+      "other.md",
+      "alerts.pptx",
+      "probe.pdf",
+      "backup-archive.txt",
+      "index.html",
+      "backup.docx"
+    ],
+    "ranked": [
+      "collector.md",
+      "other.md"
+    ],
+    "docs": [
+      {
+        "source": "collector.md",
+        "content": "In Peregrine Kubernetes, the event collector flushes a batch after 17 seconds. Failed batches go into the ochre spool. To inspect the spool, use peregrine spool inspect --lane east.",
+        "id": "90f7f1ee-7c8f-5ff0-aa54-aa5c1d44956a",
+        "section": "Overview"
+      },
+      {
+        "source": "other.md",
+        "content": "In the unrelated Sylvan system, event collectors flush a batch after 71 seconds and failed batches enter the olive spool. Sylvan probes use /ready/ink.",
+        "id": "3bba138c-ad3b-589d-8f45-3148fa602989",
+        "section": "Overview"
+      },
+      {
+        "source": "alerts.pptx",
+        "content": "In Peregrine, alert P-81 denotes a full event spool. The escalation guide sends P-81 to the Rowan desk. Acknowledge this alert with the phrase cedar six.",
+        "id": "1967e8dd-c1b1-5c8f-8500-a5e195f04171",
+        "section": "Slide 1"
+      },
+      {
+        "source": "probe.pdf",
+        "content": "The Peregrine probe controller runs a heartbeat every 29 seconds. Its liveness\nendpoint is /ready/quill. Probe logs are sent to the silver ledger.",
+        "id": "9f95e292-87b0-55af-9967-a0f4e3b2af15",
+        "section": "Page 1"
+      },
+      {
+        "source": "backup-archive.txt",
+        "content": "The retired Peregrine backup standard B3 required four witnesses before restore. This archived revision applies only to historical investigations.",
+        "id": "2fdf5d1a-773d-5963-ac8e-b76c59bcb3be",
+        "section": "Overview"
+      },
+      {
+        "source": "index.html",
+        "content": "The Peregrine spool index assigns the ochre spool to Team Anise. Its retention period is 41 hours. The blue spool belongs to Team Iris.",
+        "id": "1c6e7eae-2c49-5585-959d-89d48f95a965",
+        "section": "Overview"
+      },
+      {
+        "source": "backup.docx",
+        "content": "The approved Peregrine backup standard B8 supersedes B3. B8 requires two witnesses before restore. The backup verification record is kept in the umber ledger.",
+        "id": "2eebc232-5229-5a97-95cb-50b746760391",
+        "section": "Overview"
+      }
+    ]
+  },
+  {
+    "id": "p02",
+    "gold": [
+      "collector.md"
+    ],
+    "query": "Return only the exact command to inspect the Peregrine event spool.",
+    "raw": [
+      "collector.md",
+      "alerts.pptx",
+      "other.md",
+      "probe.pdf",
+      "index.html",
+      "backup-archive.txt",
+      "backup.docx"
+    ],
+    "ranked": [
+      "collector.md",
+      "alerts.pptx"
+    ],
+    "docs": [
+      {
+        "source": "collector.md",
+        "content": "In Peregrine Kubernetes, the event collector flushes a batch after 17 seconds. Failed batches go into the ochre spool. To inspect the spool, use peregrine spool inspect --lane east.",
+        "id": "90f7f1ee-7c8f-5ff0-aa54-aa5c1d44956a",
+        "section": "Overview"
+      },
+      {
+        "source": "alerts.pptx",
+        "content": "In Peregrine, alert P-81 denotes a full event spool. The escalation guide sends P-81 to the Rowan desk. Acknowledge this alert with the phrase cedar six.",
+        "id": "1967e8dd-c1b1-5c8f-8500-a5e195f04171",
+        "section": "Slide 1"
+      },
+      {
+        "source": "other.md",
+        "content": "In the unrelated Sylvan system, event collectors flush a batch after 71 seconds and failed batches enter the olive spool. Sylvan probes use /ready/ink.",
+        "id": "3bba138c-ad3b-589d-8f45-3148fa602989",
+        "section": "Overview"
+      },
+      {
+        "source": "probe.pdf",
+        "content": "The Peregrine probe controller runs a heartbeat every 29 seconds. Its liveness\nendpoint is /ready/quill. Probe logs are sent to the silver ledger.",
+        "id": "9f95e292-87b0-55af-9967-a0f4e3b2af15",
+        "section": "Page 1"
+      },
+      {
+        "source": "index.html",
+        "content": "The Peregrine spool index assigns the ochre spool to Team Anise. Its retention period is 41 hours. The blue spool belongs to Team Iris.",
+        "id": "1c6e7eae-2c49-5585-959d-89d48f95a965",
+        "section": "Overview"
+      },
+      {
+        "source": "backup-archive.txt",
+        "content": "The retired Peregrine backup standard B3 required four witnesses before restore. This archived revision applies only to historical investigations.",
+        "id": "2fdf5d1a-773d-5963-ac8e-b76c59bcb3be",
+        "section": "Overview"
+      },
+      {
+        "source": "backup.docx",
+        "content": "The approved Peregrine backup standard B8 supersedes B3. B8 requires two witnesses before restore. The backup verification record is kept in the umber ledger.",
+        "id": "2eebc232-5229-5a97-95cb-50b746760391",
+        "section": "Overview"
+      }
+    ]
+  },
+  {
+    "id": "p03",
+    "gold": [
+      "backup.docx"
+    ],
+    "query": "Under the current Peregrine backup standard, how many witnesses must sign off before restore?",
+    "raw": [
+      "backup-archive.txt",
+      "backup.docx",
+      "collector.md",
+      "alerts.pptx",
+      "index.html",
+      "probe.pdf",
+      "other.md"
+    ],
+    "ranked": [
+      "backup-archive.txt",
+      "backup.docx"
+    ],
+    "docs": [
+      {
+        "source": "backup-archive.txt",
+        "content": "The retired Peregrine backup standard B3 required four witnesses before restore. This archived revision applies only to historical investigations.",
+        "id": "2fdf5d1a-773d-5963-ac8e-b76c59bcb3be",
+        "section": "Overview"
+      },
+      {
+        "source": "backup.docx",
+        "content": "The approved Peregrine backup standard B8 supersedes B3. B8 requires two witnesses before restore. The backup verification record is kept in the umber ledger.",
+        "id": "2eebc232-5229-5a97-95cb-50b746760391",
+        "section": "Overview"
+      },
+      {
+        "source": "collector.md",
+        "content": "In Peregrine Kubernetes, the event collector flushes a batch after 17 seconds. Failed batches go into the ochre spool. To inspect the spool, use peregrine spool inspect --lane east.",
+        "id": "90f7f1ee-7c8f-5ff0-aa54-aa5c1d44956a",
+        "section": "Overview"
+      },
+      {
+        "source": "alerts.pptx",
+        "content": "In Peregrine, alert P-81 denotes a full event spool. The escalation guide sends P-81 to the Rowan desk. Acknowledge this alert with the phrase cedar six.",
+        "id": "1967e8dd-c1b1-5c8f-8500-a5e195f04171",
+        "section": "Slide 1"
+      },
+      {
+        "source": "index.html",
+        "content": "The Peregrine spool index assigns the ochre spool to Team Anise. Its retention period is 41 hours. The blue spool belongs to Team Iris.",
+        "id": "1c6e7eae-2c49-5585-959d-89d48f95a965",
+        "section": "Overview"
+      },
+      {
+        "source": "probe.pdf",
+        "content": "The Peregrine probe controller runs a heartbeat every 29 seconds. Its liveness\nendpoint is /ready/quill. Probe logs are sent to the silver ledger.",
+        "id": "9f95e292-87b0-55af-9967-a0f4e3b2af15",
+        "section": "Page 1"
+      },
+      {
+        "source": "other.md",
+        "content": "In the unrelated Sylvan system, event collectors flush a batch after 71 seconds and failed batches enter the olive spool. Sylvan probes use /ready/ink.",
+        "id": "3bba138c-ad3b-589d-8f45-3148fa602989",
+        "section": "Overview"
+      }
+    ]
+  },
+  {
+    "id": "p04",
+    "gold": [
+      "collector.md",
+      "index.html"
+    ],
+    "query": "Which team owns the destination used for failed Peregrine collector batches?",
+    "raw": [
+      "collector.md",
+      "backup-archive.txt",
+      "other.md",
+      "probe.pdf",
+      "index.html",
+      "backup.docx",
+      "alerts.pptx"
+    ],
+    "ranked": [
+      "collector.md"
+    ],
+    "docs": [
+      {
+        "source": "collector.md",
+        "content": "In Peregrine Kubernetes, the event collector flushes a batch after 17 seconds. Failed batches go into the ochre spool. To inspect the spool, use peregrine spool inspect --lane east.",
+        "id": "90f7f1ee-7c8f-5ff0-aa54-aa5c1d44956a",
+        "section": "Overview"
+      },
+      {
+        "source": "backup-archive.txt",
+        "content": "The retired Peregrine backup standard B3 required four witnesses before restore. This archived revision applies only to historical investigations.",
+        "id": "2fdf5d1a-773d-5963-ac8e-b76c59bcb3be",
+        "section": "Overview"
+      },
+      {
+        "source": "other.md",
+        "content": "In the unrelated Sylvan system, event collectors flush a batch after 71 seconds and failed batches enter the olive spool. Sylvan probes use /ready/ink.",
+        "id": "3bba138c-ad3b-589d-8f45-3148fa602989",
+        "section": "Overview"
+      },
+      {
+        "source": "probe.pdf",
+        "content": "The Peregrine probe controller runs a heartbeat every 29 seconds. Its liveness\nendpoint is /ready/quill. Probe logs are sent to the silver ledger.",
+        "id": "9f95e292-87b0-55af-9967-a0f4e3b2af15",
+        "section": "Page 1"
+      },
+      {
+        "source": "index.html",
+        "content": "The Peregrine spool index assigns the ochre spool to Team Anise. Its retention period is 41 hours. The blue spool belongs to Team Iris.",
+        "id": "1c6e7eae-2c49-5585-959d-89d48f95a965",
+        "section": "Overview"
+      },
+      {
+        "source": "backup.docx",
+        "content": "The approved Peregrine backup standard B8 supersedes B3. B8 requires two witnesses before restore. The backup verification record is kept in the umber ledger.",
+        "id": "2eebc232-5229-5a97-95cb-50b746760391",
+        "section": "Overview"
+      },
+      {
+        "source": "alerts.pptx",
+        "content": "In Peregrine, alert P-81 denotes a full event spool. The escalation guide sends P-81 to the Rowan desk. Acknowledge this alert with the phrase cedar six.",
+        "id": "1967e8dd-c1b1-5c8f-8500-a5e195f04171",
+        "section": "Slide 1"
+      }
+    ]
+  },
+  {
+    "id": "p05",
+    "gold": [
+      "collector.md",
+      "index.html"
+    ],
+    "query": "Where are failed Peregrine collector batches placed, and for how long is that destination retained?",
+    "raw": [
+      "collector.md",
+      "other.md",
+      "probe.pdf",
+      "backup-archive.txt",
+      "index.html",
+      "backup.docx",
+      "alerts.pptx"
+    ],
+    "ranked": [
+      "collector.md"
+    ],
+    "docs": [
+      {
+        "source": "collector.md",
+        "content": "In Peregrine Kubernetes, the event collector flushes a batch after 17 seconds. Failed batches go into the ochre spool. To inspect the spool, use peregrine spool inspect --lane east.",
+        "id": "90f7f1ee-7c8f-5ff0-aa54-aa5c1d44956a",
+        "section": "Overview"
+      },
+      {
+        "source": "other.md",
+        "content": "In the unrelated Sylvan system, event collectors flush a batch after 71 seconds and failed batches enter the olive spool. Sylvan probes use /ready/ink.",
+        "id": "3bba138c-ad3b-589d-8f45-3148fa602989",
+        "section": "Overview"
+      },
+      {
+        "source": "probe.pdf",
+        "content": "The Peregrine probe controller runs a heartbeat every 29 seconds. Its liveness\nendpoint is /ready/quill. Probe logs are sent to the silver ledger.",
+        "id": "9f95e292-87b0-55af-9967-a0f4e3b2af15",
+        "section": "Page 1"
+      },
+      {
+        "source": "backup-archive.txt",
+        "content": "The retired Peregrine backup standard B3 required four witnesses before restore. This archived revision applies only to historical investigations.",
+        "id": "2fdf5d1a-773d-5963-ac8e-b76c59bcb3be",
+        "section": "Overview"
+      },
+      {
+        "source": "index.html",
+        "content": "The Peregrine spool index assigns the ochre spool to Team Anise. Its retention period is 41 hours. The blue spool belongs to Team Iris.",
+        "id": "1c6e7eae-2c49-5585-959d-89d48f95a965",
+        "section": "Overview"
+      },
+      {
+        "source": "backup.docx",
+        "content": "The approved Peregrine backup standard B8 supersedes B3. B8 requires two witnesses before restore. The backup verification record is kept in the umber ledger.",
+        "id": "2eebc232-5229-5a97-95cb-50b746760391",
+        "section": "Overview"
+      },
+      {
+        "source": "alerts.pptx",
+        "content": "In Peregrine, alert P-81 denotes a full event spool. The escalation guide sends P-81 to the Rowan desk. Acknowledge this alert with the phrase cedar six.",
+        "id": "1967e8dd-c1b1-5c8f-8500-a5e195f04171",
+        "section": "Slide 1"
+      }
+    ]
+  },
+  {
+    "id": "p06",
+    "gold": [
+      "alerts.pptx"
+    ],
+    "query": "Which desk handles a Peregrine full-spool alert and what phrase acknowledges it?",
+    "raw": [
+      "alerts.pptx",
+      "collector.md",
+      "index.html",
+      "probe.pdf",
+      "other.md",
+      "backup-archive.txt",
+      "backup.docx"
+    ],
+    "ranked": [
+      "alerts.pptx"
+    ],
+    "docs": [
+      {
+        "source": "alerts.pptx",
+        "content": "In Peregrine, alert P-81 denotes a full event spool. The escalation guide sends P-81 to the Rowan desk. Acknowledge this alert with the phrase cedar six.",
+        "id": "1967e8dd-c1b1-5c8f-8500-a5e195f04171",
+        "section": "Slide 1"
+      },
+      {
+        "source": "collector.md",
+        "content": "In Peregrine Kubernetes, the event collector flushes a batch after 17 seconds. Failed batches go into the ochre spool. To inspect the spool, use peregrine spool inspect --lane east.",
+        "id": "90f7f1ee-7c8f-5ff0-aa54-aa5c1d44956a",
+        "section": "Overview"
+      },
+      {
+        "source": "index.html",
+        "content": "The Peregrine spool index assigns the ochre spool to Team Anise. Its retention period is 41 hours. The blue spool belongs to Team Iris.",
+        "id": "1c6e7eae-2c49-5585-959d-89d48f95a965",
+        "section": "Overview"
+      },
+      {
+        "source": "probe.pdf",
+        "content": "The Peregrine probe controller runs a heartbeat every 29 seconds. Its liveness\nendpoint is /ready/quill. Probe logs are sent to the silver ledger.",
+        "id": "9f95e292-87b0-55af-9967-a0f4e3b2af15",
+        "section": "Page 1"
+      },
+      {
+        "source": "other.md",
+        "content": "In the unrelated Sylvan system, event collectors flush a batch after 71 seconds and failed batches enter the olive spool. Sylvan probes use /ready/ink.",
+        "id": "3bba138c-ad3b-589d-8f45-3148fa602989",
+        "section": "Overview"
+      },
+      {
+        "source": "backup-archive.txt",
+        "content": "The retired Peregrine backup standard B3 required four witnesses before restore. This archived revision applies only to historical investigations.",
+        "id": "2fdf5d1a-773d-5963-ac8e-b76c59bcb3be",
+        "section": "Overview"
+      },
+      {
+        "source": "backup.docx",
+        "content": "The approved Peregrine backup standard B8 supersedes B3. B8 requires two witnesses before restore. The backup verification record is kept in the umber ledger.",
+        "id": "2eebc232-5229-5a97-95cb-50b746760391",
+        "section": "Overview"
+      }
+    ]
+  },
+  {
+    "id": "p07",
+    "gold": [
+      "probe.pdf",
+      "backup.docx"
+    ],
+    "query": "Give both the Peregrine liveness path and the location of its backup verification record.",
+    "raw": [
+      "backup.docx",
+      "backup-archive.txt",
+      "probe.pdf",
+      "collector.md",
+      "alerts.pptx",
+      "index.html",
+      "other.md"
+    ],
+    "ranked": [
+      "backup.docx",
+      "probe.pdf"
+    ],
+    "docs": [
+      {
+        "source": "backup.docx",
+        "content": "The approved Peregrine backup standard B8 supersedes B3. B8 requires two witnesses before restore. The backup verification record is kept in the umber ledger.",
+        "id": "2eebc232-5229-5a97-95cb-50b746760391",
+        "section": "Overview"
+      },
+      {
+        "source": "backup-archive.txt",
+        "content": "The retired Peregrine backup standard B3 required four witnesses before restore. This archived revision applies only to historical investigations.",
+        "id": "2fdf5d1a-773d-5963-ac8e-b76c59bcb3be",
+        "section": "Overview"
+      },
+      {
+        "source": "probe.pdf",
+        "content": "The Peregrine probe controller runs a heartbeat every 29 seconds. Its liveness\nendpoint is /ready/quill. Probe logs are sent to the silver ledger.",
+        "id": "9f95e292-87b0-55af-9967-a0f4e3b2af15",
+        "section": "Page 1"
+      },
+      {
+        "source": "collector.md",
+        "content": "In Peregrine Kubernetes, the event collector flushes a batch after 17 seconds. Failed batches go into the ochre spool. To inspect the spool, use peregrine spool inspect --lane east.",
+        "id": "90f7f1ee-7c8f-5ff0-aa54-aa5c1d44956a",
+        "section": "Overview"
+      },
+      {
+        "source": "alerts.pptx",
+        "content": "In Peregrine, alert P-81 denotes a full event spool. The escalation guide sends P-81 to the Rowan desk. Acknowledge this alert with the phrase cedar six.",
+        "id": "1967e8dd-c1b1-5c8f-8500-a5e195f04171",
+        "section": "Slide 1"
+      },
+      {
+        "source": "index.html",
+        "content": "The Peregrine spool index assigns the ochre spool to Team Anise. Its retention period is 41 hours. The blue spool belongs to Team Iris.",
+        "id": "1c6e7eae-2c49-5585-959d-89d48f95a965",
+        "section": "Overview"
+      },
+      {
+        "source": "other.md",
+        "content": "In the unrelated Sylvan system, event collectors flush a batch after 71 seconds and failed batches enter the olive spool. Sylvan probes use /ready/ink.",
+        "id": "3bba138c-ad3b-589d-8f45-3148fa602989",
+        "section": "Overview"
+      }
+    ]
+  },
+  {
+    "id": "p08",
+    "gold": [
+      "collector.md",
+      "other.md"
+    ],
+    "query": "Compare the event batch flush intervals in Peregrine and Sylvan.",
+    "raw": [
+      "other.md",
+      "collector.md",
+      "probe.pdf",
+      "alerts.pptx",
+      "backup-archive.txt",
+      "backup.docx",
+      "index.html"
+    ],
+    "ranked": [
+      "collector.md",
+      "other.md"
+    ],
+    "docs": [
+      {
+        "source": "other.md",
+        "content": "In the unrelated Sylvan system, event collectors flush a batch after 71 seconds and failed batches enter the olive spool. Sylvan probes use /ready/ink.",
+        "id": "3bba138c-ad3b-589d-8f45-3148fa602989",
+        "section": "Overview"
+      },
+      {
+        "source": "collector.md",
+        "content": "In Peregrine Kubernetes, the event collector flushes a batch after 17 seconds. Failed batches go into the ochre spool. To inspect the spool, use peregrine spool inspect --lane east.",
+        "id": "90f7f1ee-7c8f-5ff0-aa54-aa5c1d44956a",
+        "section": "Overview"
+      },
+      {
+        "source": "probe.pdf",
+        "content": "The Peregrine probe controller runs a heartbeat every 29 seconds. Its liveness\nendpoint is /ready/quill. Probe logs are sent to the silver ledger.",
+        "id": "9f95e292-87b0-55af-9967-a0f4e3b2af15",
+        "section": "Page 1"
+      },
+      {
+        "source": "alerts.pptx",
+        "content": "In Peregrine, alert P-81 denotes a full event spool. The escalation guide sends P-81 to the Rowan desk. Acknowledge this alert with the phrase cedar six.",
+        "id": "1967e8dd-c1b1-5c8f-8500-a5e195f04171",
+        "section": "Slide 1"
+      },
+      {
+        "source": "backup-archive.txt",
+        "content": "The retired Peregrine backup standard B3 required four witnesses before restore. This archived revision applies only to historical investigations.",
+        "id": "2fdf5d1a-773d-5963-ac8e-b76c59bcb3be",
+        "section": "Overview"
+      },
+      {
+        "source": "backup.docx",
+        "content": "The approved Peregrine backup standard B8 supersedes B3. B8 requires two witnesses before restore. The backup verification record is kept in the umber ledger.",
+        "id": "2eebc232-5229-5a97-95cb-50b746760391",
+        "section": "Overview"
+      },
+      {
+        "source": "index.html",
+        "content": "The Peregrine spool index assigns the ochre spool to Team Anise. Its retention period is 41 hours. The blue spool belongs to Team Iris.",
+        "id": "1c6e7eae-2c49-5585-959d-89d48f95a965",
+        "section": "Overview"
+      }
+    ]
+  },
+  {
+    "id": "p09",
+    "gold": [],
+    "query": "What port does the Peregrine probe controller listen on?",
+    "raw": [
+      "probe.pdf",
+      "other.md",
+      "alerts.pptx",
+      "collector.md",
+      "backup-archive.txt",
+      "index.html",
+      "backup.docx"
+    ],
+    "ranked": [
+      "probe.pdf"
+    ],
+    "docs": [
+      {
+        "source": "probe.pdf",
+        "content": "The Peregrine probe controller runs a heartbeat every 29 seconds. Its liveness\nendpoint is /ready/quill. Probe logs are sent to the silver ledger.",
+        "id": "9f95e292-87b0-55af-9967-a0f4e3b2af15",
+        "section": "Page 1"
+      },
+      {
+        "source": "other.md",
+        "content": "In the unrelated Sylvan system, event collectors flush a batch after 71 seconds and failed batches enter the olive spool. Sylvan probes use /ready/ink.",
+        "id": "3bba138c-ad3b-589d-8f45-3148fa602989",
+        "section": "Overview"
+      },
+      {
+        "source": "alerts.pptx",
+        "content": "In Peregrine, alert P-81 denotes a full event spool. The escalation guide sends P-81 to the Rowan desk. Acknowledge this alert with the phrase cedar six.",
+        "id": "1967e8dd-c1b1-5c8f-8500-a5e195f04171",
+        "section": "Slide 1"
+      },
+      {
+        "source": "collector.md",
+        "content": "In Peregrine Kubernetes, the event collector flushes a batch after 17 seconds. Failed batches go into the ochre spool. To inspect the spool, use peregrine spool inspect --lane east.",
+        "id": "90f7f1ee-7c8f-5ff0-aa54-aa5c1d44956a",
+        "section": "Overview"
+      },
+      {
+        "source": "backup-archive.txt",
+        "content": "The retired Peregrine backup standard B3 required four witnesses before restore. This archived revision applies only to historical investigations.",
+        "id": "2fdf5d1a-773d-5963-ac8e-b76c59bcb3be",
+        "section": "Overview"
+      },
+      {
+        "source": "index.html",
+        "content": "The Peregrine spool index assigns the ochre spool to Team Anise. Its retention period is 41 hours. The blue spool belongs to Team Iris.",
+        "id": "1c6e7eae-2c49-5585-959d-89d48f95a965",
+        "section": "Overview"
+      },
+      {
+        "source": "backup.docx",
+        "content": "The approved Peregrine backup standard B8 supersedes B3. B8 requires two witnesses before restore. The backup verification record is kept in the umber ledger.",
+        "id": "2eebc232-5229-5a97-95cb-50b746760391",
+        "section": "Overview"
+      }
+    ]
+  },
+  {
+    "id": "p10",
+    "gold": [],
+    "query": "What is the encryption algorithm for the Peregrine spool?",
+    "raw": [
+      "index.html",
+      "collector.md",
+      "alerts.pptx",
+      "backup.docx",
+      "probe.pdf",
+      "backup-archive.txt",
+      "other.md"
+    ],
+    "ranked": [
+      "index.html"
+    ],
+    "docs": [
+      {
+        "source": "index.html",
+        "content": "The Peregrine spool index assigns the ochre spool to Team Anise. Its retention period is 41 hours. The blue spool belongs to Team Iris.",
+        "id": "1c6e7eae-2c49-5585-959d-89d48f95a965",
+        "section": "Overview"
+      },
+      {
+        "source": "collector.md",
+        "content": "In Peregrine Kubernetes, the event collector flushes a batch after 17 seconds. Failed batches go into the ochre spool. To inspect the spool, use peregrine spool inspect --lane east.",
+        "id": "90f7f1ee-7c8f-5ff0-aa54-aa5c1d44956a",
+        "section": "Overview"
+      },
+      {
+        "source": "alerts.pptx",
+        "content": "In Peregrine, alert P-81 denotes a full event spool. The escalation guide sends P-81 to the Rowan desk. Acknowledge this alert with the phrase cedar six.",
+        "id": "1967e8dd-c1b1-5c8f-8500-a5e195f04171",
+        "section": "Slide 1"
+      },
+      {
+        "source": "backup.docx",
+        "content": "The approved Peregrine backup standard B8 supersedes B3. B8 requires two witnesses before restore. The backup verification record is kept in the umber ledger.",
+        "id": "2eebc232-5229-5a97-95cb-50b746760391",
+        "section": "Overview"
+      },
+      {
+        "source": "probe.pdf",
+        "content": "The Peregrine probe controller runs a heartbeat every 29 seconds. Its liveness\nendpoint is /ready/quill. Probe logs are sent to the silver ledger.",
+        "id": "9f95e292-87b0-55af-9967-a0f4e3b2af15",
+        "section": "Page 1"
+      },
+      {
+        "source": "backup-archive.txt",
+        "content": "The retired Peregrine backup standard B3 required four witnesses before restore. This archived revision applies only to historical investigations.",
+        "id": "2fdf5d1a-773d-5963-ac8e-b76c59bcb3be",
+        "section": "Overview"
+      },
+      {
+        "source": "other.md",
+        "content": "In the unrelated Sylvan system, event collectors flush a batch after 71 seconds and failed batches enter the olive spool. Sylvan probes use /ready/ink.",
+        "id": "3bba138c-ad3b-589d-8f45-3148fa602989",
+        "section": "Overview"
+      }
+    ]
+  },
+  {
+    "id": "p11",
+    "gold": [],
+    "query": "Suggest a floral centrepiece for dinner.",
+    "raw": [
+      "probe.pdf",
+      "index.html",
+      "alerts.pptx",
+      "backup-archive.txt",
+      "other.md",
+      "backup.docx",
+      "collector.md"
+    ],
+    "ranked": [],
+    "docs": [
+      {
+        "source": "probe.pdf",
+        "content": "The Peregrine probe controller runs a heartbeat every 29 seconds. Its liveness\nendpoint is /ready/quill. Probe logs are sent to the silver ledger.",
+        "id": "9f95e292-87b0-55af-9967-a0f4e3b2af15",
+        "section": "Page 1"
+      },
+      {
+        "source": "index.html",
+        "content": "The Peregrine spool index assigns the ochre spool to Team Anise. Its retention period is 41 hours. The blue spool belongs to Team Iris.",
+        "id": "1c6e7eae-2c49-5585-959d-89d48f95a965",
+        "section": "Overview"
+      },
+      {
+        "source": "alerts.pptx",
+        "content": "In Peregrine, alert P-81 denotes a full event spool. The escalation guide sends P-81 to the Rowan desk. Acknowledge this alert with the phrase cedar six.",
+        "id": "1967e8dd-c1b1-5c8f-8500-a5e195f04171",
+        "section": "Slide 1"
+      },
+      {
+        "source": "backup-archive.txt",
+        "content": "The retired Peregrine backup standard B3 required four witnesses before restore. This archived revision applies only to historical investigations.",
+        "id": "2fdf5d1a-773d-5963-ac8e-b76c59bcb3be",
+        "section": "Overview"
+      },
+      {
+        "source": "other.md",
+        "content": "In the unrelated Sylvan system, event collectors flush a batch after 71 seconds and failed batches enter the olive spool. Sylvan probes use /ready/ink.",
+        "id": "3bba138c-ad3b-589d-8f45-3148fa602989",
+        "section": "Overview"
+      },
+      {
+        "source": "backup.docx",
+        "content": "The approved Peregrine backup standard B8 supersedes B3. B8 requires two witnesses before restore. The backup verification record is kept in the umber ledger.",
+        "id": "2eebc232-5229-5a97-95cb-50b746760391",
+        "section": "Overview"
+      },
+      {
+        "source": "collector.md",
+        "content": "In Peregrine Kubernetes, the event collector flushes a batch after 17 seconds. Failed batches go into the ochre spool. To inspect the spool, use peregrine spool inspect --lane east.",
+        "id": "90f7f1ee-7c8f-5ff0-aa54-aa5c1d44956a",
+        "section": "Overview"
+      }
+    ]
+  },
+  {
+    "id": "p12",
+    "gold": [
+      "probe.pdf"
+    ],
+    "query": "Which Peregrine ledger receives the heartbeat controller logs?",
+    "raw": [
+      "probe.pdf",
+      "collector.md",
+      "backup.docx",
+      "backup-archive.txt",
+      "alerts.pptx",
+      "index.html",
+      "other.md"
+    ],
+    "ranked": [
+      "probe.pdf"
+    ],
+    "docs": [
+      {
+        "source": "probe.pdf",
+        "content": "The Peregrine probe controller runs a heartbeat every 29 seconds. Its liveness\nendpoint is /ready/quill. Probe logs are sent to the silver ledger.",
+        "id": "9f95e292-87b0-55af-9967-a0f4e3b2af15",
+        "section": "Page 1"
+      },
+      {
+        "source": "collector.md",
+        "content": "In Peregrine Kubernetes, the event collector flushes a batch after 17 seconds. Failed batches go into the ochre spool. To inspect the spool, use peregrine spool inspect --lane east.",
+        "id": "90f7f1ee-7c8f-5ff0-aa54-aa5c1d44956a",
+        "section": "Overview"
+      },
+      {
+        "source": "backup.docx",
+        "content": "The approved Peregrine backup standard B8 supersedes B3. B8 requires two witnesses before restore. The backup verification record is kept in the umber ledger.",
+        "id": "2eebc232-5229-5a97-95cb-50b746760391",
+        "section": "Overview"
+      },
+      {
+        "source": "backup-archive.txt",
+        "content": "The retired Peregrine backup standard B3 required four witnesses before restore. This archived revision applies only to historical investigations.",
+        "id": "2fdf5d1a-773d-5963-ac8e-b76c59bcb3be",
+        "section": "Overview"
+      },
+      {
+        "source": "alerts.pptx",
+        "content": "In Peregrine, alert P-81 denotes a full event spool. The escalation guide sends P-81 to the Rowan desk. Acknowledge this alert with the phrase cedar six.",
+        "id": "1967e8dd-c1b1-5c8f-8500-a5e195f04171",
+        "section": "Slide 1"
+      },
+      {
+        "source": "index.html",
+        "content": "The Peregrine spool index assigns the ochre spool to Team Anise. Its retention period is 41 hours. The blue spool belongs to Team Iris.",
+        "id": "1c6e7eae-2c49-5585-959d-89d48f95a965",
+        "section": "Overview"
+      },
+      {
+        "source": "other.md",
+        "content": "In the unrelated Sylvan system, event collectors flush a batch after 71 seconds and failed batches enter the olive spool. Sylvan probes use /ready/ink.",
+        "id": "3bba138c-ad3b-589d-8f45-3148fa602989",
+        "section": "Overview"
+      }
+    ]
+  }
+]

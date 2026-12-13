@@ -8,15 +8,15 @@ flowchart LR
     API --> Auth[Identity and request limits]
     Auth --> Guard[Configured query guard]
     Guard --> Route[Social or technical query]
-    Route -->|technical| Index[Qdrant dense or hybrid retrieval]
+    Route -->|technical| Index[Authorized Qdrant dense or hybrid retrieval]
     Index --> Rank[Passage selection and optional reranking]
     Rank --> Ground[Numbered technical evidence]
-    Ground --> LLM[Portkey generation]
+    Ground --> LLM[LiteLLM generation]
     Route -->|social| LLM
-    API --> ChatDB[(SQLite threads and feedback)]
+    API --> ChatDB[(SQLite or PostgreSQL threads and feedback)]
 ```
 
-The product routes use `app/agents/pipeline.py`. The synchronous route is stateless. Streaming loads up to six recent messages for the current owner and stores the completed response. PostgreSQL checkpoint support belongs to the separate LangGraph workflow. The readiness report describes the trust boundary and the measured release criteria. [Engineering report](DOCS/PRODUCTION_READINESS.md)
+The product routes use `app/agents/pipeline.py`. The synchronous route is stateless. Streaming loads bounded history for the current owner and persists turn state and replies. Restricted deployments apply source grants to each candidate search. PostgreSQL chat storage uses `CHAT_DATABASE_URL`. The separate LangGraph checkpointer uses `DATABASE_URL`. [Configuration and operating limits](DOCS/DOCUMENT_ACCESS_AND_RECOVERY.md) · [Measured release criteria](OPTIMIZATION_AND_READINESS.md)
 
 ## Historical design
 
@@ -58,9 +58,9 @@ graph LR
     %% ── LLM Gateway ──────────────────────────────────────────────────────────
     subgraph GATEWAY ["🌐  LLM Gateway"]
         direction TB
-        PK["🔀 Portkey\nUnified Gateway"]
-        G1["🦙 Groq Primary\nLlama 3.3 · 70B"]
-        G2["🦙 Groq Fallback\nLlama 3.1 · 8B"]
+        PK["🔀 LiteLLM\nUnified Gateway"]
+        G1["🦙 Groq Primary\nGROQ_MODEL"]
+        G2["🦙 Groq Fallback\nOptional GROQ_FALLBACK_MODELS"]
     end
 
     %% ── Ingestion ────────────────────────────────────────────────────────────
@@ -172,9 +172,9 @@ graph TB
         direction LR
         QD[("🗄️ Qdrant Cloud\nVector DB")]
         FR["⚡ FlashRank\nLocal Reranker"]
-        PK["🔀 Portkey Gateway\nRouting + Fallback"]
-        G1["🦙 Groq Primary\nLlama 3.3 · 70B"]
-        G2["🦙 Groq Fallback\nLlama 3.1 · 8B"]
+        PK["🔀 LiteLLM Gateway\nRouting + Fallback"]
+        G1["🦙 Groq Primary\nGROQ_MODEL"]
+        G2["🦙 Groq Fallback\nOptional GROQ_FALLBACK_MODELS"]
     end
 
     subgraph INGEST ["5. Data Ingestion"]
@@ -260,7 +260,7 @@ graph TB
     B["⚡ 2. FastAPI + 🛡️ NeMo Guardrails"]
     C["🧠 3. LangGraph Agent\nPlanner → Retriever → Responder"]
     D["🗄️ 4. Qdrant Cloud\n+ FlashRank Reranker"]
-    E["🌐 5. Portkey Gateway\nGroq Llama 3.3 70B · Fallback 8B"]
+    E["🌐 5. LiteLLM Gateway\nConfigured Groq models"]
     F["📥 6. Data Ingestion\nLocal Parsers · Gemini Embeddings · processed_data/"]
     G["🧪 7. RAGAS Evals\nFaithfulness · Precision · Recall · Correctness"]
     H["📡 8. Monitoring\nLogfire · LangSmith"]

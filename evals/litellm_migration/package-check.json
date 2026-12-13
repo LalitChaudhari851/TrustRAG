@@ -1,0 +1,37 @@
+{
+  "checked_utc": "2026-12-12T12:16:33.527223+00:00",
+  "source": "https://pypi.org/pypi/litellm/1.113.0/json",
+  "version": "1.113.0",
+  "osv": [],
+  "pypi_vulnerabilities": [],
+  "wheels": {
+    "litellm-1.113.0-cp310-abi3-macosx_10_12_x86_64.whl": {
+      "sha256": "312a47ebd2e7038cc251f10449d030d32a0976f0ddd9055755a19c1af86e7b6d",
+      "yanked": false
+    },
+    "litellm-1.113.0-cp310-abi3-macosx_11_0_arm64.whl": {
+      "sha256": "86d77d2d1b13af6fff5621782e4c4c4f80cd8c94f7af73432bdae27e9f8495dc",
+      "yanked": false
+    },
+    "litellm-1.113.0-cp310-abi3-manylinux_2_28_aarch64.whl": {
+      "sha256": "9dccd9303230ebd409d94182ef2e71d5ec77d47c45e0726ef9aefdbaba54845c",
+      "yanked": false
+    },
+    "litellm-1.113.0-cp310-abi3-manylinux_2_28_x86_64.whl": {
+      "sha256": "3195f69537dcb7fdd435b2ece9406de8a735c83e3df8b15df79d39b1e488d71e",
+      "yanked": false
+    },
+    "litellm-1.113.0-cp310-abi3-musllinux_1_2_aarch64.whl": {
+      "sha256": "6c7ca41a51a62aaebf0c5fdc5da310a63e78ca980e70092569276aec8b7e43f9",
+      "yanked": false
+    },
+    "litellm-1.113.0-cp310-abi3-musllinux_1_2_x86_64.whl": {
+      "sha256": "14f95ab8ac8e11cb511401154a5d9d3ddf6be09ff047af897db5d7b5d390bdac",
+      "yanked": false
+    },
+    "litellm-1.113.0-cp310-abi3-win_amd64.whl": {
+      "sha256": "819421724ad14699a2a9040c82dd7917e664b3ee7ca486537a9c774d96d574ee",
+      "yanked": false
+    }
+  }
+}

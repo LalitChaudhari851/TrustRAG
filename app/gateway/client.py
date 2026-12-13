@@ -1,47 +1,40 @@
-import time
+"""Direct Groq generation through the in-process LiteLLM SDK."""
+import os
 import re
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+from typing import Optional
+
+# Use the SDK's packaged model metadata even on network-isolated deployments.
+os.environ["LITELLM_LOCAL_MODEL_COST_MAP"] = "True"
+
+import litellm
 import logfire
-from typing import Any, Dict, Optional, Tuple
-from portkey_ai import Portkey, createHeaders, PORTKEY_GATEWAY_URL
-from langchain_openai import ChatOpenAI
+from langchain_core.messages import AIMessage
+from langchain_core.runnables import RunnableLambda
 from tenacity import (
-    retry,
-    stop_after_attempt,
-    wait_random_exponential,
-    retry_if_exception,
-    before_sleep_log,
-    RetryCallState,
+    AsyncRetrying, Retrying, RetryCallState, retry_if_exception,
+    stop_after_attempt, wait_random_exponential,
 )
-import logging
 
 from app.config import settings
 
-logger = logging.getLogger("app.gateway.client")
-
-# Portkey saved config ID: check if user configured a Portkey saved slug (e.g. pc-...)
-# NOTE ON RETRIES: We set max_retries=0 on the underlying Portkey client and pass no inline retries
-# to ensure Tenacity is the single authoritative retry controller and prevent retry multiplication.
-PORTKEY_CONFIG = settings.PORTKEY_CONFIG_ID if getattr(settings, "PORTKEY_CONFIG_ID", None) else None
-
-# Underlying client initialized with max_retries=0 so tenacity alone controls retry policy
-portkey_client = Portkey(
-    api_key=settings.PORTKEY_API_KEY,
-    config=PORTKEY_CONFIG,
-    max_retries=0
-)
+litellm.suppress_debug_info = True
+litellm.turn_off_message_logging = True
+litellm.telemetry = False
 
 
 def is_daily_quota_exhaustion(exc: Exception) -> bool:
-    """Detect if 429 error is due to daily token/request exhaustion (TPD / tokens per day only)."""
+    """Identify a daily token or request quota."""
     msg = str(exc).lower()
-    return "tokens per day" in msg or "(tpd)" in msg or " tpd" in msg
+    return bool(re.search(r"tokens per day|requests per day|\b(?:tpd|rpd)\b", msg))
 
 
-def _extract_retry_after(exc: Exception) -> Optional[float]:
+def _provider_wait(exc: Exception) -> Optional[float]:
     """
     Extract Retry-After header or message in seconds from 429 response if present.
     Strictly anchored on 'try again in|retry after|wait' to avoid matching arbitrary numbers like 'Limit 200000'.
-    Caps sleep at 20.0s.
+    Return the provider delay before applying the local wait budget.
     Returns None if daily quota is exhausted.
     """
     if is_daily_quota_exhaustion(exc):
@@ -56,9 +49,13 @@ def _extract_retry_after(exc: Exception) -> Optional[float]:
         if retry_after:
             try:
                 val = float(retry_after)
-                return min(val, 20.0)
+                return max(0.0, val)
             except (ValueError, TypeError):
-                pass
+                try:
+                    deadline = parsedate_to_datetime(retry_after)
+                    return max(0.0, (deadline - datetime.now(timezone.utc)).total_seconds())
+                except (ValueError, TypeError, OverflowError):
+                    pass
                 
     # Search message strictly anchored on 'try again in', 'retry after', or 'wait'
     match = re.search(r"(?:try again in|retry after|wait)\s+([\d\.]+)\s*(ms|s|seconds)?", msg, re.IGNORECASE)
@@ -70,10 +67,15 @@ def _extract_retry_after(exc: Exception) -> Optional[float]:
                 seconds = val / 1000.0
             else:
                 seconds = val
-            return min(seconds, 20.0)
+            return seconds
         except (ValueError, TypeError):
             pass
     return None
+
+
+def _extract_retry_after(exc: Exception) -> Optional[float]:
+    delay = _provider_wait(exc)
+    return min(delay, 20.0) if delay is not None else None
 
 
 def is_retryable_exception(exc: Exception) -> bool:
@@ -93,18 +95,19 @@ def is_retryable_exception(exc: Exception) -> bool:
     msg = str(exc).lower()
     status_code = getattr(exc, "status_code", None) or getattr(exc, "code", None)
     
-    # Check explicit non-retryable status codes
-    if status_code in (400, 401, 403, 404):
+    delay = _provider_wait(exc)
+    if delay is not None and delay > settings.LLM_RETRY_MAX_WAIT:
         return False
-    if any(code in msg for code in ["400", "401", "403", "404", "invalid_api_key", "model_not_found"]):
+    if isinstance(exc, (litellm.APIConnectionError, litellm.Timeout)):
+        return True
+    if isinstance(status_code, int):
+        return status_code in (408, 429, 502, 503, 504)
+    if any(term in msg for term in ("400", "401", "403", "404", "invalid_api_key", "model_not_found")):
         return False
-        
-    # Check retryable status codes
-    if status_code in (429, 502, 503, 504):
+    if isinstance(exc, (TimeoutError, ConnectionError)):
         return True
-    if any(term in msg for term in ["429", "502", "503", "504", "rate limit", "rate_limit", "timeout", "timed out", "connection error"]):
+    if any(term in msg for term in ("429", "502", "503", "504", "rate limit", "rate_limit", "timeout", "timed out", "connection error")):
         return True
-        
     return False
 
 
@@ -113,7 +116,7 @@ def tenacity_wait_with_retry_after(retry_state: RetryCallState) -> float:
     if retry_state.outcome and retry_state.outcome.failed:
         exc = retry_state.outcome.exception()
         if exc is not None:
-            retry_after = _extract_retry_after(exc)
+            retry_after = _provider_wait(exc)
             if retry_after is not None and retry_after > 0:
                 # Add a 0.5s safety buffer to the provider's suggested wait
                 wait_time = min(retry_after + 0.5, settings.LLM_RETRY_MAX_WAIT)
@@ -129,66 +132,139 @@ def tenacity_wait_with_retry_after(retry_state: RetryCallState) -> float:
 
 
 def log_retry_attempt(retry_state: RetryCallState):
-    """Log structured retry span to Logfire with attempt number and reason."""
-    attempt = retry_state.attempt_number
-    exc = retry_state.outcome.exception() if retry_state.outcome else None
-    logfire.warning(
-        f"⚠️ Transient LLM failure on attempt {attempt}/{settings.LLM_MAX_RETRIES} | Retrying... | Error: {exc}"
-    )
+    exc = retry_state.outcome.exception()
+    logfire.warning("Retrying provider request", attempt=retry_state.attempt_number,
+                    error_type=type(exc).__name__)
 
 
-@retry(
-    stop=stop_after_attempt(settings.LLM_MAX_RETRIES),
-    wait=tenacity_wait_with_retry_after,
-    retry=retry_if_exception(is_retryable_exception),
-    before_sleep=log_retry_attempt,
-    reraise=True
-)
-def execute_gateway_chat(**create_params) -> Any:
-    """
-    Centralized, resilient completion function via Portkey Gateway.
-    Applies Tenacity retry with exponential backoff + jitter for 429/503 and timeouts.
-    Applies to request/response calls (not mid-stream tokens).
-    """
-    if "model" not in create_params and not PORTKEY_CONFIG:
-        create_params["model"] = f"@{settings.GROQ_SLUG}/{settings.GROQ_MODEL}"
-        
-    return portkey_client.chat.completions.create(**create_params)
+def _retry_options():
+    return dict(stop=stop_after_attempt(max(1, min(settings.LLM_MAX_RETRIES, 8))),
+                wait=tenacity_wait_with_retry_after, retry=retry_if_exception(is_retryable_exception),
+                before_sleep=log_retry_attempt, reraise=True)
 
 
-def get_langchain_llm(feature: str = "rag", max_tokens: int = 50) -> ChatOpenAI:
-    """
-    Returns a Portkey-backed ChatOpenAI for LangChain nodes.
-    Configured with max_retries=0 so retry resilience is handled consistently.
-    """
-    header_params = {
-        "api_key": settings.PORTKEY_API_KEY,
-        "metadata": {
-            "feature": feature,
-            "_user": "rag-system",
-            "environment": "production"
-        }
-    }
-    if PORTKEY_CONFIG:
-        header_params["config"] = PORTKEY_CONFIG
-
-    return ChatOpenAI(
-        api_key=settings.PORTKEY_API_KEY,
-        base_url=PORTKEY_GATEWAY_URL,
-        model=f"@{settings.GROQ_SLUG}/{settings.GROQ_MODEL}",
-        temperature=0,
-        max_tokens=max_tokens,
-        max_retries=0, # Controlled via unified gateway policy
-        default_headers=createHeaders(**header_params)
-    )
+def _models():
+    names = [settings.GROQ_MODEL, *(v.strip() for v in settings.GROQ_FALLBACK_MODELS.split(",") if v.strip())]
+    if len(names) > 3 or not all(re.fullmatch(r"[A-Za-z0-9._-]+(?:/[A-Za-z0-9._-]+)?", n) for n in names):
+        raise ValueError("Configure a primary Groq model and at most two fallback model IDs")
+    return list(dict.fromkeys(names))
 
 
-def extract_cache_status(response) -> str:
-    """Pull x-portkey-cache-status from Portkey response headers."""
-    for attr in ("_raw_response", "_response", "_http_response"):
-        raw = getattr(response, attr, None)
-        if raw is not None:
-            status = getattr(raw, "headers", {}).get("x-portkey-cache-status", "")
-            if status:
-                return status.upper()
-    return "MISS"
+def _params(model, messages, *, temperature=0, max_tokens=400, stream=False, response_format=None):
+    if not settings.GROQ_API_KEY:
+        raise RuntimeError("Groq credentials are missing")
+    params = dict(model="groq/" + model, api_key=settings.GROQ_API_KEY,
+                  api_base="https://api.groq.com/openai/v1", messages=messages,
+                  temperature=temperature, max_tokens=max_tokens, stream=stream,
+                  timeout=30.0, num_retries=0, max_retries=0)
+    if stream:
+        params["stream_options"] = {"include_usage": True}
+    if response_format is not None:
+        params["response_format"] = response_format
+    return params
+
+
+def _next_model(index, models, exc):
+    if getattr(exc, "status_code", None) in (502, 503, 504):
+        return min(index + 1, len(models) - 1)
+    return index
+
+
+def _validate_response(response):
+    choices = getattr(response, "choices", None)
+    message = getattr(choices[0], "message", None) if choices else None
+    content = getattr(message, "content", None)
+    if not isinstance(content, str) or not content.strip():
+        raise ValueError("Provider returned an empty completion")
+    return response
+
+
+def _checked_stream(chunks):
+    finished = False
+    try:
+        for chunk in chunks:
+            finished |= any(c.finish_reason is not None for c in chunk.choices)
+            yield chunk
+        if not finished:
+            raise RuntimeError("Provider stream ended before its finish marker")
+    finally:
+        chunks.close()
+
+
+async def _checked_async_stream(chunks):
+    finished = False
+    try:
+        async for chunk in chunks:
+            finished |= any(c.finish_reason is not None for c in chunk.choices)
+            yield chunk
+        if not finished:
+            raise RuntimeError("Provider stream ended before its finish marker")
+    finally:
+        await chunks.aclose()
+
+
+def _replay_first(first, chunks):
+    try:
+        yield first
+        yield from chunks
+    finally:
+        chunks.close()
+
+
+async def _replay_first_async(first, chunks):
+    try:
+        yield first
+        async for chunk in chunks:
+            yield chunk
+    finally:
+        await chunks.aclose()
+
+
+def execute_gateway_chat(**params):
+    models = _models()
+    index = 0
+    for attempt in Retrying(**_retry_options()):
+        with attempt:
+            logfire.info("Groq completion attempt", model=models[index], attempt=attempt.retry_state.attempt_number)
+            try:
+                response = litellm.completion(**_params(models[index], **params))
+                if params.get("stream"):
+                    # The SDK can defer network I/O until the first read.
+                    chunks = _checked_stream(response)
+                    return _replay_first(next(chunks), chunks)
+            except Exception as exc:
+                index = _next_model(index, models, exc)
+                raise
+            return _validate_response(response)
+
+
+async def aexecute_gateway_chat(**params):
+    models = _models()
+    index = 0
+    async for attempt in AsyncRetrying(**_retry_options()):
+        with attempt:
+            logfire.info("Async Groq completion attempt", model=models[index], attempt=attempt.retry_state.attempt_number)
+            try:
+                response = await litellm.acompletion(**_params(models[index], **params))
+                if params.get("stream"):
+                    chunks = _checked_async_stream(response)
+                    return _replay_first_async(await anext(chunks), chunks)
+            except Exception as exc:
+                index = _next_model(index, models, exc)
+                raise
+            return _validate_response(response)
+
+
+def get_langchain_llm(feature: str = "rag", max_tokens: int = 50):
+    def invoke(prompt):
+        response = execute_gateway_chat(messages=[{"role": "user", "content": prompt}],
+                                        max_tokens=max_tokens)
+        usage = getattr(response, "usage", None)
+        return AIMessage(
+            content=response.choices[0].message.content,
+            response_metadata={"model_name": response.model},
+            usage_metadata={"input_tokens": usage.prompt_tokens, "output_tokens": usage.completion_tokens,
+                            "total_tokens": usage.total_tokens} if usage else None,
+        )
+
+    return RunnableLambda(invoke, name=feature)

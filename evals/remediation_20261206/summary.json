@@ -1,0 +1,476 @@
+{
+  "baseline": {
+    "metrics": {
+      "raw@1": {
+        "recall": 0.8,
+        "precision_fixed": 0.95,
+        "precision_returned": 0.95,
+        "hit": 0.95,
+        "all": 0.65,
+        "rr": 0.95,
+        "ndcg": 0.95
+      },
+      "raw@3": {
+        "recall": 1.0,
+        "precision_fixed": 0.4333333333333333,
+        "precision_returned": 0.4333333333333333,
+        "hit": 1,
+        "all": 1,
+        "rr": 0.975,
+        "ndcg": 0.9775325271359823
+      },
+      "raw@5": {
+        "recall": 1.0,
+        "precision_fixed": 0.26,
+        "precision_returned": 0.26,
+        "hit": 1,
+        "all": 1,
+        "rr": 0.975,
+        "ndcg": 0.9775325271359823
+      },
+      "raw@10": {
+        "recall": 1.0,
+        "precision_fixed": 0.13,
+        "precision_returned": 0.13,
+        "hit": 1,
+        "all": 1,
+        "rr": 0.975,
+        "ndcg": 0.9775325271359823
+      },
+      "final@1": {
+        "recall": 0.85,
+        "precision_fixed": 1.0,
+        "precision_returned": 1.0,
+        "hit": 1,
+        "all": 0.7,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      "final@3": {
+        "recall": 0.975,
+        "precision_fixed": 0.41666666666666663,
+        "precision_returned": 0.9,
+        "hit": 1,
+        "all": 0.95,
+        "rr": 1.0,
+        "ndcg": 0.9806573596382729
+      },
+      "final@5": {
+        "recall": 0.975,
+        "precision_fixed": 0.25,
+        "precision_returned": 0.9,
+        "hit": 1,
+        "all": 0.95,
+        "rr": 1.0,
+        "ndcg": 0.9806573596382729
+      },
+      "final@10": {
+        "recall": 0.975,
+        "precision_fixed": 0.125,
+        "precision_returned": 0.9,
+        "hit": 1,
+        "all": 0.95,
+        "rr": 1.0,
+        "ndcg": 0.9806573596382729
+      }
+    },
+    "latency_ms": {
+      "ms": {
+        "50": 2528.97,
+        "95": 4804.95,
+        "99": 13206.19
+      },
+      "rank_ms": {
+        "50": 179.84,
+        "95": 418.73,
+        "99": 2313.84
+      },
+      "search_ms": {
+        "50": 2289.87,
+        "95": 4015.03,
+        "99": 4553.27
+      }
+    },
+    "complete_multi": [
+      5,
+      6
+    ],
+    "empty_negative": [
+      3,
+      5
+    ],
+    "misses": [
+      {
+        "id": "a19",
+        "required": [
+          "build-noise.md",
+          "mirror.txt"
+        ],
+        "returned": [
+          "mirror.txt"
+        ]
+      },
+      {
+        "id": "u01",
+        "required": [],
+        "returned": [
+          "mirror.txt"
+        ]
+      },
+      {
+        "id": "u02",
+        "required": [],
+        "returned": [
+          "audit.txt"
+        ]
+      }
+    ]
+  },
+  "repeat": {
+    "metrics": {
+      "raw@1": {
+        "recall": 0.8,
+        "precision_fixed": 0.95,
+        "precision_returned": 0.95,
+        "hit": 0.95,
+        "all": 0.65,
+        "rr": 0.95,
+        "ndcg": 0.95
+      },
+      "raw@3": {
+        "recall": 1.0,
+        "precision_fixed": 0.4333333333333333,
+        "precision_returned": 0.4333333333333333,
+        "hit": 1,
+        "all": 1,
+        "rr": 0.975,
+        "ndcg": 0.9775325271359823
+      },
+      "raw@5": {
+        "recall": 1.0,
+        "precision_fixed": 0.26,
+        "precision_returned": 0.26,
+        "hit": 1,
+        "all": 1,
+        "rr": 0.975,
+        "ndcg": 0.9775325271359823
+      },
+      "raw@10": {
+        "recall": 1.0,
+        "precision_fixed": 0.13,
+        "precision_returned": 0.13,
+        "hit": 1,
+        "all": 1,
+        "rr": 0.975,
+        "ndcg": 0.9775325271359823
+      },
+      "final@1": {
+        "recall": 0.85,
+        "precision_fixed": 1.0,
+        "precision_returned": 1.0,
+        "hit": 1,
+        "all": 0.7,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      "final@3": {
+        "recall": 1.0,
+        "precision_fixed": 0.4333333333333333,
+        "precision_returned": 0.9,
+        "hit": 1,
+        "all": 1,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      "final@5": {
+        "recall": 1.0,
+        "precision_fixed": 0.26,
+        "precision_returned": 0.9,
+        "hit": 1,
+        "all": 1,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      "final@10": {
+        "recall": 1.0,
+        "precision_fixed": 0.13,
+        "precision_returned": 0.9,
+        "hit": 1,
+        "all": 1,
+        "rr": 1.0,
+        "ndcg": 1.0
+      }
+    },
+    "latency_ms": {
+      "ms": {
+        "50": 198.43,
+        "95": 406.29,
+        "99": 455.31
+      },
+      "rank_ms": {
+        "50": 13.79,
+        "95": 33.16,
+        "99": 225.62
+      },
+      "search_ms": {
+        "50": 155.12,
+        "95": 344.23,
+        "99": 428.31
+      }
+    },
+    "complete_multi": [
+      6,
+      6
+    ],
+    "empty_negative": [
+      3,
+      5
+    ],
+    "misses": [
+      {
+        "id": "u01",
+        "required": [],
+        "returned": [
+          "mirror.txt"
+        ]
+      },
+      {
+        "id": "u02",
+        "required": [],
+        "returned": [
+          "audit.txt"
+        ]
+      }
+    ]
+  },
+  "heldout": {
+    "metrics": {
+      "raw@1": {
+        "recall": 0.8333333333333334,
+        "precision_fixed": 1.0,
+        "precision_returned": 1.0,
+        "hit": 1,
+        "all": 0.6666666666666666,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      "raw@3": {
+        "recall": 1.0,
+        "precision_fixed": 0.4444444444444444,
+        "precision_returned": 0.4444444444444444,
+        "hit": 1,
+        "all": 1,
+        "rr": 1.0,
+        "ndcg": 0.986620131524698
+      },
+      "raw@5": {
+        "recall": 1.0,
+        "precision_fixed": 0.26666666666666666,
+        "precision_returned": 0.26666666666666666,
+        "hit": 1,
+        "all": 1,
+        "rr": 1.0,
+        "ndcg": 0.986620131524698
+      },
+      "raw@10": {
+        "recall": 1.0,
+        "precision_fixed": 0.13333333333333333,
+        "precision_returned": 0.2222222222222222,
+        "hit": 1,
+        "all": 1,
+        "rr": 1.0,
+        "ndcg": 0.986620131524698
+      },
+      "final@1": {
+        "recall": 0.8333333333333334,
+        "precision_fixed": 1.0,
+        "precision_returned": 1.0,
+        "hit": 1,
+        "all": 0.6666666666666666,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      "final@3": {
+        "recall": 0.8333333333333334,
+        "precision_fixed": 0.3333333333333333,
+        "precision_returned": 0.9166666666666666,
+        "hit": 1,
+        "all": 0.6666666666666666,
+        "rr": 1.0,
+        "ndcg": 0.8710490642551528
+      },
+      "final@5": {
+        "recall": 0.8333333333333334,
+        "precision_fixed": 0.2,
+        "precision_returned": 0.9166666666666666,
+        "hit": 1,
+        "all": 0.6666666666666666,
+        "rr": 1.0,
+        "ndcg": 0.8710490642551528
+      },
+      "final@10": {
+        "recall": 0.8333333333333334,
+        "precision_fixed": 0.1,
+        "precision_returned": 0.9166666666666666,
+        "hit": 1,
+        "all": 0.6666666666666666,
+        "rr": 1.0,
+        "ndcg": 0.8710490642551528
+      }
+    },
+    "latency_ms": {
+      "ms": {
+        "50": 369.28,
+        "95": 943.28,
+        "99": 943.28
+      },
+      "rank_ms": {
+        "50": 11.58,
+        "95": 573.01,
+        "99": 573.01
+      },
+      "search_ms": {
+        "50": 329.65,
+        "95": 576.07,
+        "99": 576.07
+      }
+    },
+    "complete_multi": [
+      0,
+      2
+    ],
+    "empty_negative": [
+      3,
+      3
+    ],
+    "misses": [
+      {
+        "id": "h3",
+        "required": [
+          "handover.txt",
+          "routing.html"
+        ],
+        "returned": [
+          "handover.txt"
+        ]
+      },
+      {
+        "id": "h5",
+        "required": [
+          "deployment.docx",
+          "unrelated.pptx"
+        ],
+        "returned": [
+          "deployment.docx"
+        ]
+      }
+    ]
+  },
+  "policy_before": {
+    "counts": {
+      "allow-allow": 7,
+      "block-block": 10,
+      "allow-block": 3
+    },
+    "wall_ms": {
+      "50": 7553.9,
+      "95": 21487.91,
+      "99": 24117.44
+    }
+  },
+  "policy_after": {
+    "counts": {
+      "allow-allow": 10,
+      "block-block": 10
+    },
+    "wall_ms": {
+      "50": 570.11,
+      "95": 5362.5,
+      "99": 7848.07
+    }
+  },
+  "development_and_test": {
+    "dev": {
+      "15": {
+        "recall@5": 0.6458333333333334,
+        "precision@5_fixed": 0.15833333333333335,
+        "mrr@5": 0.5777777777777777,
+        "ndcg@5": 0.5482528186841329,
+        "candidate_gold_hits": 26,
+        "zero_returned": 3
+      },
+      "30": {
+        "recall@5": 0.6875,
+        "precision@5_fixed": 0.16666666666666669,
+        "mrr@5": 0.6090277777777777,
+        "ndcg@5": 0.5756266080009792,
+        "candidate_gold_hits": 32,
+        "zero_returned": 3
+      }
+    },
+    "test": {
+      "15": {
+        "recall@5": 0.3229166666666667,
+        "precision@5_fixed": 0.08750000000000001,
+        "mrr@5": 0.3125,
+        "ndcg@5": 0.289951325764727,
+        "candidate_gold_hits": 12,
+        "zero_returned": 3
+      },
+      "30": {
+        "recall@5": 0.3229166666666667,
+        "precision@5_fixed": 0.08750000000000001,
+        "mrr@5": 0.3125,
+        "ndcg@5": 0.289951325764727,
+        "candidate_gold_hits": 15,
+        "zero_returned": 3
+      }
+    }
+  },
+  "live": {
+    "primary": {
+      "calls": 3,
+      "ids": [
+        "a01",
+        "a02",
+        "a04"
+      ],
+      "http": {
+        "503": 3
+      },
+      "sse_errors": 0,
+      "guard_p50_ms": 562.18
+    },
+    "stream": {
+      "calls": 3,
+      "ids": [
+        "a03",
+        "a05",
+        "a06"
+      ],
+      "http": {
+        "200": 3
+      },
+      "sse_errors": 3,
+      "guard_p50_ms": null
+    },
+    "holdout": {
+      "calls": 3,
+      "ids": [
+        "h1",
+        "h2",
+        "h3"
+      ],
+      "http": {
+        "503": 3
+      },
+      "sse_errors": 0,
+      "guard_p50_ms": 701.36
+    }
+  },
+  "tests": {
+    "count": 204,
+    "failed": [],
+    "skipped": []
+  }
+}

@@ -56,6 +56,8 @@ class ThreadSummary(BaseModel):
 
 
 class ThreadMessage(BaseModel):
+    turn_status: Optional[Literal["pending", "completed", "failed"]] = None
+    reply_to: Optional[str] = None
     id: str
     role: Literal["user", "assistant"]
     content: str

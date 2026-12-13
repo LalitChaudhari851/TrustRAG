@@ -1,0 +1,257 @@
+{
+  "app/config.py": [
+    [
+      5,
+      10,
+      []
+    ]
+  ],
+  "app/main.py": [
+    [
+      204,
+      205,
+      [
+        "from app.agents.pipeline import execute_rag_pipeline\n"
+      ]
+    ],
+    [
+      233,
+      236,
+      []
+    ]
+  ],
+  "app/agents/pipeline.py": [
+    [
+      12,
+      13,
+      []
+    ],
+    [
+      28,
+      34,
+      [
+        "    \"Quote flags, parameters and commands accurately. Identify disagreements between sources. \"\n",
+        "    f\"If evidence is insufficient, say: {INSUFFICIENT_CONTEXT_REFUSAL}\"\n"
+      ]
+    ],
+    [
+      39,
+      44,
+      [
+        "    return [{\"role\": \"system\", \"content\": GROUNDING_RULES}, {\"role\": \"user\", \"content\": data}]\n"
+      ]
+    ],
+    [
+      115,
+      116,
+      [
+        "COMMAND_ONLY = re.compile(r\"\\b(?:only (?:the )?command|command only)\\b\", re.I)\n"
+      ]
+    ],
+    [
+      122,
+      125,
+      [
+        "    candidate = re.sub(r\"(?:\\s*\\[\\d+\\])+\\s*$\", \"\", answer).strip().strip(\"`\").strip()\n",
+        "    if candidate and \"\\n\" not in candidate and any(candidate in doc[\"content\"] for doc in docs):\n"
+      ]
+    ],
+    [
+      127,
+      151,
+      []
+    ],
+    [
+      207,
+      210,
+      [
+        "        if auth.document_policy is not None:\n",
+        "            allowed = auth.document_policy.filter_for(user_id)\n"
+      ]
+    ],
+    [
+      213,
+      222,
+      [
+        "        raw = search_func(query, **options)\n"
+      ]
+    ],
+    [
+      226,
+      227,
+      []
+    ],
+    [
+      233,
+      236,
+      [
+        "                    extra = search_func(clause, **options)\n"
+      ]
+    ],
+    [
+      238,
+      242,
+      [
+        "                    matching = [doc for doc in extra if all(\n",
+        "                        re.search(r\"(?<!\\w)\" + re.escape(value) + r\"(?!\\w)\", doc[\"content\"], re.I)\n",
+        "                        for value in missing)]\n"
+      ]
+    ],
+    [
+      243,
+      245,
+      []
+    ],
+    [
+      246,
+      251,
+      [
+        "                        literal_source = exact_clause_source(clause, missing, extra)\n"
+      ]
+    ],
+    [
+      255,
+      264,
+      []
+    ],
+    [
+      271,
+      272,
+      [
+        "        guard_res = guard_func(q)\n",
+        "        if not isinstance(guard_res, tuple) or len(guard_res) != 2 or type(guard_res[0]) is not bool:\n",
+        "            raise RuntimeError(\"Guardrail unavailable.\")\n"
+      ]
+    ],
+    [
+      277,
+      278,
+      [
+        "            logfire.info(f\"\ud83d\udee1\ufe0f Request blocked by guardrails | thread={thread_id}\")\n"
+      ]
+    ],
+    [
+      409,
+      410,
+      [
+        "        guard_res = guard_func(search_query)\n",
+        "        if not isinstance(guard_res, tuple) or len(guard_res) != 2 or type(guard_res[0]) is not bool:\n",
+        "            raise RuntimeError(\"Guardrail unavailable.\")\n"
+      ]
+    ],
+    [
+      415,
+      416,
+      [
+        "            logfire.info(f\"\ud83d\udee1\ufe0f Guardrail blocked request | thread={thread_id} | user={user_id}\")\n"
+      ]
+    ]
+  ],
+  "app/agents/nodes/retriever.py": [
+    [
+      15,
+      16,
+      [
+        "        logfire.info(f\"Searching knowledge base for: {query}\")\n"
+      ]
+    ]
+  ],
+  "app/guardrails/rails.py": [
+    [
+      54,
+      55,
+      [
+        "        logfire.error(f\"\u274c Failed to initialise NeMo Guardrails with GUARDRAIL_MODEL '{active_guard_model}': {e}\")\n"
+      ]
+    ],
+    [
+      134,
+      135,
+      [
+        "            logfire.error(f\"\u274c NeMo evaluation infra failure after retries: {e}\")\n"
+      ]
+    ],
+    [
+      146,
+      146,
+      [
+        "        logfire.info(f\"\ud83d\udee1\ufe0f NeMo Raw Output: '{raw_content}' | activated_rails={rail_names}\")\n"
+      ]
+    ],
+    [
+      203,
+      204,
+      [
+        "        logfire.warning(f\"\u26a0\ufe0f NeMo returned unrecognized output without explicit allow/block. Failing closed: '{raw_content[:80]}'\")\n"
+      ]
+    ]
+  ],
+  "app/guardrails/single_call.py": [
+    [
+      60,
+      62,
+      [
+        "audit records, backup verification, configuration values, commands, and troubleshooting procedures.\n"
+      ]
+    ],
+    [
+      239,
+      240,
+      [
+        "                    \"reason\": \"off_topic\",\n"
+      ]
+    ]
+  ],
+  "app/services/retrieval/qdrant_service.py": [
+    [
+      38,
+      39,
+      [
+        "        logfire.warning(f\"Local collection metadata check: {e}\")\n"
+      ]
+    ],
+    [
+      55,
+      56,
+      [
+        "        logfire.info(f\"Using local embedded Qdrant storage at '{target}'\")\n"
+      ]
+    ],
+    [
+      61,
+      62,
+      [
+        "        logfire.info(f\"Connected to remote Qdrant cluster at {url}\")\n"
+      ]
+    ],
+    [
+      67,
+      68,
+      [
+        "            f\"\u26a0\ufe0f Remote Qdrant cluster '{url}' unreachable ({e}). \"\n",
+        "            f\"Failing over to local embedded storage at '{LOCAL_QDRANT_PATH}'.\"\n"
+      ]
+    ],
+    [
+      114,
+      115,
+      [
+        "            logfire.warning(f\"Failed to generate sparse query embedding: {e}. Falling back to dense-only.\")\n"
+      ]
+    ],
+    [
+      147,
+      148,
+      [
+        "                logfire.info(f\"Named 'dense' vector query failed ({named_err}), falling back to unnamed vector.\")\n"
+      ]
+    ],
+    [
+      186,
+      187,
+      [
+        "        logfire.error(f\"\u274c Qdrant Search Failed on {collection}: {e}\")\n"
+      ]
+    ]
+  ]
+}

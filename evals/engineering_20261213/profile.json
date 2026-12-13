@@ -1,0 +1,206 @@
+{
+  "init_s": 1.3970827000011923,
+  "measurements": [
+    {
+      "threads": 2,
+      "id": "q1",
+      "ms": 41.91,
+      "rank_ms": 2.28,
+      "selected": [
+        "capture.md"
+      ],
+      "embed_ms": 38.80310000022291,
+      "qdrant_ms": 2.8079999992769444
+    },
+    {
+      "threads": 2,
+      "id": "q2",
+      "ms": 41.38,
+      "rank_ms": 2.01,
+      "selected": [
+        "capture.md"
+      ],
+      "embed_ms": 38.6410999999498,
+      "qdrant_ms": 2.461800000673975
+    },
+    {
+      "threads": 2,
+      "id": "q3",
+      "ms": 40.47,
+      "rank_ms": 2.93,
+      "selected": [
+        "east.pdf",
+        "west.txt"
+      ],
+      "embed_ms": 38.15519999989192,
+      "qdrant_ms": 2.0521000005828682
+    },
+    {
+      "threads": 2,
+      "id": "q4",
+      "ms": 39.74,
+      "rank_ms": 1.89,
+      "selected": [
+        "capture.md"
+      ],
+      "embed_ms": 36.61470000042755,
+      "qdrant_ms": 2.797300001475378
+    },
+    {
+      "threads": 2,
+      "id": "q5",
+      "ms": 38.13,
+      "rank_ms": 1.82,
+      "selected": [
+        "capture.md"
+      ],
+      "embed_ms": 36.03880000082427,
+      "qdrant_ms": 1.847999999881722
+    },
+    {
+      "threads": 2,
+      "id": "q6",
+      "ms": 32.51,
+      "rank_ms": 3.49,
+      "selected": [
+        "noise.html"
+      ],
+      "embed_ms": 30.12959999978193,
+      "qdrant_ms": 2.0929000002070097
+    },
+    {
+      "threads": 1,
+      "id": "q1",
+      "ms": 54.24,
+      "rank_ms": 1.9,
+      "selected": [
+        "capture.md"
+      ],
+      "embed_ms": 51.983699999254895,
+      "qdrant_ms": 1.9754999993892852
+    },
+    {
+      "threads": 1,
+      "id": "q2",
+      "ms": 57.11,
+      "rank_ms": 1.99,
+      "selected": [
+        "capture.md"
+      ],
+      "embed_ms": 54.73840000013297,
+      "qdrant_ms": 2.062199999272707
+    },
+    {
+      "threads": 1,
+      "id": "q3",
+      "ms": 58.0,
+      "rank_ms": 1.98,
+      "selected": [
+        "east.pdf",
+        "west.txt"
+      ],
+      "embed_ms": 55.11370000021998,
+      "qdrant_ms": 2.604600000267965
+    },
+    {
+      "threads": 1,
+      "id": "q4",
+      "ms": 42.63,
+      "rank_ms": 1.61,
+      "selected": [
+        "capture.md"
+      ],
+      "embed_ms": 40.40300000087882,
+      "qdrant_ms": 1.975299999685376
+    },
+    {
+      "threads": 1,
+      "id": "q5",
+      "ms": 57.77,
+      "rank_ms": 2.23,
+      "selected": [
+        "capture.md"
+      ],
+      "embed_ms": 54.986600000120234,
+      "qdrant_ms": 2.5116999986494193
+    },
+    {
+      "threads": 1,
+      "id": "q6",
+      "ms": 53.09,
+      "rank_ms": 2.1,
+      "selected": [
+        "noise.html"
+      ],
+      "embed_ms": 50.25480000040261,
+      "qdrant_ms": 2.5323999998363433
+    },
+    {
+      "threads": 2,
+      "id": "q1",
+      "ms": 48.65,
+      "rank_ms": 2.02,
+      "selected": [
+        "capture.md"
+      ],
+      "embed_ms": 45.90899999857356,
+      "qdrant_ms": 2.4682000002940185
+    },
+    {
+      "threads": 2,
+      "id": "q2",
+      "ms": 46.64,
+      "rank_ms": 2.56,
+      "selected": [
+        "capture.md"
+      ],
+      "embed_ms": 43.4519000009459,
+      "qdrant_ms": 2.91060000017751
+    },
+    {
+      "threads": 2,
+      "id": "q3",
+      "ms": 38.05,
+      "rank_ms": 2.1,
+      "selected": [
+        "east.pdf",
+        "west.txt"
+      ],
+      "embed_ms": 35.412600000199745,
+      "qdrant_ms": 2.2998000004008645
+    },
+    {
+      "threads": 2,
+      "id": "q4",
+      "ms": 34.1,
+      "rank_ms": 1.59,
+      "selected": [
+        "capture.md"
+      ],
+      "embed_ms": 31.9880999995803,
+      "qdrant_ms": 1.8767000001389533
+    },
+    {
+      "threads": 2,
+      "id": "q5",
+      "ms": 37.97,
+      "rank_ms": 1.94,
+      "selected": [
+        "capture.md"
+      ],
+      "embed_ms": 35.313799999130424,
+      "qdrant_ms": 2.399400000285823
+    },
+    {
+      "threads": 2,
+      "id": "q6",
+      "ms": 31.69,
+      "rank_ms": 1.87,
+      "selected": [
+        "noise.html"
+      ],
+      "embed_ms": 28.916499999468215,
+      "qdrant_ms": 2.5122000006376766
+    }
+  ]
+}

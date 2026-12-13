@@ -36,7 +36,7 @@ def _init_local_client(target_path: str = LOCAL_QDRANT_PATH) -> QdrantClient:
                     },
                 )
     except Exception as e:
-        logfire.warning(f"Local collection metadata check: {e}")
+        logfire.warning("Local collection metadata unavailable", error_type=type(e).__name__)
     return qc
 
 
@@ -53,20 +53,19 @@ def get_qdrant_client() -> QdrantClient:
 
     if not url or url.lower() in ("local", ":memory:", "none") or os.path.exists(url):
         target = url if (url and os.path.exists(url)) else LOCAL_QDRANT_PATH
-        logfire.info(f"Using local embedded Qdrant storage at '{target}'")
+        logfire.info("Using local embedded Qdrant storage")
         return _init_local_client(target)
 
     try:
         remote_client = QdrantClient(url=url, api_key=api_key, timeout=3.0)
         remote_client.get_collections()
-        logfire.info(f"Connected to remote Qdrant cluster at {url}")
+        logfire.info("Connected to remote Qdrant cluster")
         return remote_client
     except Exception as e:
         if settings.AUTH_MODE != "none":
             raise RuntimeError("Configured Qdrant service unavailable.") from e
         logfire.warning(
-            f"⚠️ Remote Qdrant cluster '{url}' unreachable ({e}). "
-            f"Failing over to local embedded storage at '{LOCAL_QDRANT_PATH}'."
+            "Remote Qdrant unreachable, using local embedded storage", error_type=type(e).__name__
         )
         return _init_local_client(LOCAL_QDRANT_PATH)
 
@@ -113,7 +112,7 @@ def search_enterprise_knowledge(
         except Exception as e:
             if hybrid is True or settings.AUTH_MODE != "none":
                 raise RuntimeError("Sparse embedding unavailable.") from e
-            logfire.warning(f"Failed to generate sparse query embedding: {e}. Falling back to dense-only.")
+            logfire.warning("Sparse embedding unavailable, using dense search", error_type=type(e).__name__)
             use_hybrid = False
     embed_latency_ms = (time.perf_counter() - t_embed_start) * 1000.0
 
@@ -128,6 +127,7 @@ def search_enterprise_knowledge(
                     models.Prefetch(query=sparse_vector, using="sparse", limit=limit, filter=query_filter),
                 ],
                 query=models.FusionQuery(fusion=models.Fusion.RRF),
+                query_filter=query_filter,
                 limit=limit,
                 with_payload=True,
             )
@@ -145,7 +145,7 @@ def search_enterprise_knowledge(
                 )
             except Exception as named_err:
                 # Fallback for collections with unnamed single vector (e.g. legacy enterprise_rag)
-                logfire.info(f"Named 'dense' vector query failed ({named_err}), falling back to unnamed vector.")
+                logfire.info("Named vector unavailable, trying unnamed vector", error_type=type(named_err).__name__)
                 response = client.query_points(
                     collection_name=collection,
                     query=dense_vector,
@@ -184,6 +184,6 @@ def search_enterprise_knowledge(
         return results
 
     except Exception as e:
-        logfire.error(f"❌ Qdrant Search Failed on {collection}: {e}")
+        logfire.error("Qdrant search failed", error_type=type(e).__name__)
         # A failed search must not be reported as evidence that the answer is absent.
         raise RuntimeError("Knowledge index query failed.") from e

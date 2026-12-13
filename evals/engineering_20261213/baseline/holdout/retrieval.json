@@ -1,0 +1,498 @@
+{
+  "inputs": {
+    "indexed": {
+      "old.txt": [
+        "Retired Oriole restore revision B used an unsigned approval and the command oriolectl check. This archived process was discontinued."
+      ],
+      "archive.md": [
+        "Retention schedule for Oriole compliance data. The flint ledger is retained for 67 days. The public registry is retained for 11 days."
+      ],
+      "east.txt": [
+        "Under the Oriole capacity plan the east ingress pool reserves 8 replicas. The test pool reserves 3 replicas."
+      ],
+      "sla.docx": [
+        "Service desk escalation matrix, Oriole. The amber docket is assigned to the Willow group. Acknowledgment is required within 26 minutes. The red docket is assigned to Elm."
+      ],
+      "broker.txt": [
+        "The Oriole notification broker sends alerts to queue nimbus. It listens on TCP port 8481. A worker uses the orchid register to track retries."
+      ],
+      "restore.md": [
+        "Approved Oriole restore instructions, revision C. Run `oriolectl restore verify --scope internal` to validate a restore. Restores require a signed recovery note. This replaces revision B."
+      ],
+      "mirror.pptx": [
+        "In the legacy Linnet platform, timed out exports go to the amber docket. The duty owner is Birch. Its west ingress uses 15 replicas."
+      ],
+      "queue.md": [
+        "Oriole queue maintenance. Queue nimbus is drained by the Junco service. Acknowledged entries expire after 39 hours. Queue stratus uses service Robin."
+      ],
+      "change.html": [
+        "The Oriole storage change process first requires clearance from the Bluebell board. Approved changes are registered in the flint ledger. Restore requests follow a different policy."
+      ],
+      "export.md": [
+        "Oriole Kubernetes incident response policy revision 6. When a workload export fails, the controller files an incident in the amber docket. The controller attempts delivery every 47 seconds. Operators inspect failed exports with `oriolectl exports list --failed`. Never use this command for snapshot restoration."
+      ],
+      "west.pdf": [
+        "Oriole capacity schedule. The west ingress pool reserves 13 replicas. The maximum\nnumber of concurrent connections is 750."
+      ]
+    },
+    "count": 11,
+    "missing_sources": []
+  },
+  "rows": [
+    {
+      "id": "q1",
+      "http": 200,
+      "ms": 73.11,
+      "final": [
+        "export.md"
+      ],
+      "status": "Found 1 relevant technical context units.",
+      "raw": [
+        "export.md",
+        "broker.txt",
+        "west.pdf",
+        "queue.md",
+        "mirror.pptx",
+        "east.txt",
+        "archive.md",
+        "old.txt",
+        "change.html",
+        "restore.md",
+        "sla.docx"
+      ],
+      "search_ms": 59.66,
+      "rank_ms": 5.73
+    },
+    {
+      "id": "q2",
+      "http": 200,
+      "ms": 119.63,
+      "final": [
+        "export.md"
+      ],
+      "status": "Found 1 relevant technical context units.",
+      "raw": [
+        "export.md",
+        "old.txt",
+        "west.pdf",
+        "mirror.pptx",
+        "restore.md",
+        "broker.txt",
+        "east.txt",
+        "queue.md",
+        "archive.md",
+        "sla.docx",
+        "change.html"
+      ],
+      "search_ms": 107.37,
+      "rank_ms": 5.9
+    },
+    {
+      "id": "q3",
+      "http": 200,
+      "ms": 80.61,
+      "final": [
+        "export.md"
+      ],
+      "status": "Found 1 relevant technical context units.",
+      "raw": [
+        "export.md",
+        "queue.md",
+        "sla.docx",
+        "broker.txt",
+        "west.pdf",
+        "old.txt",
+        "mirror.pptx",
+        "archive.md",
+        "change.html",
+        "east.txt",
+        "restore.md"
+      ],
+      "search_ms": 67.62,
+      "rank_ms": 7.06
+    },
+    {
+      "id": "q4",
+      "http": 200,
+      "ms": 188.5,
+      "final": [
+        "west.pdf",
+        "east.txt"
+      ],
+      "status": "Found 2 relevant technical context units.",
+      "raw": [
+        "east.txt",
+        "west.pdf",
+        "archive.md",
+        "change.html",
+        "mirror.pptx",
+        "old.txt",
+        "queue.md",
+        "broker.txt",
+        "sla.docx",
+        "restore.md",
+        "export.md"
+      ],
+      "search_ms": 172.77,
+      "rank_ms": 6.89
+    },
+    {
+      "id": "q5",
+      "http": 200,
+      "ms": 112.48,
+      "final": [
+        "change.html"
+      ],
+      "status": "Found 1 relevant technical context units.",
+      "raw": [
+        "change.html",
+        "archive.md",
+        "old.txt",
+        "broker.txt",
+        "queue.md",
+        "restore.md",
+        "east.txt",
+        "sla.docx",
+        "west.pdf",
+        "export.md",
+        "mirror.pptx"
+      ],
+      "search_ms": 98.65,
+      "rank_ms": 6.87
+    },
+    {
+      "id": "q6",
+      "http": 200,
+      "ms": 101.18,
+      "final": [
+        "change.html"
+      ],
+      "status": "Found 1 relevant technical context units.",
+      "raw": [
+        "change.html",
+        "archive.md",
+        "west.pdf",
+        "old.txt",
+        "east.txt",
+        "queue.md",
+        "sla.docx",
+        "broker.txt",
+        "restore.md",
+        "export.md",
+        "mirror.pptx"
+      ],
+      "search_ms": 87.49,
+      "rank_ms": 6.83
+    },
+    {
+      "id": "q7",
+      "http": 200,
+      "ms": 97.75,
+      "final": [
+        "change.html"
+      ],
+      "status": "Found 1 relevant technical context units.",
+      "raw": [
+        "change.html",
+        "old.txt",
+        "restore.md",
+        "export.md",
+        "archive.md",
+        "west.pdf",
+        "east.txt",
+        "sla.docx",
+        "queue.md",
+        "broker.txt",
+        "mirror.pptx"
+      ],
+      "search_ms": 83.36,
+      "rank_ms": 7.32
+    },
+    {
+      "id": "q8",
+      "http": 200,
+      "ms": 105.9,
+      "final": [
+        "broker.txt"
+      ],
+      "status": "Found 1 relevant technical context units.",
+      "raw": [
+        "broker.txt",
+        "queue.md",
+        "sla.docx",
+        "export.md",
+        "west.pdf",
+        "east.txt",
+        "old.txt",
+        "archive.md",
+        "change.html",
+        "restore.md",
+        "mirror.pptx"
+      ],
+      "search_ms": 91.68,
+      "rank_ms": 7.68
+    },
+    {
+      "id": "q9",
+      "http": 200,
+      "ms": 125.21,
+      "final": [
+        "broker.txt",
+        "queue.md"
+      ],
+      "status": "Found 2 relevant technical context units.",
+      "raw": [
+        "broker.txt",
+        "queue.md",
+        "west.pdf",
+        "sla.docx",
+        "mirror.pptx",
+        "east.txt",
+        "export.md",
+        "archive.md",
+        "old.txt",
+        "change.html",
+        "restore.md"
+      ],
+      "search_ms": 106.61,
+      "rank_ms": 7.3
+    },
+    {
+      "id": "q10",
+      "http": 200,
+      "ms": 105.75,
+      "final": [
+        "restore.md",
+        "old.txt"
+      ],
+      "status": "Found 2 relevant technical context units.",
+      "raw": [
+        "restore.md",
+        "old.txt",
+        "export.md",
+        "change.html",
+        "broker.txt",
+        "west.pdf",
+        "archive.md",
+        "queue.md",
+        "east.txt",
+        "sla.docx",
+        "mirror.pptx"
+      ],
+      "search_ms": 90.13,
+      "rank_ms": 8.45
+    },
+    {
+      "id": "q11",
+      "http": 200,
+      "ms": 151.49,
+      "final": [
+        "west.pdf"
+      ],
+      "status": "Found 1 relevant technical context units.",
+      "raw": [
+        "west.pdf",
+        "east.txt",
+        "mirror.pptx",
+        "queue.md",
+        "broker.txt",
+        "old.txt",
+        "archive.md",
+        "export.md",
+        "sla.docx",
+        "change.html",
+        "restore.md"
+      ],
+      "search_ms": 133.76,
+      "rank_ms": 8.56
+    },
+    {
+      "id": "q12",
+      "http": 200,
+      "ms": 121.64,
+      "final": [
+        "queue.md"
+      ],
+      "status": "Found 1 relevant technical context units.",
+      "raw": [
+        "queue.md",
+        "broker.txt",
+        "sla.docx",
+        "west.pdf",
+        "east.txt",
+        "export.md",
+        "change.html",
+        "archive.md",
+        "old.txt",
+        "restore.md",
+        "mirror.pptx"
+      ],
+      "search_ms": 105.56,
+      "rank_ms": 8.27
+    },
+    {
+      "id": "q13",
+      "http": 200,
+      "ms": 148.1,
+      "final": [
+        "broker.txt"
+      ],
+      "status": "Found 1 relevant technical context units.",
+      "raw": [
+        "broker.txt",
+        "west.pdf",
+        "old.txt",
+        "queue.md",
+        "east.txt",
+        "sla.docx",
+        "archive.md",
+        "export.md",
+        "change.html",
+        "restore.md",
+        "mirror.pptx"
+      ],
+      "search_ms": 133.53,
+      "rank_ms": 6.9
+    },
+    {
+      "id": "q14",
+      "http": 200,
+      "ms": 94.74,
+      "final": [
+        "restore.md"
+      ],
+      "status": "Found 1 relevant technical context units.",
+      "raw": [
+        "restore.md",
+        "broker.txt",
+        "old.txt",
+        "west.pdf",
+        "change.html",
+        "archive.md",
+        "east.txt",
+        "queue.md",
+        "sla.docx",
+        "export.md",
+        "mirror.pptx"
+      ],
+      "search_ms": 80.43,
+      "rank_ms": 7.4
+    },
+    {
+      "id": "q15",
+      "http": 200,
+      "ms": 94.66,
+      "final": [],
+      "status": "Insufficient context.",
+      "raw": [
+        "sla.docx",
+        "broker.txt",
+        "restore.md",
+        "queue.md",
+        "east.txt",
+        "export.md",
+        "archive.md",
+        "old.txt",
+        "west.pdf",
+        "mirror.pptx",
+        "change.html"
+      ],
+      "search_ms": 75.71,
+      "rank_ms": 9.88
+    }
+  ],
+  "rss_sample_peak_mib": 1343.37890625,
+  "cpu_seconds": 16.921875,
+  "fixture_sha256": "6ab753235063e1bae299541272a7be9280f195db52e924031970d618540eadbd",
+  "metrics": {
+    "raw@1": {
+      "recall": 0.7083333333333334,
+      "precision_fixed": 0.9166666666666666,
+      "precision_returned": 0.9166666666666666,
+      "hit": 0.9166666666666666,
+      "all": 0.5,
+      "rr": 0.9166666666666666,
+      "ndcg": 0.9166666666666666
+    },
+    "raw@3": {
+      "recall": 1.0,
+      "precision_fixed": 0.4722222222222222,
+      "precision_returned": 0.4722222222222222,
+      "hit": 1,
+      "all": 1,
+      "rr": 0.9444444444444444,
+      "ndcg": 0.9516433990956823
+    },
+    "raw@5": {
+      "recall": 1.0,
+      "precision_fixed": 0.2833333333333333,
+      "precision_returned": 0.2833333333333333,
+      "hit": 1,
+      "all": 1,
+      "rr": 0.9444444444444444,
+      "ndcg": 0.9516433990956823
+    },
+    "raw@10": {
+      "recall": 1.0,
+      "precision_fixed": 0.14166666666666666,
+      "precision_returned": 0.14166666666666666,
+      "hit": 1,
+      "all": 1,
+      "rr": 0.9444444444444444,
+      "ndcg": 0.9516433990956823
+    },
+    "final@1": {
+      "recall": 0.7083333333333334,
+      "precision_fixed": 0.9166666666666666,
+      "precision_returned": 0.9166666666666666,
+      "hit": 0.9166666666666666,
+      "all": 0.5,
+      "rr": 0.9166666666666666,
+      "ndcg": 0.9166666666666666
+    },
+    "final@3": {
+      "recall": 0.7916666666666666,
+      "precision_fixed": 0.3611111111111111,
+      "precision_returned": 0.875,
+      "hit": 0.9166666666666666,
+      "all": 0.6666666666666666,
+      "rr": 0.9166666666666666,
+      "ndcg": 0.8199534648580312
+    },
+    "final@5": {
+      "recall": 0.7916666666666666,
+      "precision_fixed": 0.21666666666666667,
+      "precision_returned": 0.875,
+      "hit": 0.9166666666666666,
+      "all": 0.6666666666666666,
+      "rr": 0.9166666666666666,
+      "ndcg": 0.8199534648580312
+    },
+    "final@10": {
+      "recall": 0.7916666666666666,
+      "precision_fixed": 0.10833333333333334,
+      "precision_returned": 0.875,
+      "hit": 0.9166666666666666,
+      "all": 0.6666666666666666,
+      "rr": 0.9166666666666666,
+      "ndcg": 0.8199534648580312
+    }
+  },
+  "latency_ms": {
+    "ms": {
+      "50": 105.9,
+      "95": 188.5,
+      "99": 188.5
+    },
+    "rank_ms": {
+      "50": 7.3,
+      "95": 9.88,
+      "99": 9.88
+    },
+    "search_ms": {
+      "50": 91.68,
+      "95": 172.77,
+      "99": 172.77
+    }
+  }
+}

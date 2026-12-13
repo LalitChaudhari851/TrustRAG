@@ -1,0 +1,289 @@
+{
+  "model": "qwen/qwen3.8-27b",
+  "routes": [
+    {
+      "route": "/query",
+      "id": "a01",
+      "http": 200,
+      "ms": 6700.26,
+      "request_or_stream_open_ms": 641.8,
+      "model_used": "qwen/qwen3.8-27b",
+      "guard_model_used": "openai/gpt-oss-20b",
+      "usage": {
+        "prompt_tokens": 178,
+        "completion_tokens": 14,
+        "total_tokens": 192
+      },
+      "time_to_first_token_ms": null,
+      "cited_source_ids": [
+        "ea5e9350-4c43-5eeb-9e90-a75218dc95fa"
+      ],
+      "invalid_citation_numbers": [],
+      "status": "Found 1 relevant technical context units.",
+      "answer": "Alder keeps rejected manifests for 37 hours [1].",
+      "cited_sources": [
+        "admission.md"
+      ],
+      "expected_facts": [
+        "37 hours"
+      ],
+      "expected_sources": [
+        "admission.md"
+      ],
+      "facts_present": true,
+      "gold_source_cited": true
+    },
+    {
+      "route": "/query",
+      "id": "a02",
+      "http": 200,
+      "ms": 4646.81,
+      "request_or_stream_open_ms": 360.8,
+      "model_used": "qwen/qwen3.8-27b",
+      "guard_model_used": "openai/gpt-oss-20b",
+      "usage": {
+        "prompt_tokens": 183,
+        "completion_tokens": 30,
+        "total_tokens": 213
+      },
+      "time_to_first_token_ms": null,
+      "cited_source_ids": [
+        "ea5e9350-4c43-5eeb-9e90-a75218dc95fa"
+      ],
+      "invalid_citation_numbers": [],
+      "status": "Found 1 relevant technical context units.",
+      "answer": "The exact command for inspecting manifests rejected in the `atlas` namespace is `alderctl quarantine list --namespace atlas` [1].",
+      "cited_sources": [
+        "admission.md"
+      ],
+      "expected_facts": [
+        "alderctl quarantine list --namespace atlas"
+      ],
+      "expected_sources": [
+        "admission.md"
+      ],
+      "facts_present": true,
+      "gold_source_cited": true
+    },
+    {
+      "route": "/query",
+      "id": "a04",
+      "http": 200,
+      "ms": 3350.71,
+      "request_or_stream_open_ms": 201.2,
+      "model_used": "qwen/qwen3.8-27b",
+      "guard_model_used": "openai/gpt-oss-20b",
+      "usage": {
+        "prompt_tokens": 179,
+        "completion_tokens": 23,
+        "total_tokens": 202
+      },
+      "time_to_first_token_ms": null,
+      "cited_source_ids": [
+        "9c81a3e3-b205-5388-9e2b-28daee5b9239"
+      ],
+      "invalid_citation_numbers": [],
+      "status": "Found 1 relevant technical context units.",
+      "answer": "Operators pause Alder node drains by setting the `driftGate` field to `amber` [1].",
+      "cited_sources": [
+        "drain.html"
+      ],
+      "expected_facts": [
+        "driftGate",
+        "amber"
+      ],
+      "expected_sources": [
+        "drain.html"
+      ],
+      "facts_present": true,
+      "gold_source_cited": true
+    },
+    {
+      "route": "/v1/chat/stream",
+      "id": "a03",
+      "http": 200,
+      "ms": 3909.44,
+      "request_or_stream_open_ms": 151.6,
+      "events": [
+        "status",
+        "status",
+        "sources",
+        "status",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "done"
+      ],
+      "error_code": null,
+      "model_used": "qwen/qwen3.8-27b",
+      "guard_model_used": "openai/gpt-oss-20b",
+      "usage": {
+        "prompt_tokens": 183,
+        "completion_tokens": 21,
+        "total_tokens": 204
+      },
+      "time_to_first_token_ms": 3292,
+      "cited_source_ids": [
+        "9c81a3e3-b205-5388-9e2b-28daee5b9239"
+      ],
+      "invalid_citation_numbers": [],
+      "status": null,
+      "answer": "The delay separating a drain decision from batch eviction in Alder is 73 seconds [1].",
+      "cited_sources": [
+        "drain.html"
+      ],
+      "expected_facts": [
+        "73 seconds"
+      ],
+      "expected_sources": [
+        "drain.html"
+      ],
+      "facts_present": true,
+      "gold_source_cited": true
+    },
+    {
+      "route": "/v1/chat/stream",
+      "id": "a05",
+      "http": 200,
+      "ms": 3281.96,
+      "request_or_stream_open_ms": 133.9,
+      "events": [
+        "status",
+        "status",
+        "sources",
+        "status",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "done"
+      ],
+      "error_code": null,
+      "model_used": "qwen/qwen3.8-27b",
+      "guard_model_used": "openai/gpt-oss-20b",
+      "usage": {
+        "prompt_tokens": 180,
+        "completion_tokens": 20,
+        "total_tokens": 200
+      },
+      "time_to_first_token_ms": 2633,
+      "cited_source_ids": [
+        "4a872a52-15f3-551e-9c69-fc195a0fcb92"
+      ],
+      "invalid_citation_numbers": [],
+      "status": null,
+      "answer": "The **cobalt** digest must be checked before Alder replays a snapshot [1].",
+      "cited_sources": [
+        "restore.docx"
+      ],
+      "expected_facts": [
+        "cobalt"
+      ],
+      "expected_sources": [
+        "restore.docx"
+      ],
+      "facts_present": true,
+      "gold_source_cited": true
+    },
+    {
+      "route": "/v1/chat/stream",
+      "id": "a06",
+      "http": 200,
+      "ms": 2845.65,
+      "request_or_stream_open_ms": 86.8,
+      "events": [
+        "status",
+        "status",
+        "sources",
+        "status",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "token",
+        "done"
+      ],
+      "error_code": null,
+      "model_used": "qwen/qwen3.8-27b",
+      "guard_model_used": "openai/gpt-oss-20b",
+      "usage": {
+        "prompt_tokens": 177,
+        "completion_tokens": 19,
+        "total_tokens": 196
+      },
+      "time_to_first_token_ms": 2347,
+      "cited_source_ids": [
+        "4a872a52-15f3-551e-9c69-fc195a0fcb92"
+      ],
+      "invalid_citation_numbers": [],
+      "status": null,
+      "answer": "The ledger holding Alder restore verification records is the **quartz ledger** [1].",
+      "cited_sources": [
+        "restore.docx"
+      ],
+      "expected_facts": [
+        "quartz"
+      ],
+      "expected_sources": [
+        "restore.docx"
+      ],
+      "facts_present": true,
+      "gold_source_cited": true
+    }
+  ],
+  "async_json": {
+    "valid": true,
+    "model": "qwen/qwen3.8-27b",
+    "usage": {
+      "prompt_tokens": 22,
+      "completion_tokens": 11,
+      "total_tokens": 33
+    }
+  },
+  "indexed_sources": 16
+}

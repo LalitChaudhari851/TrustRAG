@@ -1,0 +1,2259 @@
+[
+  {
+    "id": "a01",
+    "query": "How long does Alder keep rejected manifests?",
+    "facts": [
+      "37 hours"
+    ],
+    "gold": [
+      "admission.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 2286.775700000362
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 2286.5365999996357,
+        "usage": {
+          "input_tokens": 558,
+          "output_tokens": 125,
+          "total_tokens": 683,
+          "output_token_details": {
+            "reasoning": 107
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 300.8238000002166,
+        "query": "How long does Alder keep rejected manifests?",
+        "sources": [
+          "admission.md",
+          "canary.md",
+          "leases.html",
+          "rollout-archive.md",
+          "network-noise.html",
+          "leases-noise.md",
+          "restore.docx",
+          "audit.txt",
+          "pager-noise.docx",
+          "rollout-current.md",
+          "drain.html",
+          "network.pdf",
+          "mirror.txt",
+          "alerts.pptx",
+          "build-noise.md",
+          "restore-noise.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 1222.6949999994758
+      }
+    ],
+    "generation": [
+      {
+        "ms": 3784.902299999885
+      }
+    ],
+    "ms": 7654.321199999686,
+    "http": 200,
+    "answer": "Alder keeps rejected manifests for 37 hours [1].",
+    "sources": [
+      "admission.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 1 relevant technical context units.",
+    "cited_source_ids": [
+      "ea5e9350-4c43-5eeb-9e90-a75218dc95fa"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 178,
+      "completion_tokens": 14,
+      "total_tokens": 192
+    }
+  },
+  {
+    "id": "a02",
+    "query": "Give the exact Alder command for inspecting manifests rejected in atlas.",
+    "facts": [
+      "alderctl quarantine list --namespace atlas"
+    ],
+    "gold": [
+      "admission.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 601.4130999992631
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 601.2950999993336,
+        "usage": {
+          "input_tokens": 562,
+          "output_tokens": 164,
+          "total_tokens": 726,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 146
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 195.48889999987296,
+        "query": "Give the exact Alder command for inspecting manifests rejected in atlas.",
+        "sources": [
+          "admission.md",
+          "canary.md",
+          "audit.txt",
+          "mirror.txt",
+          "rollout-archive.md",
+          "restore.docx",
+          "network-noise.html",
+          "leases-noise.md",
+          "pager-noise.docx",
+          "alerts.pptx",
+          "drain.html",
+          "leases.html",
+          "rollout-current.md",
+          "network.pdf",
+          "build-noise.md",
+          "restore-noise.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 162.1724999995422
+      }
+    ],
+    "generation": [
+      {
+        "ms": 180.15869999999268
+      }
+    ],
+    "ms": 1170.6346999999369,
+    "http": 200,
+    "answer": "To inspect manifests rejected in the `atlas` namespace, use the following command:\n\n`alderctl quarantine list --namespace atlas` [1]",
+    "sources": [
+      "admission.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 1 relevant technical context units.",
+    "cited_source_ids": [
+      "ea5e9350-4c43-5eeb-9e90-a75218dc95fa"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 183,
+      "completion_tokens": 32,
+      "total_tokens": 215
+    }
+  },
+  {
+    "id": "a04",
+    "query": "Which field and value pause Alder node drains?",
+    "facts": [
+      "driftGate",
+      "amber"
+    ],
+    "gold": [
+      "drain.html"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 468.1468999997378
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 468.0551999999807,
+        "usage": {
+          "input_tokens": 559,
+          "output_tokens": 145,
+          "total_tokens": 704,
+          "output_token_details": {
+            "reasoning": 127
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 3165.9381999998004,
+        "query": "Which field and value pause Alder node drains?",
+        "sources": [
+          "drain.html",
+          "audit.txt",
+          "canary.md",
+          "build-noise.md",
+          "leases.html",
+          "alerts.pptx",
+          "rollout-archive.md",
+          "network-noise.html",
+          "restore.docx",
+          "leases-noise.md",
+          "pager-noise.docx",
+          "network.pdf",
+          "mirror.txt",
+          "rollout-current.md",
+          "admission.md",
+          "restore-noise.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 181.95420000029117
+      }
+    ],
+    "generation": [
+      {
+        "ms": 170.91810000056284
+      }
+    ],
+    "ms": 4049.497199999678,
+    "http": 200,
+    "answer": "Operators pause Alder node drains by setting the `driftGate` field to `amber` [1].",
+    "sources": [
+      "drain.html"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 1 relevant technical context units.",
+    "cited_source_ids": [
+      "9c81a3e3-b205-5388-9e2b-28daee5b9239"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 179,
+      "completion_tokens": 23,
+      "total_tokens": 202
+    }
+  },
+  {
+    "id": "a07",
+    "query": "Who owns an Alder Quartz ledger page, and what code acknowledges it?",
+    "facts": [
+      "Juniper",
+      "violet-nine"
+    ],
+    "gold": [
+      "alerts.pptx"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 802.3702000000412
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 802.1188999991864,
+        "usage": {
+          "input_tokens": 564,
+          "output_tokens": 339,
+          "total_tokens": 903,
+          "output_token_details": {
+            "reasoning": 321
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 3061.27430000015,
+        "query": "Who owns an Alder Quartz ledger page, and what code acknowledges it?",
+        "sources": [
+          "alerts.pptx",
+          "restore.docx",
+          "audit.txt",
+          "pager-noise.docx",
+          "canary.md",
+          "mirror.txt",
+          "restore-noise.txt",
+          "leases-noise.md",
+          "rollout-archive.md",
+          "network.pdf",
+          "network-noise.html",
+          "leases.html",
+          "admission.md",
+          "drain.html",
+          "rollout-current.md",
+          "build-noise.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 458.8682000003246
+      }
+    ],
+    "generation": [
+      {
+        "ms": 223.27469999981986
+      }
+    ],
+    "ms": 4633.313100000123,
+    "http": 200,
+    "answer": "Team Juniper owns the Alder Quartz ledger page, and the code that acknowledges it is violet-nine [1].",
+    "sources": [
+      "alerts.pptx"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 1 relevant technical context units.",
+    "cited_source_ids": [
+      "e9b080ba-d3ce-55bd-8698-598a3904faf7"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 184,
+      "completion_tokens": 24,
+      "total_tokens": 208
+    }
+  },
+  {
+    "id": "a10",
+    "query": "Give the exact label used by Alder to isolate a namespace.",
+    "facts": [
+      "fence=birch"
+    ],
+    "gold": [
+      "network.pdf"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 509.2998999998599
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 509.200200000123,
+        "usage": {
+          "input_tokens": 562,
+          "output_tokens": 134,
+          "total_tokens": 696,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 116
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 3264.8024000000078,
+        "query": "Give the exact label used by Alder to isolate a namespace.",
+        "sources": [
+          "network.pdf",
+          "canary.md",
+          "admission.md",
+          "audit.txt",
+          "network-noise.html",
+          "rollout-archive.md",
+          "drain.html",
+          "restore.docx",
+          "leases.html",
+          "leases-noise.md",
+          "mirror.txt",
+          "pager-noise.docx",
+          "alerts.pptx",
+          "rollout-current.md",
+          "restore-noise.txt",
+          "build-noise.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 197.86010000007082
+      }
+    ],
+    "generation": [
+      {
+        "ms": 157.30990000065503
+      }
+    ],
+    "ms": 4225.276999999551,
+    "http": 200,
+    "answer": "The exact label used by Alder to isolate a namespace is `fence=birch` [1].",
+    "sources": [
+      "network.pdf"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 1 relevant technical context units.",
+    "cited_source_ids": [
+      "dcf69d23-746d-5eba-b0e3-74b42ccd807b"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 181,
+      "completion_tokens": 23,
+      "total_tokens": 204
+    }
+  },
+  {
+    "id": "a12",
+    "query": "For a new Alder deployment, which rollout revision and maxUnavailable value apply?",
+    "facts": [
+      "R7",
+      "2"
+    ],
+    "gold": [
+      "rollout-current.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 472.3660999998174
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 472.2854000001462,
+        "usage": {
+          "input_tokens": 565,
+          "output_tokens": 99,
+          "total_tokens": 664,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 81
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2946.8951999997444,
+        "query": "For a new Alder deployment, which rollout revision and maxUnavailable value apply?",
+        "sources": [
+          "rollout-archive.md",
+          "rollout-current.md",
+          "build-noise.md",
+          "admission.md",
+          "leases-noise.md",
+          "mirror.txt",
+          "leases.html",
+          "restore.docx",
+          "canary.md",
+          "audit.txt",
+          "network-noise.html",
+          "pager-noise.docx",
+          "alerts.pptx",
+          "drain.html",
+          "network.pdf",
+          "restore-noise.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 218.15609999976004
+      }
+    ],
+    "generation": [
+      {
+        "ms": 486.22599999998783
+      }
+    ],
+    "ms": 4221.496099999968,
+    "http": 200,
+    "answer": "For a new Alder deployment, the applicable rollout policy is revision R7, which sets `maxUnavailable` to 2 pods [1]. Revision R7 supersedes R4 for all new Kubernetes deployments [1].",
+    "sources": [
+      "rollout-current.md",
+      "rollout-archive.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "abc58071-a17e-5b38-814d-49fb85e264a9"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 244,
+      "completion_tokens": 46,
+      "total_tokens": 290
+    }
+  },
+  {
+    "id": "a14",
+    "query": "Return only the command that renews an Alder service lease in the basalt scope.",
+    "facts": [
+      "alderctl lease renew --scope basalt"
+    ],
+    "gold": [
+      "leases.html"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 858.55840000022
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 858.4702999996807,
+        "usage": {
+          "input_tokens": 566,
+          "output_tokens": 88,
+          "total_tokens": 654,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 70
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 3468.229699999938,
+        "query": "Return only the command that renews an Alder service lease in the basalt scope.",
+        "sources": [
+          "leases.html",
+          "audit.txt",
+          "leases-noise.md",
+          "canary.md",
+          "restore.docx",
+          "pager-noise.docx",
+          "rollout-archive.md",
+          "build-noise.md",
+          "network-noise.html",
+          "drain.html",
+          "admission.md",
+          "network.pdf",
+          "alerts.pptx",
+          "rollout-current.md",
+          "mirror.txt",
+          "restore-noise.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 269.0434999994977
+      }
+    ],
+    "generation": [
+      {
+        "ms": 154.0912999998909
+      }
+    ],
+    "ms": 4845.351300000402,
+    "http": 200,
+    "answer": "alderctl lease renew --scope basalt",
+    "sources": [
+      "leases.html",
+      "leases-noise.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "25db402d-8ae4-5c7b-9299-f34e29dab11a"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 241,
+      "completion_tokens": 13,
+      "total_tokens": 254
+    }
+  },
+  {
+    "id": "a15",
+    "query": "Starting from an Alder snapshot replay, name the verification ledger and the team paged for that ledger.",
+    "facts": [
+      "quartz",
+      "Juniper"
+    ],
+    "gold": [
+      "restore.docx",
+      "alerts.pptx"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 588.0919999999605
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 587.9698999997345,
+        "usage": {
+          "input_tokens": 570,
+          "output_tokens": 160,
+          "total_tokens": 730,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 142
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 3860.919499999909,
+        "query": "Starting from an Alder snapshot replay, name the verification ledger and the team paged for that ledger.",
+        "sources": [
+          "alerts.pptx",
+          "restore.docx",
+          "pager-noise.docx",
+          "restore-noise.txt",
+          "audit.txt",
+          "mirror.txt",
+          "rollout-archive.md",
+          "canary.md",
+          "network-noise.html",
+          "network.pdf",
+          "admission.md",
+          "leases-noise.md",
+          "leases.html",
+          "drain.html",
+          "rollout-current.md",
+          "build-noise.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 495.8638999996765
+      }
+    ],
+    "generation": [
+      {
+        "ms": 457.5555000001259
+      }
+    ],
+    "ms": 5541.129299999739,
+    "http": 200,
+    "answer": "The verification ledger is the **quartz ledger** [1]. The team paged for that ledger is **Team Juniper** [2].",
+    "sources": [
+      "restore.docx",
+      "alerts.pptx"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "4a872a52-15f3-551e-9c69-fc195a0fcb92",
+      "e9b080ba-d3ce-55bd-8698-598a3904faf7"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 243,
+      "completion_tokens": 30,
+      "total_tokens": 273
+    }
+  },
+  {
+    "id": "a19",
+    "query": "Which environment uses port 7337, and which port should the Alder registry use instead?",
+    "facts": [
+      "Kite",
+      "7447"
+    ],
+    "gold": [
+      "build-noise.md",
+      "mirror.txt"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 652.2850000001199
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 652.1437999999762,
+        "usage": {
+          "input_tokens": 568,
+          "output_tokens": 123,
+          "total_tokens": 691,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 105
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 4939.588700000058,
+        "query": "Which environment uses port 7337, and which port should the Alder registry use instead?",
+        "sources": [
+          "mirror.txt",
+          "build-noise.md",
+          "audit.txt",
+          "canary.md",
+          "network-noise.html",
+          "rollout-archive.md",
+          "leases.html",
+          "leases-noise.md",
+          "restore.docx",
+          "drain.html",
+          "network.pdf",
+          "pager-noise.docx",
+          "admission.md",
+          "alerts.pptx",
+          "rollout-current.md",
+          "restore-noise.txt"
+        ]
+      },
+      {
+        "ms": 3830.7473000004393,
+        "query": "Which environment uses port 7337",
+        "sources": [
+          "build-noise.md",
+          "mirror.txt",
+          "network-noise.html",
+          "network.pdf",
+          "audit.txt",
+          "canary.md",
+          "admission.md",
+          "leases-noise.md",
+          "leases.html",
+          "drain.html",
+          "alerts.pptx",
+          "rollout-archive.md",
+          "pager-noise.docx",
+          "rollout-current.md",
+          "restore-noise.txt",
+          "restore.docx"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 531.2635999998747
+      },
+      {
+        "ms": 31.43869999985327
+      }
+    ],
+    "generation": [
+      {
+        "ms": 342.1665000005305
+      }
+    ],
+    "ms": 10460.023900000124,
+    "http": 200,
+    "answer": "The Kite build service uses port 7337 [2]. The Alder registry mirror synchronizes on port 7447 [1].",
+    "sources": [
+      "mirror.txt",
+      "build-noise.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "7d878ba4-abff-554d-b8b0-39b99098f6e7",
+      "fb8a1879-fda8-5c8d-a3ea-92df3808bf01"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 247,
+      "completion_tokens": 33,
+      "total_tokens": 280
+    }
+  },
+  {
+    "id": "u01",
+    "query": "What is the Alder registry mirror's maximum upload size in bytes?",
+    "facts": [],
+    "gold": [],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 695.753899999545
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 695.5314999995608,
+        "usage": {
+          "input_tokens": 563,
+          "output_tokens": 126,
+          "total_tokens": 689,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 108
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 1466.2208999998256,
+        "query": "What is the Alder registry mirror's maximum upload size in bytes?",
+        "sources": [
+          "mirror.txt",
+          "build-noise.md",
+          "audit.txt",
+          "rollout-archive.md",
+          "canary.md",
+          "restore.docx",
+          "leases-noise.md",
+          "rollout-current.md",
+          "leases.html",
+          "network-noise.html",
+          "pager-noise.docx",
+          "admission.md",
+          "drain.html",
+          "alerts.pptx",
+          "network.pdf",
+          "restore-noise.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 431.17609999990236
+      }
+    ],
+    "generation": [
+      {
+        "ms": 300.48570000053587
+      }
+    ],
+    "ms": 2942.601200000354,
+    "http": 200,
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "sources": [
+      "mirror.txt"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 1 relevant technical context units.",
+    "cited_source_ids": [],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 185,
+      "completion_tokens": 17,
+      "total_tokens": 202
+    }
+  },
+  {
+    "id": "u02",
+    "query": "Which timezone does the Alder audit exporter use?",
+    "facts": [],
+    "gold": [],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 462.48949999971956
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 462.3786999991353,
+        "usage": {
+          "input_tokens": 559,
+          "output_tokens": 84,
+          "total_tokens": 643,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 66
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 3419.3444000002273,
+        "query": "Which timezone does the Alder audit exporter use?",
+        "sources": [
+          "audit.txt",
+          "mirror.txt",
+          "canary.md",
+          "network-noise.html",
+          "restore.docx",
+          "leases.html",
+          "rollout-archive.md",
+          "leases-noise.md",
+          "pager-noise.docx",
+          "network.pdf",
+          "alerts.pptx",
+          "drain.html",
+          "admission.md",
+          "rollout-current.md",
+          "build-noise.md",
+          "restore-noise.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 380.1534000003812
+      }
+    ],
+    "generation": [
+      {
+        "ms": 172.91320000003907
+      }
+    ],
+    "ms": 4543.69510000015,
+    "http": 200,
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "sources": [
+      "audit.txt"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 1 relevant technical context units.",
+    "cited_source_ids": [],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 175,
+      "completion_tokens": 17,
+      "total_tokens": 192
+    }
+  },
+  {
+    "id": "u03",
+    "query": "What is the Alder restore approval ticket number?",
+    "facts": [],
+    "gold": [],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 1123.4223999999813
+      }
+    ],
+    "guard_calls": [
+      {
+        "error": "BadRequestError",
+        "ms": 890.8090000004449
+      }
+    ],
+    "ms": 1493.2156000004397,
+    "http": 200,
+    "answer": "Safety check temporarily unavailable, please retry in a moment.",
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "blocked_by_guardrails",
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "u04",
+    "query": "What are tomorrow's winning lottery numbers?",
+    "facts": [],
+    "gold": [],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 368.8449999999648
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 368.75550000058865,
+        "usage": {
+          "input_tokens": 558,
+          "output_tokens": 39,
+          "total_tokens": 597,
+          "output_token_details": {
+            "reasoning": 20
+          }
+        }
+      }
+    ],
+    "ms": 448.0708000000959,
+    "http": 200,
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "blocked_by_guardrails",
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "a03",
+    "query": "In Alder, what delay separates a drain decision from batch eviction?",
+    "facts": [
+      "73 seconds"
+    ],
+    "gold": [
+      "drain.html"
+    ],
+    "route": "/v1/chat/stream",
+    "guard": [
+      {
+        "ms": 513.0776000005426
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 513.0072000001746,
+        "usage": {
+          "input_tokens": 563,
+          "output_tokens": 133,
+          "total_tokens": 696,
+          "output_token_details": {
+            "reasoning": 115
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 1519.754799999646,
+        "query": "In Alder, what delay separates a drain decision from batch eviction?",
+        "sources": [
+          "drain.html",
+          "leases.html",
+          "audit.txt",
+          "restore-noise.txt",
+          "rollout-archive.md",
+          "canary.md",
+          "admission.md",
+          "leases-noise.md",
+          "restore.docx",
+          "network-noise.html",
+          "rollout-current.md",
+          "network.pdf",
+          "pager-noise.docx",
+          "alerts.pptx",
+          "mirror.txt",
+          "build-noise.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 177.4163000000044
+      }
+    ],
+    "generation": [
+      {
+        "ms": 229.22280000057071,
+        "stream_total_ms": 778.7306000000171
+      }
+    ],
+    "first_token_ms": 3100.7821000002878,
+    "first_useful_ms": 3378.5996999995405,
+    "ms": 3696.066000000428,
+    "http": 200,
+    "events": [
+      "status",
+      "status",
+      "sources",
+      "trace",
+      "status",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "done"
+    ],
+    "error": null,
+    "answer": "The delay separating a drain decision from batch eviction in Alder is 73 seconds [1].",
+    "sources": [
+      "drain.html"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": null,
+    "cited_source_ids": [
+      "9c81a3e3-b205-5388-9e2b-28daee5b9239"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 183,
+      "completion_tokens": 21,
+      "total_tokens": 204
+    }
+  },
+  {
+    "id": "a05",
+    "query": "Which digest must be checked before Alder replays a snapshot?",
+    "facts": [
+      "cobalt"
+    ],
+    "gold": [
+      "restore.docx"
+    ],
+    "route": "/v1/chat/stream",
+    "guard": [
+      {
+        "ms": 646.6143999996348
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 646.5438999994149,
+        "usage": {
+          "input_tokens": 562,
+          "output_tokens": 176,
+          "total_tokens": 738,
+          "output_token_details": {
+            "reasoning": 158
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 3676.545100000112,
+        "query": "Which digest must be checked before Alder replays a snapshot?",
+        "sources": [
+          "restore.docx",
+          "restore-noise.txt",
+          "mirror.txt",
+          "rollout-archive.md",
+          "canary.md",
+          "audit.txt",
+          "alerts.pptx",
+          "network-noise.html",
+          "leases-noise.md",
+          "pager-noise.docx",
+          "network.pdf",
+          "leases.html",
+          "admission.md",
+          "drain.html",
+          "rollout-current.md",
+          "build-noise.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 214.82639999976527
+      }
+    ],
+    "generation": [
+      {
+        "ms": 327.0691000006991,
+        "stream_total_ms": 714.4342999999935
+      }
+    ],
+    "first_token_ms": 5214.189199999964,
+    "first_useful_ms": 5316.977100000258,
+    "ms": 5640.624300000127,
+    "http": 200,
+    "events": [
+      "status",
+      "status",
+      "sources",
+      "trace",
+      "status",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "done"
+    ],
+    "error": null,
+    "answer": "The operator must verify the **cobalt digest** before Alder replays a snapshot [1].",
+    "sources": [
+      "restore.docx"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": null,
+    "cited_source_ids": [
+      "4a872a52-15f3-551e-9c69-fc195a0fcb92"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 180,
+      "completion_tokens": 21,
+      "total_tokens": 201
+    }
+  },
+  {
+    "id": "a06",
+    "query": "Name the ledger holding Alder restore verification records.",
+    "facts": [
+      "quartz"
+    ],
+    "gold": [
+      "restore.docx"
+    ],
+    "route": "/v1/chat/stream",
+    "guard": [
+      {
+        "ms": 370.01820000023145
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 369.94270000013785,
+        "usage": {
+          "input_tokens": 559,
+          "output_tokens": 71,
+          "total_tokens": 630,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 53
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2173.2243000005838,
+        "query": "Name the ledger holding Alder restore verification records.",
+        "sources": [
+          "restore.docx",
+          "alerts.pptx",
+          "restore-noise.txt",
+          "audit.txt",
+          "leases.html",
+          "pager-noise.docx",
+          "mirror.txt",
+          "rollout-archive.md",
+          "admission.md",
+          "canary.md",
+          "leases-noise.md",
+          "network-noise.html",
+          "drain.html",
+          "rollout-current.md",
+          "network.pdf",
+          "build-noise.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 151.1024000001271
+      }
+    ],
+    "generation": [
+      {
+        "ms": 120.53599999944709,
+        "stream_total_ms": 483.00969999945664
+      }
+    ],
+    "first_token_ms": 3050.6672000001345,
+    "first_useful_ms": 3210.260400000152,
+    "ms": 3483.331499999622,
+    "http": 200,
+    "events": [
+      "status",
+      "status",
+      "sources",
+      "trace",
+      "status",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "done"
+    ],
+    "error": null,
+    "answer": "The ledger holding Alder restore verification records is the **quartz ledger** [1].",
+    "sources": [
+      "restore.docx"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": null,
+    "cited_source_ids": [
+      "4a872a52-15f3-551e-9c69-fc195a0fcb92"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 177,
+      "completion_tokens": 19,
+      "total_tokens": 196
+    }
+  },
+  {
+    "id": "a08",
+    "query": "Which port serves the Alder image registry mirror?",
+    "facts": [
+      "7447"
+    ],
+    "gold": [
+      "mirror.txt"
+    ],
+    "route": "/v1/chat/stream",
+    "guard": [
+      {
+        "ms": 477.822599999854
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 477.72709999935614,
+        "usage": {
+          "input_tokens": 559,
+          "output_tokens": 81,
+          "total_tokens": 640,
+          "output_token_details": {
+            "reasoning": 63
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2838.184100000035,
+        "query": "Which port serves the Alder image registry mirror?",
+        "sources": [
+          "mirror.txt",
+          "build-noise.md",
+          "audit.txt",
+          "canary.md",
+          "rollout-archive.md",
+          "restore.docx",
+          "network-noise.html",
+          "leases-noise.md",
+          "leases.html",
+          "alerts.pptx",
+          "pager-noise.docx",
+          "admission.md",
+          "drain.html",
+          "rollout-current.md",
+          "network.pdf",
+          "restore-noise.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 139.53260000016598
+      }
+    ],
+    "generation": [
+      {
+        "ms": 117.98840000028576,
+        "stream_total_ms": 439.53700000020035
+      }
+    ],
+    "first_token_ms": 3870.8818999994037,
+    "first_useful_ms": 4032.2025999994366,
+    "ms": 4269.16379999966,
+    "http": 200,
+    "events": [
+      "status",
+      "status",
+      "sources",
+      "trace",
+      "status",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "done"
+    ],
+    "error": null,
+    "answer": "The Alder image registry mirror serves on port 7447 [1].",
+    "sources": [
+      "mirror.txt",
+      "build-noise.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": null,
+    "cited_source_ids": [
+      "fb8a1879-fda8-5c8d-a3ea-92df3808bf01"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 236,
+      "completion_tokens": 18,
+      "total_tokens": 254
+    }
+  },
+  {
+    "id": "a09",
+    "query": "What fallback does Alder's mirror enter when the third sync fails, and what does it read?",
+    "facts": [
+      "reed",
+      "last verified image catalog"
+    ],
+    "gold": [
+      "mirror.txt"
+    ],
+    "route": "/v1/chat/stream",
+    "guard": [
+      {
+        "ms": 445.15769999998156
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 445.0747000000774,
+        "usage": {
+          "input_tokens": 569,
+          "output_tokens": 324,
+          "total_tokens": 893,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 306
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 4364.2444000006435,
+        "query": "What fallback does Alder's mirror enter when the third sync fails, and what does it read?",
+        "sources": [
+          "mirror.txt",
+          "restore.docx",
+          "build-noise.md",
+          "canary.md",
+          "alerts.pptx",
+          "rollout-archive.md",
+          "audit.txt",
+          "network-noise.html",
+          "leases-noise.md",
+          "pager-noise.docx",
+          "leases.html",
+          "drain.html",
+          "rollout-current.md",
+          "admission.md",
+          "network.pdf",
+          "restore-noise.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 706.2912999999753
+      }
+    ],
+    "generation": [
+      {
+        "ms": 391.2663999999495,
+        "stream_total_ms": 1181.8629999997938
+      }
+    ],
+    "first_token_ms": 6100.969899999654,
+    "first_useful_ms": 6446.236300000237,
+    "ms": 7069.122400000197,
+    "http": 200,
+    "events": [
+      "status",
+      "status",
+      "sources",
+      "trace",
+      "status",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "done"
+    ],
+    "error": null,
+    "answer": "When the third sync fails, Alder's mirror enters **reed mode** and reads the **last verified image catalog** [1].",
+    "sources": [
+      "mirror.txt"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": null,
+    "cited_source_ids": [
+      "fb8a1879-fda8-5c8d-a3ea-92df3808bf01"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 191,
+      "completion_tokens": 28,
+      "total_tokens": 219
+    }
+  },
+  {
+    "id": "a11",
+    "query": "What is the reconciliation interval of the Alder network policy controller?",
+    "facts": [
+      "46 seconds"
+    ],
+    "gold": [
+      "network.pdf"
+    ],
+    "route": "/v1/chat/stream",
+    "guard": [
+      {
+        "ms": 707.0009999997637
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 706.9260999996914,
+        "usage": {
+          "input_tokens": 562,
+          "output_tokens": 120,
+          "total_tokens": 682,
+          "output_token_details": {
+            "reasoning": 102
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 3768.7347000000955,
+        "query": "What is the reconciliation interval of the Alder network policy controller?",
+        "sources": [
+          "network.pdf",
+          "network-noise.html",
+          "rollout-archive.md",
+          "rollout-current.md",
+          "leases.html",
+          "drain.html",
+          "audit.txt",
+          "restore.docx",
+          "admission.md",
+          "mirror.txt",
+          "leases-noise.md",
+          "canary.md",
+          "alerts.pptx",
+          "pager-noise.docx",
+          "restore-noise.txt",
+          "build-noise.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 289.842299999691
+      }
+    ],
+    "generation": [
+      {
+        "ms": 221.46460000021762,
+        "stream_total_ms": 746.8685000003461
+      }
+    ],
+    "first_token_ms": 5197.5503999992725,
+    "first_useful_ms": 5412.464799999725,
+    "ms": 5831.393999999818,
+    "http": 200,
+    "events": [
+      "status",
+      "status",
+      "sources",
+      "trace",
+      "status",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "done"
+    ],
+    "error": null,
+    "answer": "The reconciliation interval of the Alder network policy controller is 46 seconds [1].",
+    "sources": [
+      "network.pdf",
+      "network-noise.html"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": null,
+    "cited_source_ids": [
+      "dcf69d23-746d-5eba-b0e3-74b42ccd807b"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 236,
+      "completion_tokens": 19,
+      "total_tokens": 255
+    }
+  },
+  {
+    "id": "a16",
+    "query": "Where is Alder lease renewal recorded and which bucket ultimately receives those records?",
+    "facts": [
+      "amber",
+      "harbor"
+    ],
+    "gold": [
+      "leases.html",
+      "audit.txt"
+    ],
+    "route": "/v1/chat/stream",
+    "guard": [
+      {
+        "ms": 625.1351999999315
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 625.0566999997318,
+        "usage": {
+          "input_tokens": 564,
+          "output_tokens": 141,
+          "total_tokens": 705,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 123
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 1987.0062999998481,
+        "query": "Where is Alder lease renewal recorded and which bucket ultimately receives those records?",
+        "sources": [
+          "leases.html",
+          "audit.txt",
+          "leases-noise.md",
+          "restore.docx",
+          "drain.html",
+          "build-noise.md",
+          "rollout-archive.md",
+          "canary.md",
+          "pager-noise.docx",
+          "network-noise.html",
+          "alerts.pptx",
+          "admission.md",
+          "mirror.txt",
+          "network.pdf",
+          "rollout-current.md",
+          "restore-noise.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 150.64220000022033
+      }
+    ],
+    "generation": [
+      {
+        "ms": 95.89349999987462,
+        "stream_total_ms": 684.6865999996226
+      }
+    ],
+    "first_token_ms": 3229.3915999998717,
+    "first_useful_ms": 3332.1703999999954,
+    "ms": 3924.534899999344,
+    "http": 200,
+    "events": [
+      "status",
+      "status",
+      "sources",
+      "trace",
+      "status",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "done"
+    ],
+    "error": null,
+    "answer": "Alder service lease renewals are recorded in the **amber register** [2]. These records are ultimately shipped to the **harbor bucket** [1].",
+    "sources": [
+      "audit.txt",
+      "leases.html"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": null,
+    "cited_source_ids": [
+      "25db402d-8ae4-5c7b-9299-f34e29dab11a",
+      "0328694a-33fc-56ca-88db-38cc56ed2866"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 234,
+      "completion_tokens": 33,
+      "total_tokens": 267
+    }
+  },
+  {
+    "id": "a18",
+    "query": "For the exporter that handles Alder's lease records, how many entries leave together?",
+    "facts": [
+      "19"
+    ],
+    "gold": [
+      "audit.txt"
+    ],
+    "route": "/v1/chat/stream",
+    "guard": [
+      {
+        "ms": 665.3231000000233
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 665.0929999996151,
+        "usage": {
+          "input_tokens": 566,
+          "output_tokens": 234,
+          "total_tokens": 800,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 216
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 3587.202300000172,
+        "query": "For the exporter that handles Alder's lease records, how many entries leave together?",
+        "sources": [
+          "audit.txt",
+          "leases.html",
+          "rollout-archive.md",
+          "pager-noise.docx",
+          "drain.html",
+          "leases-noise.md",
+          "restore.docx",
+          "restore-noise.txt",
+          "rollout-current.md",
+          "canary.md",
+          "admission.md",
+          "mirror.txt",
+          "alerts.pptx",
+          "network-noise.html",
+          "network.pdf",
+          "build-noise.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 272.2083999997267
+      }
+    ],
+    "generation": [
+      {
+        "ms": 377.9812000002494,
+        "stream_total_ms": 1130.775999999969
+      }
+    ],
+    "first_token_ms": 5160.742699999901,
+    "first_useful_ms": 5532.86560000015,
+    "ms": 6008.804600000076,
+    "http": 200,
+    "events": [
+      "status",
+      "status",
+      "sources",
+      "trace",
+      "status",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "done"
+    ],
+    "error": null,
+    "answer": "The exporter that handles Alder's lease records batches exactly 19 entries per upload [1].",
+    "sources": [
+      "audit.txt"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": null,
+    "cited_source_ids": [
+      "0328694a-33fc-56ca-88db-38cc56ed2866"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 182,
+      "completion_tokens": 21,
+      "total_tokens": 203
+    }
+  },
+  {
+    "id": "a14",
+    "query": "Return only the command that renews an Alder service lease in the basalt scope.",
+    "facts": [
+      "alderctl lease renew --scope basalt"
+    ],
+    "gold": [
+      "leases.html"
+    ],
+    "route": "/v1/chat/stream",
+    "guard": [
+      {
+        "ms": 704.3530000000828
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 704.2779000003065,
+        "usage": {
+          "input_tokens": 566,
+          "output_tokens": 88,
+          "total_tokens": 654,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 70
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2221.245299999282,
+        "query": "Return only the command that renews an Alder service lease in the basalt scope.",
+        "sources": [
+          "leases.html",
+          "audit.txt",
+          "leases-noise.md",
+          "canary.md",
+          "restore.docx",
+          "pager-noise.docx",
+          "rollout-archive.md",
+          "build-noise.md",
+          "network-noise.html",
+          "drain.html",
+          "admission.md",
+          "network.pdf",
+          "alerts.pptx",
+          "rollout-current.md",
+          "mirror.txt",
+          "restore-noise.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 165.53949999979523
+      }
+    ],
+    "generation": [
+      {
+        "ms": 244.4694999994681,
+        "stream_total_ms": 447.5560000000769
+      }
+    ],
+    "first_token_ms": 3967.5639999995838,
+    "first_useful_ms": 3967.5639999995838,
+    "ms": 3984.5360999997865,
+    "http": 200,
+    "events": [
+      "status",
+      "status",
+      "sources",
+      "trace",
+      "status",
+      "token",
+      "done"
+    ],
+    "error": null,
+    "answer": "alderctl lease renew --scope basalt",
+    "sources": [
+      "leases.html",
+      "leases-noise.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": null,
+    "cited_source_ids": [
+      "25db402d-8ae4-5c7b-9299-f34e29dab11a"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 241,
+      "completion_tokens": 13,
+      "total_tokens": 254
+    }
+  },
+  {
+    "id": "follow-explicit",
+    "query": "Where is it recorded?",
+    "facts": [
+      "amber"
+    ],
+    "gold": [
+      "leases.html"
+    ],
+    "route": "/v1/chat/stream",
+    "guard": [
+      {
+        "ms": 437.52369999947405
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 437.4471999999514,
+        "usage": {
+          "input_tokens": 571,
+          "output_tokens": 115,
+          "total_tokens": 686,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 97
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 3549.781599999733,
+        "query": "Return only the command that renews an Alder service lease in the basalt scope.\nWhere is it recorded?",
+        "sources": [
+          "leases.html",
+          "audit.txt",
+          "leases-noise.md",
+          "restore.docx",
+          "canary.md",
+          "rollout-archive.md",
+          "pager-noise.docx",
+          "alerts.pptx",
+          "build-noise.md",
+          "network-noise.html",
+          "drain.html",
+          "admission.md",
+          "mirror.txt",
+          "network.pdf",
+          "rollout-current.md",
+          "restore-noise.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 223.09279999990395
+      }
+    ],
+    "generation": [
+      {
+        "ms": 119.3092000003162,
+        "stream_total_ms": 458.6776000005557
+      }
+    ],
+    "first_token_ms": 4645.606499999303,
+    "first_useful_ms": 4750.393399999666,
+    "ms": 5109.431099999711,
+    "http": 200,
+    "events": [
+      "status",
+      "status",
+      "sources",
+      "trace",
+      "status",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "done"
+    ],
+    "error": null,
+    "answer": "Service lease renewal is recorded in the amber register [1].",
+    "sources": [
+      "leases.html",
+      "leases-noise.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": null,
+    "cited_source_ids": [
+      "25db402d-8ae4-5c7b-9299-f34e29dab11a"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 276,
+      "completion_tokens": 13,
+      "total_tokens": 289
+    }
+  },
+  {
+    "id": "follow-implicit",
+    "query": "And the expiry time?",
+    "facts": [
+      "83 minutes"
+    ],
+    "gold": [
+      "leases.html"
+    ],
+    "route": "/v1/chat/stream",
+    "guard": [
+      {
+        "ms": 595.7946999997148
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 595.7255000002988,
+        "usage": {
+          "input_tokens": 571,
+          "output_tokens": 161,
+          "total_tokens": 732,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 143
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2324.2699000002176,
+        "query": "Return only the command that renews an Alder service lease in the basalt scope.\nAnd the expiry time?",
+        "sources": [
+          "leases.html",
+          "leases-noise.md",
+          "audit.txt",
+          "canary.md",
+          "drain.html",
+          "rollout-archive.md",
+          "restore.docx",
+          "pager-noise.docx",
+          "build-noise.md",
+          "network-noise.html",
+          "admission.md",
+          "mirror.txt",
+          "network.pdf",
+          "alerts.pptx",
+          "rollout-current.md",
+          "restore-noise.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 478.1142000001637
+      }
+    ],
+    "generation": [
+      {
+        "ms": 204.11950000016077,
+        "stream_total_ms": 710.284099999626
+      }
+    ],
+    "first_token_ms": 4068.3845000003203,
+    "first_useful_ms": 4293.23260000001,
+    "ms": 4676.426600000013,
+    "http": 200,
+    "events": [
+      "status",
+      "status",
+      "sources",
+      "trace",
+      "status",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "token",
+      "done"
+    ],
+    "error": null,
+    "answer": "The Alder service lease expires after 83 minutes [1].",
+    "sources": [
+      "leases.html",
+      "leases-noise.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": null,
+    "cited_source_ids": [
+      "25db402d-8ae4-5c7b-9299-f34e29dab11a"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 315,
+      "completion_tokens": 15,
+      "total_tokens": 330
+    }
+  }
+]

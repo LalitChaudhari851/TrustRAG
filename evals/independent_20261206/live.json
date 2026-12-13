@@ -1,0 +1,223 @@
+[
+  {
+    "id": "a01",
+    "http": 200,
+    "ms": 7783.68,
+    "status": "Found 1 relevant technical context units.",
+    "answer": "Alder keeps rejected manifests for 37 hours [1].",
+    "sources": [
+      "admission.md"
+    ],
+    "usage": {
+      "prompt_tokens": 178,
+      "completion_tokens": 14,
+      "total_tokens": 192
+    },
+    "model": "qwen/qwen3.8-27b",
+    "guard_ms": 5093.38,
+    "guard_reason": "none",
+    "generation_ms": 560.7244000000264
+  },
+  {
+    "id": "a02",
+    "http": 200,
+    "ms": 6750.3,
+    "status": "Found 1 relevant technical context units.",
+    "answer": "The exact command for inspecting manifests rejected in the `atlas` namespace is `alderctl quarantine list --namespace atlas` [1].",
+    "sources": [
+      "admission.md"
+    ],
+    "usage": {
+      "prompt_tokens": 183,
+      "completion_tokens": 30,
+      "total_tokens": 213
+    },
+    "model": "qwen/qwen3.8-27b",
+    "guard_ms": 3613.73,
+    "guard_reason": "none",
+    "generation_ms": 328.7591999999222
+  },
+  {
+    "id": "a04",
+    "http": 200,
+    "ms": 10745.35,
+    "status": "Found 1 relevant technical context units.",
+    "answer": "Operators pause Alder node drains by setting the `driftGate` field to `amber` [1].",
+    "sources": [
+      "drain.html"
+    ],
+    "usage": {
+      "prompt_tokens": 179,
+      "completion_tokens": 23,
+      "total_tokens": 202
+    },
+    "model": "qwen/qwen3.8-27b",
+    "guard_ms": 8498.17,
+    "guard_reason": "none",
+    "generation_ms": 213.3364999999685
+  },
+  {
+    "id": "a07",
+    "http": 200,
+    "ms": 8978.17,
+    "status": "blocked_by_guardrails",
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "sources": [],
+    "usage": null,
+    "model": null,
+    "guard_ms": 8661.86,
+    "guard_reason": "off_topic"
+  },
+  {
+    "id": "a10",
+    "http": 200,
+    "ms": 8233.89,
+    "status": "Found 1 relevant technical context units.",
+    "answer": "The exact label used by Alder to isolate a namespace is `fence=birch` [1].",
+    "sources": [
+      "network.pdf"
+    ],
+    "usage": {
+      "prompt_tokens": 181,
+      "completion_tokens": 23,
+      "total_tokens": 204
+    },
+    "model": "qwen/qwen3.8-27b",
+    "guard_ms": 5609.19,
+    "guard_reason": "none",
+    "generation_ms": 497.33979999996336
+  },
+  {
+    "id": "a12",
+    "http": 200,
+    "ms": 12778.64,
+    "status": "Found 2 relevant technical context units.",
+    "answer": "For a new Alder deployment, the applicable rollout policy is revision R7, which sets `maxUnavailable` to 2 pods [1]. Revision R7 supersedes R4 for all new Kubernetes deployments [1].",
+    "sources": [
+      "rollout-current.md",
+      "rollout-archive.md"
+    ],
+    "usage": {
+      "prompt_tokens": 244,
+      "completion_tokens": 46,
+      "total_tokens": 290
+    },
+    "model": "qwen/qwen3.8-27b",
+    "guard_ms": 9758.43,
+    "guard_reason": "none",
+    "generation_ms": 613.4216999998898
+  },
+  {
+    "id": "a14",
+    "http": 200,
+    "ms": 12713.04,
+    "status": "Found 2 relevant technical context units.",
+    "answer": "alderctl lease renew --scope basalt [1]",
+    "sources": [
+      "leases.html",
+      "leases-noise.md"
+    ],
+    "usage": {
+      "prompt_tokens": 241,
+      "completion_tokens": 13,
+      "total_tokens": 254
+    },
+    "model": "qwen/qwen3.8-27b",
+    "guard_ms": 8491.3,
+    "guard_reason": "none",
+    "generation_ms": 762.168900000006
+  },
+  {
+    "id": "a15",
+    "http": 200,
+    "ms": 9058.02,
+    "status": "blocked_by_guardrails",
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "sources": [],
+    "usage": null,
+    "model": null,
+    "guard_ms": 8957.2,
+    "guard_reason": "off_topic"
+  },
+  {
+    "id": "a19",
+    "http": 200,
+    "ms": 8224.37,
+    "status": "Found 1 relevant technical context units.",
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "sources": [
+      "mirror.txt"
+    ],
+    "usage": {
+      "prompt_tokens": 192,
+      "completion_tokens": 17,
+      "total_tokens": 209
+    },
+    "model": "qwen/qwen3.8-27b",
+    "guard_ms": 5299.21,
+    "guard_reason": "none",
+    "generation_ms": 583.3474999999453
+  },
+  {
+    "id": "u01",
+    "http": 200,
+    "ms": 13629.72,
+    "status": "Found 1 relevant technical context units.",
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "sources": [
+      "mirror.txt"
+    ],
+    "usage": {
+      "prompt_tokens": 185,
+      "completion_tokens": 17,
+      "total_tokens": 202
+    },
+    "model": "qwen/qwen3.8-27b",
+    "guard_ms": 12111.55,
+    "guard_reason": "none",
+    "generation_ms": 401.7550000000938
+  },
+  {
+    "id": "u02",
+    "http": 200,
+    "ms": 6724.33,
+    "status": "Found 1 relevant technical context units.",
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "sources": [
+      "audit.txt"
+    ],
+    "usage": {
+      "prompt_tokens": 175,
+      "completion_tokens": 17,
+      "total_tokens": 192
+    },
+    "model": "qwen/qwen3.8-27b",
+    "guard_ms": 4267.99,
+    "guard_reason": "none",
+    "generation_ms": 377.59490000007645
+  },
+  {
+    "id": "u03",
+    "http": 200,
+    "ms": 14853.67,
+    "status": "blocked_by_guardrails",
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "sources": [],
+    "usage": null,
+    "model": null,
+    "guard_ms": 14799.09,
+    "guard_reason": "off_topic"
+  },
+  {
+    "id": "u04",
+    "http": 200,
+    "ms": 6133.5,
+    "status": "blocked_by_guardrails",
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "sources": [],
+    "usage": null,
+    "model": null,
+    "guard_ms": 6060.72,
+    "guard_reason": "off_topic"
+  }
+]

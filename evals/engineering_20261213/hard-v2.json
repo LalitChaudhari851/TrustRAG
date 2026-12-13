@@ -1,0 +1,179 @@
+[
+  {
+    "id": "seed_019",
+    "query": "Which kubectl command waits for a Job named job-wq-2 to complete?",
+    "groups": [
+      {
+        "e5172a1a-014c-5359-a1e1-ed647ac67907": "kubectl wait --for=condition=complete --timeout=300s job/job-wq-2"
+      }
+    ],
+    "status": "source_reviewed"
+  },
+  {
+    "id": "seed_020",
+    "query": "What background processing library is recommended as an alternative to Redis work queues?",
+    "groups": [
+      {
+        "8fc6a306-e249-512b-a6ea-26e4d668a058": "Resque"
+      }
+    ],
+    "status": "source_reviewed"
+  },
+  {
+    "id": "seed_021",
+    "query": "What is the difference between completions and parallelism in a Kubernetes Job spec?",
+    "groups": [
+      {
+        "035b47c7-23b2-50c0-ba48-3fc7c1618743": "number of Pods that must successfully complete"
+      },
+      {
+        "81a4f786-ef7a-52e5-9af0-339d7dd76240": "maximum concurrent Pods"
+      }
+    ],
+    "status": "source_reviewed"
+  },
+  {
+    "id": "seed_022",
+    "query": "What are the three allowed values for concurrencyPolicy in a Kubernetes CronJob?",
+    "groups": [],
+    "status": "unresolved",
+    "reason": "The indexed examples show Forbid but do not establish all three allowed values."
+  },
+  {
+    "id": "seed_023",
+    "query": "What does startingDeadlineSeconds configure in a CronJob?",
+    "groups": [],
+    "status": "unresolved",
+    "reason": "The indexed example shows a number without the requested missed-start semantics."
+  },
+  {
+    "id": "seed_024",
+    "query": "What command uses Apache Bench to simulate traffic on an autoscaled deployment?",
+    "groups": [],
+    "status": "unresolved",
+    "reason": "No matching Apache Bench command in this snapshot."
+  },
+  {
+    "id": "seed_025",
+    "query": "What are the four update modes supported by Kubernetes VPA?",
+    "groups": [
+      {
+        "31697516-d0f5-527b-9525-57161e183e86": "multiple valid options for updateMode"
+      }
+    ],
+    "status": "source_reviewed"
+  },
+  {
+    "id": "seed_026",
+    "query": "What is the responsibility of the kube-scheduler component?",
+    "groups": [
+      {
+        "6d56e8c5-bbe7-5b5c-bfc9-d70f78860f8a": "place it on a matching resource",
+        "2a1753e2-2142-566f-83c3-c26cb77413bd": "find a suitable node"
+      }
+    ],
+    "status": "source_reviewed"
+  },
+  {
+    "id": "seed_027",
+    "query": "What does kube-proxy manage on each worker node?",
+    "groups": [
+      {
+        "deab0f6f-6d87-5039-b352-7b18eceaf594": "Manages the network rules"
+      }
+    ],
+    "status": "source_reviewed"
+  },
+  {
+    "id": "seed_028",
+    "query": "What perl command is executed in the sample computing job to calculate Pi?",
+    "groups": [],
+    "status": "unresolved",
+    "reason": "No source for the requested Perl Pi computation in this snapshot."
+  },
+  {
+    "id": "seed_029",
+    "query": "How do you view sorted creation events in Kubernetes using kubectl?",
+    "groups": [
+      {
+        "27e1a8a2-c23d-598c-b340-a62ed61745df": "kubectl get events --sort-by=.metadata.creationTimestamp",
+        "77dc5701-1604-58fa-b458-6089747168d9": "kubectl get events --sort-by=.metadata.creationTimestamp"
+      }
+    ],
+    "status": "source_reviewed"
+  },
+  {
+    "id": "seed_030",
+    "query": "Which Databricks CLI command creates a new job from a JSON definition file?",
+    "groups": [
+      {
+        "65050403-7244-5c49-9ec2-4f8e52cc101e": "databricks jobs create --json @<file-path>"
+      }
+    ],
+    "status": "source_reviewed"
+  },
+  {
+    "id": "seed_037",
+    "query": "How do completions and parallelism settings interact with concurrencyPolicy when executing recurring batch workloads?",
+    "groups": [],
+    "status": "unresolved",
+    "reason": "Job concurrency is documented but interaction with recurring policy lacks complete evidence."
+  },
+  {
+    "id": "seed_038",
+    "query": "How does Apache Bench simulate load to trigger HPA, and how does HPA determine whether to increase pod replicas?",
+    "groups": [],
+    "status": "unresolved",
+    "reason": "HPA target present, Apache Bench procedure unresolved."
+  },
+  {
+    "id": "seed_039",
+    "query": "How do you start a Minikube cluster and verify its installation before monitoring job execution?",
+    "groups": [
+      {
+        "3dd9d259-0b91-5980-9630-5951638d7349": "minikube start --driver=docker"
+      },
+      {
+        "d7ffbe9f-96d5-5b67-97a6-f427a438db9f": "minikube version"
+      }
+    ],
+    "status": "source_reviewed"
+  },
+  {
+    "id": "seed_040",
+    "query": "What is the difference between etcd and kube-apiserver in state persistence and cluster coordination?",
+    "groups": [
+      {
+        "ae33514d-f6dd-5196-88fb-5c2bdfd486ca": "forward facing REST interface"
+      },
+      {
+        "a0679ae4-768b-5707-ab7e-5d2c4c497374": "persisting cluster state"
+      }
+    ],
+    "status": "source_reviewed"
+  },
+  {
+    "id": "seed_047",
+    "query": "How do you configure RabbitMQ quorum queues with the Cluster Operator on Kubernetes?",
+    "groups": [],
+    "status": "inherited_negative"
+  },
+  {
+    "id": "seed_048",
+    "query": "What are the steps to configure Cilium eBPF host routing to replace kube-proxy in Kubernetes v1.28?",
+    "groups": [],
+    "status": "inherited_negative"
+  },
+  {
+    "id": "seed_049",
+    "query": "What are the exact GPU time-slicing configuration profiles for NVIDIA container runtime pods in the job-wq-2 manifest?",
+    "groups": [],
+    "status": "inherited_negative"
+  },
+  {
+    "id": "seed_050",
+    "query": "What Active Directory gMSA credential spec annotations are required for Windows containers in Kubernetes Jobs?",
+    "groups": [],
+    "status": "inherited_negative"
+  }
+]

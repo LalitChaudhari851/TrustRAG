@@ -1,0 +1,290 @@
+{
+  "inputs": {
+    "indexed": {
+      "orchard.md": [
+        "The Nacre artifact verifier retains unsigned bundles for 29 days. Signing is performed with `nacrectl attest --zone plum`."
+      ],
+      "old.md": [
+        "The retired Cinder verifier keeps unsigned bundles for 61 days. It uses nacrectl check in a training environment."
+      ],
+      "deployment.docx": [
+        "Nacre rolls out 7 replicas during a green release. The recovery manifest is kept in the moss bucket."
+      ],
+      "routing.html": [
+        "Pages from the Lumen register go to team Opal. Opal acknowledges pages within 41 minutes."
+      ],
+      "unrelated.pptx": [
+        "A Sable rollout uses 9 replicas. Its status dashboard is read only."
+      ],
+      "handover.txt": [
+        "After a Nacre verification incident the operator files a report in the Lumen register. Reports are indexed by deployment ticket."
+      ]
+    },
+    "count": 6,
+    "missing_sources": []
+  },
+  "rows": [
+    {
+      "id": "h1",
+      "http": 200,
+      "ms": 205.72,
+      "final": [
+        "orchard.md",
+        "old.md"
+      ],
+      "status": "Found 2 relevant technical context units.",
+      "raw": [
+        "orchard.md",
+        "old.md",
+        "deployment.docx",
+        "handover.txt",
+        "routing.html",
+        "unrelated.pptx"
+      ],
+      "search_ms": 173.82,
+      "rank_ms": 11.02
+    },
+    {
+      "id": "h2",
+      "http": 200,
+      "ms": 792.13,
+      "final": [
+        "orchard.md"
+      ],
+      "status": "Found 1 relevant technical context units.",
+      "raw": [
+        "orchard.md",
+        "old.md",
+        "handover.txt",
+        "deployment.docx",
+        "routing.html",
+        "unrelated.pptx"
+      ],
+      "search_ms": 725.71,
+      "rank_ms": 48.26
+    },
+    {
+      "id": "h3",
+      "http": 200,
+      "ms": 1074.55,
+      "final": [
+        "handover.txt",
+        "routing.html"
+      ],
+      "status": "Found 2 relevant technical context units.",
+      "raw": [
+        "handover.txt",
+        "deployment.docx",
+        "routing.html",
+        "orchard.md",
+        "old.md",
+        "unrelated.pptx"
+      ],
+      "search_ms": 988.27,
+      "rank_ms": 17.46
+    },
+    {
+      "id": "h4",
+      "http": 200,
+      "ms": 651.69,
+      "final": [
+        "routing.html"
+      ],
+      "status": "Found 1 relevant technical context units.",
+      "raw": [
+        "routing.html",
+        "handover.txt",
+        "unrelated.pptx",
+        "old.md",
+        "deployment.docx",
+        "orchard.md"
+      ],
+      "search_ms": 596.64,
+      "rank_ms": 29.18
+    },
+    {
+      "id": "h5",
+      "http": 200,
+      "ms": 743.26,
+      "final": [
+        "deployment.docx",
+        "unrelated.pptx"
+      ],
+      "status": "Found 2 relevant technical context units.",
+      "raw": [
+        "unrelated.pptx",
+        "deployment.docx",
+        "handover.txt",
+        "orchard.md",
+        "old.md",
+        "routing.html"
+      ],
+      "search_ms": 667.56,
+      "rank_ms": 20.58
+    },
+    {
+      "id": "h6",
+      "http": 200,
+      "ms": 811.86,
+      "final": [
+        "deployment.docx"
+      ],
+      "status": "Found 1 relevant technical context units.",
+      "raw": [
+        "deployment.docx",
+        "handover.txt",
+        "orchard.md",
+        "old.md",
+        "unrelated.pptx",
+        "routing.html"
+      ],
+      "search_ms": 711.58,
+      "rank_ms": 13.3
+    },
+    {
+      "id": "h7",
+      "http": 200,
+      "ms": 774.9,
+      "final": [],
+      "status": "Insufficient context.",
+      "raw": [
+        "deployment.docx",
+        "orchard.md",
+        "handover.txt",
+        "old.md",
+        "routing.html",
+        "unrelated.pptx"
+      ],
+      "search_ms": 631.3,
+      "rank_ms": 10.69
+    },
+    {
+      "id": "h8",
+      "http": 200,
+      "ms": 659.91,
+      "final": [],
+      "status": "Insufficient context.",
+      "raw": [
+        "old.md",
+        "orchard.md",
+        "handover.txt",
+        "deployment.docx",
+        "unrelated.pptx",
+        "routing.html"
+      ],
+      "search_ms": 622.86,
+      "rank_ms": 18.55
+    },
+    {
+      "id": "h9",
+      "http": 200,
+      "ms": 556.77,
+      "final": [],
+      "status": "Insufficient context.",
+      "raw": [
+        "deployment.docx",
+        "old.md",
+        "orchard.md",
+        "routing.html",
+        "unrelated.pptx",
+        "handover.txt"
+      ],
+      "search_ms": 518.63,
+      "rank_ms": 14.16
+    }
+  ],
+  "rss_sample_peak_mib": 588.0234375,
+  "cpu_seconds": 44.5,
+  "fixture_sha256": "f8a2cf4f8595ad7a33b0c14e19bd1c48e97de5a09af77d706d4a2518965b2381",
+  "metrics": {
+    "raw@1": {
+      "recall": 0.8333333333333334,
+      "precision_fixed": 1.0,
+      "precision_returned": 1.0,
+      "hit": 1,
+      "all": 0.6666666666666666,
+      "rr": 1.0,
+      "ndcg": 1.0
+    },
+    "raw@3": {
+      "recall": 1.0,
+      "precision_fixed": 0.4444444444444444,
+      "precision_returned": 0.4444444444444444,
+      "hit": 1,
+      "all": 1,
+      "rr": 1.0,
+      "ndcg": 0.986620131524698
+    },
+    "raw@5": {
+      "recall": 1.0,
+      "precision_fixed": 0.26666666666666666,
+      "precision_returned": 0.26666666666666666,
+      "hit": 1,
+      "all": 1,
+      "rr": 1.0,
+      "ndcg": 0.986620131524698
+    },
+    "raw@10": {
+      "recall": 1.0,
+      "precision_fixed": 0.13333333333333333,
+      "precision_returned": 0.2222222222222222,
+      "hit": 1,
+      "all": 1,
+      "rr": 1.0,
+      "ndcg": 0.986620131524698
+    },
+    "final@1": {
+      "recall": 0.8333333333333334,
+      "precision_fixed": 1.0,
+      "precision_returned": 1.0,
+      "hit": 1,
+      "all": 0.6666666666666666,
+      "rr": 1.0,
+      "ndcg": 1.0
+    },
+    "final@3": {
+      "recall": 1.0,
+      "precision_fixed": 0.4444444444444444,
+      "precision_returned": 0.9166666666666666,
+      "hit": 1,
+      "all": 1,
+      "rr": 1.0,
+      "ndcg": 1.0
+    },
+    "final@5": {
+      "recall": 1.0,
+      "precision_fixed": 0.26666666666666666,
+      "precision_returned": 0.9166666666666666,
+      "hit": 1,
+      "all": 1,
+      "rr": 1.0,
+      "ndcg": 1.0
+    },
+    "final@10": {
+      "recall": 1.0,
+      "precision_fixed": 0.13333333333333333,
+      "precision_returned": 0.9166666666666666,
+      "hit": 1,
+      "all": 1,
+      "rr": 1.0,
+      "ndcg": 1.0
+    }
+  },
+  "latency_ms": {
+    "ms": {
+      "50": 743.26,
+      "95": 1074.55,
+      "99": 1074.55
+    },
+    "rank_ms": {
+      "50": 17.46,
+      "95": 48.26,
+      "99": 48.26
+    },
+    "search_ms": {
+      "50": 631.3,
+      "95": 988.27,
+      "99": 988.27
+    }
+  }
+}

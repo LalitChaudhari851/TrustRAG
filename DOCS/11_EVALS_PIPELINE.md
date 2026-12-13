@@ -195,7 +195,7 @@ If both ran on the same key, a single eval run would rate-limit your live app mi
 
 ### Full Token Budget for This Eval Run (15 samples)
 
-#### Phase 1 — Response Generation (`GROQ_API_KEY`, llama-3.3-70b-versatile via Portkey)
+#### Phase 1 — Response Generation (`GROQ_API_KEY`, configured Groq generation model)
 
 | Task | Calls | Tokens/call | Total tokens |
 |------|-------|-------------|--------------|

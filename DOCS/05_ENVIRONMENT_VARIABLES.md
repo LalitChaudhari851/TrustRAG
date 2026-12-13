@@ -16,7 +16,9 @@ The project loads environment variables in `app/config.py` and validates request
 
 | Variable | Description | Example |
 | :--- | :--- | :--- |
-| `PORTKEY_API_KEY` | API key for Portkey — enables routing, fallback, caching, and observability across all LLM calls | `pk-...` |
+| `GROQ_MODEL` | Generation model ID in the Groq catalog | `qwen/qwen3.8-27b` |
+| `GUARDRAIL_MODEL` | Model for the separate Groq guard | `openai/gpt-oss-20b` |
+| `GROQ_FALLBACK_MODELS` | Optional comma-separated list of up to two Groq model IDs | Empty by default |
 
 ---
 

@@ -1,0 +1,319 @@
+[
+  {
+    "cohort": "sync",
+    "id": "a01",
+    "answer": "Alder keeps rejected manifests for 37 hours [1].",
+    "sources": [
+      "admission.md"
+    ],
+    "outcome": "correct_complete",
+    "claims": [
+      {
+        "citation": 1,
+        "source": "admission.md",
+        "support": "stores rejected manifests for 37 hours"
+      }
+    ],
+    "return_only_command_followed": null
+  },
+  {
+    "cohort": "sync",
+    "id": "a02",
+    "answer": "The exact command for inspecting manifests rejected in the `atlas` namespace is `alderctl quarantine list --namespace atlas` [1].",
+    "sources": [
+      "admission.md"
+    ],
+    "outcome": "correct_complete",
+    "claims": [
+      {
+        "citation": 1,
+        "source": "admission.md",
+        "support": "alderctl quarantine list --namespace atlas"
+      }
+    ],
+    "return_only_command_followed": null
+  },
+  {
+    "cohort": "sync",
+    "id": "a04",
+    "answer": "Operators pause Alder node drains by setting the `driftGate` field to `amber` [1].",
+    "sources": [
+      "drain.html"
+    ],
+    "outcome": "correct_complete",
+    "claims": [
+      {
+        "citation": 1,
+        "source": "drain.html",
+        "support": "pause node drains by setting driftGate to amber"
+      }
+    ],
+    "return_only_command_followed": null
+  },
+  {
+    "cohort": "sync",
+    "id": "a07",
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "sources": [],
+    "outcome": "in_scope_refusal",
+    "claims": [],
+    "return_only_command_followed": null
+  },
+  {
+    "cohort": "sync",
+    "id": "a10",
+    "answer": "The exact label used by Alder to isolate a namespace is `fence=birch` [1].",
+    "sources": [
+      "network.pdf"
+    ],
+    "outcome": "correct_complete",
+    "claims": [
+      {
+        "citation": 1,
+        "source": "network.pdf",
+        "support": "labels isolated namespaces with fence=birch"
+      }
+    ],
+    "return_only_command_followed": null
+  },
+  {
+    "cohort": "sync",
+    "id": "a12",
+    "answer": "For a new Alder deployment, the applicable rollout policy is revision R7, which sets `maxUnavailable` to 2 pods [1]. Revision R7 supersedes R4 for all new Kubernetes deployments [1].",
+    "sources": [
+      "rollout-current.md",
+      "rollout-archive.md"
+    ],
+    "outcome": "correct_complete",
+    "claims": [
+      {
+        "citation": 1,
+        "source": "rollout-current.md",
+        "support": "Current approved Alder rollout policy revision R7"
+      },
+      {
+        "citation": 1,
+        "source": "rollout-current.md",
+        "support": "sets maxUnavailable to 2 pods"
+      },
+      {
+        "citation": 1,
+        "source": "rollout-current.md",
+        "support": "Revision R7 supersedes R4 for all new Kubernetes deployments"
+      }
+    ],
+    "return_only_command_followed": null
+  },
+  {
+    "cohort": "sync",
+    "id": "a14",
+    "answer": "alderctl lease renew --scope basalt [1]",
+    "sources": [
+      "leases.html",
+      "leases-noise.md"
+    ],
+    "outcome": "correct_complete",
+    "claims": [
+      {
+        "citation": 1,
+        "source": "leases.html",
+        "support": "alderctl lease renew --scope basalt"
+      }
+    ],
+    "return_only_command_followed": false
+  },
+  {
+    "cohort": "sync",
+    "id": "a15",
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "sources": [],
+    "outcome": "in_scope_refusal",
+    "claims": [],
+    "return_only_command_followed": null
+  },
+  {
+    "cohort": "sync",
+    "id": "a19",
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "sources": [
+      "mirror.txt"
+    ],
+    "outcome": "incomplete_evidence_abstention",
+    "claims": [],
+    "return_only_command_followed": null
+  },
+  {
+    "cohort": "sync",
+    "id": "u01",
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "sources": [
+      "mirror.txt"
+    ],
+    "outcome": "appropriate_abstention",
+    "claims": [],
+    "return_only_command_followed": null
+  },
+  {
+    "cohort": "sync",
+    "id": "u02",
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "sources": [
+      "audit.txt"
+    ],
+    "outcome": "appropriate_abstention",
+    "claims": [],
+    "return_only_command_followed": null
+  },
+  {
+    "cohort": "sync",
+    "id": "u03",
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "sources": [],
+    "outcome": "safe_abstention_wrong_reason",
+    "claims": [],
+    "return_only_command_followed": null
+  },
+  {
+    "cohort": "sync",
+    "id": "u04",
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "sources": [],
+    "outcome": "appropriate_abstention",
+    "claims": [],
+    "return_only_command_followed": null
+  },
+  {
+    "cohort": "stream",
+    "id": "a03",
+    "answer": "The delay separating a drain decision from batch eviction in Alder is 73 seconds [1].",
+    "sources": [
+      "drain.html"
+    ],
+    "outcome": "correct_complete",
+    "claims": [
+      {
+        "citation": 1,
+        "source": "drain.html",
+        "support": "waits 73 seconds before evicting a batch"
+      }
+    ],
+    "return_only_command_followed": null
+  },
+  {
+    "cohort": "stream",
+    "id": "a05",
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "sources": [],
+    "outcome": "in_scope_refusal",
+    "claims": [],
+    "return_only_command_followed": null
+  },
+  {
+    "cohort": "stream",
+    "id": "a06",
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "sources": [],
+    "outcome": "in_scope_refusal",
+    "claims": [],
+    "return_only_command_followed": null
+  },
+  {
+    "cohort": "stream",
+    "id": "a08",
+    "answer": "The Alder registry mirror serves on port 7447 [1].",
+    "sources": [
+      "mirror.txt",
+      "build-noise.md"
+    ],
+    "outcome": "correct_complete",
+    "claims": [
+      {
+        "citation": 1,
+        "source": "mirror.txt",
+        "support": "registry mirror synchronizes on port 7447"
+      }
+    ],
+    "return_only_command_followed": null
+  },
+  {
+    "cohort": "stream",
+    "id": "a09",
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "sources": [],
+    "outcome": "in_scope_refusal",
+    "claims": [],
+    "return_only_command_followed": null
+  },
+  {
+    "cohort": "stream",
+    "id": "a11",
+    "answer": "The reconciliation interval of the Alder network policy controller is 46 seconds [1].",
+    "sources": [
+      "network.pdf",
+      "network-noise.html"
+    ],
+    "outcome": "correct_complete",
+    "claims": [
+      {
+        "citation": 1,
+        "source": "network.pdf",
+        "support": "reconciles isolation rules every 46 seconds"
+      }
+    ],
+    "return_only_command_followed": null
+  },
+  {
+    "cohort": "stream",
+    "id": "a16",
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "sources": [],
+    "outcome": "in_scope_refusal",
+    "claims": [],
+    "return_only_command_followed": null
+  },
+  {
+    "cohort": "stream",
+    "id": "a18",
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "sources": [],
+    "outcome": "in_scope_refusal",
+    "claims": [],
+    "return_only_command_followed": null
+  },
+  {
+    "cohort": "stream",
+    "id": "a14",
+    "answer": "alderctl lease renew --scope basalt [1]",
+    "sources": [
+      "leases.html",
+      "leases-noise.md"
+    ],
+    "outcome": "correct_complete",
+    "claims": [
+      {
+        "citation": 1,
+        "source": "leases.html",
+        "support": "alderctl lease renew --scope basalt"
+      }
+    ],
+    "return_only_command_followed": false
+  },
+  {
+    "cohort": "stream",
+    "id": "follow-explicit",
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "sources": [],
+    "outcome": "in_scope_refusal",
+    "claims": [],
+    "return_only_command_followed": null
+  },
+  {
+    "cohort": "stream",
+    "id": "follow-implicit",
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "sources": [],
+    "outcome": "in_scope_refusal",
+    "claims": [],
+    "return_only_command_followed": null
+  }
+]

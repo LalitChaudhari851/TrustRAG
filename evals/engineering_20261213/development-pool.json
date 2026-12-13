@@ -1,0 +1,298 @@
+[
+  {
+    "id": "q1",
+    "gold": [
+      "capture.md",
+      "duty.docx"
+    ],
+    "query": "Who maintains the journal used for failed Cumulus envelopes?",
+    "raw": [
+      "capture.md",
+      "duty.docx",
+      "east.pdf",
+      "west.txt",
+      "noise.html"
+    ],
+    "ranked": [
+      "capture.md"
+    ],
+    "docs": [
+      {
+        "source": "capture.md",
+        "content": "The Cumulus queue dispatcher writes failed envelopes to the lagoon journal. Its default retry delay is 54 seconds.",
+        "id": "ff1c3b43-58a1-5b5a-ae60-bee524d07b5b",
+        "section": "Overview"
+      },
+      {
+        "source": "duty.docx",
+        "content": "In Cumulus the lagoon journal belongs to Shift Finch. Its archive interval is 38 hours.",
+        "id": "606c5963-7739-5317-b72c-e0b8a7445f58",
+        "section": "Overview"
+      },
+      {
+        "source": "east.pdf",
+        "content": "East cluster pods in Cumulus have a maximum age of 17 days.",
+        "id": "de253b01-0ee1-59d8-8741-47ea7556f071",
+        "section": "Page 1"
+      },
+      {
+        "source": "west.txt",
+        "content": "West cluster pods in Cumulus have a maximum age of 23 days.",
+        "id": "78d79341-970c-582b-a143-09a1df3edf65",
+        "section": "Overview"
+      },
+      {
+        "source": "noise.html",
+        "content": "West relay packets rotate after 31 days on Vega.",
+        "id": "bc5c9620-8880-5507-a908-b3edaa3e5b5b",
+        "section": "Overview"
+      }
+    ]
+  },
+  {
+    "id": "q2",
+    "gold": [
+      "capture.md",
+      "duty.docx"
+    ],
+    "query": "How many hours are allowed between archives of failed Cumulus queue envelopes?",
+    "raw": [
+      "capture.md",
+      "duty.docx",
+      "east.pdf",
+      "west.txt",
+      "noise.html"
+    ],
+    "ranked": [
+      "capture.md"
+    ],
+    "docs": [
+      {
+        "source": "capture.md",
+        "content": "The Cumulus queue dispatcher writes failed envelopes to the lagoon journal. Its default retry delay is 54 seconds.",
+        "id": "ff1c3b43-58a1-5b5a-ae60-bee524d07b5b",
+        "section": "Overview"
+      },
+      {
+        "source": "duty.docx",
+        "content": "In Cumulus the lagoon journal belongs to Shift Finch. Its archive interval is 38 hours.",
+        "id": "606c5963-7739-5317-b72c-e0b8a7445f58",
+        "section": "Overview"
+      },
+      {
+        "source": "east.pdf",
+        "content": "East cluster pods in Cumulus have a maximum age of 17 days.",
+        "id": "de253b01-0ee1-59d8-8741-47ea7556f071",
+        "section": "Page 1"
+      },
+      {
+        "source": "west.txt",
+        "content": "West cluster pods in Cumulus have a maximum age of 23 days.",
+        "id": "78d79341-970c-582b-a143-09a1df3edf65",
+        "section": "Overview"
+      },
+      {
+        "source": "noise.html",
+        "content": "West relay packets rotate after 31 days on Vega.",
+        "id": "bc5c9620-8880-5507-a908-b3edaa3e5b5b",
+        "section": "Overview"
+      }
+    ]
+  },
+  {
+    "id": "q3",
+    "gold": [
+      "west.txt",
+      "east.pdf"
+    ],
+    "query": "Compare the maximum age of East and West pods in Cumulus.",
+    "raw": [
+      "east.pdf",
+      "west.txt",
+      "duty.docx",
+      "noise.html",
+      "capture.md"
+    ],
+    "ranked": [
+      "east.pdf",
+      "west.txt"
+    ],
+    "docs": [
+      {
+        "source": "east.pdf",
+        "content": "East cluster pods in Cumulus have a maximum age of 17 days.",
+        "id": "de253b01-0ee1-59d8-8741-47ea7556f071",
+        "section": "Page 1"
+      },
+      {
+        "source": "west.txt",
+        "content": "West cluster pods in Cumulus have a maximum age of 23 days.",
+        "id": "78d79341-970c-582b-a143-09a1df3edf65",
+        "section": "Overview"
+      },
+      {
+        "source": "duty.docx",
+        "content": "In Cumulus the lagoon journal belongs to Shift Finch. Its archive interval is 38 hours.",
+        "id": "606c5963-7739-5317-b72c-e0b8a7445f58",
+        "section": "Overview"
+      },
+      {
+        "source": "noise.html",
+        "content": "West relay packets rotate after 31 days on Vega.",
+        "id": "bc5c9620-8880-5507-a908-b3edaa3e5b5b",
+        "section": "Overview"
+      },
+      {
+        "source": "capture.md",
+        "content": "The Cumulus queue dispatcher writes failed envelopes to the lagoon journal. Its default retry delay is 54 seconds.",
+        "id": "ff1c3b43-58a1-5b5a-ae60-bee524d07b5b",
+        "section": "Overview"
+      }
+    ]
+  },
+  {
+    "id": "q4",
+    "gold": [
+      "capture.md"
+    ],
+    "query": "Which journal handles Cumulus failures?",
+    "raw": [
+      "capture.md",
+      "duty.docx",
+      "east.pdf",
+      "west.txt",
+      "noise.html"
+    ],
+    "ranked": [
+      "capture.md"
+    ],
+    "docs": [
+      {
+        "source": "capture.md",
+        "content": "The Cumulus queue dispatcher writes failed envelopes to the lagoon journal. Its default retry delay is 54 seconds.",
+        "id": "ff1c3b43-58a1-5b5a-ae60-bee524d07b5b",
+        "section": "Overview"
+      },
+      {
+        "source": "duty.docx",
+        "content": "In Cumulus the lagoon journal belongs to Shift Finch. Its archive interval is 38 hours.",
+        "id": "606c5963-7739-5317-b72c-e0b8a7445f58",
+        "section": "Overview"
+      },
+      {
+        "source": "east.pdf",
+        "content": "East cluster pods in Cumulus have a maximum age of 17 days.",
+        "id": "de253b01-0ee1-59d8-8741-47ea7556f071",
+        "section": "Page 1"
+      },
+      {
+        "source": "west.txt",
+        "content": "West cluster pods in Cumulus have a maximum age of 23 days.",
+        "id": "78d79341-970c-582b-a143-09a1df3edf65",
+        "section": "Overview"
+      },
+      {
+        "source": "noise.html",
+        "content": "West relay packets rotate after 31 days on Vega.",
+        "id": "bc5c9620-8880-5507-a908-b3edaa3e5b5b",
+        "section": "Overview"
+      }
+    ]
+  },
+  {
+    "id": "q5",
+    "gold": [],
+    "query": "What is the uptime SLA for the Cumulus dispatcher?",
+    "raw": [
+      "capture.md",
+      "duty.docx",
+      "west.txt",
+      "east.pdf",
+      "noise.html"
+    ],
+    "ranked": [
+      "capture.md"
+    ],
+    "docs": [
+      {
+        "source": "capture.md",
+        "content": "The Cumulus queue dispatcher writes failed envelopes to the lagoon journal. Its default retry delay is 54 seconds.",
+        "id": "ff1c3b43-58a1-5b5a-ae60-bee524d07b5b",
+        "section": "Overview"
+      },
+      {
+        "source": "duty.docx",
+        "content": "In Cumulus the lagoon journal belongs to Shift Finch. Its archive interval is 38 hours.",
+        "id": "606c5963-7739-5317-b72c-e0b8a7445f58",
+        "section": "Overview"
+      },
+      {
+        "source": "west.txt",
+        "content": "West cluster pods in Cumulus have a maximum age of 23 days.",
+        "id": "78d79341-970c-582b-a143-09a1df3edf65",
+        "section": "Overview"
+      },
+      {
+        "source": "east.pdf",
+        "content": "East cluster pods in Cumulus have a maximum age of 17 days.",
+        "id": "de253b01-0ee1-59d8-8741-47ea7556f071",
+        "section": "Page 1"
+      },
+      {
+        "source": "noise.html",
+        "content": "West relay packets rotate after 31 days on Vega.",
+        "id": "bc5c9620-8880-5507-a908-b3edaa3e5b5b",
+        "section": "Overview"
+      }
+    ]
+  },
+  {
+    "id": "q6",
+    "gold": [
+      "noise.html"
+    ],
+    "query": "What is the maximum age of Vega relay packets?",
+    "raw": [
+      "noise.html",
+      "east.pdf",
+      "west.txt",
+      "duty.docx",
+      "capture.md"
+    ],
+    "ranked": [
+      "noise.html"
+    ],
+    "docs": [
+      {
+        "source": "noise.html",
+        "content": "West relay packets rotate after 31 days on Vega.",
+        "id": "bc5c9620-8880-5507-a908-b3edaa3e5b5b",
+        "section": "Overview"
+      },
+      {
+        "source": "east.pdf",
+        "content": "East cluster pods in Cumulus have a maximum age of 17 days.",
+        "id": "de253b01-0ee1-59d8-8741-47ea7556f071",
+        "section": "Page 1"
+      },
+      {
+        "source": "west.txt",
+        "content": "West cluster pods in Cumulus have a maximum age of 23 days.",
+        "id": "78d79341-970c-582b-a143-09a1df3edf65",
+        "section": "Overview"
+      },
+      {
+        "source": "duty.docx",
+        "content": "In Cumulus the lagoon journal belongs to Shift Finch. Its archive interval is 38 hours.",
+        "id": "606c5963-7739-5317-b72c-e0b8a7445f58",
+        "section": "Overview"
+      },
+      {
+        "source": "capture.md",
+        "content": "The Cumulus queue dispatcher writes failed envelopes to the lagoon journal. Its default retry delay is 54 seconds.",
+        "id": "ff1c3b43-58a1-5b5a-ae60-bee524d07b5b",
+        "section": "Overview"
+      }
+    ]
+  }
+]

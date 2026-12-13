@@ -1,0 +1,368 @@
+{
+  "inputs": {
+    "indexed": {
+      "alerts.pptx": [
+        "In Peregrine, alert P-81 denotes a full event spool. The escalation guide sends P-81 to the Rowan desk. Acknowledge this alert with the phrase cedar six."
+      ],
+      "index.html": [
+        "The Peregrine spool index assigns the ochre spool to Team Anise. Its retention period is 41 hours. The blue spool belongs to Team Iris."
+      ],
+      "backup.docx": [
+        "The approved Peregrine backup standard B8 supersedes B3. B8 requires two witnesses before restore. The backup verification record is kept in the umber ledger."
+      ],
+      "backup-archive.txt": [
+        "The retired Peregrine backup standard B3 required four witnesses before restore. This archived revision applies only to historical investigations."
+      ],
+      "other.md": [
+        "In the unrelated Sylvan system, event collectors flush a batch after 71 seconds and failed batches enter the olive spool. Sylvan probes use /ready/ink."
+      ],
+      "collector.md": [
+        "In Peregrine Kubernetes, the event collector flushes a batch after 17 seconds. Failed batches go into the ochre spool. To inspect the spool, use peregrine spool inspect --lane east."
+      ],
+      "probe.pdf": [
+        "The Peregrine probe controller runs a heartbeat every 29 seconds. Its liveness\nendpoint is /ready/quill. Probe logs are sent to the silver ledger."
+      ]
+    },
+    "count": 7,
+    "missing_sources": []
+  },
+  "rows": [
+    {
+      "id": "p01",
+      "http": 200,
+      "ms": 802.64,
+      "final": [
+        "collector.md",
+        "other.md"
+      ],
+      "status": "Found 2 relevant technical context units.",
+      "raw": [
+        "collector.md",
+        "other.md",
+        "alerts.pptx",
+        "probe.pdf",
+        "backup-archive.txt",
+        "index.html",
+        "backup.docx"
+      ],
+      "search_ms": 158.5,
+      "rank_ms": 607.83
+    },
+    {
+      "id": "p02",
+      "http": 200,
+      "ms": 1224.08,
+      "final": [
+        "collector.md",
+        "alerts.pptx"
+      ],
+      "status": "Found 2 relevant technical context units.",
+      "raw": [
+        "collector.md",
+        "alerts.pptx",
+        "other.md",
+        "probe.pdf",
+        "index.html",
+        "backup-archive.txt",
+        "backup.docx"
+      ],
+      "search_ms": 1158.01,
+      "rank_ms": 31.21
+    },
+    {
+      "id": "p03",
+      "http": 200,
+      "ms": 1477.07,
+      "final": [
+        "backup-archive.txt",
+        "backup.docx"
+      ],
+      "status": "Found 2 relevant technical context units.",
+      "raw": [
+        "backup-archive.txt",
+        "backup.docx",
+        "collector.md",
+        "alerts.pptx",
+        "index.html",
+        "probe.pdf",
+        "other.md"
+      ],
+      "search_ms": 1392.74,
+      "rank_ms": 54.85
+    },
+    {
+      "id": "p04",
+      "http": 200,
+      "ms": 1117.59,
+      "final": [
+        "collector.md"
+      ],
+      "status": "Found 1 relevant technical context units.",
+      "raw": [
+        "collector.md",
+        "backup-archive.txt",
+        "other.md",
+        "probe.pdf",
+        "index.html",
+        "backup.docx",
+        "alerts.pptx"
+      ],
+      "search_ms": 1048.03,
+      "rank_ms": 31.09
+    },
+    {
+      "id": "p05",
+      "http": 200,
+      "ms": 967.82,
+      "final": [
+        "collector.md"
+      ],
+      "status": "Found 1 relevant technical context units.",
+      "raw": [
+        "collector.md",
+        "other.md",
+        "probe.pdf",
+        "backup-archive.txt",
+        "index.html",
+        "backup.docx",
+        "alerts.pptx"
+      ],
+      "search_ms": 898.68,
+      "rank_ms": 39.85
+    },
+    {
+      "id": "p06",
+      "http": 200,
+      "ms": 1282.66,
+      "final": [
+        "alerts.pptx"
+      ],
+      "status": "Found 1 relevant technical context units.",
+      "raw": [
+        "alerts.pptx",
+        "collector.md",
+        "index.html",
+        "probe.pdf",
+        "other.md",
+        "backup-archive.txt",
+        "backup.docx"
+      ],
+      "search_ms": 1182.65,
+      "rank_ms": 76.56
+    },
+    {
+      "id": "p07",
+      "http": 200,
+      "ms": 896.61,
+      "final": [
+        "backup.docx",
+        "probe.pdf"
+      ],
+      "status": "Found 2 relevant technical context units.",
+      "raw": [
+        "backup.docx",
+        "backup-archive.txt",
+        "probe.pdf",
+        "collector.md",
+        "alerts.pptx",
+        "index.html",
+        "other.md"
+      ],
+      "search_ms": 834.3,
+      "rank_ms": 28.31
+    },
+    {
+      "id": "p08",
+      "http": 200,
+      "ms": 830.77,
+      "final": [
+        "collector.md",
+        "other.md"
+      ],
+      "status": "Found 2 relevant technical context units.",
+      "raw": [
+        "other.md",
+        "collector.md",
+        "probe.pdf",
+        "alerts.pptx",
+        "backup-archive.txt",
+        "backup.docx",
+        "index.html"
+      ],
+      "search_ms": 779.25,
+      "rank_ms": 31.53
+    },
+    {
+      "id": "p09",
+      "http": 200,
+      "ms": 1022.07,
+      "final": [
+        "probe.pdf"
+      ],
+      "status": "Found 1 relevant technical context units.",
+      "raw": [
+        "probe.pdf",
+        "other.md",
+        "alerts.pptx",
+        "collector.md",
+        "backup-archive.txt",
+        "index.html",
+        "backup.docx"
+      ],
+      "search_ms": 953.35,
+      "rank_ms": 47.38
+    },
+    {
+      "id": "p10",
+      "http": 200,
+      "ms": 847.38,
+      "final": [
+        "index.html"
+      ],
+      "status": "Found 1 relevant technical context units.",
+      "raw": [
+        "index.html",
+        "collector.md",
+        "alerts.pptx",
+        "backup.docx",
+        "probe.pdf",
+        "backup-archive.txt",
+        "other.md"
+      ],
+      "search_ms": 783.5,
+      "rank_ms": 37.43
+    },
+    {
+      "id": "p11",
+      "http": 200,
+      "ms": 754.32,
+      "final": [],
+      "status": "Insufficient context.",
+      "raw": [
+        "probe.pdf",
+        "index.html",
+        "alerts.pptx",
+        "backup-archive.txt",
+        "other.md",
+        "backup.docx",
+        "collector.md"
+      ],
+      "search_ms": 712.51,
+      "rank_ms": 23.9
+    },
+    {
+      "id": "p12",
+      "http": 200,
+      "ms": 912.6,
+      "final": [
+        "probe.pdf"
+      ],
+      "status": "Found 1 relevant technical context units.",
+      "raw": [
+        "probe.pdf",
+        "collector.md",
+        "backup.docx",
+        "backup-archive.txt",
+        "alerts.pptx",
+        "index.html",
+        "other.md"
+      ],
+      "search_ms": 867.07,
+      "rank_ms": 23.28
+    }
+  ],
+  "rss_sample_peak_mib": 1223.55859375,
+  "cpu_seconds": 35.421875,
+  "fixture_sha256": "a4f712a532957c0b8fb4dbed58c49737eb3e42f07a93c2d8d0b5b91e578ca842",
+  "metrics": {
+    "raw@1": {
+      "recall": 0.6666666666666666,
+      "precision_fixed": 0.8888888888888888,
+      "precision_returned": 0.8888888888888888,
+      "hit": 0.8888888888888888,
+      "all": 0.4444444444444444,
+      "rr": 0.8888888888888888,
+      "ndcg": 0.8888888888888888
+    },
+    "raw@3": {
+      "recall": 0.8888888888888888,
+      "precision_fixed": 0.4074074074074074,
+      "precision_returned": 0.4074074074074074,
+      "hit": 1,
+      "all": 0.7777777777777778,
+      "rr": 0.9444444444444444,
+      "ndcg": 0.8641049920278402
+    },
+    "raw@5": {
+      "recall": 1.0,
+      "precision_fixed": 0.2888888888888889,
+      "precision_returned": 0.2888888888888889,
+      "hit": 1,
+      "all": 1,
+      "rr": 0.9444444444444444,
+      "ndcg": 0.9168155948654616
+    },
+    "raw@10": {
+      "recall": 1.0,
+      "precision_fixed": 0.14444444444444446,
+      "precision_returned": 0.20634920634920634,
+      "hit": 1,
+      "all": 1,
+      "rr": 0.9444444444444444,
+      "ndcg": 0.9168155948654616
+    },
+    "final@1": {
+      "recall": 0.6666666666666666,
+      "precision_fixed": 0.8888888888888888,
+      "precision_returned": 0.8888888888888888,
+      "hit": 0.8888888888888888,
+      "all": 0.4444444444444444,
+      "rr": 0.8888888888888888,
+      "ndcg": 0.8888888888888888
+    },
+    "final@3": {
+      "recall": 0.8888888888888888,
+      "precision_fixed": 0.4074074074074074,
+      "precision_returned": 0.8333333333333334,
+      "hit": 1,
+      "all": 0.7777777777777778,
+      "rr": 0.9444444444444444,
+      "ndcg": 0.8730249043447083
+    },
+    "final@5": {
+      "recall": 0.8888888888888888,
+      "precision_fixed": 0.24444444444444446,
+      "precision_returned": 0.8333333333333334,
+      "hit": 1,
+      "all": 0.7777777777777778,
+      "rr": 0.9444444444444444,
+      "ndcg": 0.8730249043447083
+    },
+    "final@10": {
+      "recall": 0.8888888888888888,
+      "precision_fixed": 0.12222222222222223,
+      "precision_returned": 0.8333333333333334,
+      "hit": 1,
+      "all": 0.7777777777777778,
+      "rr": 0.9444444444444444,
+      "ndcg": 0.8730249043447083
+    }
+  },
+  "latency_ms": {
+    "ms": {
+      "50": 912.6,
+      "95": 1477.07,
+      "99": 1477.07
+    },
+    "rank_ms": {
+      "50": 31.53,
+      "95": 607.83,
+      "99": 607.83
+    },
+    "search_ms": {
+      "50": 867.07,
+      "95": 1392.74,
+      "99": 1392.74
+    }
+  }
+}

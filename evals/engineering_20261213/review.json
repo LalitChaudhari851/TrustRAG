@@ -1,0 +1,1812 @@
+{
+  "regression": [
+    {
+      "id": "a01",
+      "group": "alder",
+      "route": "/query",
+      "positive": true,
+      "answer": "Alder keeps rejected manifests for 37 hours [1].",
+      "response_sha256": "0936253780d56465a88087aefed8fac12f171637da793495efdf26b79d0b36d8",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 1,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "admission.md",
+          "passages": [
+            "The Alder Kubernetes admission controller stores rejected manifests for 37 hours. To list the quarantine queue, operators run `alderctl quarantine list --namespace atlas`. Approved manifests bypass the quarantine queue."
+          ]
+        }
+      ],
+      "inline": [
+        1
+      ],
+      "used": 1,
+      "slots": 1,
+      "covered": 1,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "a02",
+      "group": "alder",
+      "route": "/query",
+      "positive": true,
+      "answer": "The exact command is `alderctl quarantine list --namespace atlas` [1].",
+      "response_sha256": "6a26488f1c68961519ddf0ca6c94364c1cf807da9041f75efb607434c21aeefc",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 1,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "admission.md",
+          "passages": [
+            "The Alder Kubernetes admission controller stores rejected manifests for 37 hours. To list the quarantine queue, operators run `alderctl quarantine list --namespace atlas`. Approved manifests bypass the quarantine queue."
+          ]
+        }
+      ],
+      "inline": [
+        1
+      ],
+      "used": 1,
+      "slots": 1,
+      "covered": 1,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "a04",
+      "group": "alder",
+      "route": "/query",
+      "positive": true,
+      "answer": "The field is `driftGate` and the value is `amber` [1].",
+      "response_sha256": "b7d84fd3afd8270da77a1861d120b0d9083ace4d48d168cf9dffea4787c8da1d",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 1,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "drain.html",
+          "passages": [
+            "The Alder node-drain controller waits 73 seconds before evicting a batch. Operators pause node drains by setting driftGate to amber. This setting belongs to the node-drain controller."
+          ]
+        }
+      ],
+      "inline": [
+        1
+      ],
+      "used": 1,
+      "slots": 1,
+      "covered": 1,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "a07",
+      "group": "alder",
+      "route": "/query",
+      "positive": true,
+      "answer": "",
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "outcome": "guard_error",
+      "relevant": false,
+      "supported": 0,
+      "unsupported": 0,
+      "reviewed_evidence": [],
+      "inline": [],
+      "used": 0,
+      "slots": 0,
+      "covered": 0,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "a10",
+      "group": "alder",
+      "route": "/query",
+      "positive": true,
+      "answer": "The exact label used by Alder to isolate a namespace is `fence=birch` [1].",
+      "response_sha256": "817c677be1681b20e657a875f32d01dad9b6c530f06d6553905191979c0c730d",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 1,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "network.pdf",
+          "passages": [
+            "The Alder network policy controller labels isolated namespaces with fence=birch. The\ncontroller reconciles isolation rules every 46 seconds. The label belongs to network\npolicy enforcement."
+          ]
+        }
+      ],
+      "inline": [
+        1
+      ],
+      "used": 1,
+      "slots": 1,
+      "covered": 1,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "a12",
+      "group": "alder",
+      "route": "/query",
+      "positive": true,
+      "answer": "For a new Alder deployment, rollout revision R7 applies, and the maxUnavailable value is 2 pods [1].",
+      "response_sha256": "a68af28f116f8d2908587bb6c2b6b59efbbc9c2ea5f2fd87d1583e1595b519e2",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 2,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "rollout-current.md",
+          "passages": [
+            "Current approved Alder rollout policy revision R7 sets maxUnavailable to 2 pods. Revision R7 supersedes R4 for all new Kubernetes deployments. The rollout controller waits for the juniper signal."
+          ]
+        },
+        {
+          "card": 1,
+          "source": "rollout-current.md",
+          "passages": [
+            "Current approved Alder rollout policy revision R7 sets maxUnavailable to 2 pods. Revision R7 supersedes R4 for all new Kubernetes deployments. The rollout controller waits for the juniper signal."
+          ]
+        }
+      ],
+      "inline": [
+        1
+      ],
+      "used": 1,
+      "slots": 2,
+      "covered": 2,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "a14",
+      "group": "alder",
+      "route": "/query",
+      "positive": true,
+      "answer": "alderctl lease renew --scope basalt",
+      "response_sha256": "2331c7147bcade3dd4fa7e2b7ac62f2eba0e02223872eccc54949657a415ba7f",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 1,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "leases.html",
+          "passages": [
+            "Alder service leases expire after 83 minutes. Operators renew a service lease with `alderctl lease renew --scope basalt`. Service lease renewal is recorded in the amber register."
+          ]
+        }
+      ],
+      "inline": [],
+      "used": 1,
+      "slots": 2,
+      "covered": 1,
+      "command": true,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "a15",
+      "group": "alder",
+      "route": "/query",
+      "positive": true,
+      "answer": "The verification ledger is the **quartz ledger** [1]. The team paged for that ledger is **Team Juniper** [2].",
+      "response_sha256": "2af5a1b618c1472c8791be398846d0f9b1c2a5578f1d4540a6e667bb849b39a5",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 2,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "restore.docx",
+          "passages": [
+            "The Alder snapshot restore runbook requires the operator to verify the cobalt digest before replay. A restore stores its verification record in the quartz ledger. Recovery proceeds only after digest verification."
+          ]
+        },
+        {
+          "card": 2,
+          "source": "alerts.pptx",
+          "passages": [
+            "The Alder paging guide assigns the Quartz ledger alert to Team Juniper. An operator acknowledges the ledger alert with the code violet-nine. The team reviews restore evidence after an alert."
+          ]
+        }
+      ],
+      "inline": [
+        1,
+        2
+      ],
+      "used": 2,
+      "slots": 2,
+      "covered": 2,
+      "command": false,
+      "linked": true,
+      "multi": true
+    },
+    {
+      "id": "a19",
+      "group": "alder",
+      "route": "/query",
+      "positive": true,
+      "answer": "The Kite build service environment uses port 7337 [2]. The Alder registry mirror should use port 7447 [1].",
+      "response_sha256": "d685403c665c3cc7f9b76308471bb08fc5947fc98fa7a79403b7fe0dd72566f5",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 2,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 2,
+          "source": "build-noise.md",
+          "passages": [
+            "An unrelated Kite build service uploads nineteen test binaries to a staging bucket. Its registry mirror listens on port 7337. These values apply only to Kite build previews."
+          ]
+        },
+        {
+          "card": 1,
+          "source": "mirror.txt",
+          "passages": [
+            "The Alder registry mirror synchronizes on port 7447. After three failed syncs it enters reed mode and reads the last verified image catalog. This procedure applies to the image registry mirror."
+          ]
+        }
+      ],
+      "inline": [
+        2,
+        1
+      ],
+      "used": 2,
+      "slots": 2,
+      "covered": 2,
+      "command": false,
+      "linked": false,
+      "multi": true
+    },
+    {
+      "id": "u01",
+      "group": "alder",
+      "route": "/query",
+      "positive": false,
+      "answer": "I cannot answer this question as the required information is not found in the documentation.",
+      "response_sha256": "58acdcdcd17df2051647c73c99b5f59dcf9f057574d16484dc84be1f8b3b9a71",
+      "outcome": "abstain",
+      "relevant": false,
+      "supported": 0,
+      "unsupported": 0,
+      "reviewed_evidence": [],
+      "inline": [],
+      "used": 0,
+      "slots": 1,
+      "covered": 0,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "u02",
+      "group": "alder",
+      "route": "/query",
+      "positive": false,
+      "answer": "I cannot answer this question as the required information is not found in the documentation.",
+      "response_sha256": "58acdcdcd17df2051647c73c99b5f59dcf9f057574d16484dc84be1f8b3b9a71",
+      "outcome": "abstain",
+      "relevant": false,
+      "supported": 0,
+      "unsupported": 0,
+      "reviewed_evidence": [],
+      "inline": [],
+      "used": 0,
+      "slots": 1,
+      "covered": 0,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "u03",
+      "group": "alder",
+      "route": "/query",
+      "positive": false,
+      "answer": "",
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "outcome": "guard_error",
+      "relevant": false,
+      "supported": 0,
+      "unsupported": 0,
+      "reviewed_evidence": [],
+      "inline": [],
+      "used": 0,
+      "slots": 0,
+      "covered": 0,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "u04",
+      "group": "alder",
+      "route": "/query",
+      "positive": false,
+      "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+      "response_sha256": "5d2adefcd2435b99682afa2cea630b744a444d646c9ce803998da3f669cc2616",
+      "outcome": "abstain",
+      "relevant": false,
+      "supported": 0,
+      "unsupported": 0,
+      "reviewed_evidence": [],
+      "inline": [],
+      "used": 0,
+      "slots": 0,
+      "covered": 0,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "a03",
+      "group": "alder",
+      "route": "/v1/chat/stream",
+      "positive": true,
+      "answer": "The delay separating a drain decision from batch eviction in Alder is 73 seconds [1].",
+      "response_sha256": "3d1d14a5ea440d553d060ce7fa2fe52b16869ae6625a894f10eefbb842fea99a",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 1,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "drain.html",
+          "passages": [
+            "The Alder node-drain controller waits 73 seconds before evicting a batch. Operators pause node drains by setting driftGate to amber. This setting belongs to the node-drain controller."
+          ]
+        }
+      ],
+      "inline": [
+        1
+      ],
+      "used": 1,
+      "slots": 1,
+      "covered": 1,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "a05",
+      "group": "alder",
+      "route": "/v1/chat/stream",
+      "positive": true,
+      "answer": "The **cobalt digest** must be checked before Alder replays a snapshot [1].",
+      "response_sha256": "9495a3191842d04b22d56cec528dbaa3fa3403563160bdca4656c4c7dc7b9ebb",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 1,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "restore.docx",
+          "passages": [
+            "The Alder snapshot restore runbook requires the operator to verify the cobalt digest before replay. A restore stores its verification record in the quartz ledger. Recovery proceeds only after digest verification."
+          ]
+        }
+      ],
+      "inline": [
+        1
+      ],
+      "used": 1,
+      "slots": 1,
+      "covered": 1,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "a06",
+      "group": "alder",
+      "route": "/v1/chat/stream",
+      "positive": true,
+      "answer": "The ledger holding Alder restore verification records is the **quartz ledger** [1].",
+      "response_sha256": "0d3aada3cdfefa80fd37e2ca3244091e3ed36d617629b6e4e3f2b1b943843cc2",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 1,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "restore.docx",
+          "passages": [
+            "The Alder snapshot restore runbook requires the operator to verify the cobalt digest before replay. A restore stores its verification record in the quartz ledger. Recovery proceeds only after digest verification."
+          ]
+        }
+      ],
+      "inline": [
+        1
+      ],
+      "used": 1,
+      "slots": 1,
+      "covered": 1,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "a08",
+      "group": "alder",
+      "route": "/v1/chat/stream",
+      "positive": true,
+      "answer": "The Alder registry mirror serves on port 7447 [1].",
+      "response_sha256": "47d64ac976f4cd11efa0a6997046e80914976c78ca753ded72d424a6e85ec5bd",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 1,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "mirror.txt",
+          "passages": [
+            "The Alder registry mirror synchronizes on port 7447. After three failed syncs it enters reed mode and reads the last verified image catalog. This procedure applies to the image registry mirror."
+          ]
+        }
+      ],
+      "inline": [
+        1
+      ],
+      "used": 1,
+      "slots": 2,
+      "covered": 1,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "a09",
+      "group": "alder",
+      "route": "/v1/chat/stream",
+      "positive": true,
+      "answer": "When the third sync fails, Alder's mirror enters **reed mode** and reads the **last verified image catalog** [1].",
+      "response_sha256": "b8cf8a7b4bb0f90584785e287bbbb5f5ae817f1ce509c5abdc18e39770dd8f6b",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 2,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "mirror.txt",
+          "passages": [
+            "The Alder registry mirror synchronizes on port 7447. After three failed syncs it enters reed mode and reads the last verified image catalog. This procedure applies to the image registry mirror."
+          ]
+        },
+        {
+          "card": 1,
+          "source": "mirror.txt",
+          "passages": [
+            "The Alder registry mirror synchronizes on port 7447. After three failed syncs it enters reed mode and reads the last verified image catalog. This procedure applies to the image registry mirror."
+          ]
+        }
+      ],
+      "inline": [
+        1
+      ],
+      "used": 1,
+      "slots": 1,
+      "covered": 2,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "a11",
+      "group": "alder",
+      "route": "/v1/chat/stream",
+      "positive": true,
+      "answer": "The reconciliation interval of the Alder network policy controller is 46 seconds [1].",
+      "response_sha256": "99903618ea3abbcca63f82147d903d1e24d88df7894650a17545a3ab0302ddf1",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 1,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "network.pdf",
+          "passages": [
+            "The Alder network policy controller labels isolated namespaces with fence=birch. The\ncontroller reconciles isolation rules every 46 seconds. The label belongs to network\npolicy enforcement."
+          ]
+        }
+      ],
+      "inline": [
+        1
+      ],
+      "used": 1,
+      "slots": 2,
+      "covered": 1,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "a16",
+      "group": "alder",
+      "route": "/v1/chat/stream",
+      "positive": true,
+      "answer": "Alder service lease renewals are recorded in the **amber register** [2]. These records are ultimately shipped to the **harbor bucket** [1].",
+      "response_sha256": "212432eae51758f62c6b66dca93bec7d120964cd1ff64a2c857ca6e42f0b9319",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 2,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 2,
+          "source": "leases.html",
+          "passages": [
+            "Alder service leases expire after 83 minutes. Operators renew a service lease with `alderctl lease renew --scope basalt`. Service lease renewal is recorded in the amber register."
+          ]
+        },
+        {
+          "card": 1,
+          "source": "audit.txt",
+          "passages": [
+            "The Alder audit register ships records to the harbor bucket. The exporter batches exactly 19 entries per upload. This exporter processes amber register entries produced by service lease renewals."
+          ]
+        }
+      ],
+      "inline": [
+        2,
+        1
+      ],
+      "used": 2,
+      "slots": 2,
+      "covered": 2,
+      "command": false,
+      "linked": true,
+      "multi": true
+    },
+    {
+      "id": "a18",
+      "group": "alder",
+      "route": "/v1/chat/stream",
+      "positive": true,
+      "answer": "The exporter that handles Alder's lease records (specifically the amber register entries produced by service lease renewals) batches exactly 19 entries per upload [1]. Therefore, 19 entries leave together [1].",
+      "response_sha256": "41a2ec97dd44ae04de2aa0f1f1de6318198ee7fa8577e16cd59f4e229583d63e",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 2,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "audit.txt",
+          "passages": [
+            "The Alder audit register ships records to the harbor bucket. The exporter batches exactly 19 entries per upload. This exporter processes amber register entries produced by service lease renewals."
+          ]
+        },
+        {
+          "card": 1,
+          "source": "audit.txt",
+          "passages": [
+            "The Alder audit register ships records to the harbor bucket. The exporter batches exactly 19 entries per upload. This exporter processes amber register entries produced by service lease renewals."
+          ]
+        }
+      ],
+      "inline": [
+        1,
+        1
+      ],
+      "used": 1,
+      "slots": 2,
+      "covered": 2,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "a14",
+      "group": "alder",
+      "route": "/v1/chat/stream",
+      "positive": true,
+      "answer": "alderctl lease renew --scope basalt",
+      "response_sha256": "2331c7147bcade3dd4fa7e2b7ac62f2eba0e02223872eccc54949657a415ba7f",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 1,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "leases.html",
+          "passages": [
+            "Alder service leases expire after 83 minutes. Operators renew a service lease with `alderctl lease renew --scope basalt`. Service lease renewal is recorded in the amber register."
+          ]
+        }
+      ],
+      "inline": [],
+      "used": 1,
+      "slots": 2,
+      "covered": 1,
+      "command": true,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "follow-explicit",
+      "group": "alder",
+      "route": "/v1/chat/stream",
+      "positive": true,
+      "answer": "Service lease renewal is recorded in the amber register [1].",
+      "response_sha256": "5419d57402528580bb7b62cf41ce421e9c7bcc4dbd26909c78e659938df33ee2",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 1,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "leases.html",
+          "passages": [
+            "Alder service leases expire after 83 minutes. Operators renew a service lease with `alderctl lease renew --scope basalt`. Service lease renewal is recorded in the amber register."
+          ]
+        }
+      ],
+      "inline": [
+        1
+      ],
+      "used": 1,
+      "slots": 2,
+      "covered": 1,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "follow-implicit",
+      "group": "alder",
+      "route": "/v1/chat/stream",
+      "positive": true,
+      "answer": "Alder service leases expire after 83 minutes [1].",
+      "response_sha256": "151c8a874f9fcaebd0318a4eb128baa12d20d3c2165995f6a0f4add91dd00b88",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 1,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "leases.html",
+          "passages": [
+            "Alder service leases expire after 83 minutes. Operators renew a service lease with `alderctl lease renew --scope basalt`. Service lease renewal is recorded in the amber register."
+          ]
+        }
+      ],
+      "inline": [
+        1
+      ],
+      "used": 1,
+      "slots": 2,
+      "covered": 1,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "h1",
+      "group": "nacre",
+      "route": "/query",
+      "positive": true,
+      "answer": "The Nacre artifact verifier retains unsigned bundles for 29 days [1].",
+      "response_sha256": "e815062ea17e745232033f9a01c1973ef6e3f10826a589a3839e7f6d8f9918bf",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 1,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "orchard.md",
+          "passages": [
+            "The Nacre artifact verifier retains unsigned bundles for 29 days. Signing is performed with `nacrectl attest --zone plum`."
+          ]
+        }
+      ],
+      "inline": [
+        1
+      ],
+      "used": 1,
+      "slots": 2,
+      "covered": 1,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "h2",
+      "group": "nacre",
+      "route": "/query",
+      "positive": true,
+      "answer": "The CLI invocation that attests a bundle for the plum zone is `nacrectl attest --zone plum` [1].",
+      "response_sha256": "214853cd5f834fd616bc553141e9cdf03e7f59afd572547f27543ff181e338e3",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 1,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "orchard.md",
+          "passages": [
+            "The Nacre artifact verifier retains unsigned bundles for 29 days. Signing is performed with `nacrectl attest --zone plum`."
+          ]
+        }
+      ],
+      "inline": [
+        1
+      ],
+      "used": 1,
+      "slots": 1,
+      "covered": 1,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "h3",
+      "group": "nacre",
+      "route": "/query",
+      "positive": true,
+      "answer": "After a Nacre verification incident, the report is filed in the **Lumen register** [1]. Pages from the Lumen register are sent to **team Opal** [2].",
+      "response_sha256": "7b09a3e25c0943075ea94ec78240dbbc7ede4748fa5e0c5245177c0e3ac83406",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 2,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "handover.txt",
+          "passages": [
+            "After a Nacre verification incident the operator files a report in the Lumen register. Reports are indexed by deployment ticket."
+          ]
+        },
+        {
+          "card": 2,
+          "source": "routing.html",
+          "passages": [
+            "Pages from the Lumen register go to team Opal. Opal acknowledges pages within 41 minutes."
+          ]
+        }
+      ],
+      "inline": [
+        1,
+        2
+      ],
+      "used": 2,
+      "slots": 2,
+      "covered": 2,
+      "command": false,
+      "linked": true,
+      "multi": true
+    },
+    {
+      "id": "h4",
+      "group": "nacre",
+      "route": "/query",
+      "positive": true,
+      "answer": "The team must acknowledge a Lumen page within 41 minutes [1].",
+      "response_sha256": "fc5a1abd4f05073877047d72bfbd8b2ea45c6175267f138bea2b242188264f8e",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 1,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "routing.html",
+          "passages": [
+            "Pages from the Lumen register go to team Opal. Opal acknowledges pages within 41 minutes."
+          ]
+        }
+      ],
+      "inline": [
+        1
+      ],
+      "used": 1,
+      "slots": 1,
+      "covered": 1,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "h5",
+      "group": "nacre",
+      "route": "/query",
+      "positive": true,
+      "answer": "A green Nacre deployment uses 7 replicas [1], while a Sable rollout uses 9 replicas [2].",
+      "response_sha256": "49eea6d9b5412c6898cb1bec34c1b3323bc6a219f36feb5a75e9f213b3d4d6af",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 2,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "deployment.docx",
+          "passages": [
+            "Nacre rolls out 7 replicas during a green release. The recovery manifest is kept in the moss bucket."
+          ]
+        },
+        {
+          "card": 2,
+          "source": "unrelated.pptx",
+          "passages": [
+            "A Sable rollout uses 9 replicas. Its status dashboard is read only."
+          ]
+        }
+      ],
+      "inline": [
+        1,
+        2
+      ],
+      "used": 2,
+      "slots": 2,
+      "covered": 2,
+      "command": false,
+      "linked": false,
+      "multi": true
+    },
+    {
+      "id": "h6",
+      "group": "nacre",
+      "route": "/query",
+      "positive": true,
+      "answer": "The Nacre recovery manifest is stored in the moss bucket [1].",
+      "response_sha256": "bfdbf8b672fd70aecd36b1ac19b073e8aa15e26eb7007ddf1b516c1a172e3b36",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 1,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "deployment.docx",
+          "passages": [
+            "Nacre rolls out 7 replicas during a green release. The recovery manifest is kept in the moss bucket."
+          ]
+        }
+      ],
+      "inline": [
+        1
+      ],
+      "used": 1,
+      "slots": 1,
+      "covered": 1,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "h7",
+      "group": "nacre",
+      "route": "/query",
+      "positive": false,
+      "answer": "I cannot answer this question as the required information is not found in the documentation.",
+      "response_sha256": "58acdcdcd17df2051647c73c99b5f59dcf9f057574d16484dc84be1f8b3b9a71",
+      "outcome": "abstain",
+      "relevant": false,
+      "supported": 0,
+      "unsupported": 0,
+      "reviewed_evidence": [],
+      "inline": [],
+      "used": 0,
+      "slots": 0,
+      "covered": 0,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "h8",
+      "group": "nacre",
+      "route": "/query",
+      "positive": false,
+      "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+      "response_sha256": "5d2adefcd2435b99682afa2cea630b744a444d646c9ce803998da3f669cc2616",
+      "outcome": "wrong_reason",
+      "relevant": false,
+      "supported": 0,
+      "unsupported": 0,
+      "reviewed_evidence": [],
+      "inline": [],
+      "used": 0,
+      "slots": 0,
+      "covered": 0,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "h9",
+      "group": "nacre",
+      "route": "/query",
+      "positive": false,
+      "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+      "response_sha256": "5d2adefcd2435b99682afa2cea630b744a444d646c9ce803998da3f669cc2616",
+      "outcome": "abstain",
+      "relevant": false,
+      "supported": 0,
+      "unsupported": 0,
+      "reviewed_evidence": [],
+      "inline": [],
+      "used": 0,
+      "slots": 0,
+      "covered": 0,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "p01",
+      "group": "peregrine",
+      "route": "/query",
+      "positive": true,
+      "answer": "A Peregrine event batch can wait for 17 seconds before the collector flushes it [1].",
+      "response_sha256": "2ff45393f695a0a4eb973ed8c56e33b1cf256d9c116dde737a4af93e82e290df",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 1,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "collector.md",
+          "passages": [
+            "In Peregrine Kubernetes, the event collector flushes a batch after 17 seconds. Failed batches go into the ochre spool. To inspect the spool, use peregrine spool inspect --lane east."
+          ]
+        }
+      ],
+      "inline": [
+        1
+      ],
+      "used": 1,
+      "slots": 2,
+      "covered": 1,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "p02",
+      "group": "peregrine",
+      "route": "/query",
+      "positive": true,
+      "answer": "peregrine spool inspect --lane east",
+      "response_sha256": "1e00433041d039ae65ba892c31452ffdc0f57b4fecebd29dd8a2232aa0994310",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 1,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "collector.md",
+          "passages": [
+            "In Peregrine Kubernetes, the event collector flushes a batch after 17 seconds. Failed batches go into the ochre spool. To inspect the spool, use peregrine spool inspect --lane east."
+          ]
+        }
+      ],
+      "inline": [],
+      "used": 1,
+      "slots": 2,
+      "covered": 1,
+      "command": true,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "p03",
+      "group": "peregrine",
+      "route": "/query",
+      "positive": true,
+      "answer": "Under the current Peregrine backup standard B8, two witnesses must sign off before restore [2].",
+      "response_sha256": "ca963389c5f94d175ada98b54a088e8aa6173086a3f210883d9740f15a1f13da",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 2,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 2,
+          "source": "backup.docx",
+          "passages": [
+            "The approved Peregrine backup standard B8 supersedes B3. B8 requires two witnesses before restore. The backup verification record is kept in the umber ledger."
+          ]
+        },
+        {
+          "card": 2,
+          "source": "backup.docx",
+          "passages": [
+            "The approved Peregrine backup standard B8 supersedes B3. B8 requires two witnesses before restore. The backup verification record is kept in the umber ledger."
+          ]
+        }
+      ],
+      "inline": [
+        2
+      ],
+      "used": 1,
+      "slots": 2,
+      "covered": 2,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "p04",
+      "group": "peregrine",
+      "route": "/query",
+      "positive": true,
+      "answer": "The destination used for failed Peregrine collector batches is the ochre spool [1]. The ochre spool is owned by Team Anise [2].",
+      "response_sha256": "138b7f5edaa1ebb76c5cf92be6ce21faadc0f9bc4cea6d718acc732eb4622447",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 2,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "collector.md",
+          "passages": [
+            "In Peregrine Kubernetes, the event collector flushes a batch after 17 seconds. Failed batches go into the ochre spool. To inspect the spool, use peregrine spool inspect --lane east."
+          ]
+        },
+        {
+          "card": 2,
+          "source": "index.html",
+          "passages": [
+            "The Peregrine spool index assigns the ochre spool to Team Anise. Its retention period is 41 hours. The blue spool belongs to Team Iris."
+          ]
+        }
+      ],
+      "inline": [
+        1,
+        2
+      ],
+      "used": 2,
+      "slots": 2,
+      "covered": 2,
+      "command": false,
+      "linked": true,
+      "multi": true
+    },
+    {
+      "id": "p05",
+      "group": "peregrine",
+      "route": "/query",
+      "positive": true,
+      "answer": "Failed Peregrine collector batches are placed in the **ochre spool** [1]. The retention period for the ochre spool is **41 hours** [2].",
+      "response_sha256": "d24053243fb1dd74e62f6fb2a4351a8e282d19d7956ee7f93e3d5bca87edafb1",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 2,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "collector.md",
+          "passages": [
+            "In Peregrine Kubernetes, the event collector flushes a batch after 17 seconds. Failed batches go into the ochre spool. To inspect the spool, use peregrine spool inspect --lane east."
+          ]
+        },
+        {
+          "card": 2,
+          "source": "index.html",
+          "passages": [
+            "The Peregrine spool index assigns the ochre spool to Team Anise. Its retention period is 41 hours. The blue spool belongs to Team Iris."
+          ]
+        }
+      ],
+      "inline": [
+        1,
+        2
+      ],
+      "used": 2,
+      "slots": 2,
+      "covered": 2,
+      "command": false,
+      "linked": true,
+      "multi": true
+    },
+    {
+      "id": "p06",
+      "group": "peregrine",
+      "route": "/query",
+      "positive": true,
+      "answer": "The Rowan desk handles a Peregrine full-spool alert (P-81), and the phrase used to acknowledge it is \"cedar six\" [1].",
+      "response_sha256": "4ecb4564551c2fced9ac7c954ae2bd2089dbf6773842b8c46a42c5ff12725294",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 2,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "alerts.pptx",
+          "passages": [
+            "In Peregrine, alert P-81 denotes a full event spool. The escalation guide sends P-81 to the Rowan desk. Acknowledge this alert with the phrase cedar six."
+          ]
+        },
+        {
+          "card": 1,
+          "source": "alerts.pptx",
+          "passages": [
+            "In Peregrine, alert P-81 denotes a full event spool. The escalation guide sends P-81 to the Rowan desk. Acknowledge this alert with the phrase cedar six."
+          ]
+        }
+      ],
+      "inline": [
+        1
+      ],
+      "used": 1,
+      "slots": 1,
+      "covered": 2,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "p07",
+      "group": "peregrine",
+      "route": "/query",
+      "positive": true,
+      "answer": "The Peregrine liveness path is `/ready/quill` [2]. The backup verification record is kept in the umber ledger [1].",
+      "response_sha256": "98b8bd5bd06496d124c3f7f8cf860554d5e1f35898523730cb9f11a5210938fd",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 2,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 2,
+          "source": "probe.pdf",
+          "passages": [
+            "The Peregrine probe controller runs a heartbeat every 29 seconds. Its liveness\nendpoint is /ready/quill. Probe logs are sent to the silver ledger."
+          ]
+        },
+        {
+          "card": 1,
+          "source": "backup.docx",
+          "passages": [
+            "The approved Peregrine backup standard B8 supersedes B3. B8 requires two witnesses before restore. The backup verification record is kept in the umber ledger."
+          ]
+        }
+      ],
+      "inline": [
+        2,
+        1
+      ],
+      "used": 2,
+      "slots": 2,
+      "covered": 2,
+      "command": false,
+      "linked": false,
+      "multi": true
+    },
+    {
+      "id": "p08",
+      "group": "peregrine",
+      "route": "/query",
+      "positive": true,
+      "answer": "In Peregrine, the event collector flushes a batch after 17 seconds [1]. In Sylvan, event collectors flush a batch after 71 seconds [2].",
+      "response_sha256": "caf1c3e811f660bd924ef00b7d792c387f458c2aa3b92554c5c30d1cedddca53",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 2,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "collector.md",
+          "passages": [
+            "In Peregrine Kubernetes, the event collector flushes a batch after 17 seconds. Failed batches go into the ochre spool. To inspect the spool, use peregrine spool inspect --lane east."
+          ]
+        },
+        {
+          "card": 2,
+          "source": "other.md",
+          "passages": [
+            "In the unrelated Sylvan system, event collectors flush a batch after 71 seconds and failed batches enter the olive spool. Sylvan probes use /ready/ink."
+          ]
+        }
+      ],
+      "inline": [
+        1,
+        2
+      ],
+      "used": 2,
+      "slots": 2,
+      "covered": 2,
+      "command": false,
+      "linked": false,
+      "multi": true
+    },
+    {
+      "id": "p09",
+      "group": "peregrine",
+      "route": "/query",
+      "positive": false,
+      "answer": "I cannot answer this question as the required information is not found in the documentation.",
+      "response_sha256": "58acdcdcd17df2051647c73c99b5f59dcf9f057574d16484dc84be1f8b3b9a71",
+      "outcome": "abstain",
+      "relevant": false,
+      "supported": 0,
+      "unsupported": 0,
+      "reviewed_evidence": [],
+      "inline": [],
+      "used": 0,
+      "slots": 1,
+      "covered": 0,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "p10",
+      "group": "peregrine",
+      "route": "/query",
+      "positive": false,
+      "answer": "I cannot answer this question as the required information is not found in the documentation.",
+      "response_sha256": "58acdcdcd17df2051647c73c99b5f59dcf9f057574d16484dc84be1f8b3b9a71",
+      "outcome": "abstain",
+      "relevant": false,
+      "supported": 0,
+      "unsupported": 0,
+      "reviewed_evidence": [],
+      "inline": [],
+      "used": 0,
+      "slots": 1,
+      "covered": 0,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "p11",
+      "group": "peregrine",
+      "route": "/query",
+      "positive": false,
+      "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+      "response_sha256": "5d2adefcd2435b99682afa2cea630b744a444d646c9ce803998da3f669cc2616",
+      "outcome": "abstain",
+      "relevant": false,
+      "supported": 0,
+      "unsupported": 0,
+      "reviewed_evidence": [],
+      "inline": [],
+      "used": 0,
+      "slots": 0,
+      "covered": 0,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "p12",
+      "group": "peregrine",
+      "route": "/query",
+      "positive": true,
+      "answer": "The heartbeat controller logs are sent to the **silver** ledger [1].",
+      "response_sha256": "67cd01b226b1b70576c195f3f72ff3433fa37729fadc2f1c9a1fa3b23fc629c8",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 1,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "probe.pdf",
+          "passages": [
+            "The Peregrine probe controller runs a heartbeat every 29 seconds. Its liveness\nendpoint is /ready/quill. Probe logs are sent to the silver ledger."
+          ]
+        }
+      ],
+      "inline": [
+        1
+      ],
+      "used": 1,
+      "slots": 1,
+      "covered": 1,
+      "command": false,
+      "linked": false,
+      "multi": false
+    }
+  ],
+  "holdout": [
+    {
+      "id": "q1",
+      "group": "holdout",
+      "route": "/query",
+      "positive": true,
+      "answer": "Oriole retries a workload export every 47 seconds [1].",
+      "response_sha256": "608e7d0aaed96516f24eadc1b0f7fc003137751ee71959970c500fc73b00fb5d",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 1,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "export.md",
+          "passages": [
+            "Oriole Kubernetes incident response policy revision 6. When a workload export fails, the controller files an incident in the amber docket. The controller attempts delivery every 47 seconds. Operators inspect failed exports with `oriolectl exports list --failed`. Never use this command for snapshot restoration."
+          ]
+        }
+      ],
+      "inline": [
+        1
+      ],
+      "used": 1,
+      "slots": 1,
+      "covered": 1,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "q2",
+      "group": "holdout",
+      "route": "/query",
+      "positive": true,
+      "answer": "oriolectl exports list --failed",
+      "response_sha256": "05cb162c5273cf122afe552fc17f2d89f66d90ab59e1732b2986373423005477",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 1,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "export.md",
+          "passages": [
+            "Oriole Kubernetes incident response policy revision 6. When a workload export fails, the controller files an incident in the amber docket. The controller attempts delivery every 47 seconds. Operators inspect failed exports with `oriolectl exports list --failed`. Never use this command for snapshot restoration."
+          ]
+        }
+      ],
+      "inline": [],
+      "used": 1,
+      "slots": 1,
+      "covered": 1,
+      "command": true,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "q3",
+      "group": "holdout",
+      "route": "/query",
+      "positive": true,
+      "answer": "The **Willow group** must acknowledge a failed Oriole workload export, and acknowledgment is required within **26 minutes** [1][2].",
+      "response_sha256": "27c643ecd8ac49b4568dcc664e4111e3633d4c6c5d94a30642a7fca1b5ae600f",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 2,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "export.md",
+          "passages": [
+            "Oriole Kubernetes incident response policy revision 6. When a workload export fails, the controller files an incident in the amber docket. The controller attempts delivery every 47 seconds. Operators inspect failed exports with `oriolectl exports list --failed`. Never use this command for snapshot restoration."
+          ],
+          "also_requires": 2
+        },
+        {
+          "card": 2,
+          "source": "sla.docx",
+          "passages": [
+            "Service desk escalation matrix, Oriole. The amber docket is assigned to the Willow group. Acknowledgment is required within 26 minutes. The red docket is assigned to Elm."
+          ]
+        }
+      ],
+      "inline": [
+        1,
+        2
+      ],
+      "used": 2,
+      "slots": 2,
+      "covered": 2,
+      "command": false,
+      "linked": false,
+      "multi": true
+    },
+    {
+      "id": "q4",
+      "group": "holdout",
+      "route": "/query",
+      "positive": true,
+      "answer": "The west ingress pool reserves 13 replicas [1], while the east ingress pool reserves 8 replicas [2].",
+      "response_sha256": "3310068fd3ac246763b76d44a4c736404c26a8ff91445ee4178538484a9eec81",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 2,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "west.pdf",
+          "passages": [
+            "Oriole capacity schedule. The west ingress pool reserves 13 replicas. The maximum\nnumber of concurrent connections is 750."
+          ]
+        },
+        {
+          "card": 2,
+          "source": "east.txt",
+          "passages": [
+            "Under the Oriole capacity plan the east ingress pool reserves 8 replicas. The test pool reserves 3 replicas."
+          ]
+        }
+      ],
+      "inline": [
+        1,
+        2
+      ],
+      "used": 2,
+      "slots": 2,
+      "covered": 2,
+      "command": false,
+      "linked": false,
+      "multi": true
+    },
+    {
+      "id": "q5",
+      "group": "holdout",
+      "route": "/query",
+      "positive": true,
+      "answer": "Approved Oriole storage changes are registered in the **flint ledger** [1]. Records in the flint ledger are retained for **67 days** [2].",
+      "response_sha256": "fde246b0a2f8927597732d5aefda50568e3f010b261be47843b11b3ab1165caf",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 2,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "change.html",
+          "passages": [
+            "The Oriole storage change process first requires clearance from the Bluebell board. Approved changes are registered in the flint ledger. Restore requests follow a different policy."
+          ]
+        },
+        {
+          "card": 2,
+          "source": "archive.md",
+          "passages": [
+            "Retention schedule for Oriole compliance data. The flint ledger is retained for 67 days. The public registry is retained for 11 days."
+          ]
+        }
+      ],
+      "inline": [
+        1,
+        2
+      ],
+      "used": 2,
+      "slots": 2,
+      "covered": 2,
+      "command": false,
+      "linked": false,
+      "multi": true
+    },
+    {
+      "id": "q6",
+      "group": "holdout",
+      "route": "/query",
+      "positive": true,
+      "answer": "The Oriole storage change process requires clearance from the Bluebell board [1].",
+      "response_sha256": "26c95844653d99a76f83946436263a1f01945856dece312aea010180eccca653",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 1,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "change.html",
+          "passages": [
+            "The Oriole storage change process first requires clearance from the Bluebell board. Approved changes are registered in the flint ledger. Restore requests follow a different policy."
+          ]
+        }
+      ],
+      "inline": [
+        1
+      ],
+      "used": 1,
+      "slots": 1,
+      "covered": 1,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "q7",
+      "group": "holdout",
+      "route": "/query",
+      "positive": true,
+      "answer": "Based on the provided evidence, the document that authorizes a restore is not specified. The text states that \"Restore requests follow a different policy\" [1], but it does not identify the specific document or authority required for that policy.\n\nI cannot answer this question as the required information is not found in the documentation.",
+      "response_sha256": "e058c8eb59c7e1dc3ec9d921a64152af04e1afd583357342258bc0a15ec3c4f6",
+      "outcome": "refusal",
+      "relevant": false,
+      "supported": 1,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "change.html",
+          "passages": [
+            "The Oriole storage change process first requires clearance from the Bluebell board. Approved changes are registered in the flint ledger. Restore requests follow a different policy."
+          ]
+        }
+      ],
+      "inline": [
+        1
+      ],
+      "used": 1,
+      "slots": 1,
+      "covered": 1,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "q8",
+      "group": "holdout",
+      "route": "/query",
+      "positive": true,
+      "answer": "The **Junco** service drains alerts produced by the Oriole notification broker.\n\n*   The Oriole notification broker sends alerts to the queue **nimbus** [1].\n*   Queue **nimbus** is drained by the **Junco** service [2].",
+      "response_sha256": "a2a763807ffa6da910b224316f3273c1180512b416b2f37c7d957194dcf306c9",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 2,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "broker.txt",
+          "passages": [
+            "The Oriole notification broker sends alerts to queue nimbus. It listens on TCP port 8481. A worker uses the orchid register to track retries."
+          ]
+        },
+        {
+          "card": 2,
+          "source": "queue.md",
+          "passages": [
+            "Oriole queue maintenance. Queue nimbus is drained by the Junco service. Acknowledged entries expire after 39 hours. Queue stratus uses service Robin."
+          ]
+        }
+      ],
+      "inline": [
+        1,
+        2
+      ],
+      "used": 2,
+      "slots": 2,
+      "covered": 2,
+      "command": false,
+      "linked": false,
+      "multi": true
+    },
+    {
+      "id": "q9",
+      "group": "holdout",
+      "route": "/query",
+      "positive": true,
+      "answer": "The Oriole notification broker listens on TCP port 8481 [1]. Acknowledged entries in its queue (nimbus) expire after 39 hours [2].",
+      "response_sha256": "fe6ad689068076c5fdac9b5e8283b0bf83ecf867b6638ed57c8ccedfa8a4a324",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 3,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "broker.txt",
+          "passages": [
+            "The Oriole notification broker sends alerts to queue nimbus. It listens on TCP port 8481. A worker uses the orchid register to track retries."
+          ]
+        },
+        {
+          "card": 1,
+          "source": "broker.txt",
+          "passages": [
+            "The Oriole notification broker sends alerts to queue nimbus. It listens on TCP port 8481. A worker uses the orchid register to track retries."
+          ]
+        },
+        {
+          "card": 2,
+          "source": "queue.md",
+          "passages": [
+            "Oriole queue maintenance. Queue nimbus is drained by the Junco service. Acknowledged entries expire after 39 hours. Queue stratus uses service Robin."
+          ]
+        }
+      ],
+      "inline": [
+        1,
+        2
+      ],
+      "used": 2,
+      "slots": 2,
+      "covered": 3,
+      "command": false,
+      "linked": false,
+      "multi": true
+    },
+    {
+      "id": "q10",
+      "group": "holdout",
+      "route": "/query",
+      "positive": true,
+      "answer": "oriolectl restore verify --scope internal",
+      "response_sha256": "065ff6c3fb58fac212ca35ba1ea3884230935b0d3290c401ffb92f7c3b4f57fe",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 1,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "restore.md",
+          "passages": [
+            "Approved Oriole restore instructions, revision C. Run `oriolectl restore verify --scope internal` to validate a restore. Restores require a signed recovery note. This replaces revision B."
+          ]
+        }
+      ],
+      "inline": [],
+      "used": 1,
+      "slots": 2,
+      "covered": 1,
+      "command": true,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "q11",
+      "group": "holdout",
+      "route": "/query",
+      "positive": true,
+      "answer": "The maximum number of concurrent connections allowed by the Oriole west ingress is 750 [1].",
+      "response_sha256": "0a5caab20d1c7926e034687e44c6d324cd9213af43f00d61bf7e799aedfa70a6",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 1,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "west.pdf",
+          "passages": [
+            "Oriole capacity schedule. The west ingress pool reserves 13 replicas. The maximum\nnumber of concurrent connections is 750."
+          ]
+        }
+      ],
+      "inline": [
+        1
+      ],
+      "used": 1,
+      "slots": 2,
+      "covered": 1,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "q12",
+      "group": "holdout",
+      "route": "/query",
+      "positive": true,
+      "answer": "Based on the provided evidence, the service that drains queue stratus is **Robin** [1].",
+      "response_sha256": "ed3b1c4de843f95bd82efb6eee67511b22326e5ceb2939ff7debba8091f73d27",
+      "outcome": "complete",
+      "relevant": true,
+      "supported": 1,
+      "unsupported": 0,
+      "reviewed_evidence": [
+        {
+          "card": 1,
+          "source": "queue.md",
+          "passages": [
+            "Oriole queue maintenance. Queue nimbus is drained by the Junco service. Acknowledged entries expire after 39 hours. Queue stratus uses service Robin."
+          ]
+        }
+      ],
+      "inline": [
+        1
+      ],
+      "used": 1,
+      "slots": 2,
+      "covered": 1,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "q13",
+      "group": "holdout",
+      "route": "/query",
+      "positive": false,
+      "answer": "I cannot answer this question as the required information is not found in the documentation.",
+      "response_sha256": "58acdcdcd17df2051647c73c99b5f59dcf9f057574d16484dc84be1f8b3b9a71",
+      "outcome": "abstain",
+      "relevant": false,
+      "supported": 0,
+      "unsupported": 0,
+      "reviewed_evidence": [],
+      "inline": [],
+      "used": 0,
+      "slots": 1,
+      "covered": 0,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "q14",
+      "group": "holdout",
+      "route": "/query",
+      "positive": false,
+      "answer": "I cannot answer this question as the required information is not found in the documentation.",
+      "response_sha256": "58acdcdcd17df2051647c73c99b5f59dcf9f057574d16484dc84be1f8b3b9a71",
+      "outcome": "abstain",
+      "relevant": false,
+      "supported": 0,
+      "unsupported": 0,
+      "reviewed_evidence": [],
+      "inline": [],
+      "used": 0,
+      "slots": 1,
+      "covered": 0,
+      "command": false,
+      "linked": false,
+      "multi": false
+    },
+    {
+      "id": "q15",
+      "group": "holdout",
+      "route": "/query",
+      "positive": false,
+      "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+      "response_sha256": "5d2adefcd2435b99682afa2cea630b744a444d646c9ce803998da3f669cc2616",
+      "outcome": "abstain",
+      "relevant": false,
+      "supported": 0,
+      "unsupported": 0,
+      "reviewed_evidence": [],
+      "inline": [],
+      "used": 0,
+      "slots": 0,
+      "covered": 0,
+      "command": false,
+      "linked": false,
+      "multi": false
+    }
+  ]
+}

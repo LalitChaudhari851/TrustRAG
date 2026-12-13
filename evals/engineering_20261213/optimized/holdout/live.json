@@ -1,0 +1,1153 @@
+[
+  {
+    "id": "q1",
+    "query": "How frequently does Oriole retry a workload export?",
+    "facts": [
+      "47 seconds"
+    ],
+    "gold": [
+      "export.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 630.1211000009062
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 629.9544000012247,
+        "usage": {
+          "input_tokens": 564,
+          "output_tokens": 133,
+          "total_tokens": 697,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 115
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 162.09890000027372,
+        "query": "How frequently does Oriole retry a workload export?",
+        "sources": [
+          "export.md",
+          "broker.txt",
+          "west.pdf",
+          "queue.md",
+          "mirror.pptx",
+          "east.txt",
+          "archive.md",
+          "old.txt",
+          "change.html",
+          "restore.md",
+          "sla.docx"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 31.977599999663653
+      }
+    ],
+    "generation": [
+      {
+        "ms": 341.22559999923396
+      }
+    ],
+    "ms": 1198.7377000004926,
+    "http": 200,
+    "answer": "Oriole retries a workload export every 47 seconds [1].",
+    "sources": [
+      "export.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 1 relevant technical context units.",
+    "cited_source_ids": [
+      "bde82fab-93a9-5493-a03f-d248e49aa76c"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 262,
+      "completion_tokens": 15,
+      "total_tokens": 277
+    }
+  },
+  {
+    "id": "q2",
+    "query": "Return only the exact command to list failed Oriole exports.",
+    "facts": [
+      "oriolectl exports list --failed"
+    ],
+    "gold": [
+      "export.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 492.7494999992632
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 492.4389000007068,
+        "usage": {
+          "input_tokens": 566,
+          "output_tokens": 88,
+          "total_tokens": 654,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 70
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 154.9405999994633,
+        "query": "Return only the exact command to list failed Oriole exports.",
+        "sources": [
+          "export.md",
+          "old.txt",
+          "west.pdf",
+          "mirror.pptx",
+          "restore.md",
+          "broker.txt",
+          "east.txt",
+          "queue.md",
+          "archive.md",
+          "sla.docx",
+          "change.html"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 26.351100001193117
+      }
+    ],
+    "generation": [
+      {
+        "ms": 467.4175000000105
+      }
+    ],
+    "ms": 1210.9508000012283,
+    "http": 200,
+    "answer": "oriolectl exports list --failed",
+    "sources": [
+      "export.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 1 relevant technical context units.",
+    "cited_source_ids": [
+      "bde82fab-93a9-5493-a03f-d248e49aa76c"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 290,
+      "completion_tokens": 11,
+      "total_tokens": 301
+    }
+  },
+  {
+    "id": "q3",
+    "query": "Who must acknowledge a failed Oriole workload export, and within how many minutes?",
+    "facts": [
+      "Willow",
+      "26 minutes"
+    ],
+    "gold": [
+      "export.md",
+      "sla.docx"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 589.8653000003833
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 589.683199999854,
+        "usage": {
+          "input_tokens": 570,
+          "output_tokens": 125,
+          "total_tokens": 695,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 107
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 118.17680000058317,
+        "query": "Who must acknowledge a failed Oriole workload export, and within how many minutes?",
+        "sources": [
+          "export.md",
+          "queue.md",
+          "sla.docx",
+          "broker.txt",
+          "west.pdf",
+          "old.txt",
+          "mirror.pptx",
+          "archive.md",
+          "change.html",
+          "east.txt",
+          "restore.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 18.29879999968398
+      }
+    ],
+    "generation": [
+      {
+        "ms": 446.55579999925976
+      }
+    ],
+    "ms": 1195.9845000001224,
+    "http": 200,
+    "answer": "The **Willow group** must acknowledge a failed Oriole workload export, and acknowledgment is required within **26 minutes** [1][2].",
+    "sources": [
+      "export.md",
+      "sla.docx"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "bde82fab-93a9-5493-a03f-d248e49aa76c",
+      "69cb7718-d8dc-5072-8e97-ed3ddf635e95"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 324,
+      "completion_tokens": 31,
+      "total_tokens": 355
+    }
+  },
+  {
+    "id": "q4",
+    "query": "Compare the replica reservations for east and west Oriole ingress pools.",
+    "facts": [
+      "8 replicas",
+      "13 replicas"
+    ],
+    "gold": [
+      "west.pdf",
+      "east.txt"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 529.6887000004062
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 529.5457999982318,
+        "usage": {
+          "input_tokens": 567,
+          "output_tokens": 136,
+          "total_tokens": 703,
+          "output_token_details": {
+            "reasoning": 118
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 92.85930000078224,
+        "query": "Compare the replica reservations for east and west Oriole ingress pools.",
+        "sources": [
+          "east.txt",
+          "west.pdf",
+          "archive.md",
+          "change.html",
+          "mirror.pptx",
+          "old.txt",
+          "queue.md",
+          "broker.txt",
+          "sla.docx",
+          "restore.md",
+          "export.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 10.867500001040753
+      }
+    ],
+    "generation": [
+      {
+        "ms": 210.1347000007081
+      }
+    ],
+    "ms": 867.4819000007119,
+    "http": 200,
+    "answer": "The west ingress pool reserves 13 replicas [1], while the east ingress pool reserves 8 replicas [2].",
+    "sources": [
+      "west.pdf",
+      "east.txt"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "e71a5cd1-8e2d-597b-96ac-b4f104cf5abc",
+      "6693806e-3ae3-5553-a7c1-84b6e1d1b5ac"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 275,
+      "completion_tokens": 25,
+      "total_tokens": 300
+    }
+  },
+  {
+    "id": "q5",
+    "query": "Where do approved Oriole storage changes get registered and how long are those records retained?",
+    "facts": [
+      "flint ledger",
+      "67 days"
+    ],
+    "gold": [
+      "change.html",
+      "archive.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 301.0030999994342
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 300.8482000004733,
+        "usage": {
+          "input_tokens": 571,
+          "output_tokens": 173,
+          "total_tokens": 744,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 155
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 96.94479999961914,
+        "query": "Where do approved Oriole storage changes get registered and how long are those records retained?",
+        "sources": [
+          "change.html",
+          "archive.md",
+          "old.txt",
+          "broker.txt",
+          "queue.md",
+          "restore.md",
+          "east.txt",
+          "sla.docx",
+          "west.pdf",
+          "export.md",
+          "mirror.pptx"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 12.328100001468556
+      }
+    ],
+    "generation": [
+      {
+        "ms": 288.17110000090906
+      }
+    ],
+    "ms": 739.2820999994001,
+    "http": 200,
+    "answer": "Approved Oriole storage changes are registered in the **flint ledger** [1]. Records in the flint ledger are retained for **67 days** [2].",
+    "sources": [
+      "change.html",
+      "archive.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "b3f9f9fb-0ce6-561d-bbba-3dd9e307b8e7",
+      "64f5be68-b907-5607-9ff8-21e144ebc4ac"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 288,
+      "completion_tokens": 35,
+      "total_tokens": 323
+    }
+  },
+  {
+    "id": "q6",
+    "query": "What clearance is needed before Oriole storage changes?",
+    "facts": [
+      "Bluebell"
+    ],
+    "gold": [
+      "change.html"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 676.3496000003215
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 676.2336000010691,
+        "usage": {
+          "input_tokens": 564,
+          "output_tokens": 95,
+          "total_tokens": 659,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 77
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 103.7240000005113,
+        "query": "What clearance is needed before Oriole storage changes?",
+        "sources": [
+          "change.html",
+          "archive.md",
+          "west.pdf",
+          "old.txt",
+          "east.txt",
+          "queue.md",
+          "sla.docx",
+          "broker.txt",
+          "restore.md",
+          "export.md",
+          "mirror.pptx"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 22.12610000060522
+      }
+    ],
+    "generation": [
+      {
+        "ms": 312.37309999960416
+      }
+    ],
+    "ms": 1132.120300000679,
+    "http": 200,
+    "answer": "The Oriole storage change process requires clearance from the Bluebell board [1].",
+    "sources": [
+      "change.html"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 1 relevant technical context units.",
+    "cited_source_ids": [
+      "b3f9f9fb-0ce6-561d-bbba-3dd9e307b8e7"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 234,
+      "completion_tokens": 17,
+      "total_tokens": 251
+    }
+  },
+  {
+    "id": "q7",
+    "query": "Under current Oriole policy what document authorizes a restore?",
+    "facts": [
+      "signed recovery note"
+    ],
+    "gold": [
+      "restore.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 568.6822000006941
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 568.524600001183,
+        "usage": {
+          "input_tokens": 566,
+          "output_tokens": 144,
+          "total_tokens": 710,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 126
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 114.07019999933254,
+        "query": "Under current Oriole policy what document authorizes a restore?",
+        "sources": [
+          "change.html",
+          "old.txt",
+          "restore.md",
+          "export.md",
+          "archive.md",
+          "west.pdf",
+          "east.txt",
+          "sla.docx",
+          "queue.md",
+          "broker.txt",
+          "mirror.pptx"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 13.596799999504583
+      }
+    ],
+    "generation": [
+      {
+        "ms": 263.2567000000563
+      }
+    ],
+    "ms": 983.7822999998025,
+    "http": 200,
+    "answer": "Based on the provided evidence, the document that authorizes a restore is not specified. The text states that \"Restore requests follow a different policy\" [1], but it does not identify the specific document or policy used for restores.\n\nI cannot answer this question as the required information is not found in the documentation.",
+    "sources": [
+      "change.html"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 1 relevant technical context units.",
+    "cited_source_ids": [
+      "b3f9f9fb-0ce6-561d-bbba-3dd9e307b8e7"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 236,
+      "completion_tokens": 64,
+      "total_tokens": 300
+    }
+  },
+  {
+    "id": "q8",
+    "query": "Which service drains alerts produced by the Oriole notification broker?",
+    "facts": [
+      "Junco"
+    ],
+    "gold": [
+      "broker.txt",
+      "queue.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 474.0046999995684
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 473.8756000006106,
+        "usage": {
+          "input_tokens": 566,
+          "output_tokens": 105,
+          "total_tokens": 671,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 87
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 97.94440000041504,
+        "query": "Which service drains alerts produced by the Oriole notification broker?",
+        "sources": [
+          "broker.txt",
+          "queue.md",
+          "sla.docx",
+          "export.md",
+          "west.pdf",
+          "east.txt",
+          "old.txt",
+          "archive.md",
+          "change.html",
+          "restore.md",
+          "mirror.pptx"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 13.840600000548875
+      }
+    ],
+    "generation": [
+      {
+        "ms": 268.40359999914654
+      }
+    ],
+    "ms": 870.4923999994207,
+    "http": 200,
+    "answer": "The **Junco** service drains the alerts produced by the Oriole notification broker.\n\n*   The Oriole notification broker sends alerts to the queue **nimbus** [1].\n*   The queue **nimbus** is drained by the **Junco** service [2].",
+    "sources": [
+      "broker.txt",
+      "queue.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "72e71011-1ff7-5a34-9dc5-6cc4b9f91af2",
+      "acda7ccf-4bad-5b52-92d2-6394522cd759"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 288,
+      "completion_tokens": 59,
+      "total_tokens": 347
+    }
+  },
+  {
+    "id": "q9",
+    "query": "Name the TCP port on the Oriole notification broker and the expiration time for its acknowledged queue entries.",
+    "facts": [
+      "8481",
+      "39 hours"
+    ],
+    "gold": [
+      "broker.txt",
+      "queue.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 2955.73289999993
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 2955.59300000059,
+        "usage": {
+          "input_tokens": 574,
+          "output_tokens": 142,
+          "total_tokens": 716,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 124
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 99.83660000034433,
+        "query": "Name the TCP port on the Oriole notification broker and the expiration time for its acknowledged queue entries.",
+        "sources": [
+          "broker.txt",
+          "queue.md",
+          "west.pdf",
+          "sla.docx",
+          "mirror.pptx",
+          "east.txt",
+          "export.md",
+          "archive.md",
+          "old.txt",
+          "change.html",
+          "restore.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 7.048999999824446
+      }
+    ],
+    "generation": [
+      {
+        "ms": 190.87260000014794
+      }
+    ],
+    "ms": 3265.77990000078,
+    "http": 200,
+    "answer": "The Oriole notification broker listens on TCP port 8481 [1]. Acknowledged entries in its queue (nimbus) expire after 39 hours [2].",
+    "sources": [
+      "broker.txt",
+      "queue.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "72e71011-1ff7-5a34-9dc5-6cc4b9f91af2",
+      "acda7ccf-4bad-5b52-92d2-6394522cd759"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 296,
+      "completion_tokens": 38,
+      "total_tokens": 334
+    }
+  },
+  {
+    "id": "q10",
+    "query": "Give only the command to validate an Oriole restore.",
+    "facts": [
+      "oriolectl restore verify --scope internal"
+    ],
+    "gold": [
+      "restore.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 2794.4536000013613
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 2794.3604000010964,
+        "usage": {
+          "input_tokens": 565,
+          "output_tokens": 75,
+          "total_tokens": 640,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 57
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 94.3250000000262,
+        "query": "Give only the command to validate an Oriole restore.",
+        "sources": [
+          "restore.md",
+          "old.txt",
+          "export.md",
+          "change.html",
+          "broker.txt",
+          "west.pdf",
+          "archive.md",
+          "queue.md",
+          "east.txt",
+          "sla.docx",
+          "mirror.pptx"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 8.277499999167048
+      }
+    ],
+    "generation": [
+      {
+        "ms": 205.44400000107998
+      }
+    ],
+    "ms": 3112.9261999994924,
+    "http": 200,
+    "answer": "oriolectl restore verify --scope internal",
+    "sources": [
+      "restore.md",
+      "old.txt"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "7b5c5566-591f-5541-930f-bc8006bf53da"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 310,
+      "completion_tokens": 14,
+      "total_tokens": 324
+    }
+  },
+  {
+    "id": "q11",
+    "query": "How many concurrent connections are allowed by Oriole west ingress?",
+    "facts": [
+      "750"
+    ],
+    "gold": [
+      "west.pdf"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 3111.367800000153
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 3111.2673000006907,
+        "usage": {
+          "input_tokens": 566,
+          "output_tokens": 128,
+          "total_tokens": 694,
+          "input_token_details": {
+            "cache_read": 256
+          },
+          "output_token_details": {
+            "reasoning": 110
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 86.10650000082387,
+        "query": "How many concurrent connections are allowed by Oriole west ingress?",
+        "sources": [
+          "west.pdf",
+          "east.txt",
+          "mirror.pptx",
+          "queue.md",
+          "broker.txt",
+          "old.txt",
+          "archive.md",
+          "export.md",
+          "sla.docx",
+          "change.html",
+          "restore.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 10.452900000018417
+      }
+    ],
+    "generation": [
+      {
+        "ms": 275.9977000005165
+      }
+    ],
+    "ms": 3496.00620000092,
+    "http": 200,
+    "answer": "The maximum number of concurrent connections allowed by the Oriole west ingress is 750 [1].",
+    "sources": [
+      "west.pdf",
+      "east.txt"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "e71a5cd1-8e2d-597b-96ac-b4f104cf5abc"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 274,
+      "completion_tokens": 22,
+      "total_tokens": 296
+    }
+  },
+  {
+    "id": "q12",
+    "query": "Which service drains queue stratus under Oriole maintenance?",
+    "facts": [
+      "Robin"
+    ],
+    "gold": [
+      "queue.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 3051.1339000004227
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 3051.021799999944,
+        "usage": {
+          "input_tokens": 565,
+          "output_tokens": 135,
+          "total_tokens": 700,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 117
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 164.3253000002005,
+        "query": "Which service drains queue stratus under Oriole maintenance?",
+        "sources": [
+          "queue.md",
+          "broker.txt",
+          "sla.docx",
+          "west.pdf",
+          "east.txt",
+          "export.md",
+          "change.html",
+          "archive.md",
+          "old.txt",
+          "restore.md",
+          "mirror.pptx"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 16.21559999875899
+      }
+    ],
+    "generation": [
+      {
+        "ms": 224.65270000066084
+      }
+    ],
+    "ms": 3472.229699998934,
+    "http": 200,
+    "answer": "Based on the provided evidence, the service that drains queue stratus is **Robin** [1].",
+    "sources": [
+      "queue.md",
+      "east.txt"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "acda7ccf-4bad-5b52-92d2-6394522cd759"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 277,
+      "completion_tokens": 21,
+      "total_tokens": 298
+    }
+  },
+  {
+    "id": "q13",
+    "query": "Which geographic region hosts the Oriole notification broker?",
+    "facts": [],
+    "gold": [],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 3089.4545999999536
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 3089.30109999892,
+        "usage": {
+          "input_tokens": 564,
+          "output_tokens": 147,
+          "total_tokens": 711,
+          "input_token_details": {
+            "cache_read": 256
+          },
+          "output_token_details": {
+            "reasoning": 129
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 134.7855999993044,
+        "query": "Which geographic region hosts the Oriole notification broker?",
+        "sources": [
+          "broker.txt",
+          "west.pdf",
+          "old.txt",
+          "queue.md",
+          "east.txt",
+          "sla.docx",
+          "archive.md",
+          "export.md",
+          "change.html",
+          "restore.md",
+          "mirror.pptx"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 19.127599998682854
+      }
+    ],
+    "generation": [
+      {
+        "ms": 171.5674000006402
+      }
+    ],
+    "ms": 3437.500699999873,
+    "http": 200,
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "sources": [
+      "broker.txt"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 1 relevant technical context units.",
+    "cited_source_ids": [],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 236,
+      "completion_tokens": 17,
+      "total_tokens": 253
+    }
+  },
+  {
+    "id": "q14",
+    "query": "Which cryptographic algorithm signs Oriole recovery notes?",
+    "facts": [],
+    "gold": [],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 3122.7025000007416
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 3122.552300001189,
+        "usage": {
+          "input_tokens": 564,
+          "output_tokens": 144,
+          "total_tokens": 708,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 126
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 123.15029999990657,
+        "query": "Which cryptographic algorithm signs Oriole recovery notes?",
+        "sources": [
+          "restore.md",
+          "broker.txt",
+          "old.txt",
+          "west.pdf",
+          "change.html",
+          "archive.md",
+          "east.txt",
+          "queue.md",
+          "sla.docx",
+          "export.md",
+          "mirror.pptx"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 23.59480000086478
+      }
+    ],
+    "generation": [
+      {
+        "ms": 646.5506000004098
+      }
+    ],
+    "ms": 3937.591700001576,
+    "http": 200,
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "sources": [
+      "restore.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 1 relevant technical context units.",
+    "cited_source_ids": [],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 240,
+      "completion_tokens": 17,
+      "total_tokens": 257
+    }
+  },
+  {
+    "id": "q15",
+    "query": "Suggest flowers for a graduation bouquet.",
+    "facts": [],
+    "gold": [],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 3113.338399998611
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 3113.21769999995,
+        "usage": {
+          "input_tokens": 561,
+          "output_tokens": 51,
+          "total_tokens": 612,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 32
+          }
+        }
+      }
+    ],
+    "ms": 3128.0997000012576,
+    "http": 200,
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "blocked_by_guardrails",
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  }
+]

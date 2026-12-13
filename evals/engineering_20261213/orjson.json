@@ -1,0 +1,33 @@
+{
+  "latest": "3.13.0",
+  "records": [
+    {
+      "id": "PYSEC-2026-4403",
+      "modified": "2026-12-10T22:15:04.395705866Z",
+      "withdrawn": null,
+      "severity": null,
+      "matched": true
+    },
+    {
+      "id": "PYSEC-2026-4404",
+      "modified": "2026-12-10T22:15:04.398576353Z",
+      "withdrawn": null,
+      "severity": null,
+      "matched": true
+    },
+    {
+      "id": "PYSEC-2026-4405",
+      "modified": "2026-12-10T22:15:04.393891820Z",
+      "withdrawn": null,
+      "severity": null,
+      "matched": true
+    },
+    {
+      "id": "PYSEC-2026-4406",
+      "modified": "2026-12-10T22:15:04.382273621Z",
+      "withdrawn": null,
+      "severity": null,
+      "matched": true
+    }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "seed_019": {
+    "gold": [
+      [
+        "parallel_work_queue.txt",
+        "STEP 5: RUNNING THE JOB"
+      ]
+    ],
+    "returned": [
+      [
+        "parallel_work_queue.txt",
+        "STEP 5: RUNNING THE JOB"
+      ],
+      [
+        "monitor_job.docx",
+        "Creating a Job That Takes Longer"
+      ],
+      [
+        "monitor_job.docx",
+        "Checking Job Status with kubectl"
+      ],
+      [
+        "cronjobs.docx",
+        "2. Job Testing Framework"
+      ],
+      [
+        "monitor_job.docx",
+        "Getting Detailed Job Information"
+      ]
+    ]
+  },
+  "seed_020": {
+    "gold": [
+      [
+        "parallel_work_queue.txt",
+        "ALTERNATIVES"
+      ]
+    ],
+    "returned": [
+      [
+        "parallel_work_queue.txt",
+        "ALTERNATIVES"
+      ]
+    ]
+  },
+  "seed_021": {
+    "gold": [
+      [
+        "cronjobs.docx",
+        "Completions"
+      ]
+    ],
+    "returned": [
+      [
+        "architecture.pptx",
+        "Jobs"
+      ],
+      [
+        "cronjobs.docx",
+        "What Are Jobs?"
+      ],
+      [
+        "cronjobs.docx",
+        "3. Parallel Processing Patterns"
+      ],
+      [
+        "parallel_work_queue.txt",
+        "FINE PARALLEL PROCESSING USING A WORK QUEUE"
+      ],
+      [
+        "cronjobs.docx",
+        "Indexed Mode"
+      ]
+    ]
+  },
+  "seed_022": {
+    "gold": [
+      [
+        "cronjobs.docx",
+        "Schedule Configuration"
+      ]
+    ],
+    "returned": [
+      [
+        "cronjobs.docx",
+        "3. Machine Learning Model Training"
+      ]
+    ]
+  },
+  "seed_023": {
+    "gold": [
+      [
+        "cronjobs.docx",
+        "1. Data Processing Pipeline"
+      ]
+    ],
+    "returned": [
+      [
+        "cronjobs.docx",
+        "What Are CronJobs?"
+      ]
+    ]
+  },
+  "seed_024": {
+    "gold": [
+      [
+        "pods_autoscale.html",
+        "Advantages of VPA"
+      ]
+    ],
+    "returned": []
+  },
+  "seed_025": {
+    "gold": [
+      [
+        "pods_autoscale.html",
+        "Why the CPU Request Increased to 126m Instead of 200m"
+      ]
+    ],
+    "returned": [
+      [
+        "pods_autoscale.html",
+        "Conclusion"
+      ],
+      [
+        "pods_autoscale.html",
+        "\u21e2 HPA & VPA in Kubernetes with a Practical Example"
+      ],
+      [
+        "pods_autoscale.html",
+        "Introduction to Kubernetes Autoscaling"
+      ]
+    ]
+  },
+  "seed_026": {
+    "gold": [
+      [
+        "architecture.pptx",
+        "Slide 12"
+      ]
+    ],
+    "returned": [
+      [
+        "architecture.pptx",
+        "kube-scheduler"
+      ],
+      [
+        "architecture.pptx",
+        "Master Components"
+      ],
+      [
+        "architecture.pptx",
+        "Architecture Overview"
+      ],
+      [
+        "architecture.pptx",
+        "Intro - What is Kubernetes?"
+      ]
+    ]
+  },
+  "seed_027": {
+    "gold": [
+      [
+        "architecture.pptx",
+        "Node Components"
+      ]
+    ],
+    "returned": [
+      [
+        "architecture.pptx",
+        "kube-proxy"
+      ],
+      [
+        "architecture.pptx",
+        "Node Components"
+      ]
+    ]
+  },
+  "seed_028": {
+    "gold": [
+      [
+        "monitor_job.docx",
+        "Creating Your First Kubernetes Job"
+      ]
+    ],
+    "returned": []
+  },
+  "seed_029": {
+    "gold": [
+      [
+        "monitor_job.docx",
+        "Checking Job Status with kubectl"
+      ]
+    ],
+    "returned": [
+      [
+        "monitor_job.docx",
+        "Monitoring Job Events"
+      ],
+      [
+        "monitor_job.docx",
+        "Creating a CronJob for Scheduled Execution"
+      ],
+      [
+        "monitor_job.docx",
+        "Summary"
+      ],
+      [
+        "monitor_job.docx",
+        "Using JSONPath for Custom Output"
+      ],
+      [
+        "monitor_job.docx",
+        "Creating the Job"
+      ]
+    ]
+  },
+  "seed_030": {
+    "gold": [
+      [
+        "job_management.html",
+        "Example: Create a job using the CLI"
+      ]
+    ],
+    "returned": [
+      [
+        "job_management.html",
+        "Example: Create a job using the CLI"
+      ],
+      [
+        "job_management.html",
+        "Run a job using the CLI"
+      ],
+      [
+        "job_management.html",
+        "Example: Retrieve a job using the CLI"
+      ],
+      [
+        "job_management.html",
+        "Get started with the Databricks CLI"
+      ],
+      [
+        "job_management.html",
+        "View jobs as code"
+      ]
+    ]
+  },
+  "seed_037": {
+    "gold": [
+      [
+        "cronjobs.docx",
+        "Completions"
+      ],
+      [
+        "cronjobs.docx",
+        "Schedule Configuration"
+      ]
+    ],
+    "returned": [
+      [
+        "architecture.pptx",
+        "Concepts\t- Workloads (cont.)"
+      ]
+    ]
+  },
+  "seed_038": {
+    "gold": [
+      [
+        "pods_autoscale.html",
+        "Step 3: Create an HPA"
+      ],
+      [
+        "pods_autoscale.html",
+        "Advantages of VPA"
+      ]
+    ],
+    "returned": [
+      [
+        "pods_autoscale.html",
+        "What is HPA?"
+      ],
+      [
+        "pods_autoscale.html",
+        "Step 4: Testing"
+      ],
+      [
+        "pods_autoscale.html",
+        "How Does HPA Work?"
+      ]
+    ]
+  },
+  "seed_039": {
+    "gold": [
+      [
+        "monitor_job.docx",
+        "Installing Minikube"
+      ],
+      [
+        "monitor_job.docx",
+        "Starting Minikube"
+      ],
+      [
+        "monitor_job.docx",
+        "Setting Up Your Kubernetes Environment"
+      ]
+    ],
+    "returned": [
+      [
+        "monitor_job.docx",
+        "Verifying Kubernetes Installation"
+      ],
+      [
+        "monitor_job.docx",
+        "Setting Up Your Kubernetes Environment"
+      ],
+      [
+        "monitor_job.docx",
+        "Starting Minikube"
+      ]
+    ]
+  },
+  "seed_040": {
+    "gold": [
+      [
+        "architecture.pptx",
+        "Master Components"
+      ],
+      [
+        "architecture.pptx",
+        "kube-apiserver"
+      ]
+    ],
+    "returned": [
+      [
+        "architecture.pptx",
+        "kube-apiserver"
+      ]
+    ]
+  }
+}

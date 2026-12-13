@@ -81,7 +81,7 @@ def extract_json_route(text: str) -> Tuple[Optional[str], Optional[str]]:
     return None, None
 
 
-# Portkey-backed LLM: temperature=0, max_tokens=512 for ample headroom (thinking tokens + JSON)
+# Groq-backed LLM: temperature=0, max_tokens=512 for ample headroom (thinking tokens + JSON)
 llm = get_langchain_llm(feature="planner", max_tokens=512)
 
 
@@ -109,7 +109,7 @@ def planner_node(state: AgentState):
 
     # 1. Rule-Based Pre-Router Check
     if is_pure_chitchat(user_message):
-        logfire.info(f"⚡ Pre-router identified pure chitchat: '{user_message}'")
+        logfire.info("Pre-router identified pure chitchat")
         raw_output = '{"route": "chitchat"}'
         return {
             "route": "chitchat",
@@ -137,7 +137,7 @@ def planner_node(state: AgentState):
 
     # 3. For Standalone Questions (or when rewrite is skipped):
     if not should_rewrite:
-        logfire.info(f"⚡ Standalone/direct query (rewrite skipped, mode={rewrite_mode}) - using raw message: '{user_message}'")
+        logfire.info("Standalone query", rewrite_mode=rewrite_mode)
         raw_output = f"SKIPPED_REWRITE: raw_query='{user_message}'"
         return {
             "route": "retrieve",
@@ -178,7 +178,7 @@ JSON Output:"""
 
             # Retry once on invalid JSON
             if route is None:
-                logfire.warning(f"⚠️ Planner emitted non-JSON output: '{raw_output[:100]}'. Retrying once...")
+                logfire.warning("Planner returned invalid JSON, retrying once")
                 retry_prompt = f"""Your previous response was not valid JSON. Please reply with ONLY valid JSON format:
 {{"route": "retrieve", "query": "<optimized search query>"}}
 OR
@@ -191,7 +191,7 @@ JSON:"""
                 route, query = extract_json_route(raw_output)
 
     except Exception as e:
-        logfire.error(f"❌ Planner LLM invocation failed: {e}. Defaulting to retrieve with raw query.")
+        logfire.error("Planner request failed, using original query", error_type=type(e).__name__)
         raw_output = f"EXCEPTION: {str(e)}"
         route, query = "retrieve", user_message
 
@@ -216,7 +216,7 @@ JSON:"""
     else:
         combined_query = user_message
 
-    logfire.info(f"Original query: '{user_message}' | LLM rewritten query: '{query}' | Combined search query: '{combined_query}'")
+    logfire.info("Planner evaluated the follow-up query")
 
     return {
         "route": "retrieve",

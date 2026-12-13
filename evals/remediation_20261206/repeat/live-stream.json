@@ -1,0 +1,110 @@
+[
+  {
+    "id": "a03",
+    "query": "In Alder, what delay separates a drain decision from batch eviction?",
+    "http": 200,
+    "ms": 8664.92,
+    "done": {},
+    "guard_calls": [
+      {
+        "ms": 4848.65,
+        "usage": {
+          "input_tokens": 563,
+          "output_tokens": 119,
+          "total_tokens": 682,
+          "output_token_details": {
+            "reasoning": 101
+          }
+        }
+      }
+    ],
+    "events": [
+      "status",
+      "status",
+      "sources",
+      "status",
+      "error"
+    ],
+    "answer": "",
+    "sources": [
+      "drain.html"
+    ],
+    "error": {
+      "code": "internal",
+      "message": "An internal error occurred while processing your request. Please try again shortly.",
+      "retryable": false
+    }
+  },
+  {
+    "id": "a05",
+    "query": "Which digest must be checked before Alder replays a snapshot?",
+    "http": 200,
+    "ms": 1329.53,
+    "done": {},
+    "guard_calls": [
+      {
+        "ms": 766.25,
+        "usage": {
+          "input_tokens": 562,
+          "output_tokens": 122,
+          "total_tokens": 684,
+          "output_token_details": {
+            "reasoning": 104
+          }
+        }
+      }
+    ],
+    "events": [
+      "status",
+      "status",
+      "sources",
+      "status",
+      "error"
+    ],
+    "answer": "",
+    "sources": [
+      "restore.docx"
+    ],
+    "error": {
+      "code": "internal",
+      "message": "An internal error occurred while processing your request. Please try again shortly.",
+      "retryable": false
+    }
+  },
+  {
+    "id": "a06",
+    "query": "Name the ledger holding Alder restore verification records.",
+    "http": 200,
+    "ms": 962.59,
+    "done": {},
+    "guard_calls": [
+      {
+        "ms": 473.34,
+        "usage": {
+          "input_tokens": 559,
+          "output_tokens": 71,
+          "total_tokens": 630,
+          "output_token_details": {
+            "reasoning": 53
+          }
+        }
+      }
+    ],
+    "events": [
+      "status",
+      "status",
+      "sources",
+      "status",
+      "error"
+    ],
+    "answer": "",
+    "sources": [
+      "restore.docx"
+    ],
+    "error": {
+      "code": "internal",
+      "message": "An internal error occurred while processing your request. Please try again shortly.",
+      "retryable": false
+    }
+  }
+]

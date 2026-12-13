@@ -1,0 +1,16 @@
+{
+  "image": "sha256:719c7496d76d47b183ebec0bf45732e0f7389ff3cb419616a2ce987d9f0c7344",
+  "checked": 208,
+  "findings": [
+    {
+      "package": "orjson",
+      "version": "3.13.0",
+      "ids": [
+        "PYSEC-2026-4403",
+        "PYSEC-2026-4404",
+        "PYSEC-2026-4405",
+        "PYSEC-2026-4406"
+      ]
+    }
+  ]
+}

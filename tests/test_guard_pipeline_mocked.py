@@ -127,7 +127,8 @@ def test_blocked_requests_never_invoke_pipeline(endpoint, scenario, prompt, guar
 
     thread_id = f"test-blocked-{scenario}-{endpoint.replace('/', '_')}"
     resp = client.post(endpoint, json={"q": prompt, "thread_id": thread_id}, headers=TEST_HEADERS)
-    assert resp.status_code == 200
+    outage = scenario == "infra_failure"
+    assert resp.status_code == (503 if outage and endpoint == "/query" else 200)
 
     # 1. Verify guard was called exactly once with the raw prompt
     assert guard_mock.call_count == 1
@@ -141,14 +142,14 @@ def test_blocked_requests_never_invoke_pipeline(endpoint, scenario, prompt, guar
     # 3. Assert application-level blocked status and terminal responses
     if endpoint == "/query":
         data = resp.json()
+        if outage:
+            assert data == {"detail": {"code": "guard_unavailable", "retryable": True}}
+            return
         assert data["status"] == "blocked_by_guardrails"
         assert data["model_used"] is None
         assert data["guard_model_used"] == "openai/gpt-oss-20b"
         assert data["sources"] == []
-        if scenario == "infra_failure":
-            assert data["answer"] == INFRA_UNAVAILABLE_MESSAGE
-        else:
-            assert "cannot assist" in data["answer"].lower()
+        assert "cannot assist" in data["answer"].lower()
     else:
         events = parse_sse_events(resp.text)
         event_names = [e[0] for e in events]
@@ -156,6 +157,12 @@ def test_blocked_requests_never_invoke_pipeline(endpoint, scenario, prompt, guar
         # Sources stage must never be emitted on blocked streaming requests
         assert "sources" not in event_names
         assert "status" in event_names
+        if outage:
+            assert event_names[-1] == "error"
+            assert events[-1][1]["code"] == "guard_unavailable"
+            assert events[-1][1]["retryable"] is True
+            assert not {"token", "done"} & set(event_names)
+            return
         assert "token" in event_names
         assert "done" in event_names
 
@@ -165,10 +172,7 @@ def test_blocked_requests_never_invoke_pipeline(endpoint, scenario, prompt, guar
         assert done_data.get("guard_model_used") == "openai/gpt-oss-20b"
 
         tokens = "".join([d.get("delta", "") for name, d in events if name == "token"])
-        if scenario == "infra_failure":
-            assert tokens == INFRA_UNAVAILABLE_MESSAGE
-        else:
-            assert "cannot assist" in tokens.lower()
+        assert "cannot assist" in tokens.lower()
 
 
 # ==============================================================================

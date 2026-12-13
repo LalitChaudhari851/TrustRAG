@@ -4,8 +4,20 @@ import hmac
 from typing import Optional
 from fastapi import Request, Response, HTTPException, status
 from app.config import settings
+from app.api.document_access import DocumentPolicy
 
 COOKIE_NAME = "trustrag_user_id"
+
+
+def load_document_policy():
+    if settings.DOCUMENT_ACCESS_MODE == "shared" and not settings.DOCUMENT_POLICY_FILE:
+        return None
+    if settings.DOCUMENT_ACCESS_MODE != "restricted" or settings.AUTH_MODE != "apikey" or not settings.DOCUMENT_POLICY_FILE:
+        raise RuntimeError("Restricted document access requires API-key authentication and a policy file.")
+    return DocumentPolicy.load(settings.DOCUMENT_POLICY_FILE)
+
+
+document_policy = load_document_policy()
 
 
 def get_current_user(request: Request, response: Optional[Response] = None) -> str:
@@ -34,8 +46,13 @@ def get_current_user(request: Request, response: Optional[Response] = None) -> s
                 headers={"WWW-Authenticate": "ApiKey"}
             )
         # Derive stable user_id from key
-        key_hash = hashlib.sha256(api_key.encode("utf-8")).hexdigest()[:12]
-        return f"apikey-{key_hash}"
+        digest = hashlib.sha256(api_key.encode("utf-8")).hexdigest()
+        if document_policy is not None:
+            principal = document_policy.identities.get(digest)
+            if principal is None:
+                raise HTTPException(403, "No document principal configured.")
+            return principal
+        return f"apikey-{digest[:12]}"
 
     if mode != "none":
         raise HTTPException(status_code=503, detail="Authentication is unavailable.")

@@ -1,0 +1,12 @@
+{
+  "trace_count": 1,
+  "planner_trace": true,
+  "model_in_message": "fixture-model",
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 1,
+    "total_tokens": 3
+  },
+  "credential_in_trace": false,
+  "configured_groq_key_in_local_live_log": false
+}

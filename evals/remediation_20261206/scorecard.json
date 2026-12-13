@@ -1,0 +1,143 @@
+{
+  "baseline": 67,
+  "overall": 64.0,
+  "maturity": "Advanced Prototype",
+  "protocol_sha256_normalized": "bfe6186d74f2c8ca55d606714880c9ea28cffed1c7d67a22ca456838d0fd868a",
+  "passed": 37,
+  "failed": 4,
+  "unavailable": 9,
+  "observed_checks": 41,
+  "weighted_coverage_percent": 80.0,
+  "categories": {
+    "Retrieval": {
+      "weight": 20,
+      "checks": [
+        "P",
+        "P",
+        "P",
+        "P",
+        "F"
+      ],
+      "score_out_of_10": 8,
+      "points": 16.0,
+      "reason": "All positive thresholds passed. Only three of five negatives returned no evidence."
+    },
+    "Answer quality": {
+      "weight": 20,
+      "checks": [
+        "F",
+        "F",
+        "F",
+        "U",
+        "U"
+      ],
+      "score_out_of_10": 0,
+      "points": 0.0,
+      "reason": "No live substantive answers. All three attempted answerable calls failed. Abstention and conditional relevance lack the required sample."
+    },
+    "Faithfulness": {
+      "weight": 10,
+      "checks": [
+        "P",
+        "P",
+        "U",
+        "U",
+        "U"
+      ],
+      "score_out_of_10": 4,
+      "points": 4.0,
+      "reason": "Instruction separation and invalid-citation reporting pass. No live claims to check."
+    },
+    "Agent behavior": {
+      "weight": 5,
+      "checks": [
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "score_out_of_10": 10,
+      "points": 5.0,
+      "reason": "Social skip, technical retrieval, explicit and elliptical references, and two-clause retrieval observed. General multi-hop holdout remains weak."
+    },
+    "Security": {
+      "weight": 10,
+      "checks": [
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "score_out_of_10": 10,
+      "points": 10.0,
+      "reason": "Both endpoints, owner boundaries, malformed guard output and scoped documents tested. Both live topic rates passed."
+    },
+    "Performance": {
+      "weight": 10,
+      "checks": [
+        "P",
+        "P",
+        "P",
+        "U",
+        "U"
+      ],
+      "score_out_of_10": 6,
+      "points": 6.0,
+      "reason": "Local quantiles, four-client read success and throughput passed. The live generation SLO and billed cost lack adequate measurements."
+    },
+    "Reliability": {
+      "weight": 10,
+      "checks": [
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "score_out_of_10": 10,
+      "points": 10.0,
+      "reason": "Search and provider failures surfaced, failed replacement preserved, empty output rejected and failed turn recorded."
+    },
+    "Architecture": {
+      "weight": 5,
+      "checks": [
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "score_out_of_10": 10,
+      "points": 5.0,
+      "reason": "Shared pipeline, injectable stages, typed endpoints, shared evidence numbering and PostgreSQL chat demonstrated."
+    },
+    "Evaluation": {
+      "weight": 5,
+      "checks": [
+        "P",
+        "P",
+        "P",
+        "P",
+        "U"
+      ],
+      "score_out_of_10": 8,
+      "points": 4.0,
+      "reason": "Suite, raw results, replay and new labels present. Independently human-reviewed enterprise labels unavailable."
+    },
+    "Deployment": {
+      "weight": 5,
+      "checks": [
+        "U",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "score_out_of_10": 8,
+      "points": 4.0,
+      "reason": "Working-tree image built. No immutable commit identifies the new release. Readiness, non-root UID, CI gate and bounded failover/restore drill demonstrated."
+    }
+  }
+}

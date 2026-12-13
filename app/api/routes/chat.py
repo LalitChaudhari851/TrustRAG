@@ -75,7 +75,7 @@ def chat_stream(payload: ChatStreamRequest, request: Request, response: Response
             for event_name, data in generator:
                 yield format_sse_event(event_name, data)
         except Exception as exc:
-            logfire.error(f"❌ Error during /v1/chat/stream: {exc}")
+            logfire.error("Stream failed", request_id=request_id, error_type=type(exc).__name__)
             err = map_exception_to_error_event(exc)
             yield format_sse_event("error", err)
 

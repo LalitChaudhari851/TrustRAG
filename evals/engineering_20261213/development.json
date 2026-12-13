@@ -1,0 +1,79 @@
+{
+  "docs": {
+    "capture.md": "The Cumulus queue dispatcher writes failed envelopes to the lagoon journal. Its default retry delay is 54 seconds.",
+    "duty.docx": "In Cumulus the lagoon journal belongs to Shift Finch. Its archive interval is 38 hours.",
+    "west.txt": "West cluster pods in Cumulus have a maximum age of 23 days.",
+    "east.pdf": "East cluster pods in Cumulus have a maximum age of 17 days.",
+    "noise.html": "West relay packets rotate after 31 days on Vega."
+  },
+  "cases": [
+    {
+      "id": "q1",
+      "query": "Who maintains the journal used for failed Cumulus envelopes?",
+      "gold": [
+        "capture.md",
+        "duty.docx"
+      ],
+      "facts": [
+        "Shift Finch"
+      ]
+    },
+    {
+      "id": "q2",
+      "query": "How many hours are allowed between archives of failed Cumulus queue envelopes?",
+      "gold": [
+        "capture.md",
+        "duty.docx"
+      ],
+      "facts": [
+        "38 hours"
+      ]
+    },
+    {
+      "id": "q3",
+      "query": "Compare the maximum age of East and West pods in Cumulus.",
+      "gold": [
+        "west.txt",
+        "east.pdf"
+      ],
+      "facts": [
+        "17 days",
+        "23 days"
+      ]
+    },
+    {
+      "id": "q4",
+      "query": "Which journal handles Cumulus failures?",
+      "gold": [
+        "capture.md"
+      ],
+      "facts": [
+        "lagoon journal"
+      ]
+    },
+    {
+      "id": "q5",
+      "query": "What is the uptime SLA for the Cumulus dispatcher?",
+      "gold": [],
+      "facts": []
+    },
+    {
+      "id": "q6",
+      "query": "What is the maximum age of Vega relay packets?",
+      "gold": [
+        "noise.html"
+      ],
+      "facts": [
+        "31 days"
+      ]
+    }
+  ],
+  "live_ids": [
+    "q1",
+    "q2",
+    "q3",
+    "q4",
+    "q5",
+    "q6"
+  ]
+}

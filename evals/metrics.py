@@ -21,6 +21,7 @@ from app.config import settings
 
 
 from langchain_openai import ChatOpenAI
+import evals.compat  # Apply legacy LangChain shims only when loading Ragas.
 from ragas.llms.base import LangchainLLMWrapper
 from ragas.embeddings import LangchainEmbeddingsWrapper
 from langchain_community.embeddings import HuggingFaceEmbeddings

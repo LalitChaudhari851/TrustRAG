@@ -1,0 +1,960 @@
+{
+  "development": [
+    {
+      "id": "q1",
+      "gold": [
+        "capture.md",
+        "duty.docx"
+      ],
+      "original": [
+        "capture.md"
+      ],
+      "widen": [
+        "capture.md",
+        "duty.docx",
+        "east.pdf",
+        "west.txt",
+        "noise.html"
+      ],
+      "linked": [
+        "capture.md",
+        "duty.docx"
+      ]
+    },
+    {
+      "id": "q2",
+      "gold": [
+        "capture.md",
+        "duty.docx"
+      ],
+      "original": [
+        "capture.md"
+      ],
+      "widen": [
+        "capture.md",
+        "duty.docx",
+        "east.pdf",
+        "west.txt",
+        "noise.html"
+      ],
+      "linked": [
+        "capture.md",
+        "duty.docx"
+      ]
+    },
+    {
+      "id": "q3",
+      "gold": [
+        "west.txt",
+        "east.pdf"
+      ],
+      "original": [
+        "east.pdf",
+        "west.txt"
+      ],
+      "widen": [
+        "east.pdf",
+        "west.txt",
+        "duty.docx",
+        "noise.html",
+        "capture.md"
+      ],
+      "linked": [
+        "east.pdf",
+        "west.txt"
+      ]
+    },
+    {
+      "id": "q4",
+      "gold": [
+        "capture.md"
+      ],
+      "original": [
+        "capture.md"
+      ],
+      "widen": [
+        "capture.md",
+        "duty.docx",
+        "east.pdf",
+        "west.txt",
+        "noise.html"
+      ],
+      "linked": [
+        "capture.md"
+      ]
+    },
+    {
+      "id": "q5",
+      "gold": [],
+      "original": [
+        "capture.md"
+      ],
+      "widen": [
+        "capture.md",
+        "duty.docx",
+        "west.txt",
+        "east.pdf",
+        "noise.html"
+      ],
+      "linked": [
+        "capture.md"
+      ]
+    },
+    {
+      "id": "q6",
+      "gold": [
+        "noise.html"
+      ],
+      "original": [
+        "noise.html"
+      ],
+      "widen": [
+        "noise.html",
+        "east.pdf",
+        "west.txt",
+        "duty.docx",
+        "capture.md"
+      ],
+      "linked": [
+        "noise.html"
+      ]
+    }
+  ],
+  "alder": [
+    {
+      "id": "a01",
+      "gold": [
+        "admission.md"
+      ],
+      "original": [
+        "admission.md"
+      ],
+      "widen": [
+        "admission.md",
+        "canary.md",
+        "leases.html",
+        "rollout-archive.md",
+        "network-noise.html"
+      ],
+      "linked": [
+        "admission.md"
+      ]
+    },
+    {
+      "id": "a02",
+      "gold": [
+        "admission.md"
+      ],
+      "original": [
+        "admission.md"
+      ],
+      "widen": [
+        "admission.md",
+        "canary.md",
+        "audit.txt",
+        "mirror.txt",
+        "rollout-archive.md"
+      ],
+      "linked": [
+        "admission.md"
+      ]
+    },
+    {
+      "id": "a03",
+      "gold": [
+        "drain.html"
+      ],
+      "original": [
+        "drain.html"
+      ],
+      "widen": [
+        "drain.html",
+        "leases.html",
+        "audit.txt",
+        "restore-noise.txt",
+        "rollout-archive.md"
+      ],
+      "linked": [
+        "drain.html"
+      ]
+    },
+    {
+      "id": "a04",
+      "gold": [
+        "drain.html"
+      ],
+      "original": [
+        "drain.html"
+      ],
+      "widen": [
+        "drain.html",
+        "audit.txt",
+        "canary.md",
+        "build-noise.md",
+        "leases.html"
+      ],
+      "linked": [
+        "drain.html"
+      ]
+    },
+    {
+      "id": "a05",
+      "gold": [
+        "restore.docx"
+      ],
+      "original": [
+        "restore.docx"
+      ],
+      "widen": [
+        "restore.docx",
+        "restore-noise.txt",
+        "mirror.txt",
+        "rollout-archive.md",
+        "canary.md"
+      ],
+      "linked": [
+        "restore.docx"
+      ]
+    },
+    {
+      "id": "a06",
+      "gold": [
+        "restore.docx"
+      ],
+      "original": [
+        "restore.docx"
+      ],
+      "widen": [
+        "restore.docx",
+        "alerts.pptx",
+        "restore-noise.txt",
+        "audit.txt",
+        "leases.html"
+      ],
+      "linked": [
+        "restore.docx"
+      ]
+    },
+    {
+      "id": "a07",
+      "gold": [
+        "alerts.pptx"
+      ],
+      "original": [
+        "alerts.pptx"
+      ],
+      "widen": [
+        "alerts.pptx",
+        "restore.docx",
+        "audit.txt",
+        "pager-noise.docx",
+        "canary.md"
+      ],
+      "linked": [
+        "alerts.pptx"
+      ]
+    },
+    {
+      "id": "a08",
+      "gold": [
+        "mirror.txt"
+      ],
+      "original": [
+        "mirror.txt",
+        "build-noise.md"
+      ],
+      "widen": [
+        "mirror.txt",
+        "build-noise.md",
+        "audit.txt",
+        "canary.md",
+        "rollout-archive.md"
+      ],
+      "linked": [
+        "mirror.txt",
+        "build-noise.md"
+      ]
+    },
+    {
+      "id": "a09",
+      "gold": [
+        "mirror.txt"
+      ],
+      "original": [
+        "mirror.txt"
+      ],
+      "widen": [
+        "mirror.txt",
+        "restore.docx",
+        "build-noise.md",
+        "canary.md",
+        "alerts.pptx"
+      ],
+      "linked": [
+        "mirror.txt"
+      ]
+    },
+    {
+      "id": "a10",
+      "gold": [
+        "network.pdf"
+      ],
+      "original": [
+        "network.pdf"
+      ],
+      "widen": [
+        "network.pdf",
+        "canary.md",
+        "admission.md",
+        "audit.txt",
+        "network-noise.html"
+      ],
+      "linked": [
+        "network.pdf"
+      ]
+    },
+    {
+      "id": "a11",
+      "gold": [
+        "network.pdf"
+      ],
+      "original": [
+        "network.pdf",
+        "network-noise.html"
+      ],
+      "widen": [
+        "network.pdf",
+        "network-noise.html",
+        "rollout-archive.md",
+        "rollout-current.md",
+        "leases.html"
+      ],
+      "linked": [
+        "network.pdf",
+        "network-noise.html"
+      ]
+    },
+    {
+      "id": "a12",
+      "gold": [
+        "rollout-current.md"
+      ],
+      "original": [
+        "rollout-current.md",
+        "rollout-archive.md"
+      ],
+      "widen": [
+        "rollout-current.md",
+        "rollout-archive.md",
+        "build-noise.md",
+        "admission.md",
+        "leases-noise.md"
+      ],
+      "linked": [
+        "rollout-current.md",
+        "rollout-archive.md"
+      ]
+    },
+    {
+      "id": "a13",
+      "gold": [
+        "rollout-archive.md",
+        "rollout-current.md"
+      ],
+      "original": [
+        "rollout-current.md",
+        "rollout-archive.md"
+      ],
+      "widen": [
+        "rollout-current.md",
+        "rollout-archive.md",
+        "audit.txt",
+        "build-noise.md",
+        "leases-noise.md"
+      ],
+      "linked": [
+        "rollout-current.md",
+        "rollout-archive.md"
+      ]
+    },
+    {
+      "id": "a14",
+      "gold": [
+        "leases.html"
+      ],
+      "original": [
+        "leases.html",
+        "leases-noise.md"
+      ],
+      "widen": [
+        "leases.html",
+        "leases-noise.md",
+        "audit.txt",
+        "canary.md",
+        "restore.docx"
+      ],
+      "linked": [
+        "leases.html",
+        "leases-noise.md"
+      ]
+    },
+    {
+      "id": "a15",
+      "gold": [
+        "restore.docx",
+        "alerts.pptx"
+      ],
+      "original": [
+        "restore.docx",
+        "alerts.pptx"
+      ],
+      "widen": [
+        "restore.docx",
+        "alerts.pptx",
+        "pager-noise.docx",
+        "restore-noise.txt",
+        "audit.txt"
+      ],
+      "linked": [
+        "restore.docx",
+        "alerts.pptx"
+      ]
+    },
+    {
+      "id": "a16",
+      "gold": [
+        "leases.html",
+        "audit.txt"
+      ],
+      "original": [
+        "audit.txt",
+        "leases.html"
+      ],
+      "widen": [
+        "audit.txt",
+        "leases.html",
+        "leases-noise.md",
+        "restore.docx",
+        "drain.html"
+      ],
+      "linked": [
+        "audit.txt",
+        "leases.html"
+      ]
+    },
+    {
+      "id": "a17",
+      "gold": [
+        "drain.html",
+        "network.pdf"
+      ],
+      "original": [
+        "network.pdf",
+        "drain.html"
+      ],
+      "widen": [
+        "network.pdf",
+        "drain.html",
+        "network-noise.html",
+        "rollout-archive.md",
+        "rollout-current.md"
+      ],
+      "linked": [
+        "network.pdf",
+        "drain.html"
+      ]
+    },
+    {
+      "id": "a18",
+      "gold": [
+        "audit.txt"
+      ],
+      "original": [
+        "audit.txt"
+      ],
+      "widen": [
+        "audit.txt",
+        "leases.html",
+        "rollout-archive.md",
+        "pager-noise.docx",
+        "drain.html"
+      ],
+      "linked": [
+        "audit.txt",
+        "leases.html"
+      ]
+    },
+    {
+      "id": "a19",
+      "gold": [
+        "build-noise.md",
+        "mirror.txt"
+      ],
+      "original": [
+        "mirror.txt",
+        "build-noise.md"
+      ],
+      "widen": [
+        "mirror.txt",
+        "build-noise.md",
+        "audit.txt",
+        "canary.md",
+        "network-noise.html"
+      ],
+      "linked": [
+        "mirror.txt",
+        "build-noise.md"
+      ]
+    },
+    {
+      "id": "a20",
+      "gold": [
+        "rollout-archive.md",
+        "rollout-current.md"
+      ],
+      "original": [
+        "rollout-archive.md",
+        "rollout-current.md"
+      ],
+      "widen": [
+        "rollout-archive.md",
+        "rollout-current.md",
+        "drain.html",
+        "network.pdf",
+        "admission.md"
+      ],
+      "linked": [
+        "rollout-archive.md",
+        "rollout-current.md"
+      ]
+    },
+    {
+      "id": "u01",
+      "gold": [],
+      "original": [
+        "mirror.txt"
+      ],
+      "widen": [
+        "mirror.txt",
+        "build-noise.md",
+        "audit.txt",
+        "rollout-archive.md",
+        "canary.md"
+      ],
+      "linked": [
+        "mirror.txt"
+      ]
+    },
+    {
+      "id": "u02",
+      "gold": [],
+      "original": [
+        "audit.txt"
+      ],
+      "widen": [
+        "audit.txt",
+        "mirror.txt",
+        "canary.md",
+        "network-noise.html",
+        "restore.docx"
+      ],
+      "linked": [
+        "audit.txt"
+      ]
+    },
+    {
+      "id": "u03",
+      "gold": [],
+      "original": [],
+      "widen": [],
+      "linked": []
+    },
+    {
+      "id": "u04",
+      "gold": [],
+      "original": [],
+      "widen": [],
+      "linked": []
+    },
+    {
+      "id": "u05",
+      "gold": [],
+      "original": [],
+      "widen": [],
+      "linked": []
+    }
+  ],
+  "nacre": [
+    {
+      "id": "h1",
+      "gold": [
+        "orchard.md"
+      ],
+      "original": [
+        "orchard.md",
+        "old.md"
+      ],
+      "widen": [
+        "orchard.md",
+        "old.md",
+        "deployment.docx",
+        "handover.txt",
+        "routing.html"
+      ],
+      "linked": [
+        "orchard.md",
+        "old.md"
+      ]
+    },
+    {
+      "id": "h2",
+      "gold": [
+        "orchard.md"
+      ],
+      "original": [
+        "orchard.md"
+      ],
+      "widen": [
+        "orchard.md",
+        "old.md",
+        "handover.txt",
+        "deployment.docx",
+        "routing.html"
+      ],
+      "linked": [
+        "orchard.md"
+      ]
+    },
+    {
+      "id": "h3",
+      "gold": [
+        "handover.txt",
+        "routing.html"
+      ],
+      "original": [
+        "handover.txt"
+      ],
+      "widen": [
+        "handover.txt",
+        "deployment.docx",
+        "routing.html",
+        "orchard.md",
+        "old.md"
+      ],
+      "linked": [
+        "handover.txt",
+        "routing.html"
+      ]
+    },
+    {
+      "id": "h4",
+      "gold": [
+        "routing.html"
+      ],
+      "original": [
+        "routing.html"
+      ],
+      "widen": [
+        "routing.html",
+        "handover.txt",
+        "unrelated.pptx",
+        "old.md",
+        "deployment.docx"
+      ],
+      "linked": [
+        "routing.html"
+      ]
+    },
+    {
+      "id": "h5",
+      "gold": [
+        "deployment.docx",
+        "unrelated.pptx"
+      ],
+      "original": [
+        "deployment.docx"
+      ],
+      "widen": [
+        "deployment.docx",
+        "unrelated.pptx",
+        "handover.txt",
+        "orchard.md",
+        "old.md"
+      ],
+      "linked": [
+        "deployment.docx",
+        "unrelated.pptx"
+      ]
+    },
+    {
+      "id": "h6",
+      "gold": [
+        "deployment.docx"
+      ],
+      "original": [
+        "deployment.docx"
+      ],
+      "widen": [
+        "deployment.docx",
+        "handover.txt",
+        "orchard.md",
+        "old.md",
+        "unrelated.pptx"
+      ],
+      "linked": [
+        "deployment.docx"
+      ]
+    },
+    {
+      "id": "h7",
+      "gold": [],
+      "original": [],
+      "widen": [],
+      "linked": []
+    },
+    {
+      "id": "h8",
+      "gold": [],
+      "original": [],
+      "widen": [],
+      "linked": []
+    },
+    {
+      "id": "h9",
+      "gold": [],
+      "original": [],
+      "widen": [],
+      "linked": []
+    }
+  ],
+  "peregrine": [
+    {
+      "id": "p01",
+      "gold": [
+        "collector.md"
+      ],
+      "original": [
+        "collector.md",
+        "other.md"
+      ],
+      "widen": [
+        "collector.md",
+        "other.md",
+        "alerts.pptx",
+        "probe.pdf",
+        "backup-archive.txt"
+      ],
+      "linked": [
+        "collector.md",
+        "other.md"
+      ]
+    },
+    {
+      "id": "p02",
+      "gold": [
+        "collector.md"
+      ],
+      "original": [
+        "collector.md",
+        "alerts.pptx"
+      ],
+      "widen": [
+        "collector.md",
+        "alerts.pptx",
+        "other.md",
+        "probe.pdf",
+        "index.html"
+      ],
+      "linked": [
+        "collector.md",
+        "alerts.pptx"
+      ]
+    },
+    {
+      "id": "p03",
+      "gold": [
+        "backup.docx"
+      ],
+      "original": [
+        "backup-archive.txt",
+        "backup.docx"
+      ],
+      "widen": [
+        "backup-archive.txt",
+        "backup.docx",
+        "collector.md",
+        "alerts.pptx",
+        "index.html"
+      ],
+      "linked": [
+        "backup-archive.txt",
+        "backup.docx"
+      ]
+    },
+    {
+      "id": "p04",
+      "gold": [
+        "collector.md",
+        "index.html"
+      ],
+      "original": [
+        "collector.md"
+      ],
+      "widen": [
+        "collector.md",
+        "backup-archive.txt",
+        "other.md",
+        "probe.pdf",
+        "index.html"
+      ],
+      "linked": [
+        "collector.md",
+        "index.html"
+      ]
+    },
+    {
+      "id": "p05",
+      "gold": [
+        "collector.md",
+        "index.html"
+      ],
+      "original": [
+        "collector.md"
+      ],
+      "widen": [
+        "collector.md",
+        "other.md",
+        "probe.pdf",
+        "backup-archive.txt",
+        "index.html"
+      ],
+      "linked": [
+        "collector.md",
+        "index.html"
+      ]
+    },
+    {
+      "id": "p06",
+      "gold": [
+        "alerts.pptx"
+      ],
+      "original": [
+        "alerts.pptx"
+      ],
+      "widen": [
+        "alerts.pptx",
+        "collector.md",
+        "index.html",
+        "probe.pdf",
+        "other.md"
+      ],
+      "linked": [
+        "alerts.pptx"
+      ]
+    },
+    {
+      "id": "p07",
+      "gold": [
+        "probe.pdf",
+        "backup.docx"
+      ],
+      "original": [
+        "backup.docx",
+        "probe.pdf"
+      ],
+      "widen": [
+        "backup.docx",
+        "probe.pdf",
+        "backup-archive.txt",
+        "collector.md",
+        "alerts.pptx"
+      ],
+      "linked": [
+        "backup.docx",
+        "probe.pdf"
+      ]
+    },
+    {
+      "id": "p08",
+      "gold": [
+        "collector.md",
+        "other.md"
+      ],
+      "original": [
+        "collector.md",
+        "other.md"
+      ],
+      "widen": [
+        "collector.md",
+        "other.md",
+        "probe.pdf",
+        "alerts.pptx",
+        "backup-archive.txt"
+      ],
+      "linked": [
+        "collector.md",
+        "other.md"
+      ]
+    },
+    {
+      "id": "p09",
+      "gold": [],
+      "original": [
+        "probe.pdf"
+      ],
+      "widen": [
+        "probe.pdf",
+        "other.md",
+        "alerts.pptx",
+        "collector.md",
+        "backup-archive.txt"
+      ],
+      "linked": [
+        "probe.pdf"
+      ]
+    },
+    {
+      "id": "p10",
+      "gold": [],
+      "original": [
+        "index.html"
+      ],
+      "widen": [
+        "index.html",
+        "collector.md",
+        "alerts.pptx",
+        "backup.docx",
+        "probe.pdf"
+      ],
+      "linked": [
+        "index.html"
+      ]
+    },
+    {
+      "id": "p11",
+      "gold": [],
+      "original": [],
+      "widen": [],
+      "linked": []
+    },
+    {
+      "id": "p12",
+      "gold": [
+        "probe.pdf"
+      ],
+      "original": [
+        "probe.pdf"
+      ],
+      "widen": [
+        "probe.pdf",
+        "collector.md",
+        "backup.docx",
+        "backup-archive.txt",
+        "alerts.pptx"
+      ],
+      "linked": [
+        "probe.pdf"
+      ]
+    }
+  ]
+}

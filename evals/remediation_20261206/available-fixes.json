@@ -1,0 +1,51 @@
+[
+  {
+    "name": "filelock",
+    "highest_recorded_fix": "4.3.0",
+    "registry_latest": "4.3.3",
+    "target_available": true,
+    "target_upload": "2026-11-22T02:15:01.667618Z"
+  },
+  {
+    "name": "langgraph",
+    "highest_recorded_fix": "1.2.14",
+    "registry_latest": "1.2.25",
+    "target_available": true,
+    "target_upload": "2026-10-06T14:41:18.129073Z"
+  },
+  {
+    "name": "opentelemetry-api",
+    "highest_recorded_fix": "1.45.2",
+    "registry_latest": "1.46.1",
+    "target_available": true,
+    "target_upload": "2026-10-29T17:29:06.955093Z"
+  },
+  {
+    "name": "pillow",
+    "highest_recorded_fix": "13.0.0",
+    "registry_latest": "13.0.0",
+    "target_available": true,
+    "target_upload": "2026-10-16T22:15:24.672561Z"
+  },
+  {
+    "name": "pip",
+    "highest_recorded_fix": "26.2",
+    "registry_latest": "26.3",
+    "target_available": true,
+    "target_upload": "2026-07-29T21:57:54.763549Z"
+  },
+  {
+    "name": "pypdf",
+    "highest_recorded_fix": "6.21.4",
+    "registry_latest": "7.3.1",
+    "target_available": true,
+    "target_upload": "2026-10-28T17:00:53.146109Z"
+  },
+  {
+    "name": "setuptools",
+    "highest_recorded_fix": "84.1.0",
+    "registry_latest": "84.2.1",
+    "target_available": true,
+    "target_upload": "2026-10-19T20:11:41.684844Z"
+  }
+]

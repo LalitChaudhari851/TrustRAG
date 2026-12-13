@@ -86,8 +86,7 @@ def test_guardrails_infra_failure_fails_closed(mock_rails_singleton):
 def test_query_endpoint_when_guardrail_llm_unavailable(mock_rails_singleton):
     """
     When Guardrail LLM throws 429 or is down, /query fails closed safely:
-    returns INFRA_UNAVAILABLE_MESSAGE, status 'Blocked by guardrails.',
-    and skips LangGraph execution.
+    returns a retryable service error and skips retrieval.
     """
     from fastapi.testclient import TestClient
     from app.main import app
@@ -96,12 +95,8 @@ def test_query_endpoint_when_guardrail_llm_unavailable(mock_rails_singleton):
 
     client = TestClient(app)
     response = client.post("/query", json={"q": "What is Kubernetes?", "thread_id": "test_failure_thread"})
-    assert response.status_code == 200
-    data = response.json()
-    assert data["answer"] == INFRA_UNAVAILABLE_MESSAGE
-    assert data["status"] == "blocked_by_guardrails"
-    assert "Retrieval: Skipped" in data["thought_process"]
-    assert data["sources"] == []
+    assert response.status_code == 503
+    assert response.json() == {"detail": {"code": "guard_unavailable", "retryable": True}}
 
 
 def test_parse_json_with_preamble():

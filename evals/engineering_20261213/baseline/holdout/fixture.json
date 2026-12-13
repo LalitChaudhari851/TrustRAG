@@ -1,0 +1,181 @@
+{
+  "docs": {
+    "export.md": "Oriole Kubernetes incident response policy revision 6. When a workload export fails, the controller files an incident in the amber docket. The controller attempts delivery every 47 seconds. Operators inspect failed exports with `oriolectl exports list --failed`. Never use this command for snapshot restoration.",
+    "sla.docx": "Service desk escalation matrix, Oriole. The amber docket is assigned to the Willow group. Acknowledgment is required within 26 minutes. The red docket is assigned to Elm.",
+    "west.pdf": "Oriole capacity schedule. The west ingress pool reserves 13 replicas. The maximum number of concurrent connections is 750.",
+    "east.txt": "Under the Oriole capacity plan the east ingress pool reserves 8 replicas. The test pool reserves 3 replicas.",
+    "change.html": "The Oriole storage change process first requires clearance from the Bluebell board. Approved changes are registered in the flint ledger. Restore requests follow a different policy.",
+    "archive.md": "Retention schedule for Oriole compliance data. The flint ledger is retained for 67 days. The public registry is retained for 11 days.",
+    "mirror.pptx": "In the legacy Linnet platform, timed out exports go to the amber docket. The duty owner is Birch. Its west ingress uses 15 replicas.",
+    "restore.md": "Approved Oriole restore instructions, revision C. Run `oriolectl restore verify --scope internal` to validate a restore. Restores require a signed recovery note. This replaces revision B.",
+    "old.txt": "Retired Oriole restore revision B used an unsigned approval and the command oriolectl check. This archived process was discontinued.",
+    "broker.txt": "The Oriole notification broker sends alerts to queue nimbus. It listens on TCP port 8481. A worker uses the orchid register to track retries.",
+    "queue.md": "Oriole queue maintenance. Queue nimbus is drained by the Junco service. Acknowledged entries expire after 39 hours. Queue stratus uses service Robin."
+  },
+  "cases": [
+    {
+      "id": "q1",
+      "query": "How frequently does Oriole retry a workload export?",
+      "gold": [
+        "export.md"
+      ],
+      "facts": [
+        "47 seconds"
+      ]
+    },
+    {
+      "id": "q2",
+      "query": "Return only the exact command to list failed Oriole exports.",
+      "gold": [
+        "export.md"
+      ],
+      "facts": [
+        "oriolectl exports list --failed"
+      ]
+    },
+    {
+      "id": "q3",
+      "query": "Who must acknowledge a failed Oriole workload export, and within how many minutes?",
+      "gold": [
+        "export.md",
+        "sla.docx"
+      ],
+      "facts": [
+        "Willow",
+        "26 minutes"
+      ]
+    },
+    {
+      "id": "q4",
+      "query": "Compare the replica reservations for east and west Oriole ingress pools.",
+      "gold": [
+        "west.pdf",
+        "east.txt"
+      ],
+      "facts": [
+        "8 replicas",
+        "13 replicas"
+      ]
+    },
+    {
+      "id": "q5",
+      "query": "Where do approved Oriole storage changes get registered and how long are those records retained?",
+      "gold": [
+        "change.html",
+        "archive.md"
+      ],
+      "facts": [
+        "flint ledger",
+        "67 days"
+      ]
+    },
+    {
+      "id": "q6",
+      "query": "What clearance is needed before Oriole storage changes?",
+      "gold": [
+        "change.html"
+      ],
+      "facts": [
+        "Bluebell"
+      ]
+    },
+    {
+      "id": "q7",
+      "query": "Under current Oriole policy what document authorizes a restore?",
+      "gold": [
+        "restore.md"
+      ],
+      "facts": [
+        "signed recovery note"
+      ]
+    },
+    {
+      "id": "q8",
+      "query": "Which service drains alerts produced by the Oriole notification broker?",
+      "gold": [
+        "broker.txt",
+        "queue.md"
+      ],
+      "facts": [
+        "Junco"
+      ]
+    },
+    {
+      "id": "q9",
+      "query": "Name the TCP port on the Oriole notification broker and the expiration time for its acknowledged queue entries.",
+      "gold": [
+        "broker.txt",
+        "queue.md"
+      ],
+      "facts": [
+        "8481",
+        "39 hours"
+      ]
+    },
+    {
+      "id": "q10",
+      "query": "Give only the command to validate an Oriole restore.",
+      "gold": [
+        "restore.md"
+      ],
+      "facts": [
+        "oriolectl restore verify --scope internal"
+      ]
+    },
+    {
+      "id": "q11",
+      "query": "How many concurrent connections are allowed by Oriole west ingress?",
+      "gold": [
+        "west.pdf"
+      ],
+      "facts": [
+        "750"
+      ]
+    },
+    {
+      "id": "q12",
+      "query": "Which service drains queue stratus under Oriole maintenance?",
+      "gold": [
+        "queue.md"
+      ],
+      "facts": [
+        "Robin"
+      ]
+    },
+    {
+      "id": "q13",
+      "query": "Which geographic region hosts the Oriole notification broker?",
+      "gold": [],
+      "facts": []
+    },
+    {
+      "id": "q14",
+      "query": "Which cryptographic algorithm signs Oriole recovery notes?",
+      "gold": [],
+      "facts": []
+    },
+    {
+      "id": "q15",
+      "query": "Suggest flowers for a graduation bouquet.",
+      "gold": [],
+      "facts": []
+    }
+  ],
+  "live_ids": [
+    "q1",
+    "q2",
+    "q3",
+    "q4",
+    "q5",
+    "q6",
+    "q7",
+    "q8",
+    "q9",
+    "q10",
+    "q11",
+    "q12",
+    "q13",
+    "q14",
+    "q15"
+  ]
+}

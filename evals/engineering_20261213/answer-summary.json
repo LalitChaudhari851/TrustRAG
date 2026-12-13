@@ -1,0 +1,142 @@
+{
+  "regression": {
+    "n": 45,
+    "outcomes": {
+      "complete": 34,
+      "guard_error": 2,
+      "abstain": 8,
+      "wrong_reason": 1
+    },
+    "success": 42,
+    "correctness": [
+      34,
+      35
+    ],
+    "commands": [
+      3,
+      3
+    ],
+    "linked": [
+      5,
+      5
+    ],
+    "multi": [
+      9,
+      9
+    ],
+    "inline": 41,
+    "supported": 48,
+    "unsupported": 0,
+    "covered": 48,
+    "used": 43,
+    "slots": 59
+  },
+  "holdout": {
+    "n": 15,
+    "outcomes": {
+      "complete": 11,
+      "refusal": 1,
+      "abstain": 3
+    },
+    "success": 14,
+    "correctness": [
+      11,
+      12
+    ],
+    "commands": [
+      2,
+      2
+    ],
+    "linked": [
+      0,
+      0
+    ],
+    "multi": [
+      5,
+      5
+    ],
+    "inline": 15,
+    "supported": 18,
+    "unsupported": 0,
+    "covered": 18,
+    "used": 17,
+    "slots": 22
+  },
+  "baseline_holdout": [
+    {
+      "id": "q1",
+      "outcome": "complete",
+      "command_ok": null
+    },
+    {
+      "id": "q2",
+      "outcome": "complete",
+      "command_ok": false
+    },
+    {
+      "id": "q3",
+      "outcome": "refusal",
+      "command_ok": null
+    },
+    {
+      "id": "q4",
+      "outcome": "complete",
+      "command_ok": null
+    },
+    {
+      "id": "q5",
+      "outcome": "partial",
+      "command_ok": null
+    },
+    {
+      "id": "q6",
+      "outcome": "complete",
+      "command_ok": null
+    },
+    {
+      "id": "q7",
+      "outcome": "refusal",
+      "command_ok": null
+    },
+    {
+      "id": "q8",
+      "outcome": "refusal",
+      "command_ok": null
+    },
+    {
+      "id": "q9",
+      "outcome": "complete",
+      "command_ok": null
+    },
+    {
+      "id": "q10",
+      "outcome": "complete",
+      "command_ok": true
+    },
+    {
+      "id": "q11",
+      "outcome": "complete",
+      "command_ok": null
+    },
+    {
+      "id": "q12",
+      "outcome": "complete",
+      "command_ok": null
+    },
+    {
+      "id": "q13",
+      "outcome": "abstain",
+      "command_ok": null
+    },
+    {
+      "id": "q14",
+      "outcome": "abstain",
+      "command_ok": null
+    },
+    {
+      "id": "q15",
+      "outcome": "abstain",
+      "command_ok": null
+    }
+  ]
+}

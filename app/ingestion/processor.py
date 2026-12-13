@@ -121,7 +121,18 @@ def save_manifest(manifest: dict) -> None:
     folder = os.path.dirname(os.path.abspath(MANIFEST_FILE))
     with tempfile.NamedTemporaryFile(mode="w", dir=folder, encoding="utf-8", delete=False) as temp:
         json.dump(manifest, temp, indent=2)
-    os.replace(temp.name, MANIFEST_FILE)
+    try:
+        for attempt in range(5):
+            try:
+                os.replace(temp.name, MANIFEST_FILE)
+                break
+            except PermissionError as exc:
+                if getattr(exc, "winerror", None) not in (5, 32) or attempt == 4:
+                    raise
+                # Windows indexers can briefly hold a sharing-denying handle.
+                time.sleep(0.05 * 2**attempt)
+    finally:
+        Path(temp.name).unlink(missing_ok=True)
 
 
 def get_file_hash(file_path: str) -> str:

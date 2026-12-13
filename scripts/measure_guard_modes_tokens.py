@@ -15,8 +15,8 @@ from langchain_core.callbacks import BaseCallbackHandler
 from langchain_groq import ChatGroq
 
 from app.config import settings
-from app.gateway import portkey_client, execute_gateway_chat
-from app.gateway.client import is_daily_quota_exhaustion, PORTKEY_CONFIG
+from app.gateway import execute_gateway_chat
+from app.gateway.client import is_daily_quota_exhaustion
 from app.guardrails.single_call import evaluate_single_call_guard
 import app.guardrails.rails as rails_module
 from app.services.retrieval.embedding import embed_query, embed_sparse_query
