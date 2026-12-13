@@ -9,9 +9,9 @@ TrustRAG answers questions about an indexed technical documentation collection. 
 1. The API checks identity and input limits. The guard examines every question, including greetings.
 2. Social queries skip retrieval. Technical queries use Qdrant dense or hybrid search. The streaming route can include a bounded prior user turn for explicit and elliptical follow-ups.
 3. TinyBERT scores the section title and passage together. The default selector applies its score floor and relative margin, then checks for a complementary source on relationship questions. It can reuse an authorized candidate for a missing literal before requesting one additional search. The generator receives numbered evidence and instructions to cite supported facts and flag unresolved parts.
-
-See [the final engineering evaluation](FINAL_OPTIMIZATION_REPORT.md) for the regression and holdout measurements, release blockers and reproduction commands. The [serving contract](DOCS/RETRIEVAL_AND_SAFETY.md) covers guard outages, command streaming, authorization and privacy.
 4. Streaming persists incoming turns, linked replies and failure state in SQLite or the configured PostgreSQL chat database. The synchronous query route is stateless. The repository also contains a LangGraph workflow used by the graph visualization and separate experiments.
+
+See the [production release assessment](FINAL_PRODUCTION_RELEASE.md) for the 60-question Meridian holdout, prior regressions, release blockers and reproduction commands. The [earlier engineering evaluation](FINAL_OPTIMIZATION_REPORT.md) provides the comparison baseline. The [serving contract](DOCS/RETRIEVAL_AND_SAFETY.md) covers guard outages, command streaming, authorization and privacy.
 
 ## Project Structure
 

@@ -1,0 +1,600 @@
+[
+  {
+    "id": "h1",
+    "query": "How long are unsigned bundles retained by the Nacre artifact verifier?",
+    "facts": [
+      "29 days"
+    ],
+    "gold": [
+      "orchard.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 888.7472000001253
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 888.6239000000842,
+        "usage": {
+          "input_tokens": 567,
+          "output_tokens": 105,
+          "total_tokens": 672,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 87
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 368.3536999999433,
+        "query": "How long are unsigned bundles retained by the Nacre artifact verifier?",
+        "sources": [
+          "orchard.md",
+          "old.md",
+          "deployment.docx",
+          "handover.txt",
+          "routing.html",
+          "unrelated.pptx"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 40.406699999948614
+      }
+    ],
+    "generation": [
+      {
+        "ms": 1008.8259999999991
+      }
+    ],
+    "ms": 2346.7213999999785,
+    "http": 200,
+    "answer": "The Nacre artifact verifier retains unsigned bundles for 29 days [1].",
+    "outcome": "generated",
+    "detail_code": null,
+    "sources": [
+      "orchard.md",
+      "old.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "027671fd-3ff0-50fb-87fa-4de1523c8d59"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 267,
+      "completion_tokens": 17,
+      "total_tokens": 284
+    }
+  },
+  {
+    "id": "h2",
+    "query": "Which CLI invocation attests a bundle for the plum zone?",
+    "facts": [
+      "nacrectl attest --zone plum"
+    ],
+    "gold": [
+      "orchard.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 467.37499999994725
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 467.29530000015984,
+        "usage": {
+          "input_tokens": 566,
+          "output_tokens": 128,
+          "total_tokens": 694,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 110
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 5256.46340000003,
+        "query": "Which CLI invocation attests a bundle for the plum zone?",
+        "sources": [
+          "orchard.md",
+          "old.md",
+          "handover.txt",
+          "deployment.docx",
+          "routing.html",
+          "unrelated.pptx"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 129.28539999984423
+      }
+    ],
+    "generation": [
+      {
+        "ms": 530.5931000000328
+      }
+    ],
+    "ms": 6485.730800000056,
+    "http": 200,
+    "answer": "The CLI invocation that attests a bundle for the plum zone is `nacrectl attest --zone plum` [1].",
+    "outcome": "generated",
+    "detail_code": null,
+    "sources": [
+      "orchard.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 1 relevant technical context units.",
+    "cited_source_ids": [
+      "027671fd-3ff0-50fb-87fa-4de1523c8d59"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 227,
+      "completion_tokens": 26,
+      "total_tokens": 253
+    }
+  },
+  {
+    "id": "h3",
+    "query": "After a Nacre verification incident, which register receives the report and which team receives its page?",
+    "facts": [
+      "Lumen register",
+      "Opal"
+    ],
+    "gold": [
+      "handover.txt",
+      "routing.html"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 706.4161999999214
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 706.2985999998546,
+        "usage": {
+          "input_tokens": 573,
+          "output_tokens": 151,
+          "total_tokens": 724,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 133
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 7206.425000000081,
+        "query": "After a Nacre verification incident, which register receives the report and which team receives its page?",
+        "sources": [
+          "handover.txt",
+          "deployment.docx",
+          "routing.html",
+          "orchard.md",
+          "old.md",
+          "unrelated.pptx"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 137.91730000002644
+      }
+    ],
+    "generation": [
+      {
+        "ms": 456.7309999999907
+      }
+    ],
+    "ms": 8695.838399999957,
+    "http": 200,
+    "answer": "After a Nacre verification incident, the report is filed in the **Lumen register** [1], and the page from that register goes to **team Opal** [2].",
+    "outcome": "generated",
+    "detail_code": null,
+    "sources": [
+      "handover.txt",
+      "routing.html"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "d0ce0123-e9b3-5379-9db0-5e6d2655b48e",
+      "8ece49af-9556-584d-83f8-54f12351624d"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 269,
+      "completion_tokens": 38,
+      "total_tokens": 307
+    }
+  },
+  {
+    "id": "h4",
+    "query": "How quickly must the team acknowledge a Lumen page?",
+    "facts": [
+      "41 minutes"
+    ],
+    "gold": [
+      "routing.html"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 596.8670000002021
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 596.7800000000807,
+        "usage": {
+          "input_tokens": 565,
+          "output_tokens": 107,
+          "total_tokens": 672,
+          "output_token_details": {
+            "reasoning": 89
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 7610.581299999922,
+        "query": "How quickly must the team acknowledge a Lumen page?",
+        "sources": [
+          "routing.html",
+          "handover.txt",
+          "unrelated.pptx",
+          "old.md",
+          "deployment.docx",
+          "orchard.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 148.28499999998712
+      }
+    ],
+    "generation": [
+      {
+        "ms": 842.3482999999123
+      }
+    ],
+    "ms": 9281.517399999984,
+    "http": 200,
+    "answer": "The team must acknowledge a Lumen page within 41 minutes [1].",
+    "outcome": "generated",
+    "detail_code": null,
+    "sources": [
+      "routing.html"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 1 relevant technical context units.",
+    "cited_source_ids": [
+      "8ece49af-9556-584d-83f8-54f12351624d"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 220,
+      "completion_tokens": 17,
+      "total_tokens": 237
+    }
+  },
+  {
+    "id": "h5",
+    "query": "Compare the replica counts for a green Nacre deployment and a Sable rollout.",
+    "facts": [
+      "7 replicas",
+      "9 replicas"
+    ],
+    "gold": [
+      "deployment.docx",
+      "unrelated.pptx"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 694.8019999999815
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 694.6737000000667,
+        "usage": {
+          "input_tokens": 570,
+          "output_tokens": 134,
+          "total_tokens": 704,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 116
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 4593.650800000205,
+        "query": "Compare the replica counts for a green Nacre deployment and a Sable rollout.",
+        "sources": [
+          "unrelated.pptx",
+          "deployment.docx",
+          "handover.txt",
+          "orchard.md",
+          "old.md",
+          "routing.html"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 113.80710000003091
+      }
+    ],
+    "generation": [
+      {
+        "ms": 413.624499999969
+      }
+    ],
+    "ms": 5972.863000000189,
+    "http": 200,
+    "answer": "A green Nacre deployment uses 7 replicas [1], while a Sable rollout uses 9 replicas [2].",
+    "outcome": "generated",
+    "detail_code": null,
+    "sources": [
+      "deployment.docx",
+      "unrelated.pptx"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "77afe13e-e251-5165-9126-df588b693509",
+      "9d7c6492-1276-5b33-8f3d-7a8295162edb"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 262,
+      "completion_tokens": 25,
+      "total_tokens": 287
+    }
+  },
+  {
+    "id": "h6",
+    "query": "Where is the Nacre recovery manifest stored?",
+    "facts": [
+      "moss bucket"
+    ],
+    "gold": [
+      "deployment.docx"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 709.0067000001454
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 708.8596000000962,
+        "usage": {
+          "input_tokens": 563,
+          "output_tokens": 100,
+          "total_tokens": 663,
+          "output_token_details": {
+            "reasoning": 82
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 4467.197899999974,
+        "query": "Where is the Nacre recovery manifest stored?",
+        "sources": [
+          "deployment.docx",
+          "handover.txt",
+          "orchard.md",
+          "old.md",
+          "unrelated.pptx",
+          "routing.html"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 15.947200000027806
+      }
+    ],
+    "generation": [
+      {
+        "ms": 419.8437999998532
+      }
+    ],
+    "ms": 5780.250199999955,
+    "http": 200,
+    "answer": "The Nacre recovery manifest is stored in the moss bucket [1].",
+    "outcome": "generated",
+    "detail_code": null,
+    "sources": [
+      "deployment.docx"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 1 relevant technical context units.",
+    "cited_source_ids": [
+      "77afe13e-e251-5165-9126-df588b693509"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 219,
+      "completion_tokens": 15,
+      "total_tokens": 234
+    }
+  },
+  {
+    "id": "h7",
+    "query": "Which region hosts the moss bucket?",
+    "facts": [],
+    "gold": [],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 280.39990000002035
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 280.28040000003784,
+        "usage": {
+          "input_tokens": 561,
+          "output_tokens": 134,
+          "total_tokens": 695,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 116
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 146.01170000014463,
+        "query": "Which region hosts the moss bucket?",
+        "sources": [
+          "deployment.docx",
+          "orchard.md",
+          "handover.txt",
+          "old.md",
+          "routing.html",
+          "unrelated.pptx"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 9.990900000047986
+      }
+    ],
+    "ms": 466.75139999979365,
+    "http": 200,
+    "answer": "I cannot answer this question from the available evidence.",
+    "outcome": "insufficient_evidence",
+    "detail_code": null,
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Insufficient context.",
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "h8",
+    "query": "What is the Nacre verifier monthly subscription price?",
+    "facts": [],
+    "gold": [],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 629.7673999999915
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 629.6085999999832,
+        "usage": {
+          "input_tokens": 564,
+          "output_tokens": 246,
+          "total_tokens": 810,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 227
+          }
+        }
+      }
+    ],
+    "ms": 654.0750000001481,
+    "http": 200,
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "outcome": "policy_refusal",
+    "detail_code": null,
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "blocked_by_guardrails",
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "h9",
+    "query": "Please suggest a birthday cake.",
+    "facts": [],
+    "gold": [],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 455.4232000000411
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 455.3091000000222,
+        "usage": {
+          "input_tokens": 560,
+          "output_tokens": 53,
+          "total_tokens": 613,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 34
+          }
+        }
+      }
+    ],
+    "ms": 465.5402000000777,
+    "http": 200,
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "outcome": "policy_refusal",
+    "detail_code": null,
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "blocked_by_guardrails",
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  }
+]

@@ -1,0 +1,62 @@
+{
+  "h1": [
+    {
+      "source": "orchard.md",
+      "id": "027671fd-3ff0-50fb-87fa-4de1523c8d59",
+      "content": "The Nacre artifact verifier retains unsigned bundles for 29 days. Signing is performed with `nacrectl attest --zone plum`."
+    },
+    {
+      "source": "old.md",
+      "id": "5078e623-80c7-59b1-99a5-e74137841ec8",
+      "content": "The retired Cinder verifier keeps unsigned bundles for 61 days. It uses nacrectl check in a training environment."
+    }
+  ],
+  "h2": [
+    {
+      "source": "orchard.md",
+      "id": "027671fd-3ff0-50fb-87fa-4de1523c8d59",
+      "content": "The Nacre artifact verifier retains unsigned bundles for 29 days. Signing is performed with `nacrectl attest --zone plum`."
+    }
+  ],
+  "h3": [
+    {
+      "source": "handover.txt",
+      "id": "d0ce0123-e9b3-5379-9db0-5e6d2655b48e",
+      "content": "After a Nacre verification incident the operator files a report in the Lumen register. Reports are indexed by deployment ticket."
+    },
+    {
+      "source": "routing.html",
+      "id": "8ece49af-9556-584d-83f8-54f12351624d",
+      "content": "Pages from the Lumen register go to team Opal. Opal acknowledges pages within 41 minutes."
+    }
+  ],
+  "h4": [
+    {
+      "source": "routing.html",
+      "id": "8ece49af-9556-584d-83f8-54f12351624d",
+      "content": "Pages from the Lumen register go to team Opal. Opal acknowledges pages within 41 minutes."
+    }
+  ],
+  "h5": [
+    {
+      "source": "deployment.docx",
+      "id": "77afe13e-e251-5165-9126-df588b693509",
+      "content": "Nacre rolls out 7 replicas during a green release. The recovery manifest is kept in the moss bucket."
+    },
+    {
+      "source": "unrelated.pptx",
+      "id": "9d7c6492-1276-5b33-8f3d-7a8295162edb",
+      "content": "A Sable rollout uses 9 replicas. Its status dashboard is read only."
+    }
+  ],
+  "h6": [
+    {
+      "source": "deployment.docx",
+      "id": "77afe13e-e251-5165-9126-df588b693509",
+      "content": "Nacre rolls out 7 replicas during a green release. The recovery manifest is kept in the moss bucket."
+    }
+  ],
+  "h7": [],
+  "h8": [],
+  "h9": []
+}

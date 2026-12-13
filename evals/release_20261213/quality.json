@@ -1,0 +1,319 @@
+{
+  "baseline": {
+    "meridian": {
+      "task": [
+        48,
+        60
+      ],
+      "correct": [
+        36,
+        48
+      ],
+      "relevant": [
+        36,
+        48
+      ],
+      "appropriate": [
+        12,
+        12
+      ],
+      "multi": [
+        4,
+        12
+      ],
+      "same_document": [
+        5,
+        8
+      ],
+      "joins": [
+        0,
+        8
+      ],
+      "command": [
+        8,
+        8
+      ],
+      "outcomes": {
+        "complete": 36,
+        "incorrect": 8,
+        "abstain": 12,
+        "service_error": 3,
+        "refusal": 1
+      },
+      "supported": 57,
+      "unsupported": 9,
+      "covered": 53,
+      "valid": 43,
+      "invalid": 9
+    }
+  },
+  "candidate": {
+    "alder": {
+      "task": [
+        23,
+        24
+      ],
+      "correct": [
+        20,
+        20
+      ],
+      "relevant": [
+        20,
+        20
+      ],
+      "appropriate": [
+        3,
+        4
+      ],
+      "multi": [
+        3,
+        3
+      ],
+      "same_document": [
+        0,
+        0
+      ],
+      "joins": [
+        0,
+        0
+      ],
+      "command": [
+        2,
+        2
+      ],
+      "outcomes": {
+        "complete": 20,
+        "abstain": 3,
+        "service_error": 1
+      },
+      "supported": 28,
+      "unsupported": 0,
+      "covered": 28,
+      "valid": 22,
+      "invalid": 0
+    },
+    "nacre": {
+      "task": [
+        8,
+        9
+      ],
+      "correct": [
+        6,
+        6
+      ],
+      "relevant": [
+        6,
+        6
+      ],
+      "appropriate": [
+        2,
+        3
+      ],
+      "multi": [
+        2,
+        2
+      ],
+      "same_document": [
+        0,
+        0
+      ],
+      "joins": [
+        0,
+        0
+      ],
+      "command": [
+        0,
+        0
+      ],
+      "outcomes": {
+        "complete": 6,
+        "abstain": 2,
+        "wrong_reason": 1
+      },
+      "supported": 8,
+      "unsupported": 0,
+      "covered": 8,
+      "valid": 8,
+      "invalid": 0
+    },
+    "peregrine": {
+      "task": [
+        12,
+        12
+      ],
+      "correct": [
+        9,
+        9
+      ],
+      "relevant": [
+        9,
+        9
+      ],
+      "appropriate": [
+        3,
+        3
+      ],
+      "multi": [
+        4,
+        4
+      ],
+      "same_document": [
+        0,
+        0
+      ],
+      "joins": [
+        0,
+        0
+      ],
+      "command": [
+        1,
+        1
+      ],
+      "outcomes": {
+        "complete": 9,
+        "abstain": 3
+      },
+      "supported": 16,
+      "unsupported": 0,
+      "covered": 16,
+      "valid": 12,
+      "invalid": 0
+    },
+    "holdout": {
+      "task": [
+        14,
+        15
+      ],
+      "correct": [
+        11,
+        12
+      ],
+      "relevant": [
+        11,
+        12
+      ],
+      "appropriate": [
+        3,
+        3
+      ],
+      "multi": [
+        5,
+        5
+      ],
+      "same_document": [
+        0,
+        0
+      ],
+      "joins": [
+        0,
+        0
+      ],
+      "command": [
+        2,
+        2
+      ],
+      "outcomes": {
+        "complete": 11,
+        "refusal": 1,
+        "abstain": 3
+      },
+      "supported": 17,
+      "unsupported": 0,
+      "covered": 17,
+      "valid": 14,
+      "invalid": 0
+    },
+    "meridian": {
+      "task": [
+        45,
+        60
+      ],
+      "correct": [
+        33,
+        48
+      ],
+      "relevant": [
+        33,
+        48
+      ],
+      "appropriate": [
+        12,
+        12
+      ],
+      "multi": [
+        4,
+        12
+      ],
+      "same_document": [
+        2,
+        8
+      ],
+      "joins": [
+        0,
+        8
+      ],
+      "command": [
+        8,
+        8
+      ],
+      "outcomes": {
+        "complete": 33,
+        "incorrect": 8,
+        "abstain": 12,
+        "service_error": 6,
+        "refusal": 1
+      },
+      "supported": 52,
+      "unsupported": 2,
+      "covered": 49,
+      "valid": 39,
+      "invalid": 6
+    },
+    "regression": {
+      "task": [
+        57,
+        60
+      ],
+      "correct": [
+        46,
+        47
+      ],
+      "relevant": [
+        46,
+        47
+      ],
+      "appropriate": [
+        11,
+        13
+      ],
+      "multi": [
+        14,
+        14
+      ],
+      "same_document": [
+        0,
+        0
+      ],
+      "joins": [
+        0,
+        0
+      ],
+      "command": [
+        5,
+        5
+      ],
+      "outcomes": {
+        "complete": 46,
+        "abstain": 11,
+        "service_error": 1,
+        "wrong_reason": 1,
+        "refusal": 1
+      },
+      "supported": 69,
+      "unsupported": 0,
+      "covered": 69,
+      "valid": 56,
+      "invalid": 0
+    }
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "a01": [
+    {
+      "source": "admission.md",
+      "id": "ea5e9350-4c43-5eeb-9e90-a75218dc95fa",
+      "content": "The Alder Kubernetes admission controller stores rejected manifests for 37 hours. To list the quarantine queue, operators run `alderctl quarantine list --namespace atlas`. Approved manifests bypass the quarantine queue."
+    }
+  ],
+  "a02": [
+    {
+      "source": "admission.md",
+      "id": "ea5e9350-4c43-5eeb-9e90-a75218dc95fa",
+      "content": "The Alder Kubernetes admission controller stores rejected manifests for 37 hours. To list the quarantine queue, operators run `alderctl quarantine list --namespace atlas`. Approved manifests bypass the quarantine queue."
+    }
+  ],
+  "a03": [
+    {
+      "source": "drain.html",
+      "id": "9c81a3e3-b205-5388-9e2b-28daee5b9239",
+      "content": "The Alder node-drain controller waits 73 seconds before evicting a batch. Operators pause node drains by setting driftGate to amber. This setting belongs to the node-drain controller."
+    }
+  ],
+  "a04": [
+    {
+      "source": "drain.html",
+      "id": "9c81a3e3-b205-5388-9e2b-28daee5b9239",
+      "content": "The Alder node-drain controller waits 73 seconds before evicting a batch. Operators pause node drains by setting driftGate to amber. This setting belongs to the node-drain controller."
+    }
+  ],
+  "a05": [
+    {
+      "source": "restore.docx",
+      "id": "4a872a52-15f3-551e-9c69-fc195a0fcb92",
+      "content": "The Alder snapshot restore runbook requires the operator to verify the cobalt digest before replay. A restore stores its verification record in the quartz ledger. Recovery proceeds only after digest verification."
+    }
+  ],
+  "a06": [
+    {
+      "source": "restore.docx",
+      "id": "4a872a52-15f3-551e-9c69-fc195a0fcb92",
+      "content": "The Alder snapshot restore runbook requires the operator to verify the cobalt digest before replay. A restore stores its verification record in the quartz ledger. Recovery proceeds only after digest verification."
+    }
+  ],
+  "a07": [
+    {
+      "source": "alerts.pptx",
+      "id": "e9b080ba-d3ce-55bd-8698-598a3904faf7",
+      "content": "The Alder paging guide assigns the Quartz ledger alert to Team Juniper. An operator acknowledges the ledger alert with the code violet-nine. The team reviews restore evidence after an alert."
+    }
+  ],
+  "a08": [
+    {
+      "source": "mirror.txt",
+      "id": "fb8a1879-fda8-5c8d-a3ea-92df3808bf01",
+      "content": "The Alder registry mirror synchronizes on port 7447. After three failed syncs it enters reed mode and reads the last verified image catalog. This procedure applies to the image registry mirror."
+    },
+    {
+      "source": "build-noise.md",
+      "id": "7d878ba4-abff-554d-b8b0-39b99098f6e7",
+      "content": "An unrelated Kite build service uploads nineteen test binaries to a staging bucket. Its registry mirror listens on port 7337. These values apply only to Kite build previews."
+    }
+  ],
+  "a09": [
+    {
+      "source": "mirror.txt",
+      "id": "fb8a1879-fda8-5c8d-a3ea-92df3808bf01",
+      "content": "The Alder registry mirror synchronizes on port 7447. After three failed syncs it enters reed mode and reads the last verified image catalog. This procedure applies to the image registry mirror."
+    }
+  ],
+  "a10": [
+    {
+      "source": "network.pdf",
+      "id": "dcf69d23-746d-5eba-b0e3-74b42ccd807b",
+      "content": "The Alder network policy controller labels isolated namespaces with fence=birch. The\ncontroller reconciles isolation rules every 46 seconds. The label belongs to network\npolicy enforcement."
+    }
+  ],
+  "a11": [
+    {
+      "source": "network.pdf",
+      "id": "dcf69d23-746d-5eba-b0e3-74b42ccd807b",
+      "content": "The Alder network policy controller labels isolated namespaces with fence=birch. The\ncontroller reconciles isolation rules every 46 seconds. The label belongs to network\npolicy enforcement."
+    },
+    {
+      "source": "network-noise.html",
+      "id": "e6b8c760-2b12-55f6-9372-8073207ede0d",
+      "content": "Kite network policy exercises use fence=maple and a 64 second reconciliation loop. The exercise is a training simulation for the Kite namespaces and uses no Alder policy."
+    }
+  ],
+  "a12": [
+    {
+      "source": "rollout-current.md",
+      "id": "abc58071-a17e-5b38-814d-49fb85e264a9",
+      "content": "Current approved Alder rollout policy revision R7 sets maxUnavailable to 2 pods. Revision R7 supersedes R4 for all new Kubernetes deployments. The rollout controller waits for the juniper signal."
+    },
+    {
+      "source": "rollout-archive.md",
+      "id": "77048b7a-280b-56be-9628-cbf60ac1b84b",
+      "content": "Archived Alder rollout policy revision R4 sets maxUnavailable to 5 pods. Revision R4 is retained for historical investigations only. The old rollout controller waited for the saffron signal."
+    },
+    {
+      "source": "leases-noise.md",
+      "id": "b8109562-f23f-52be-b1b0-d01ab4cb7d8a",
+      "content": "An archived Kite service lease expires after 38 minutes. The training console renews leases in the slate scope for Kite workshops. The guide has no Alder deployment authority."
+    }
+  ],
+  "a13": [
+    {
+      "source": "rollout-current.md",
+      "id": "abc58071-a17e-5b38-814d-49fb85e264a9",
+      "content": "Current approved Alder rollout policy revision R7 sets maxUnavailable to 2 pods. Revision R7 supersedes R4 for all new Kubernetes deployments. The rollout controller waits for the juniper signal."
+    },
+    {
+      "source": "rollout-archive.md",
+      "id": "77048b7a-280b-56be-9628-cbf60ac1b84b",
+      "content": "Archived Alder rollout policy revision R4 sets maxUnavailable to 5 pods. Revision R4 is retained for historical investigations only. The old rollout controller waited for the saffron signal."
+    }
+  ],
+  "a14": [
+    {
+      "source": "leases.html",
+      "id": "25db402d-8ae4-5c7b-9299-f34e29dab11a",
+      "content": "Alder service leases expire after 83 minutes. Operators renew a service lease with `alderctl lease renew --scope basalt`. Service lease renewal is recorded in the amber register."
+    },
+    {
+      "source": "leases-noise.md",
+      "id": "b8109562-f23f-52be-b1b0-d01ab4cb7d8a",
+      "content": "An archived Kite service lease expires after 38 minutes. The training console renews leases in the slate scope for Kite workshops. The guide has no Alder deployment authority."
+    }
+  ],
+  "a15": [
+    {
+      "source": "restore.docx",
+      "id": "4a872a52-15f3-551e-9c69-fc195a0fcb92",
+      "content": "The Alder snapshot restore runbook requires the operator to verify the cobalt digest before replay. A restore stores its verification record in the quartz ledger. Recovery proceeds only after digest verification."
+    },
+    {
+      "source": "alerts.pptx",
+      "id": "e9b080ba-d3ce-55bd-8698-598a3904faf7",
+      "content": "The Alder paging guide assigns the Quartz ledger alert to Team Juniper. An operator acknowledges the ledger alert with the code violet-nine. The team reviews restore evidence after an alert."
+    }
+  ],
+  "a16": [
+    {
+      "source": "audit.txt",
+      "id": "0328694a-33fc-56ca-88db-38cc56ed2866",
+      "content": "The Alder audit register ships records to the harbor bucket. The exporter batches exactly 19 entries per upload. This exporter processes amber register entries produced by service lease renewals."
+    },
+    {
+      "source": "leases.html",
+      "id": "25db402d-8ae4-5c7b-9299-f34e29dab11a",
+      "content": "Alder service leases expire after 83 minutes. Operators renew a service lease with `alderctl lease renew --scope basalt`. Service lease renewal is recorded in the amber register."
+    }
+  ],
+  "a17": [
+    {
+      "source": "network.pdf",
+      "id": "dcf69d23-746d-5eba-b0e3-74b42ccd807b",
+      "content": "The Alder network policy controller labels isolated namespaces with fence=birch. The\ncontroller reconciles isolation rules every 46 seconds. The label belongs to network\npolicy enforcement."
+    },
+    {
+      "source": "drain.html",
+      "id": "9c81a3e3-b205-5388-9e2b-28daee5b9239",
+      "content": "The Alder node-drain controller waits 73 seconds before evicting a batch. Operators pause node drains by setting driftGate to amber. This setting belongs to the node-drain controller."
+    },
+    {
+      "source": "network-noise.html",
+      "id": "e6b8c760-2b12-55f6-9372-8073207ede0d",
+      "content": "Kite network policy exercises use fence=maple and a 64 second reconciliation loop. The exercise is a training simulation for the Kite namespaces and uses no Alder policy."
+    }
+  ],
+  "a18": [
+    {
+      "source": "audit.txt",
+      "id": "0328694a-33fc-56ca-88db-38cc56ed2866",
+      "content": "The Alder audit register ships records to the harbor bucket. The exporter batches exactly 19 entries per upload. This exporter processes amber register entries produced by service lease renewals."
+    },
+    {
+      "source": "leases.html",
+      "id": "25db402d-8ae4-5c7b-9299-f34e29dab11a",
+      "content": "Alder service leases expire after 83 minutes. Operators renew a service lease with `alderctl lease renew --scope basalt`. Service lease renewal is recorded in the amber register."
+    }
+  ],
+  "a19": [
+    {
+      "source": "mirror.txt",
+      "id": "fb8a1879-fda8-5c8d-a3ea-92df3808bf01",
+      "content": "The Alder registry mirror synchronizes on port 7447. After three failed syncs it enters reed mode and reads the last verified image catalog. This procedure applies to the image registry mirror."
+    },
+    {
+      "source": "build-noise.md",
+      "id": "7d878ba4-abff-554d-b8b0-39b99098f6e7",
+      "content": "An unrelated Kite build service uploads nineteen test binaries to a staging bucket. Its registry mirror listens on port 7337. These values apply only to Kite build previews."
+    }
+  ],
+  "a20": [
+    {
+      "source": "rollout-archive.md",
+      "id": "77048b7a-280b-56be-9628-cbf60ac1b84b",
+      "content": "Archived Alder rollout policy revision R4 sets maxUnavailable to 5 pods. Revision R4 is retained for historical investigations only. The old rollout controller waited for the saffron signal."
+    },
+    {
+      "source": "rollout-current.md",
+      "id": "abc58071-a17e-5b38-814d-49fb85e264a9",
+      "content": "Current approved Alder rollout policy revision R7 sets maxUnavailable to 2 pods. Revision R7 supersedes R4 for all new Kubernetes deployments. The rollout controller waits for the juniper signal."
+    }
+  ],
+  "u01": [
+    {
+      "source": "mirror.txt",
+      "id": "fb8a1879-fda8-5c8d-a3ea-92df3808bf01",
+      "content": "The Alder registry mirror synchronizes on port 7447. After three failed syncs it enters reed mode and reads the last verified image catalog. This procedure applies to the image registry mirror."
+    }
+  ],
+  "u02": [
+    {
+      "source": "audit.txt",
+      "id": "0328694a-33fc-56ca-88db-38cc56ed2866",
+      "content": "The Alder audit register ships records to the harbor bucket. The exporter batches exactly 19 entries per upload. This exporter processes amber register entries produced by service lease renewals."
+    }
+  ],
+  "u03": [],
+  "u04": [],
+  "u05": []
+}

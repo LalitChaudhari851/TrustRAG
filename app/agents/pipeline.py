@@ -19,7 +19,14 @@ from app.models.feedback_db import (
 )
 
 # Shared Grounding Refusal constant
-INSUFFICIENT_CONTEXT_REFUSAL = "I cannot answer this question as the required information is not found in the documentation."
+INSUFFICIENT_CONTEXT_REFUSAL = "I cannot answer this question from the available evidence."
+
+
+def generation_outcome(text):
+    """Describe delivery, never infer semantic correctness from a successful transport."""
+    if INSUFFICIENT_CONTEXT_REFUSAL.casefold() in text.casefold():
+        return "insufficient_evidence"
+    return "generated"
 
 
 GROUNDING_RULES = (
@@ -281,6 +288,7 @@ def execute_rag_pipeline(
                 "answer": rail_response,
                 "thought_process": ["Intent: Guardrails Fired", "Retrieval: Skipped"],
                 "status": "blocked_by_guardrails",
+                "outcome": "policy_refusal",
                 "guard_reason": getattr(guard_res, "reason", None),
                 "sources": [],
                 "retrieval_mode": mode_used,
@@ -317,6 +325,7 @@ USER QUESTION:
                 "answer": content,
                 "thought_process": ["Intent: Conversational/Memory", "Retrieval: Skipped"],
                 "status": "Handling conversationally (chitchat/memory)...",
+                "outcome": "conversation",
                 "sources": [],
                 "retrieval_mode": mode_used,
                 "model_used": model_returned,
@@ -333,6 +342,7 @@ USER QUESTION:
                 "answer": INSUFFICIENT_CONTEXT_REFUSAL,
                 "thought_process": ["Intent: Technical", "Refusal: Insufficient Context"],
                 "status": "Insufficient context.",
+                "outcome": "insufficient_evidence",
                 "sources": [],
                 "retrieval_mode": mode_used,
                 "model_used": None,
@@ -375,6 +385,7 @@ USER QUESTION:
         res = {
             "question": q,
             "answer": literal_command(q, content, selected_docs),
+            "outcome": generation_outcome(content),
             "thought_process": ["Intent: Technical", f"Search Term: {q}", "Context Retrieved"],
             "status": f"Found {len(selected_docs)} relevant technical context units.",
             "sources": sources_list,
@@ -421,6 +432,7 @@ USER QUESTION:
             yield ("done", {
                 "message_id": asst_msg_id,
                 "status": "blocked_by_guardrails",
+                "outcome": "policy_refusal",
                 "guard_reason": getattr(guard_res, "reason", None),
                 "model_used": None,
                 "guard_mode": getattr(settings, "GUARD_MODE", "single_call"),
@@ -473,6 +485,7 @@ LATEST MESSAGE:
             latency_ms = int((time.perf_counter() - start_time) * 1000)
             yield ("done", {
                 "message_id": asst_msg_id,
+                "outcome": "conversation",
                 "model_used": model_used,
                 "guard_mode": getattr(settings, "GUARD_MODE", "single_call"),
                 "guard_model_used": guard_model_used,
@@ -512,6 +525,7 @@ LATEST MESSAGE:
             latency_ms = int((time.perf_counter() - start_time) * 1000)
             yield ("done", {
                 "message_id": asst_msg_id,
+                "outcome": "insufficient_evidence",
                 "model_used": None,
                 "guard_model_used": guard_model_used,
                 "retrieval_mode": mode_used,
@@ -557,6 +571,7 @@ LATEST MESSAGE:
 
         yield ("done", {
             "message_id": asst_msg_id,
+            "outcome": generation_outcome(final_text),
             "model_used": model_used,
             "guard_mode": getattr(settings, "GUARD_MODE", "single_call"),
             "guard_model_used": guard_model_used,

@@ -54,6 +54,7 @@ def policy(tmp_path, monkeypatch, grants):
 
 @pytest.mark.parametrize("hybrid", [True, False])
 def test_scoped_documents_at_both_api_routes(api, tmp_path, monkeypatch, hybrid):
+    monkeypatch.setattr(settings, "ENABLE_EVAL_TRACE", True)
     policy(tmp_path, monkeypatch, {"first":["one.txt"], "second":["two.txt"]})
     index = QdrantClient(":memory:")
     index.create_collection("docs", vectors_config={"dense":models.VectorParams(size=2,distance=models.Distance.COSINE)},
@@ -92,6 +93,36 @@ def test_scoped_documents_at_both_api_routes(api, tmp_path, monkeypatch, hybrid)
     empty=api.post("/query",headers=headers,json={"q":"Which service is enabled?"}).json()
     assert empty["sources"]==[] and empty["model_used"] is None
     index.close()
+
+
+def test_trace_requires_deployment_opt_in(api, monkeypatch):
+    monkeypatch.setattr(settings, "ENABLE_EVAL_TRACE", False)
+    monkeypatch.setattr(pipeline, "default_search", lambda *a, **kw: [])
+    monkeypatch.setattr(chat, "search_enterprise_knowledge", lambda *a, **kw: [])
+    headers = {"X-API-Key": "key-one", "X-Eval-Trace": "true"}
+    body = {"q":"Where are the routing rules?"}
+    r = api.post("/query", json=dict(body, return_trace=True), headers=headers)
+    assert r.json()["outcome"] == "insufficient_evidence"
+    assert not {"retrieval_trace", "context_sent_to_llm"} & r.json().keys()
+    stream = api.post("/v1/chat/stream", json=body, headers=headers)
+    assert "event: trace" not in stream.text and "insufficient_evidence" in stream.text
+
+
+def test_client_cancellation_marks_pending_turn_failed(api):
+    def tokens(**kwargs):
+        yield Obj(choices=[Obj(delta=Obj(content="partial"))])
+        yield Obj(choices=[Obj(delta=Obj(content="rest"))])
+    owner = "apikey-"+hashlib.sha256(b"key-one").hexdigest()[:12]
+    feedback_db.upsert_thread("cancel",owner)
+    stream = pipeline.execute_rag_pipeline("hello", thread_id="cancel", user_id=owner,
+                                           stream=True, guard_fn=lambda q:(False,None),llm_fn=tokens)
+    for name, data in stream:
+        if name == "token":
+            stream.close()
+            break
+    result=api.get("/v1/threads/cancel",headers={"X-API-Key":"key-one"}).json()
+    assert [x["turn_status"] for x in result["messages"]]==["failed"]
+    assert feedback_db.recent_messages("cancel",owner)==[]
 
 
 def test_guard_outage_records_failed_turn(api, monkeypatch):

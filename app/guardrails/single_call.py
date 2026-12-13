@@ -1,11 +1,12 @@
 import os
 import json
 import re
+import time
 from functools import lru_cache
 import logfire
 from typing import Tuple, Optional, Dict, Any
 from langchain_groq import ChatGroq
-from tenacity import retry, stop_after_attempt, wait_random_exponential, retry_if_exception
+from tenacity import Retrying, stop_after_attempt, stop_before_delay, retry_if_exception
 
 from app.config import settings
 from app.gateway.client import is_retryable_exception, is_daily_quota_exhaustion, tenacity_wait_with_retry_after, log_retry_attempt
@@ -146,23 +147,26 @@ def get_guard_llm(active_model: Optional[str] = None) -> ChatGroq:
         model=model_name,
         temperature=0,
         max_tokens=384 if options else 150,
-        timeout=15,
+        timeout=settings.GUARD_TIMEOUT_SECONDS,
         **options,
         max_retries=0  # Controlled by tenacity
     )
 
 
-@retry(
-    stop=stop_after_attempt(settings.LLM_MAX_RETRIES),
-    wait=tenacity_wait_with_retry_after,
-    retry=retry_if_exception(is_retryable_exception),
-    before_sleep=log_retry_attempt,
-    reraise=True
-)
-def _call_guard_llm(messages: list, active_model: str) -> Any:
-    """Invoke the guard LLM with tenacity retry for transient 429/503 errors."""
+def _call_guard_llm(messages: list, active_model: str, *, deadline: float, repair=False) -> Any:
+    """Share a single stage budget across transport retries and one schema repair."""
     llm = get_guard_llm(active_model)
-    return llm.invoke(messages)
+    attempts = 1 if repair else max(1, min(settings.LLM_MAX_RETRIES, 3))
+    for attempt in Retrying(
+        stop=stop_after_attempt(attempts) | stop_before_delay(max(.001, deadline - time.monotonic())),
+        wait=tenacity_wait_with_retry_after, retry=retry_if_exception(is_retryable_exception),
+        before_sleep=log_retry_attempt, reraise=True,
+    ):
+        with attempt:
+            remaining = deadline - time.monotonic()
+            if remaining <= 0:
+                raise TimeoutError("Guard budget exhausted")
+            return llm.invoke(messages, timeout=remaining)
 
 
 def evaluate_single_call_guard(
@@ -207,7 +211,14 @@ def evaluate_single_call_guard(
     completion_tokens = 0
 
     try:
-        raw_response = _call_guard_llm(messages, model_name)
+        deadline = time.monotonic() + settings.GUARD_TIMEOUT_SECONDS
+        try:
+            raw_response = _call_guard_llm(messages, model_name, deadline=deadline)
+        except Exception as exc:
+            # Only a provider-confirmed schema error merits a new prompt.
+            if getattr(exc, "status_code", None) != 400 or getattr(exc, "code", None) != "json_validate_failed":
+                raise
+            raw_response = None
 
         # Extract usage metadata if present
         if hasattr(raw_response, "response_metadata") and isinstance(raw_response.response_metadata, dict):
@@ -224,10 +235,10 @@ def evaluate_single_call_guard(
         # Retry once on invalid JSON
         if parsed is None:
             logfire.warning("⚠️ Guard returned invalid JSON; retrying once with strict reminder.")
-            retry_messages = list(messages)
-            retry_messages.append({"role": "assistant", "content": content})
-            retry_messages.append({"role": "user", "content": "Your response was invalid JSON. Respond ONLY with valid JSON: {\"decision\": \"allow\"|\"block\", \"reason\": \"off_topic\"|\"jailbreak\"|\"injection\"|\"unsafe_request\"|\"none\"}"})
-            retry_resp = _call_guard_llm(retry_messages, model_name)
+            retry_messages = [dict(messages[0], content=SINGLE_CALL_SYSTEM_PROMPT +
+                "\nReturn a single JSON object with exactly two string fields, decision and reason. "
+                "Choose one allowed value for each field. Do not include alternatives."), messages[1]]
+            retry_resp = _call_guard_llm(retry_messages, model_name, deadline=deadline, repair=True)
             retry_content = retry_resp.content if hasattr(retry_resp, "content") else str(retry_resp)
             parsed = parse_and_validate_json(retry_content)
 

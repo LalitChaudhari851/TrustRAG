@@ -1,5 +1,6 @@
 import time
 import uuid
+from contextlib import closing
 import json
 import logfire
 from typing import AsyncGenerator
@@ -56,7 +57,7 @@ def chat_stream(payload: ChatStreamRequest, request: Request, response: Response
         upsert_thread(thread_id, user_id, title=q[:40].replace("\n", " ") or "New Conversation")
 
     request_id = str(uuid.uuid4())
-    trace_req = (request.headers.get("x-eval-trace", "").lower() == "true")
+    trace_req = settings.ENABLE_EVAL_TRACE and request.headers.get("x-eval-trace", "").lower() == "true"
 
     def event_generator():
         try:
@@ -72,8 +73,14 @@ def chat_stream(payload: ChatStreamRequest, request: Request, response: Response
                 llm_fn=execute_gateway_chat,
                 return_trace=trace_req,
             )
-            for event_name, data in generator:
-                yield format_sse_event(event_name, data)
+            with closing(generator):
+                for event_name, data in generator:
+                    if event_name == "done":
+                        logfire.info("Stream finished", outcome=data["outcome"])
+                    yield format_sse_event(event_name, data)
+        except GeneratorExit:
+            logfire.info("Stream cancelled", request_id=request_id)
+            raise
         except Exception as exc:
             logfire.error("Stream failed", request_id=request_id, error_type=type(exc).__name__)
             err = map_exception_to_error_event(exc)
@@ -83,7 +90,7 @@ def chat_stream(payload: ChatStreamRequest, request: Request, response: Response
         event_generator(),
         media_type="text/event-stream",
         headers={
-            "Cache-Control": "no-cache",
+            "Cache-Control": "no-cache, no-store",
             "Connection": "keep-alive",
             "X-Accel-Buffering": "no",
             "X-Request-ID": request_id

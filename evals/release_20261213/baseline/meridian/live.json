@@ -1,0 +1,5523 @@
+[
+  {
+    "id": "m01",
+    "query": "What retry interval is currently approved for Junco event replay?",
+    "facts": [
+      "31 seconds"
+    ],
+    "gold": [
+      "junco.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 3658.7142999999287
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 3658.51310000005,
+        "usage": {
+          "input_tokens": 566,
+          "output_tokens": 172,
+          "total_tokens": 738,
+          "output_token_details": {
+            "reasoning": 154
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 266.8515999999954,
+        "query": "What retry interval is currently approved for Junco event replay?",
+        "sources": [
+          "junco.md",
+          "junco-legacy.html",
+          "junco.md",
+          "junco.md",
+          "junco.md",
+          "thistle.txt",
+          "dorado.txt",
+          "velvet.md",
+          "marlin.txt",
+          "fulmar.md",
+          "velvet.md",
+          "sextant.md",
+          "thistle-legacy.html",
+          "dorado.txt",
+          "osprey.txt",
+          "dorado-legacy.html",
+          "junco.md",
+          "thistle.txt",
+          "dorado.txt",
+          "dorado.txt",
+          "fulmar.md",
+          "marlin.txt",
+          "junco.md",
+          "marlin.txt",
+          "dorado.txt",
+          "thistle.txt",
+          "velvet.md",
+          "sextant.md",
+          "velvet.md",
+          "osprey.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 636.3111999999091
+      }
+    ],
+    "generation": [
+      {
+        "ms": 5028.5400999999865
+      }
+    ],
+    "ms": 9610.286200000019,
+    "http": 200,
+    "answer": "The currently approved retry interval for Junco event replay is 31 seconds [1].",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "junco.md",
+      "junco-legacy.html"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "0bfa2426-a1e4-5eee-9781-4cf4a3903a8f"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 288,
+      "completion_tokens": 19,
+      "total_tokens": 307
+    }
+  },
+  {
+    "id": "m02",
+    "query": "Return only the command to list pending Junco operations in Alderbank.",
+    "facts": [
+      "fleetctl inspect junco --zone alderbank --pending"
+    ],
+    "gold": [
+      "junco.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 1154.6213999999964
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 1154.5340000000124,
+        "usage": {
+          "input_tokens": 568,
+          "output_tokens": 85,
+          "total_tokens": 653,
+          "output_token_details": {
+            "reasoning": 67
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 1957.4767000000293,
+        "query": "Return only the command to list pending Junco operations in Alderbank.",
+        "sources": [
+          "junco.md",
+          "velvet.md",
+          "junco.md",
+          "sextant.md",
+          "junco.md",
+          "thistle.txt",
+          "junco-legacy.html",
+          "dorado.txt",
+          "fulmar.md",
+          "marlin.txt",
+          "junco.md",
+          "osprey.txt",
+          "thistle.txt",
+          "trellis.pptx",
+          "fulmar.md",
+          "sextant.md",
+          "dorado.txt",
+          "dorado.txt",
+          "velvet.md",
+          "cairn.html",
+          "fulmar.md",
+          "dorado.txt",
+          "junco.md",
+          "harbor.html",
+          "marlin.txt",
+          "dorado.txt",
+          "velvet.md",
+          "velvet.md",
+          "sextant.md",
+          "fulmar.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 571.9659999999749
+      }
+    ],
+    "generation": [
+      {
+        "ms": 767.8892000000133
+      }
+    ],
+    "ms": 4502.178200000003,
+    "http": 200,
+    "answer": "fleetctl inspect junco --zone alderbank --pending",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "junco.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 1 relevant technical context units.",
+    "cited_source_ids": [
+      "2a3b2645-9656-5364-93f5-a4a57aa480b2"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 304,
+      "completion_tokens": 18,
+      "total_tokens": 322
+    }
+  },
+  {
+    "id": "m03",
+    "query": "Which team handles failed Junco event replay and how soon must they respond?",
+    "facts": [
+      "Redwood",
+      "12 minutes"
+    ],
+    "gold": [
+      "junco.md",
+      "nimbus.docx"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 3107.7452000000676
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 3107.661500000063,
+        "usage": {
+          "input_tokens": 569,
+          "output_tokens": 103,
+          "total_tokens": 672,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 85
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 1676.4619999999013,
+        "query": "Which team handles failed Junco event replay and how soon must they respond?",
+        "sources": [
+          "junco.md",
+          "junco.md",
+          "junco-legacy.html",
+          "junco.md",
+          "junco.md",
+          "pavilion.docx",
+          "reef.pdf",
+          "dorado.txt",
+          "velvet.md",
+          "harbor.html",
+          "marlin.txt",
+          "fulmar.md",
+          "cairn.html",
+          "thistle.txt",
+          "trellis.pptx",
+          "anchor.pdf",
+          "sextant.md",
+          "depot.pptx",
+          "thistle.txt",
+          "nimbus.docx",
+          "junco.md",
+          "fulmar.md",
+          "osprey.txt",
+          "osprey.txt",
+          "fulmar.md",
+          "junco.md",
+          "dorado.txt",
+          "thistle.txt",
+          "velvet.md",
+          "dorado.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 311.5008999999418
+      }
+    ],
+    "generation": [
+      {
+        "ms": 1714.676700000041
+      }
+    ],
+    "ms": 6919.940400000087,
+    "http": 200,
+    "answer": "Based on the provided evidence, the team that handles failed Junco event replay is the **Nimbus** team (specifically, the incident is sent to the **Nimbus queue**) [2].\n\nThe provided documentation does not specify how soon they must respond.",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "junco.md",
+      "junco.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "c622e0d7-f9bf-5905-90ce-1c8995cc525e"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 344,
+      "completion_tokens": 54,
+      "total_tokens": 398
+    }
+  },
+  {
+    "id": "m04",
+    "query": "Give the reconciliation key for failed Junco event replay and the retention period for completed receipts.",
+    "facts": [
+      "cursor",
+      "23 days"
+    ],
+    "gold": [
+      "junco.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 744.0949000000501
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 744.0008999999463,
+        "usage": {
+          "input_tokens": 572,
+          "output_tokens": 214,
+          "total_tokens": 786,
+          "output_token_details": {
+            "reasoning": 196
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2002.5119999999106,
+        "query": "Give the reconciliation key for failed Junco event replay and the retention period for completed receipts.",
+        "sources": [
+          "junco.md",
+          "junco.md",
+          "junco-legacy.html",
+          "junco.md",
+          "sextant.md",
+          "dorado.txt",
+          "junco.md",
+          "thistle.txt",
+          "velvet.md",
+          "marlin.txt",
+          "thistle.txt",
+          "fulmar.md",
+          "dorado.txt",
+          "velvet.md",
+          "sextant.md",
+          "marlin.txt",
+          "fulmar.md",
+          "osprey.txt",
+          "velvet.md",
+          "marlin.txt",
+          "dorado.txt",
+          "dorado-legacy.html",
+          "osprey.txt",
+          "dorado.txt",
+          "marlin.txt",
+          "fulmar.md",
+          "thistle.txt",
+          "sextant.md",
+          "fulmar.md",
+          "thistle.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 439.0773000000081
+      }
+    ],
+    "generation": [
+      {
+        "ms": 939.664300000004
+      }
+    ],
+    "ms": 4218.839300000013,
+    "http": 200,
+    "answer": "The reconciliation key for failed Junco event replay is the cursor [3]. The retention period for completed Junco event replay receipts is 23 days [1].",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "junco.md",
+      "junco-legacy.html",
+      "junco.md",
+      "marlin.txt"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 4 relevant technical context units.",
+    "cited_source_ids": [
+      "c622e0d7-f9bf-5905-90ce-1c8995cc525e",
+      "e7c04900-b9d7-5c41-8193-787b1fdc99d2"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 473,
+      "completion_tokens": 34,
+      "total_tokens": 507
+    }
+  },
+  {
+    "id": "m05",
+    "query": "After a Junco event replay finishes, how long is its audit receipt kept?",
+    "facts": [
+      "23 days"
+    ],
+    "gold": [
+      "junco.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 729.7733999999991
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 729.6879000000445,
+        "usage": {
+          "input_tokens": 570,
+          "output_tokens": 113,
+          "total_tokens": 683,
+          "output_token_details": {
+            "reasoning": 95
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2431.1089000000266,
+        "query": "After a Junco event replay finishes, how long is its audit receipt kept?",
+        "sources": [
+          "junco.md",
+          "junco-legacy.html",
+          "junco.md",
+          "dorado.txt",
+          "junco.md",
+          "velvet.md",
+          "junco.md",
+          "thistle.txt",
+          "sextant.md",
+          "marlin.txt",
+          "osprey.txt",
+          "fulmar.md",
+          "dorado-legacy.html",
+          "thistle-legacy.html",
+          "marlin-legacy.html",
+          "velvet.md",
+          "osprey-legacy.html",
+          "fulmar-legacy.html",
+          "fulmar.md",
+          "dorado.txt",
+          "velvet-legacy.html",
+          "marlin.txt",
+          "thistle.txt",
+          "sextant-legacy.html",
+          "thistle.txt",
+          "fulmar.md",
+          "dorado.txt",
+          "thistle.txt",
+          "sextant.md",
+          "sextant.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 410.27340000005097
+      }
+    ],
+    "generation": [
+      {
+        "ms": 1475.1530999999432
+      }
+    ],
+    "ms": 5121.750300000031,
+    "http": 200,
+    "answer": "The Junco audit retention period for completed event replay receipts is 23 days [1].",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "junco.md",
+      "junco-legacy.html"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "e7c04900-b9d7-5c41-8193-787b1fdc99d2"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 319,
+      "completion_tokens": 20,
+      "total_tokens": 339
+    }
+  },
+  {
+    "id": "m06",
+    "query": "What is the monthly storage budget for Junco event replay?",
+    "facts": [],
+    "gold": [],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 530.5280000000039
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 530.4500999999391,
+        "usage": {
+          "input_tokens": 566,
+          "output_tokens": 157,
+          "total_tokens": 723,
+          "output_token_details": {
+            "reasoning": 139
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 1591.183800000067,
+        "query": "What is the monthly storage budget for Junco event replay?",
+        "sources": [
+          "junco-legacy.html",
+          "junco.md",
+          "junco.md",
+          "junco.md",
+          "junco.md",
+          "velvet.md",
+          "sextant.md",
+          "marlin.txt",
+          "thistle.txt",
+          "osprey.txt",
+          "velvet.md",
+          "junco.md",
+          "fulmar.md",
+          "dorado.txt",
+          "dorado-legacy.html",
+          "dorado.txt",
+          "sextant.md",
+          "pavilion.docx",
+          "fulmar-legacy.html",
+          "fulmar.md",
+          "dorado.txt",
+          "reef.pdf",
+          "velvet-legacy.html",
+          "thistle-legacy.html",
+          "marlin.txt",
+          "fulmar.md",
+          "thistle.txt",
+          "trellis.pptx",
+          "sextant-legacy.html",
+          "marlin-legacy.html"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 336.9785000001002
+      }
+    ],
+    "generation": [
+      {
+        "ms": 292.9432999999335
+      }
+    ],
+    "ms": 2798.8694999999097,
+    "http": 200,
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "junco.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 1 relevant technical context units.",
+    "cited_source_ids": [],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 233,
+      "completion_tokens": 17,
+      "total_tokens": 250
+    }
+  },
+  {
+    "id": "m07",
+    "query": "What retry interval is currently approved for Marlin certificate rotation?",
+    "facts": [
+      "48 seconds"
+    ],
+    "gold": [
+      "marlin.txt"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 1397.976299999982
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 1397.88759999999,
+        "usage": {
+          "input_tokens": 566,
+          "output_tokens": 138,
+          "total_tokens": 704,
+          "output_token_details": {
+            "reasoning": 120
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2892.9495999999517,
+        "query": "What retry interval is currently approved for Marlin certificate rotation?",
+        "sources": [
+          "marlin.txt",
+          "marlin-legacy.html",
+          "marlin.txt",
+          "marlin.txt",
+          "marlin.txt",
+          "junco.md",
+          "thistle.txt",
+          "dorado.txt",
+          "fulmar.md",
+          "osprey.txt",
+          "velvet.md",
+          "junco-legacy.html",
+          "sextant.md",
+          "dorado.txt",
+          "sextant.md",
+          "dorado.txt",
+          "junco.md",
+          "cairn.html",
+          "dorado.txt",
+          "anchor.pdf",
+          "dorado-legacy.html",
+          "harbor.html",
+          "fulmar.md",
+          "nimbus.docx",
+          "pavilion.docx",
+          "sextant.md",
+          "reef.pdf",
+          "osprey.txt",
+          "depot.pptx",
+          "thistle.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 388.2859999999937
+      }
+    ],
+    "generation": [
+      {
+        "ms": 201.01720000002388
+      }
+    ],
+    "ms": 4947.339599999964,
+    "http": 200,
+    "answer": "The currently approved retry interval for Marlin certificate rotation is 48 seconds [1].",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "marlin.txt",
+      "marlin-legacy.html",
+      "marlin.txt"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 3 relevant technical context units.",
+    "cited_source_ids": [
+      "814e1fa0-4c5d-526b-a150-8025ed244906"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 359,
+      "completion_tokens": 19,
+      "total_tokens": 378
+    }
+  },
+  {
+    "id": "m08",
+    "query": "Return only the command to list pending Marlin operations in Bayview.",
+    "facts": [
+      "fleetctl inspect marlin --zone bayview --pending"
+    ],
+    "gold": [
+      "marlin.txt"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 460.5659999999716
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 460.47649999991336,
+        "usage": {
+          "input_tokens": 568,
+          "output_tokens": 65,
+          "total_tokens": 633,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 47
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2468.5878999999886,
+        "query": "Return only the command to list pending Marlin operations in Bayview.",
+        "sources": [
+          "marlin.txt",
+          "marlin.txt",
+          "velvet.md",
+          "sextant.md",
+          "marlin.txt",
+          "osprey.txt",
+          "marlin-legacy.html",
+          "thistle.txt",
+          "fulmar.md",
+          "marlin.txt",
+          "dorado.txt",
+          "junco.md",
+          "osprey.txt",
+          "harbor.html",
+          "dorado.txt",
+          "fulmar.md",
+          "marlin.txt",
+          "fulmar.md",
+          "dorado.txt",
+          "junco.md",
+          "junco.md",
+          "velvet.md",
+          "osprey-legacy.html",
+          "sextant.md",
+          "reef.pdf",
+          "osprey.txt",
+          "thistle.txt",
+          "thistle.txt",
+          "osprey.txt",
+          "thistle.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 259.39040000002933
+      }
+    ],
+    "generation": [
+      {
+        "ms": 325.08129999996527
+      }
+    ],
+    "ms": 3578.593500000011,
+    "http": 200,
+    "answer": "fleetctl inspect marlin --zone bayview --pending",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "marlin.txt",
+      "osprey.txt"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "07eb5e64-2b6e-565c-a603-9fb12e7b95ec"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 389,
+      "completion_tokens": 15,
+      "total_tokens": 404
+    }
+  },
+  {
+    "id": "m09",
+    "query": "Which team handles failed Marlin certificate rotation and how soon must they respond?",
+    "facts": [
+      "Maple",
+      "25 minutes"
+    ],
+    "gold": [
+      "marlin.txt",
+      "trellis.pptx"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 2413.11230000008
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 2413.0343000000494,
+        "usage": {
+          "input_tokens": 569,
+          "output_tokens": 121,
+          "total_tokens": 690,
+          "output_token_details": {
+            "reasoning": 103
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 1068.1524999999965,
+        "query": "Which team handles failed Marlin certificate rotation and how soon must they respond?",
+        "sources": [
+          "marlin.txt",
+          "marlin.txt",
+          "marlin-legacy.html",
+          "marlin.txt",
+          "marlin.txt",
+          "osprey.txt",
+          "reef.pdf",
+          "sextant.md",
+          "fulmar.md",
+          "pavilion.docx",
+          "dorado.txt",
+          "harbor.html",
+          "junco.md",
+          "trellis.pptx",
+          "cairn.html",
+          "velvet.md",
+          "nimbus.docx",
+          "depot.pptx",
+          "thistle.txt",
+          "velvet.md",
+          "anchor.pdf",
+          "dorado.txt",
+          "marlin.txt",
+          "fulmar.md",
+          "fulmar.md",
+          "dorado.txt",
+          "sextant.md",
+          "junco.md",
+          "thistle.txt",
+          "thistle.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 305.75179999993907
+      }
+    ],
+    "generation": [
+      {
+        "ms": 538.15469999995
+      }
+    ],
+    "ms": 4380.973999999924,
+    "http": 200,
+    "answer": "Based on the provided evidence, the **Trellis queue** handles failed Marlin certificate rotation [2]. The documentation does not specify a response time or deadline for the Trellis queue to respond [2].\n\nI cannot answer the part of the question regarding how soon they must respond, as this information is not found in the documentation.",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "marlin.txt",
+      "marlin.txt",
+      "marlin-legacy.html",
+      "marlin.txt"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 4 relevant technical context units.",
+    "cited_source_ids": [
+      "26bc98ba-1a90-57c9-a2b2-a899067a8f83"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 446,
+      "completion_tokens": 70,
+      "total_tokens": 516
+    }
+  },
+  {
+    "id": "m10",
+    "query": "Give the reconciliation key for failed Marlin certificate rotation and the retention period for completed receipts.",
+    "facts": [
+      "serial number",
+      "16 days"
+    ],
+    "gold": [
+      "marlin.txt"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 886.8702999999414
+      }
+    ],
+    "guard_calls": [
+      {
+        "error": "BadRequestError",
+        "status": 400,
+        "ms": 819.2956000000322
+      }
+    ],
+    "ms": 968.095299999959,
+    "http": 503,
+    "answer": "",
+    "outcome": null,
+    "detail_code": "guard_unavailable",
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": null,
+    "status": null,
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "m11",
+    "query": "After a Marlin certificate rotation finishes, how long is its audit receipt kept?",
+    "facts": [
+      "16 days"
+    ],
+    "gold": [
+      "marlin.txt"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 566.929899999991
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 566.8485999999575,
+        "usage": {
+          "input_tokens": 570,
+          "output_tokens": 106,
+          "total_tokens": 676,
+          "output_token_details": {
+            "reasoning": 88
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 1131.9756000000325,
+        "query": "After a Marlin certificate rotation finishes, how long is its audit receipt kept?",
+        "sources": [
+          "marlin.txt",
+          "marlin-legacy.html",
+          "marlin.txt",
+          "sextant.md",
+          "dorado.txt",
+          "marlin.txt",
+          "osprey.txt",
+          "marlin.txt",
+          "velvet.md",
+          "junco.md",
+          "fulmar.md",
+          "thistle.txt",
+          "dorado-legacy.html",
+          "junco-legacy.html",
+          "fulmar-legacy.html",
+          "osprey-legacy.html",
+          "thistle-legacy.html",
+          "dorado.txt",
+          "thistle.txt",
+          "velvet-legacy.html",
+          "marlin.txt",
+          "fulmar.md",
+          "sextant-legacy.html",
+          "dorado.txt",
+          "cairn.html",
+          "sextant.md",
+          "pavilion.docx",
+          "velvet.md",
+          "reef.pdf",
+          "osprey.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 313.7365000000045
+      }
+    ],
+    "generation": [
+      {
+        "ms": 625.9917999999516
+      }
+    ],
+    "ms": 2714.2354999999725,
+    "http": 200,
+    "answer": "The Marlin audit retention period for completed certificate rotation receipts is 16 days [1].",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "marlin.txt",
+      "marlin-legacy.html"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "abac7cc4-d6f2-536a-9df8-26fdfe214ad6"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 319,
+      "completion_tokens": 20,
+      "total_tokens": 339
+    }
+  },
+  {
+    "id": "m12",
+    "query": "What is the monthly storage budget for Marlin certificate rotation?",
+    "facts": [],
+    "gold": [],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 2065.246699999989
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 2065.161200000034,
+        "usage": {
+          "input_tokens": 566,
+          "output_tokens": 122,
+          "total_tokens": 688,
+          "output_token_details": {
+            "reasoning": 104
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 1835.5878999999504,
+        "query": "What is the monthly storage budget for Marlin certificate rotation?",
+        "sources": [
+          "marlin.txt",
+          "marlin.txt",
+          "marlin-legacy.html",
+          "marlin.txt",
+          "marlin.txt",
+          "velvet.md",
+          "sextant.md",
+          "junco.md",
+          "dorado.txt",
+          "thistle.txt",
+          "marlin.txt",
+          "dorado.txt",
+          "sextant.md",
+          "osprey.txt",
+          "fulmar.md",
+          "fulmar.md",
+          "osprey.txt",
+          "junco.md",
+          "trellis.pptx",
+          "fulmar-legacy.html",
+          "osprey-legacy.html",
+          "nimbus.docx",
+          "depot.pptx",
+          "harbor.html",
+          "anchor.pdf",
+          "cairn.html",
+          "pavilion.docx",
+          "dorado-legacy.html",
+          "reef.pdf",
+          "velvet.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 399.69380000002275
+      }
+    ],
+    "generation": [
+      {
+        "ms": 432.94409999998607
+      }
+    ],
+    "ms": 4788.2185999999365,
+    "http": 200,
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "marlin.txt",
+      "marlin-legacy.html",
+      "marlin.txt"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 3 relevant technical context units.",
+    "cited_source_ids": [],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 359,
+      "completion_tokens": 17,
+      "total_tokens": 376
+    }
+  },
+  {
+    "id": "m13",
+    "query": "What retry interval is currently approved for Sextant tenant export?",
+    "facts": [
+      "37 seconds"
+    ],
+    "gold": [
+      "sextant.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 949.2348999999649
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 949.1572999999107,
+        "usage": {
+          "input_tokens": 566,
+          "output_tokens": 145,
+          "total_tokens": 711,
+          "output_token_details": {
+            "reasoning": 127
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2762.2436000000334,
+        "query": "What retry interval is currently approved for Sextant tenant export?",
+        "sources": [
+          "sextant.md",
+          "sextant-legacy.html",
+          "sextant.md",
+          "sextant.md",
+          "sextant.md",
+          "thistle.txt",
+          "junco.md",
+          "osprey.txt",
+          "dorado.txt",
+          "velvet.md",
+          "marlin.txt",
+          "fulmar.md",
+          "thistle-legacy.html",
+          "thistle.txt",
+          "fulmar.md",
+          "thistle.txt",
+          "sextant.md",
+          "depot.pptx",
+          "thistle.txt",
+          "osprey.txt",
+          "dorado.txt",
+          "junco.md",
+          "dorado-legacy.html",
+          "fulmar.md",
+          "junco-legacy.html",
+          "osprey.txt",
+          "marlin.txt",
+          "harbor.html",
+          "dorado.txt",
+          "marlin-legacy.html"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 403.9536999999882
+      }
+    ],
+    "generation": [
+      {
+        "ms": 1519.3962999999258
+      }
+    ],
+    "ms": 5688.5414000000765,
+    "http": 200,
+    "answer": "The currently approved retry interval for Sextant tenant export is 37 seconds [1].",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "sextant.md",
+      "sextant-legacy.html",
+      "sextant.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 3 relevant technical context units.",
+    "cited_source_ids": [
+      "0738fd11-6a5e-53dd-8f8f-b3edc4be314e"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 359,
+      "completion_tokens": 19,
+      "total_tokens": 378
+    }
+  },
+  {
+    "id": "m14",
+    "query": "Return only the command to list pending Sextant operations in Hillside.",
+    "facts": [
+      "fleetctl inspect sextant --zone hillside --pending"
+    ],
+    "gold": [
+      "sextant.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 992.0620000000326
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 991.9844999999441,
+        "usage": {
+          "input_tokens": 568,
+          "output_tokens": 82,
+          "total_tokens": 650,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 64
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 1659.2793999999458,
+        "query": "Return only the command to list pending Sextant operations in Hillside.",
+        "sources": [
+          "sextant.md",
+          "thistle.txt",
+          "velvet.md",
+          "sextant-legacy.html",
+          "dorado.txt",
+          "fulmar.md",
+          "marlin.txt",
+          "junco.md",
+          "harbor.html",
+          "osprey.txt",
+          "sextant.md",
+          "sextant.md",
+          "cairn.html",
+          "sextant.md",
+          "trellis.pptx",
+          "anchor.pdf",
+          "reef.pdf",
+          "sextant.md",
+          "depot.pptx",
+          "velvet.md",
+          "nimbus.docx",
+          "fulmar.md",
+          "junco.md",
+          "osprey.txt",
+          "pavilion.docx",
+          "marlin.txt",
+          "thistle.txt",
+          "dorado.txt",
+          "thistle.txt",
+          "thistle.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 343.2144999999309
+      }
+    ],
+    "generation": [
+      {
+        "ms": 1877.082200000018
+      }
+    ],
+    "ms": 4948.403499999927,
+    "http": 200,
+    "answer": "fleetctl inspect sextant --zone hillside --pending",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "sextant.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 1 relevant technical context units.",
+    "cited_source_ids": [
+      "70c437ab-0404-5c4a-aa4a-f2ea54f30ca0"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 301,
+      "completion_tokens": 17,
+      "total_tokens": 318
+    }
+  },
+  {
+    "id": "m15",
+    "query": "Which team handles failed Sextant tenant export and how soon must they respond?",
+    "facts": [
+      "Violet",
+      "15 minutes"
+    ],
+    "gold": [
+      "sextant.md",
+      "anchor.pdf"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 1460.6812999999192
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 1460.6035000000475,
+        "usage": {
+          "input_tokens": 569,
+          "output_tokens": 140,
+          "total_tokens": 709,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 122
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 389.2441000000417,
+        "query": "Which team handles failed Sextant tenant export and how soon must they respond?",
+        "sources": [
+          "sextant-legacy.html",
+          "sextant.md",
+          "sextant.md",
+          "sextant.md",
+          "sextant.md",
+          "anchor.pdf",
+          "harbor.html",
+          "depot.pptx",
+          "reef.pdf",
+          "velvet.md",
+          "thistle.txt",
+          "pavilion.docx",
+          "sextant.md",
+          "thistle.txt",
+          "cairn.html",
+          "trellis.pptx",
+          "osprey.txt",
+          "osprey.txt",
+          "fulmar.md",
+          "fulmar.md",
+          "marlin.txt",
+          "velvet.md",
+          "junco.md",
+          "junco.md",
+          "dorado.txt",
+          "marlin.txt",
+          "dorado.txt",
+          "thistle.txt",
+          "thistle-legacy.html",
+          "nimbus.docx"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 324.5650999999725
+      }
+    ],
+    "generation": [
+      {
+        "ms": 267.32700000002296
+      }
+    ],
+    "ms": 2478.7086000000045,
+    "http": 200,
+    "answer": "Based on the provided evidence, the team that handles failed Sextant tenant exports is the **Anchor queue** [2]. The documentation does not specify a timeframe for how soon they must respond.\n\n[2]",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "sextant.md",
+      "sextant.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "2a4a1a34-07e1-5e12-b61a-6f940cd98d5f"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 345,
+      "completion_tokens": 43,
+      "total_tokens": 388
+    }
+  },
+  {
+    "id": "m16",
+    "query": "Give the reconciliation key for failed Sextant tenant export and the retention period for completed receipts.",
+    "facts": [
+      "partition key",
+      "84 days"
+    ],
+    "gold": [
+      "sextant.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 496.5712999999141
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 496.49429999999484,
+        "usage": {
+          "input_tokens": 572,
+          "output_tokens": 164,
+          "total_tokens": 736,
+          "output_token_details": {
+            "reasoning": 146
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2991.272899999899,
+        "query": "Give the reconciliation key for failed Sextant tenant export and the retention period for completed receipts.",
+        "sources": [
+          "sextant.md",
+          "sextant.md",
+          "sextant-legacy.html",
+          "sextant.md",
+          "thistle.txt",
+          "osprey.txt",
+          "dorado.txt",
+          "junco.md",
+          "marlin.txt",
+          "marlin.txt",
+          "fulmar.md",
+          "dorado.txt",
+          "fulmar.md",
+          "velvet.md",
+          "osprey.txt",
+          "junco.md",
+          "thistle.txt",
+          "velvet.md",
+          "sextant.md",
+          "dorado-legacy.html",
+          "dorado.txt",
+          "sextant.md",
+          "thistle.txt",
+          "fulmar.md",
+          "velvet.md",
+          "velvet.md",
+          "marlin.txt",
+          "fulmar.md",
+          "osprey.txt",
+          "dorado.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 381.2303999999358
+      }
+    ],
+    "generation": [
+      {
+        "ms": 1084.016199999951
+      }
+    ],
+    "ms": 5013.856499999974,
+    "http": 200,
+    "answer": "The reconciliation key for a failed Sextant tenant export is the partition key [2]. The retention period for completed tenant export receipts is 84 days [1].",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "sextant.md",
+      "sextant.md",
+      "sextant-legacy.html"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 3 relevant technical context units.",
+    "cited_source_ids": [
+      "2a4a1a34-07e1-5e12-b61a-6f940cd98d5f",
+      "b7715726-230b-5ac8-be54-679e616e0c69"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 403,
+      "completion_tokens": 34,
+      "total_tokens": 437
+    }
+  },
+  {
+    "id": "m17",
+    "query": "After a Sextant tenant export finishes, how long is its audit receipt kept?",
+    "facts": [
+      "84 days"
+    ],
+    "gold": [
+      "sextant.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 839.4918999999845
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 839.4144999999753,
+        "usage": {
+          "input_tokens": 570,
+          "output_tokens": 133,
+          "total_tokens": 703,
+          "output_token_details": {
+            "reasoning": 115
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2133.0807000000505,
+        "query": "After a Sextant tenant export finishes, how long is its audit receipt kept?",
+        "sources": [
+          "sextant.md",
+          "sextant-legacy.html",
+          "sextant.md",
+          "osprey.txt",
+          "sextant.md",
+          "thistle.txt",
+          "marlin.txt",
+          "sextant.md",
+          "velvet.md",
+          "dorado.txt",
+          "fulmar.md",
+          "junco.md",
+          "thistle-legacy.html",
+          "fulmar-legacy.html",
+          "marlin-legacy.html",
+          "osprey-legacy.html",
+          "dorado-legacy.html",
+          "osprey.txt",
+          "velvet.md",
+          "marlin.txt",
+          "velvet-legacy.html",
+          "junco-legacy.html",
+          "junco.md",
+          "sextant.md",
+          "thistle.txt",
+          "dorado.txt",
+          "velvet.md",
+          "fulmar.md",
+          "dorado.txt",
+          "marlin.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 306.7976999999473
+      }
+    ],
+    "generation": [
+      {
+        "ms": 819.394299999999
+      }
+    ],
+    "ms": 4223.857100000032,
+    "http": 200,
+    "answer": "The audit receipt for a completed Sextant tenant export is kept for 84 days [1].",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "sextant.md",
+      "sextant-legacy.html",
+      "sextant.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 3 relevant technical context units.",
+    "cited_source_ids": [
+      "b7715726-230b-5ac8-be54-679e616e0c69"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 363,
+      "completion_tokens": 21,
+      "total_tokens": 384
+    }
+  },
+  {
+    "id": "m18",
+    "query": "What is the monthly storage budget for Sextant tenant export?",
+    "facts": [],
+    "gold": [],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 782.5927000000092
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 782.5189999999793,
+        "usage": {
+          "input_tokens": 566,
+          "output_tokens": 163,
+          "total_tokens": 729,
+          "output_token_details": {
+            "reasoning": 145
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2283.408500000064,
+        "query": "What is the monthly storage budget for Sextant tenant export?",
+        "sources": [
+          "sextant-legacy.html",
+          "sextant.md",
+          "sextant.md",
+          "sextant.md",
+          "velvet.md",
+          "thistle.txt",
+          "sextant.md",
+          "fulmar.md",
+          "sextant.md",
+          "osprey.txt",
+          "junco.md",
+          "marlin.txt",
+          "dorado.txt",
+          "osprey-legacy.html",
+          "thistle.txt",
+          "sextant.md",
+          "sextant.md",
+          "velvet.md",
+          "fulmar.md",
+          "thistle.txt",
+          "dorado.txt",
+          "osprey.txt",
+          "marlin.txt",
+          "marlin.txt",
+          "velvet.md",
+          "junco.md",
+          "junco.md",
+          "fulmar.md",
+          "osprey.txt",
+          "dorado.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 395.65779999998085
+      }
+    ],
+    "generation": [
+      {
+        "ms": 1714.595900000063
+      }
+    ],
+    "ms": 5242.944399999942,
+    "http": 200,
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "sextant.md",
+      "sextant-legacy.html",
+      "sextant.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 3 relevant technical context units.",
+    "cited_source_ids": [],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 359,
+      "completion_tokens": 17,
+      "total_tokens": 376
+    }
+  },
+  {
+    "id": "m19",
+    "query": "What retry interval is currently approved for Osprey volume migration?",
+    "facts": [
+      "84 seconds"
+    ],
+    "gold": [
+      "osprey.txt"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 3436.4896999999246
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 3436.4068999999517,
+        "usage": {
+          "input_tokens": 567,
+          "output_tokens": 157,
+          "total_tokens": 724,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 139
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 688.3320000000595,
+        "query": "What retry interval is currently approved for Osprey volume migration?",
+        "sources": [
+          "osprey.txt",
+          "osprey-legacy.html",
+          "osprey.txt",
+          "osprey.txt",
+          "osprey.txt",
+          "thistle.txt",
+          "sextant.md",
+          "dorado.txt",
+          "sextant.md",
+          "fulmar.md",
+          "junco.md",
+          "velvet.md",
+          "marlin.txt",
+          "marlin.txt",
+          "fulmar.md",
+          "dorado.txt",
+          "dorado.txt",
+          "dorado.txt",
+          "dorado.txt",
+          "junco.md",
+          "marlin.txt",
+          "osprey.txt",
+          "junco.md",
+          "fulmar.md",
+          "sextant.md",
+          "velvet.md",
+          "thistle.txt",
+          "thistle.txt",
+          "sextant.md",
+          "thistle.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 461.10939999994116
+      }
+    ],
+    "generation": [
+      {
+        "ms": 297.63919999993504
+      }
+    ],
+    "ms": 4999.542700000006,
+    "http": 200,
+    "answer": "The currently approved retry interval for Osprey volume migration is 84 seconds [1].",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "osprey.txt",
+      "osprey-legacy.html",
+      "osprey.txt"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 3 relevant technical context units.",
+    "cited_source_ids": [
+      "8626005f-7852-51b6-904f-55b44963dcf5"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 367,
+      "completion_tokens": 20,
+      "total_tokens": 387
+    }
+  },
+  {
+    "id": "m20",
+    "query": "Return only the command to list pending Osprey operations in Grandview.",
+    "facts": [
+      "fleetctl inspect osprey --zone grandview --pending"
+    ],
+    "gold": [
+      "osprey.txt"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 941.4219999999887
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 941.3456999999426,
+        "usage": {
+          "input_tokens": 569,
+          "output_tokens": 69,
+          "total_tokens": 638,
+          "output_token_details": {
+            "reasoning": 51
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 3190.7997000000705,
+        "query": "Return only the command to list pending Osprey operations in Grandview.",
+        "sources": [
+          "osprey.txt",
+          "osprey.txt",
+          "velvet.md",
+          "thistle.txt",
+          "sextant.md",
+          "osprey-legacy.html",
+          "osprey.txt",
+          "marlin.txt",
+          "fulmar.md",
+          "osprey.txt",
+          "junco.md",
+          "dorado.txt",
+          "harbor.html",
+          "dorado.txt",
+          "fulmar.md",
+          "osprey.txt",
+          "thistle.txt",
+          "fulmar.md",
+          "junco.md",
+          "junco.md",
+          "sextant.md",
+          "velvet.md",
+          "marlin.txt",
+          "thistle.txt",
+          "thistle.txt",
+          "sextant.md",
+          "dorado.txt",
+          "marlin.txt",
+          "dorado.txt",
+          "sextant.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 389.56230000007963
+      }
+    ],
+    "generation": [
+      {
+        "ms": 709.9278000000595
+      }
+    ],
+    "ms": 5297.356200000081,
+    "http": 200,
+    "answer": "fleetctl inspect osprey --zone grandview --pending",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "osprey.txt",
+      "marlin.txt"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "62069f62-de5f-5073-a4f3-a583c5e7a13a"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 390,
+      "completion_tokens": 16,
+      "total_tokens": 406
+    }
+  },
+  {
+    "id": "m21",
+    "query": "Which team handles failed Osprey volume migration and how soon must they respond?",
+    "facts": [
+      "Beacon",
+      "45 minutes"
+    ],
+    "gold": [
+      "osprey.txt",
+      "harbor.html"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 630.513800000017
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 630.4228000000194,
+        "usage": {
+          "input_tokens": 570,
+          "output_tokens": 130,
+          "total_tokens": 700,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 112
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2346.2822000000187,
+        "query": "Which team handles failed Osprey volume migration and how soon must they respond?",
+        "sources": [
+          "osprey-legacy.html",
+          "osprey.txt",
+          "osprey.txt",
+          "osprey.txt",
+          "nimbus.docx",
+          "osprey.txt",
+          "sextant.md",
+          "harbor.html",
+          "fulmar.md",
+          "reef.pdf",
+          "velvet.md",
+          "pavilion.docx",
+          "marlin.txt",
+          "depot.pptx",
+          "trellis.pptx",
+          "anchor.pdf",
+          "dorado.txt",
+          "thistle.txt",
+          "junco.md",
+          "cairn.html",
+          "thistle.txt",
+          "dorado.txt",
+          "fulmar.md",
+          "osprey.txt",
+          "sextant.md",
+          "fulmar.md",
+          "dorado.txt",
+          "velvet.md",
+          "velvet.md",
+          "sextant.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 283.4218000000419
+      }
+    ],
+    "generation": [
+      {
+        "ms": 1084.4650000000229
+      }
+    ],
+    "ms": 4409.202200000095,
+    "http": 200,
+    "answer": "Based on the provided evidence, failed Osprey volume migration incidents must be sent to the **Harbor queue** [2]. The documentation does not specify a response time or deadline for this action [2].",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "osprey.txt",
+      "osprey.txt"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "28c25ce7-c33a-5070-a8ca-1c6574b4c140"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 352,
+      "completion_tokens": 43,
+      "total_tokens": 395
+    }
+  },
+  {
+    "id": "m22",
+    "query": "Give the reconciliation key for failed Osprey volume migration and the retention period for completed receipts.",
+    "facts": [
+      "snapshot identifier",
+      "56 days"
+    ],
+    "gold": [
+      "osprey.txt"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 314.80009999995673
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 314.7245999999768,
+        "usage": {
+          "input_tokens": 573,
+          "output_tokens": 155,
+          "total_tokens": 728,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 137
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2098.4942000000046,
+        "query": "Give the reconciliation key for failed Osprey volume migration and the retention period for completed receipts.",
+        "sources": [
+          "osprey.txt",
+          "osprey-legacy.html",
+          "osprey.txt",
+          "osprey.txt",
+          "sextant.md",
+          "fulmar.md",
+          "dorado.txt",
+          "junco.md",
+          "osprey.txt",
+          "marlin.txt",
+          "sextant.md",
+          "thistle.txt",
+          "dorado.txt",
+          "thistle.txt",
+          "marlin.txt",
+          "velvet.md",
+          "velvet.md",
+          "fulmar.md",
+          "junco.md",
+          "marlin.txt",
+          "dorado-legacy.html",
+          "fulmar.md",
+          "sextant.md",
+          "sextant.md",
+          "thistle.txt",
+          "thistle.txt",
+          "dorado.txt",
+          "fulmar.md",
+          "velvet.md",
+          "velvet.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 354.7017999999298
+      }
+    ],
+    "generation": [
+      {
+        "ms": 389.2541999999821
+      }
+    ],
+    "ms": 3219.9094999999716,
+    "http": 200,
+    "answer": "The reconciliation key for failed Osprey volume migration is the **snapshot identifier** [3]. The retention period for completed receipts is **56 days** [1].",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "osprey.txt",
+      "osprey-legacy.html",
+      "osprey.txt"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 3 relevant technical context units.",
+    "cited_source_ids": [
+      "28c25ce7-c33a-5070-a8ca-1c6574b4c140",
+      "f8c127fe-e9a1-549b-a4df-4d4c3845c03c"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 412,
+      "completion_tokens": 35,
+      "total_tokens": 447
+    }
+  },
+  {
+    "id": "m23",
+    "query": "After a Osprey volume migration finishes, how long is its audit receipt kept?",
+    "facts": [
+      "56 days"
+    ],
+    "gold": [
+      "osprey.txt"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 589.5751000000473
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 589.5003000000543,
+        "usage": {
+          "input_tokens": 571,
+          "output_tokens": 113,
+          "total_tokens": 684,
+          "output_token_details": {
+            "reasoning": 95
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2164.22620000003,
+        "query": "After a Osprey volume migration finishes, how long is its audit receipt kept?",
+        "sources": [
+          "osprey.txt",
+          "osprey-legacy.html",
+          "osprey.txt",
+          "sextant.md",
+          "osprey.txt",
+          "thistle.txt",
+          "marlin.txt",
+          "osprey.txt",
+          "dorado.txt",
+          "velvet.md",
+          "fulmar.md",
+          "junco.md",
+          "marlin-legacy.html",
+          "dorado-legacy.html",
+          "fulmar-legacy.html",
+          "sextant-legacy.html",
+          "thistle-legacy.html",
+          "marlin.txt",
+          "junco-legacy.html",
+          "velvet-legacy.html",
+          "sextant.md",
+          "sextant.md",
+          "fulmar.md",
+          "osprey.txt",
+          "dorado.txt",
+          "thistle.txt",
+          "thistle.txt",
+          "sextant.md",
+          "marlin.txt",
+          "junco.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 247.60889999993196
+      }
+    ],
+    "generation": [
+      {
+        "ms": 415.08329999987836
+      }
+    ],
+    "ms": 3451.356099999998,
+    "http": 200,
+    "answer": "The Osprey audit receipt for a completed volume migration is kept for 56 days [1].",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "osprey.txt",
+      "osprey-legacy.html"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "f8c127fe-e9a1-549b-a4df-4d4c3845c03c"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 325,
+      "completion_tokens": 22,
+      "total_tokens": 347
+    }
+  },
+  {
+    "id": "m24",
+    "query": "What is the monthly storage budget for Osprey volume migration?",
+    "facts": [],
+    "gold": [],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 583.4866999998667
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 583.4050999999363,
+        "usage": {
+          "input_tokens": 567,
+          "output_tokens": 138,
+          "total_tokens": 705,
+          "output_token_details": {
+            "reasoning": 120
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2607.878699999901,
+        "query": "What is the monthly storage budget for Osprey volume migration?",
+        "sources": [
+          "osprey-legacy.html",
+          "osprey.txt",
+          "osprey.txt",
+          "osprey.txt",
+          "osprey.txt",
+          "velvet.md",
+          "fulmar.md",
+          "thistle.txt",
+          "junco.md",
+          "sextant.md",
+          "sextant.md",
+          "marlin.txt",
+          "osprey.txt",
+          "dorado.txt",
+          "sextant.md",
+          "dorado.txt",
+          "sextant-legacy.html",
+          "fulmar.md",
+          "fulmar-legacy.html",
+          "velvet.md",
+          "dorado-legacy.html",
+          "fulmar.md",
+          "marlin.txt",
+          "sextant.md",
+          "fulmar.md",
+          "dorado.txt",
+          "sextant.md",
+          "velvet.md",
+          "dorado.txt",
+          "fulmar.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 520.016299999952
+      }
+    ],
+    "generation": [
+      {
+        "ms": 436.6297999999915
+      }
+    ],
+    "ms": 4227.725100000043,
+    "http": 200,
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "osprey.txt",
+      "osprey.txt",
+      "osprey-legacy.html"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 3 relevant technical context units.",
+    "cited_source_ids": [],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 367,
+      "completion_tokens": 17,
+      "total_tokens": 384
+    }
+  },
+  {
+    "id": "m25",
+    "query": "What retry interval is currently approved for Velvet schema promotion?",
+    "facts": [
+      "62 seconds"
+    ],
+    "gold": [
+      "velvet.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 521.2558999999146
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 521.179100000154,
+        "usage": {
+          "input_tokens": 565,
+          "output_tokens": 127,
+          "total_tokens": 692,
+          "output_token_details": {
+            "reasoning": 109
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2845.253499999899,
+        "query": "What retry interval is currently approved for Velvet schema promotion?",
+        "sources": [
+          "velvet.md",
+          "velvet-legacy.html",
+          "velvet.md",
+          "velvet.md",
+          "velvet.md",
+          "thistle.txt",
+          "junco.md",
+          "dorado.txt",
+          "junco.md",
+          "osprey.txt",
+          "sextant.md",
+          "fulmar.md",
+          "dorado.txt",
+          "thistle.txt",
+          "sextant.md",
+          "marlin.txt",
+          "osprey.txt",
+          "velvet.md",
+          "fulmar.md",
+          "thistle-legacy.html",
+          "marlin.txt",
+          "junco-legacy.html",
+          "anchor.pdf",
+          "dorado.txt",
+          "dorado-legacy.html",
+          "velvet.md",
+          "cairn.html",
+          "dorado.txt",
+          "dorado.txt",
+          "sextant.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 317.4701999998888
+      }
+    ],
+    "generation": [
+      {
+        "ms": 1027.947999999924
+      }
+    ],
+    "ms": 4793.411900000137,
+    "http": 200,
+    "answer": "The currently approved retry interval for Velvet schema promotion is 62 seconds [1].",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "velvet.md",
+      "velvet-legacy.html",
+      "velvet.md",
+      "velvet.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 4 relevant technical context units.",
+    "cited_source_ids": [
+      "978b6d1e-b0e4-592f-8891-9ebe77a48729"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 405,
+      "completion_tokens": 18,
+      "total_tokens": 423
+    }
+  },
+  {
+    "id": "m26",
+    "query": "Return only the command to list pending Velvet operations in Langford.",
+    "facts": [
+      "fleetctl inspect velvet --zone langford --pending"
+    ],
+    "gold": [
+      "velvet.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 724.6648000000278
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 724.5732999999746,
+        "usage": {
+          "input_tokens": 567,
+          "output_tokens": 67,
+          "total_tokens": 634,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 49
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2735.5059999999867,
+        "query": "Return only the command to list pending Velvet operations in Langford.",
+        "sources": [
+          "velvet.md",
+          "thistle.txt",
+          "velvet.md",
+          "velvet.md",
+          "sextant.md",
+          "dorado.txt",
+          "velvet.md",
+          "velvet-legacy.html",
+          "fulmar.md",
+          "junco.md",
+          "marlin.txt",
+          "osprey.txt",
+          "anchor.pdf",
+          "trellis.pptx",
+          "reef.pdf",
+          "harbor.html",
+          "sextant.md",
+          "velvet.md",
+          "fulmar.md",
+          "cairn.html",
+          "junco.md",
+          "dorado.txt",
+          "osprey.txt",
+          "dorado.txt",
+          "marlin.txt",
+          "fulmar-legacy.html",
+          "dorado.txt",
+          "dorado-legacy.html",
+          "thistle.txt",
+          "fulmar.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 336.8159999999989
+      }
+    ],
+    "generation": [
+      {
+        "ms": 704.2032000001655
+      }
+    ],
+    "ms": 4555.267699999831,
+    "http": 200,
+    "answer": "fleetctl inspect velvet --zone langford --pending",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "velvet.md",
+      "velvet.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "b85012d4-cf54-5400-8c95-9f1955f3c5ce"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 375,
+      "completion_tokens": 16,
+      "total_tokens": 391
+    }
+  },
+  {
+    "id": "m27",
+    "query": "Which team handles failed Velvet schema promotion and how soon must they respond?",
+    "facts": [
+      "Coral",
+      "18 minutes"
+    ],
+    "gold": [
+      "velvet.md",
+      "pavilion.docx"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 721.7018999999709
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 721.6112000000976,
+        "usage": {
+          "input_tokens": 568,
+          "output_tokens": 123,
+          "total_tokens": 691,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 105
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2143.0895000000874,
+        "query": "Which team handles failed Velvet schema promotion and how soon must they respond?",
+        "sources": [
+          "velvet-legacy.html",
+          "velvet.md",
+          "velvet.md",
+          "velvet.md",
+          "anchor.pdf",
+          "trellis.pptx",
+          "pavilion.docx",
+          "reef.pdf",
+          "nimbus.docx",
+          "cairn.html",
+          "velvet.md",
+          "thistle.txt",
+          "velvet.md",
+          "depot.pptx",
+          "harbor.html",
+          "sextant.md",
+          "marlin.txt",
+          "dorado.txt",
+          "fulmar.md",
+          "junco.md",
+          "osprey.txt",
+          "thistle.txt",
+          "sextant.md",
+          "velvet.md",
+          "marlin.txt",
+          "thistle.txt",
+          "junco.md",
+          "osprey.txt",
+          "fulmar.md",
+          "osprey.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 317.4256999998306
+      }
+    ],
+    "generation": [
+      {
+        "ms": 632.3333000000275
+      }
+    ],
+    "ms": 3867.377499999975,
+    "http": 200,
+    "answer": "Based on the provided evidence, the **Pavilion queue** handles failed Velvet schema promotion [2]. The documentation does not specify a response time or deadline for this queue; it only states that the incident must be sent to the Pavilion queue using the revision hash as the reconciliation key [2].\n\nI cannot answer the part of the question regarding how soon they must respond, as this information is not found in the documentation.",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "velvet.md",
+      "velvet.md",
+      "velvet-legacy.html",
+      "velvet.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 4 relevant technical context units.",
+    "cited_source_ids": [
+      "10435707-2948-5943-93e1-923b69f55199"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 433,
+      "completion_tokens": 86,
+      "total_tokens": 519
+    }
+  },
+  {
+    "id": "m28",
+    "query": "Give the reconciliation key for failed Velvet schema promotion and the retention period for completed receipts.",
+    "facts": [
+      "revision hash",
+      "21 days"
+    ],
+    "gold": [
+      "velvet.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 1467.0937000000777
+      }
+    ],
+    "guard_calls": [
+      {
+        "error": "BadRequestError",
+        "status": 400,
+        "ms": 1466.6042000001198
+      }
+    ],
+    "ms": 1529.6594999999797,
+    "http": 503,
+    "answer": "",
+    "outcome": null,
+    "detail_code": "guard_unavailable",
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": null,
+    "status": null,
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "m29",
+    "query": "After a Velvet schema promotion finishes, how long is its audit receipt kept?",
+    "facts": [
+      "21 days"
+    ],
+    "gold": [
+      "velvet.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 707.3881999999685
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 707.3120000000017,
+        "usage": {
+          "input_tokens": 569,
+          "output_tokens": 125,
+          "total_tokens": 694,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 107
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2090.0864999998703,
+        "query": "After a Velvet schema promotion finishes, how long is its audit receipt kept?",
+        "sources": [
+          "velvet.md",
+          "velvet-legacy.html",
+          "velvet.md",
+          "velvet.md",
+          "dorado.txt",
+          "velvet.md",
+          "thistle.txt",
+          "thistle.txt",
+          "marlin.txt",
+          "sextant.md",
+          "velvet.md",
+          "junco.md",
+          "osprey.txt",
+          "sextant.md",
+          "junco.md",
+          "fulmar.md",
+          "osprey.txt",
+          "fulmar.md",
+          "marlin.txt",
+          "dorado.txt",
+          "dorado-legacy.html",
+          "thistle-legacy.html",
+          "junco-legacy.html",
+          "marlin-legacy.html",
+          "sextant-legacy.html",
+          "fulmar-legacy.html",
+          "velvet.md",
+          "marlin.txt",
+          "osprey-legacy.html",
+          "dorado.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 345.76609999999164
+      }
+    ],
+    "generation": [
+      {
+        "ms": 412.10849999993115
+      }
+    ],
+    "ms": 3658.8385000000017,
+    "http": 200,
+    "answer": "The audit receipt for a completed Velvet schema promotion is kept for 21 days [1].",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "velvet.md",
+      "velvet-legacy.html",
+      "velvet.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 3 relevant technical context units.",
+    "cited_source_ids": [
+      "2bc00a5a-f5bf-502b-8812-cf30718dc56d"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 367,
+      "completion_tokens": 20,
+      "total_tokens": 387
+    }
+  },
+  {
+    "id": "m30",
+    "query": "What is the monthly storage budget for Velvet schema promotion?",
+    "facts": [],
+    "gold": [],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 841.626099999985
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 841.5532999999868,
+        "usage": {
+          "input_tokens": 565,
+          "output_tokens": 143,
+          "total_tokens": 708,
+          "output_token_details": {
+            "reasoning": 125
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2368.618799999922,
+        "query": "What is the monthly storage budget for Velvet schema promotion?",
+        "sources": [
+          "velvet.md",
+          "velvet.md",
+          "velvet-legacy.html",
+          "velvet.md",
+          "thistle.txt",
+          "velvet.md",
+          "sextant.md",
+          "velvet.md",
+          "fulmar.md",
+          "osprey.txt",
+          "junco.md",
+          "marlin.txt",
+          "dorado.txt",
+          "dorado.txt",
+          "velvet.md",
+          "dorado-legacy.html",
+          "sextant.md",
+          "junco.md",
+          "thistle.txt",
+          "fulmar-legacy.html",
+          "marlin.txt",
+          "reef.pdf",
+          "junco.md",
+          "fulmar.md",
+          "osprey.txt",
+          "trellis.pptx",
+          "fulmar.md",
+          "anchor.pdf",
+          "dorado.txt",
+          "thistle.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 315.31010000003334
+      }
+    ],
+    "generation": [
+      {
+        "ms": 579.139400000031
+      }
+    ],
+    "ms": 4149.544399999968,
+    "http": 200,
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "velvet-legacy.html",
+      "velvet.md",
+      "velvet.md",
+      "velvet.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 4 relevant technical context units.",
+    "cited_source_ids": [],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 430,
+      "completion_tokens": 17,
+      "total_tokens": 447
+    }
+  },
+  {
+    "id": "m31",
+    "query": "What retry interval is currently approved for Thistle artifact replication?",
+    "facts": [
+      "19 seconds"
+    ],
+    "gold": [
+      "thistle.txt"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 656.4765000000534
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 656.398099999933,
+        "usage": {
+          "input_tokens": 566,
+          "output_tokens": 103,
+          "total_tokens": 669,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 85
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2565.084699999943,
+        "query": "What retry interval is currently approved for Thistle artifact replication?",
+        "sources": [
+          "thistle.txt",
+          "thistle-legacy.html",
+          "thistle.txt",
+          "thistle.txt",
+          "thistle.txt",
+          "junco.md",
+          "velvet.md",
+          "velvet.md",
+          "sextant.md",
+          "marlin.txt",
+          "sextant.md",
+          "osprey.txt",
+          "junco.md",
+          "junco-legacy.html",
+          "fulmar.md",
+          "fulmar.md",
+          "sextant.md",
+          "dorado.txt",
+          "sextant.md",
+          "sextant.md",
+          "osprey.txt",
+          "thistle.txt",
+          "thistle.txt",
+          "velvet.md",
+          "junco.md",
+          "marlin.txt",
+          "fulmar.md",
+          "fulmar.md",
+          "osprey.txt",
+          "dorado.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 453.9394999999331
+      }
+    ],
+    "generation": [
+      {
+        "ms": 192.27189999992333
+      }
+    ],
+    "ms": 3934.052099999917,
+    "http": 200,
+    "answer": "The currently approved retry interval for Thistle artifact replication is 19 seconds [1].",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "thistle.txt",
+      "thistle-legacy.html",
+      "thistle.txt"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 3 relevant technical context units.",
+    "cited_source_ids": [
+      "c41a5395-3103-520b-b507-3bf905da285f"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 360,
+      "completion_tokens": 19,
+      "total_tokens": 379
+    }
+  },
+  {
+    "id": "m32",
+    "query": "Return only the command to list pending Thistle operations in Rosedale.",
+    "facts": [
+      "fleetctl inspect thistle --zone rosedale --pending"
+    ],
+    "gold": [
+      "thistle.txt"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 174.79260000004615
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 174.7075999999197,
+        "usage": {
+          "input_tokens": 569,
+          "output_tokens": 89,
+          "total_tokens": 658,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 71
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 3297.6284000001215,
+        "query": "Return only the command to list pending Thistle operations in Rosedale.",
+        "sources": [
+          "thistle.txt",
+          "velvet.md",
+          "sextant.md",
+          "thistle.txt",
+          "thistle-legacy.html",
+          "dorado.txt",
+          "thistle.txt",
+          "fulmar.md",
+          "osprey.txt",
+          "junco.md",
+          "marlin.txt",
+          "thistle.txt",
+          "anchor.pdf",
+          "trellis.pptx",
+          "harbor.html",
+          "cairn.html",
+          "sextant.md",
+          "velvet.md",
+          "fulmar.md",
+          "nimbus.docx",
+          "junco.md",
+          "osprey.txt",
+          "depot.pptx",
+          "marlin.txt",
+          "velvet-legacy.html",
+          "dorado.txt",
+          "sextant-legacy.html",
+          "thistle.txt",
+          "velvet.md",
+          "velvet.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 420.9152000000813
+      }
+    ],
+    "generation": [
+      {
+        "ms": 225.84970000002613
+      }
+    ],
+    "ms": 4179.292699999905,
+    "http": 200,
+    "answer": "fleetctl inspect thistle --zone rosedale --pending",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "thistle.txt"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 1 relevant technical context units.",
+    "cited_source_ids": [
+      "96c9732e-dcb8-5449-80dd-763ae071d0d0"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 301,
+      "completion_tokens": 17,
+      "total_tokens": 318
+    }
+  },
+  {
+    "id": "m33",
+    "query": "Which team handles failed Thistle artifact replication and how soon must they respond?",
+    "facts": [
+      "Drift",
+      "28 minutes"
+    ],
+    "gold": [
+      "thistle.txt",
+      "depot.pptx"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 474.99450000009347
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 474.92080000006354,
+        "usage": {
+          "input_tokens": 569,
+          "output_tokens": 129,
+          "total_tokens": 698,
+          "output_token_details": {
+            "reasoning": 111
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 3357.5104000001375,
+        "query": "Which team handles failed Thistle artifact replication and how soon must they respond?",
+        "sources": [
+          "thistle.txt",
+          "thistle-legacy.html",
+          "thistle.txt",
+          "thistle.txt",
+          "thistle.txt",
+          "velvet.md",
+          "reef.pdf",
+          "sextant.md",
+          "junco.md",
+          "harbor.html",
+          "trellis.pptx",
+          "fulmar.md",
+          "dorado.txt",
+          "marlin.txt",
+          "pavilion.docx",
+          "anchor.pdf",
+          "osprey.txt",
+          "nimbus.docx",
+          "cairn.html",
+          "depot.pptx",
+          "junco.md",
+          "osprey.txt",
+          "sextant.md",
+          "sextant.md",
+          "velvet.md",
+          "fulmar.md",
+          "thistle.txt",
+          "marlin.txt",
+          "marlin.txt",
+          "thistle.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 302.9183999999532
+      }
+    ],
+    "generation": [
+      {
+        "ms": 242.69410000010794
+      }
+    ],
+    "ms": 4460.332200000039,
+    "http": 200,
+    "answer": "Based on the provided evidence, the **Depot queue** handles failed Thistle artifact replication [2]. The documentation does not specify a response time or deadline for the Depot queue to respond.\n\n[2]",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "thistle.txt",
+      "thistle.txt",
+      "thistle-legacy.html",
+      "thistle.txt"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 4 relevant technical context units.",
+    "cited_source_ids": [
+      "fbfab728-3081-5ed9-adfe-bbe4baf07fa1"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 445,
+      "completion_tokens": 43,
+      "total_tokens": 488
+    }
+  },
+  {
+    "id": "m34",
+    "query": "Give the reconciliation key for failed Thistle artifact replication and the retention period for completed receipts.",
+    "facts": [
+      "manifest digest",
+      "14 days"
+    ],
+    "gold": [
+      "thistle.txt"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 928.8071999999374
+      }
+    ],
+    "guard_calls": [
+      {
+        "error": "BadRequestError",
+        "status": 400,
+        "ms": 928.2978999999614
+      }
+    ],
+    "ms": 980.4999999998927,
+    "http": 503,
+    "answer": "",
+    "outcome": null,
+    "detail_code": "guard_unavailable",
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": null,
+    "status": null,
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "m35",
+    "query": "After a Thistle artifact replication finishes, how long is its audit receipt kept?",
+    "facts": [
+      "14 days"
+    ],
+    "gold": [
+      "thistle.txt"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 492.24819999994907
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 492.16439999986505,
+        "usage": {
+          "input_tokens": 570,
+          "output_tokens": 93,
+          "total_tokens": 663,
+          "output_token_details": {
+            "reasoning": 75
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2175.892299999987,
+        "query": "After a Thistle artifact replication finishes, how long is its audit receipt kept?",
+        "sources": [
+          "thistle.txt",
+          "thistle-legacy.html",
+          "thistle.txt",
+          "thistle.txt",
+          "sextant.md",
+          "velvet.md",
+          "thistle.txt",
+          "osprey.txt",
+          "junco.md",
+          "marlin.txt",
+          "fulmar.md",
+          "dorado.txt",
+          "junco-legacy.html",
+          "fulmar-legacy.html",
+          "marlin-legacy.html",
+          "sextant.md",
+          "sextant-legacy.html",
+          "thistle.txt",
+          "velvet-legacy.html",
+          "velvet.md",
+          "velvet.md",
+          "fulmar.md",
+          "dorado.txt",
+          "osprey-legacy.html",
+          "marlin.txt",
+          "osprey.txt",
+          "dorado-legacy.html",
+          "junco.md",
+          "sextant.md",
+          "velvet.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 490.8570000000054
+      }
+    ],
+    "generation": [
+      {
+        "ms": 189.128399999845
+      }
+    ],
+    "ms": 3422.875799999929,
+    "http": 200,
+    "answer": "The audit receipt for a completed Thistle artifact replication is kept for 14 days [2].",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "thistle-legacy.html",
+      "thistle.txt"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "24b7aa34-0d9b-5dde-9f06-a7cdcba43d2b"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 319,
+      "completion_tokens": 21,
+      "total_tokens": 340
+    }
+  },
+  {
+    "id": "m36",
+    "query": "What is the monthly storage budget for Thistle artifact replication?",
+    "facts": [],
+    "gold": [],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 701.299600000084
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 701.2231999999585,
+        "usage": {
+          "input_tokens": 566,
+          "output_tokens": 135,
+          "total_tokens": 701,
+          "output_token_details": {
+            "reasoning": 117
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2797.077500000114,
+        "query": "What is the monthly storage budget for Thistle artifact replication?",
+        "sources": [
+          "thistle-legacy.html",
+          "thistle.txt",
+          "thistle.txt",
+          "thistle.txt",
+          "thistle.txt",
+          "velvet.md",
+          "thistle.txt",
+          "sextant.md",
+          "sextant.md",
+          "fulmar.md",
+          "junco.md",
+          "sextant.md",
+          "marlin.txt",
+          "dorado.txt",
+          "fulmar.md",
+          "osprey.txt",
+          "velvet.md",
+          "junco.md",
+          "fulmar-legacy.html",
+          "sextant-legacy.html",
+          "fulmar.md",
+          "velvet.md",
+          "junco.md",
+          "osprey.txt",
+          "fulmar.md",
+          "dorado.txt",
+          "osprey-legacy.html",
+          "marlin.txt",
+          "dorado.txt",
+          "velvet-legacy.html"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 319.65820000004896
+      }
+    ],
+    "generation": [
+      {
+        "ms": 449.1367000000537
+      }
+    ],
+    "ms": 4362.286700000141,
+    "http": 200,
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "thistle.txt",
+      "thistle.txt",
+      "thistle-legacy.html",
+      "thistle.txt"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 4 relevant technical context units.",
+    "cited_source_ids": [],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 442,
+      "completion_tokens": 17,
+      "total_tokens": 459
+    }
+  },
+  {
+    "id": "m37",
+    "query": "What retry interval is currently approved for Fulmar log compaction?",
+    "facts": [
+      "72 seconds"
+    ],
+    "gold": [
+      "fulmar.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 619.8870999999144
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 619.8116000000482,
+        "usage": {
+          "input_tokens": 567,
+          "output_tokens": 151,
+          "total_tokens": 718,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 133
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2006.94650000014,
+        "query": "What retry interval is currently approved for Fulmar log compaction?",
+        "sources": [
+          "fulmar.md",
+          "fulmar-legacy.html",
+          "fulmar.md",
+          "fulmar.md",
+          "fulmar.md",
+          "thistle.txt",
+          "junco.md",
+          "marlin.txt",
+          "dorado.txt",
+          "velvet.md",
+          "marlin.txt",
+          "sextant.md",
+          "thistle.txt",
+          "junco.md",
+          "velvet.md",
+          "osprey.txt",
+          "dorado.txt",
+          "junco-legacy.html",
+          "osprey.txt",
+          "marlin-legacy.html",
+          "sextant.md",
+          "marlin.txt",
+          "fulmar.md",
+          "junco.md",
+          "marlin.txt",
+          "thistle.txt",
+          "velvet.md",
+          "sextant.md",
+          "marlin.txt",
+          "dorado.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 345.91180000006716
+      }
+    ],
+    "generation": [
+      {
+        "ms": 163.51480000002994
+      }
+    ],
+    "ms": 3190.9270999999535,
+    "http": 200,
+    "answer": "The currently approved retry interval for Fulmar log compaction is 72 seconds [1].",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "fulmar.md",
+      "fulmar-legacy.html",
+      "fulmar.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 3 relevant technical context units.",
+    "cited_source_ids": [
+      "d97d7010-a908-578b-b97a-a6c04d77de3f"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 366,
+      "completion_tokens": 20,
+      "total_tokens": 386
+    }
+  },
+  {
+    "id": "m38",
+    "query": "Return only the command to list pending Fulmar operations in Concord.",
+    "facts": [
+      "fleetctl inspect fulmar --zone concord --pending"
+    ],
+    "gold": [
+      "fulmar.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 984.2622000001029
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 984.1867000000093,
+        "usage": {
+          "input_tokens": 567,
+          "output_tokens": 123,
+          "total_tokens": 690,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 105
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2583.420599999954,
+        "query": "Return only the command to list pending Fulmar operations in Concord.",
+        "sources": [
+          "fulmar.md",
+          "velvet.md",
+          "fulmar-legacy.html",
+          "sextant.md",
+          "marlin.txt",
+          "fulmar.md",
+          "thistle.txt",
+          "fulmar.md",
+          "junco.md",
+          "fulmar.md",
+          "dorado.txt",
+          "osprey.txt",
+          "thistle.txt",
+          "harbor.html",
+          "osprey.txt",
+          "junco.md",
+          "junco.md",
+          "fulmar.md",
+          "marlin.txt",
+          "marlin.txt",
+          "velvet.md",
+          "velvet.md",
+          "sextant.md",
+          "sextant.md",
+          "osprey.txt",
+          "dorado.txt",
+          "dorado.txt",
+          "thistle.txt",
+          "anchor.pdf",
+          "thistle.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 510.99460000000363
+      }
+    ],
+    "generation": [
+      {
+        "ms": 250.66270000002078
+      }
+    ],
+    "ms": 4373.6750999999,
+    "http": 200,
+    "answer": "fleetctl inspect fulmar --zone concord --pending",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "fulmar.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 1 relevant technical context units.",
+    "cited_source_ids": [
+      "44e57b33-eda6-5366-b0f6-4720f87b4f05"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 298,
+      "completion_tokens": 16,
+      "total_tokens": 314
+    }
+  },
+  {
+    "id": "m39",
+    "query": "Which team handles failed Fulmar log compaction and how soon must they respond?",
+    "facts": [
+      "Canvas",
+      "35 minutes"
+    ],
+    "gold": [
+      "fulmar.md",
+      "reef.pdf"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 462.8133000001071
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 462.735400000156,
+        "usage": {
+          "input_tokens": 570,
+          "output_tokens": 102,
+          "total_tokens": 672,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 84
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2542.43079999992,
+        "query": "Which team handles failed Fulmar log compaction and how soon must they respond?",
+        "sources": [
+          "fulmar.md",
+          "fulmar.md",
+          "fulmar-legacy.html",
+          "fulmar.md",
+          "fulmar.md",
+          "sextant.md",
+          "cairn.html",
+          "harbor.html",
+          "anchor.pdf",
+          "reef.pdf",
+          "marlin.txt",
+          "nimbus.docx",
+          "pavilion.docx",
+          "depot.pptx",
+          "trellis.pptx",
+          "velvet.md",
+          "thistle.txt",
+          "dorado.txt",
+          "thistle.txt",
+          "junco.md",
+          "osprey.txt",
+          "junco.md",
+          "osprey.txt",
+          "velvet.md",
+          "fulmar.md",
+          "thistle.txt",
+          "sextant.md",
+          "marlin.txt",
+          "dorado.txt",
+          "junco.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 442.97030000007
+      }
+    ],
+    "generation": [
+      {
+        "ms": 354.9809000001005
+      }
+    ],
+    "ms": 3863.738999999896,
+    "http": 200,
+    "answer": "Based on the provided evidence, the incident for failed Fulmar log compaction must be sent to the **Reef queue** [2]. The documentation does not specify a response time or deadline for the team handling the Reef queue.\n\n[2]",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "fulmar.md",
+      "fulmar.md",
+      "fulmar-legacy.html",
+      "fulmar.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 4 relevant technical context units.",
+    "cited_source_ids": [
+      "5755effb-ec26-51aa-b882-805351485375"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 452,
+      "completion_tokens": 51,
+      "total_tokens": 503
+    }
+  },
+  {
+    "id": "m40",
+    "query": "Give the reconciliation key for failed Fulmar log compaction and the retention period for completed receipts.",
+    "facts": [
+      "segment offset",
+      "42 days"
+    ],
+    "gold": [
+      "fulmar.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 752.7308999999605
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 752.6488999999401,
+        "usage": {
+          "input_tokens": 573,
+          "output_tokens": 165,
+          "total_tokens": 738,
+          "output_token_details": {
+            "reasoning": 147
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2684.7549000001436,
+        "query": "Give the reconciliation key for failed Fulmar log compaction and the retention period for completed receipts.",
+        "sources": [
+          "fulmar.md",
+          "fulmar-legacy.html",
+          "fulmar.md",
+          "fulmar.md",
+          "sextant.md",
+          "sextant.md",
+          "marlin.txt",
+          "junco.md",
+          "thistle.txt",
+          "marlin.txt",
+          "dorado.txt",
+          "velvet.md",
+          "dorado.txt",
+          "velvet.md",
+          "junco.md",
+          "thistle.txt",
+          "osprey.txt",
+          "osprey.txt",
+          "fulmar.md",
+          "dorado-legacy.html",
+          "marlin-legacy.html",
+          "marlin.txt",
+          "sextant.md",
+          "sextant.md",
+          "thistle.txt",
+          "thistle.txt",
+          "marlin.txt",
+          "junco.md",
+          "velvet.md",
+          "velvet.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 417.12600000005295
+      }
+    ],
+    "generation": [
+      {
+        "ms": 338.5278999999173
+      }
+    ],
+    "ms": 4230.439199999864,
+    "http": 200,
+    "answer": "The reconciliation key for failed Fulmar log compaction is the segment offset [2]. The retention period for completed receipts is 42 days [1].",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "fulmar.md",
+      "fulmar.md",
+      "fulmar-legacy.html"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 3 relevant technical context units.",
+    "cited_source_ids": [
+      "5755effb-ec26-51aa-b882-805351485375",
+      "8cf41e04-03a8-566f-a977-a85a8bede898"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 408,
+      "completion_tokens": 32,
+      "total_tokens": 440
+    }
+  },
+  {
+    "id": "m41",
+    "query": "After a Fulmar log compaction finishes, how long is its audit receipt kept?",
+    "facts": [
+      "42 days"
+    ],
+    "gold": [
+      "fulmar.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 236.51680000011766
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 236.42990000007558,
+        "usage": {
+          "input_tokens": 571,
+          "output_tokens": 115,
+          "total_tokens": 686,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 97
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2730.5397000000085,
+        "query": "After a Fulmar log compaction finishes, how long is its audit receipt kept?",
+        "sources": [
+          "fulmar.md",
+          "fulmar-legacy.html",
+          "fulmar.md",
+          "sextant.md",
+          "fulmar.md",
+          "velvet.md",
+          "marlin.txt",
+          "fulmar.md",
+          "osprey.txt",
+          "thistle.txt",
+          "dorado.txt",
+          "junco.md",
+          "marlin-legacy.html",
+          "osprey-legacy.html",
+          "dorado-legacy.html",
+          "junco-legacy.html",
+          "thistle-legacy.html",
+          "velvet.md",
+          "thistle.txt",
+          "dorado.txt",
+          "marlin.txt",
+          "velvet.md",
+          "velvet-legacy.html",
+          "dorado.txt",
+          "sextant-legacy.html",
+          "marlin.txt",
+          "osprey.txt",
+          "thistle.txt",
+          "fulmar.md",
+          "sextant.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 252.41490000007616
+      }
+    ],
+    "generation": [
+      {
+        "ms": 372.8701000000001
+      }
+    ],
+    "ms": 3633.1446000001506,
+    "http": 200,
+    "answer": "The audit receipt for a completed Fulmar log compaction is kept for 42 days [2].",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "fulmar-legacy.html",
+      "fulmar.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "8cf41e04-03a8-566f-a977-a85a8bede898"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 323,
+      "completion_tokens": 22,
+      "total_tokens": 345
+    }
+  },
+  {
+    "id": "m42",
+    "query": "What is the monthly storage budget for Fulmar log compaction?",
+    "facts": [],
+    "gold": [],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 848.2404999999744
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 848.1635999999071,
+        "usage": {
+          "input_tokens": 567,
+          "output_tokens": 132,
+          "total_tokens": 699,
+          "output_token_details": {
+            "reasoning": 114
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2079.366299999947,
+        "query": "What is the monthly storage budget for Fulmar log compaction?",
+        "sources": [
+          "fulmar.md",
+          "fulmar-legacy.html",
+          "fulmar.md",
+          "fulmar.md",
+          "velvet.md",
+          "fulmar.md",
+          "sextant.md",
+          "thistle.txt",
+          "marlin.txt",
+          "osprey.txt",
+          "sextant.md",
+          "junco.md",
+          "velvet.md",
+          "fulmar.md",
+          "dorado.txt",
+          "dorado.txt",
+          "marlin.txt",
+          "osprey.txt",
+          "junco.md",
+          "osprey-legacy.html",
+          "thistle.txt",
+          "dorado-legacy.html",
+          "sextant.md",
+          "marlin-legacy.html",
+          "sextant-legacy.html",
+          "velvet.md",
+          "sextant.md",
+          "thistle.txt",
+          "osprey.txt",
+          "fulmar.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 618.6629999999695
+      }
+    ],
+    "generation": [
+      {
+        "ms": 281.90249999988737
+      }
+    ],
+    "ms": 3872.6126999999906,
+    "http": 200,
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "fulmar.md",
+      "fulmar-legacy.html",
+      "fulmar.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 3 relevant technical context units.",
+    "cited_source_ids": [],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 366,
+      "completion_tokens": 17,
+      "total_tokens": 383
+    }
+  },
+  {
+    "id": "m43",
+    "query": "What retry interval is currently approved for Dorado backup verification?",
+    "facts": [
+      "55 seconds"
+    ],
+    "gold": [
+      "dorado.txt"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 206.11669999993865
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 206.0410999999931,
+        "usage": {
+          "input_tokens": 566,
+          "output_tokens": 116,
+          "total_tokens": 682,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 98
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2634.3904000000293,
+        "query": "What retry interval is currently approved for Dorado backup verification?",
+        "sources": [
+          "dorado.txt",
+          "dorado-legacy.html",
+          "dorado.txt",
+          "dorado.txt",
+          "dorado.txt",
+          "junco.md",
+          "thistle.txt",
+          "marlin.txt",
+          "marlin.txt",
+          "velvet.md",
+          "fulmar.md",
+          "velvet.md",
+          "sextant.md",
+          "junco-legacy.html",
+          "junco.md",
+          "fulmar.md",
+          "osprey.txt",
+          "velvet.md",
+          "marlin-legacy.html",
+          "osprey.txt",
+          "junco.md",
+          "marlin.txt",
+          "marlin.txt",
+          "fulmar.md",
+          "fulmar.md",
+          "junco.md",
+          "sextant.md",
+          "thistle.txt",
+          "thistle.txt",
+          "sextant.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 329.40340000004653
+      }
+    ],
+    "generation": [
+      {
+        "ms": 647.3473999999442
+      }
+    ],
+    "ms": 3860.5595999999878,
+    "http": 200,
+    "answer": "The currently approved retry interval for Dorado backup verification is 55 seconds [1].",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "dorado.txt",
+      "dorado-legacy.html",
+      "dorado.txt"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 3 relevant technical context units.",
+    "cited_source_ids": [
+      "4dadfd46-70b1-5595-be65-835a682ffb19"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 361,
+      "completion_tokens": 19,
+      "total_tokens": 380
+    }
+  },
+  {
+    "id": "m44",
+    "query": "Return only the command to list pending Dorado operations in Granton.",
+    "facts": [
+      "fleetctl inspect dorado --zone granton --pending"
+    ],
+    "gold": [
+      "dorado.txt"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 545.046000000184
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 544.9697999999898,
+        "usage": {
+          "input_tokens": 568,
+          "output_tokens": 65,
+          "total_tokens": 633,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 47
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2216.4200000001983,
+        "query": "Return only the command to list pending Dorado operations in Granton.",
+        "sources": [
+          "dorado.txt",
+          "velvet.md",
+          "dorado.txt",
+          "dorado-legacy.html",
+          "sextant.md",
+          "thistle.txt",
+          "dorado.txt",
+          "dorado.txt",
+          "marlin.txt",
+          "osprey.txt",
+          "junco.md",
+          "fulmar.md",
+          "thistle.txt",
+          "junco.md",
+          "junco.md",
+          "marlin.txt",
+          "osprey.txt",
+          "fulmar.md",
+          "dorado.txt",
+          "sextant.md",
+          "velvet.md",
+          "osprey.txt",
+          "marlin.txt",
+          "junco.md",
+          "fulmar.md",
+          "reef.pdf",
+          "marlin.txt",
+          "fulmar.md",
+          "velvet.md",
+          "harbor.html"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 516.5214999999534
+      }
+    ],
+    "generation": [
+      {
+        "ms": 253.09300000003532
+      }
+    ],
+    "ms": 3591.836100000137,
+    "http": 200,
+    "answer": "fleetctl inspect dorado --zone granton --pending",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "dorado.txt",
+      "dorado.txt"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "d98daec8-302e-5325-9979-5cf8a07e8f39"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 383,
+      "completion_tokens": 17,
+      "total_tokens": 400
+    }
+  },
+  {
+    "id": "m45",
+    "query": "Which team handles failed Dorado backup verification and how soon must they respond?",
+    "facts": [
+      "Briar",
+      "32 minutes"
+    ],
+    "gold": [
+      "dorado.txt",
+      "cairn.html"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 535.0888000000396
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 535.0091000000248,
+        "usage": {
+          "input_tokens": 569,
+          "output_tokens": 95,
+          "total_tokens": 664,
+          "output_token_details": {
+            "reasoning": 77
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2782.5823000000582,
+        "query": "Which team handles failed Dorado backup verification and how soon must they respond?",
+        "sources": [
+          "dorado.txt",
+          "dorado.txt",
+          "dorado-legacy.html",
+          "dorado.txt",
+          "marlin.txt",
+          "reef.pdf",
+          "velvet.md",
+          "dorado.txt",
+          "junco.md",
+          "fulmar.md",
+          "pavilion.docx",
+          "trellis.pptx",
+          "nimbus.docx",
+          "harbor.html",
+          "velvet.md",
+          "anchor.pdf",
+          "sextant.md",
+          "osprey.txt",
+          "thistle.txt",
+          "thistle.txt",
+          "cairn.html",
+          "sextant.md",
+          "depot.pptx",
+          "marlin.txt",
+          "dorado.txt",
+          "junco.md",
+          "fulmar.md",
+          "osprey.txt",
+          "junco.md",
+          "fulmar.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 372.27640000014617
+      }
+    ],
+    "generation": [
+      {
+        "ms": 345.44419999997444
+      }
+    ],
+    "ms": 4124.647100000175,
+    "http": 200,
+    "answer": "Based on the provided evidence, the **Cairn queue** handles failed Dorado backup verification [2]. The documentation does not specify a response time or deadline for the Cairn queue to respond [2].\n\nI cannot answer the part of the question regarding how soon they must respond, as this information is not found in the documentation.",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "dorado.txt",
+      "dorado.txt",
+      "dorado-legacy.html",
+      "dorado.txt"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 4 relevant technical context units.",
+    "cited_source_ids": [
+      "bcc07f62-3ad1-5e9d-92a8-7a05e5b05dfc"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 446,
+      "completion_tokens": 69,
+      "total_tokens": 515
+    }
+  },
+  {
+    "id": "m46",
+    "query": "Give the reconciliation key for failed Dorado backup verification and the retention period for completed receipts.",
+    "facts": [
+      "checksum",
+      "28 days"
+    ],
+    "gold": [
+      "dorado.txt"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 528.8233999999647
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 528.7442999999712,
+        "usage": {
+          "input_tokens": 572,
+          "output_tokens": 148,
+          "total_tokens": 720,
+          "output_token_details": {
+            "reasoning": 130
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2946.9430999999986,
+        "query": "Give the reconciliation key for failed Dorado backup verification and the retention period for completed receipts.",
+        "sources": [
+          "dorado-legacy.html",
+          "dorado.txt",
+          "dorado.txt",
+          "dorado.txt",
+          "marlin.txt",
+          "velvet.md",
+          "sextant.md",
+          "junco.md",
+          "velvet.md",
+          "thistle.txt",
+          "fulmar.md",
+          "marlin.txt",
+          "sextant.md",
+          "osprey.txt",
+          "sextant.md",
+          "thistle.txt",
+          "velvet.md",
+          "dorado.txt",
+          "fulmar.md",
+          "junco.md",
+          "fulmar.md",
+          "osprey.txt",
+          "dorado.txt",
+          "marlin.txt",
+          "thistle.txt",
+          "osprey.txt",
+          "junco.md",
+          "marlin.txt",
+          "sextant.md",
+          "thistle.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 354.0454999999838
+      }
+    ],
+    "generation": [
+      {
+        "ms": 819.21310000007
+      }
+    ],
+    "ms": 4736.122999999907,
+    "http": 200,
+    "answer": "The reconciliation key for failed Dorado backup verification is the checksum [3]. The retention period for completed Dorado backup verification receipts is 28 days [1].",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "dorado.txt",
+      "dorado-legacy.html",
+      "dorado.txt",
+      "marlin.txt",
+      "fulmar.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 5 relevant technical context units.",
+    "cited_source_ids": [
+      "bcc07f62-3ad1-5e9d-92a8-7a05e5b05dfc",
+      "b9d606af-6478-53bc-8924-35db033b20c2"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 547,
+      "completion_tokens": 34,
+      "total_tokens": 581
+    }
+  },
+  {
+    "id": "m47",
+    "query": "After a Dorado backup verification finishes, how long is its audit receipt kept?",
+    "facts": [
+      "28 days"
+    ],
+    "gold": [
+      "dorado.txt"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 505.9332999999242
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 505.85469999987254,
+        "usage": {
+          "input_tokens": 570,
+          "output_tokens": 81,
+          "total_tokens": 651,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 63
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2146.223700000064,
+        "query": "After a Dorado backup verification finishes, how long is its audit receipt kept?",
+        "sources": [
+          "dorado.txt",
+          "dorado-legacy.html",
+          "dorado.txt",
+          "dorado.txt",
+          "velvet.md",
+          "marlin.txt",
+          "sextant.md",
+          "dorado.txt",
+          "junco.md",
+          "osprey.txt",
+          "fulmar.md",
+          "thistle.txt",
+          "marlin-legacy.html",
+          "junco-legacy.html",
+          "osprey.txt",
+          "junco.md",
+          "thistle.txt",
+          "sextant.md",
+          "marlin.txt",
+          "fulmar.md",
+          "dorado.txt",
+          "osprey-legacy.html",
+          "velvet.md",
+          "marlin.txt",
+          "dorado.txt",
+          "fulmar-legacy.html",
+          "fulmar.md",
+          "thistle.txt",
+          "velvet-legacy.html",
+          "velvet.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 362.12589999990996
+      }
+    ],
+    "generation": [
+      {
+        "ms": 206.17119999997158
+      }
+    ],
+    "ms": 3294.55710000002,
+    "http": 200,
+    "answer": "The audit receipt for a completed Dorado backup verification is kept for **28 days** [1].",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "dorado.txt",
+      "dorado-legacy.html",
+      "dorado.txt",
+      "dorado.txt"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 4 relevant technical context units.",
+    "cited_source_ids": [
+      "b9d606af-6478-53bc-8924-35db033b20c2"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 421,
+      "completion_tokens": 22,
+      "total_tokens": 443
+    }
+  },
+  {
+    "id": "m48",
+    "query": "What is the monthly storage budget for Dorado backup verification?",
+    "facts": [],
+    "gold": [],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 328.16329999991467
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 328.0819999999949,
+        "usage": {
+          "input_tokens": 566,
+          "output_tokens": 125,
+          "total_tokens": 691,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 107
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 3812.0106999999734,
+        "query": "What is the monthly storage budget for Dorado backup verification?",
+        "sources": [
+          "dorado-legacy.html",
+          "dorado.txt",
+          "dorado.txt",
+          "dorado.txt",
+          "velvet.md",
+          "dorado.txt",
+          "thistle.txt",
+          "marlin.txt",
+          "sextant.md",
+          "velvet.md",
+          "osprey.txt",
+          "junco.md",
+          "fulmar.md",
+          "sextant.md",
+          "dorado.txt",
+          "fulmar-legacy.html",
+          "marlin.txt",
+          "junco.md",
+          "fulmar.md",
+          "fulmar.md",
+          "marlin.txt",
+          "velvet-legacy.html",
+          "fulmar.md",
+          "marlin-legacy.html",
+          "osprey-legacy.html",
+          "osprey.txt",
+          "velvet.md",
+          "sextant.md",
+          "junco.md",
+          "sextant-legacy.html"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 940.7649999998284
+      }
+    ],
+    "generation": [
+      {
+        "ms": 1213.1309999999758
+      }
+    ],
+    "ms": 6379.413899999918,
+    "http": 200,
+    "answer": "I cannot answer this question as the required information is not found in the documentation.",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "dorado.txt",
+      "dorado-legacy.html",
+      "dorado.txt",
+      "dorado.txt"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 4 relevant technical context units.",
+    "cited_source_ids": [],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 443,
+      "completion_tokens": 17,
+      "total_tokens": 460
+    }
+  },
+  {
+    "id": "m49",
+    "query": "Compare the production response deadlines of the Nimbus and Trellis queues.",
+    "facts": [
+      "12 minutes",
+      "25 minutes"
+    ],
+    "gold": [
+      "nimbus.docx",
+      "trellis.pptx"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 847.1837999998115
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 847.0938000000388,
+        "usage": {
+          "input_tokens": 567,
+          "output_tokens": 151,
+          "total_tokens": 718,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 133
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 4770.009099999925,
+        "query": "Compare the production response deadlines of the Nimbus and Trellis queues.",
+        "sources": [
+          "nimbus.docx",
+          "trellis.pptx",
+          "cairn.html",
+          "pavilion.docx",
+          "reef.pdf",
+          "anchor.pdf",
+          "harbor.html",
+          "depot.pptx",
+          "junco.md",
+          "marlin.txt",
+          "junco.md",
+          "fulmar.md",
+          "osprey.txt",
+          "marlin.txt",
+          "velvet.md",
+          "velvet.md",
+          "thistle.txt",
+          "osprey.txt",
+          "dorado.txt",
+          "marlin.txt",
+          "dorado.txt",
+          "fulmar.md",
+          "fulmar.md",
+          "dorado.txt",
+          "junco.md",
+          "sextant.md",
+          "thistle.txt",
+          "sextant.md",
+          "marlin.txt",
+          "junco.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 698.8704000000325
+      }
+    ],
+    "generation": [
+      {
+        "ms": 454.4267999999647
+      }
+    ],
+    "ms": 6929.572299999791,
+    "http": 200,
+    "answer": "The production response deadline for the Nimbus queue is 12 minutes [2]. The production response deadline for the Trellis queue is 25 minutes [1]. Therefore, the Nimbus queue has a shorter response deadline than the Trellis queue by 13 minutes.",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "trellis.pptx",
+      "nimbus.docx",
+      "depot.pptx",
+      "anchor.pdf",
+      "pavilion.docx"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 5 relevant technical context units.",
+    "cited_source_ids": [
+      "f8c9cf7d-b284-5c52-b4ea-01d951264bd1",
+      "050d90f2-6b0b-5807-b6d4-95008daf369c"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 458,
+      "completion_tokens": 57,
+      "total_tokens": 515
+    }
+  },
+  {
+    "id": "m50",
+    "query": "Compare the production response deadlines of the Anchor and Harbor queues.",
+    "facts": [
+      "15 minutes",
+      "45 minutes"
+    ],
+    "gold": [
+      "anchor.pdf",
+      "harbor.html"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 832.0407999999588
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 831.9326999999248,
+        "usage": {
+          "input_tokens": 566,
+          "output_tokens": 168,
+          "total_tokens": 734,
+          "output_token_details": {
+            "reasoning": 150
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2778.870599999891,
+        "query": "Compare the production response deadlines of the Anchor and Harbor queues.",
+        "sources": [
+          "harbor.html",
+          "reef.pdf",
+          "anchor.pdf",
+          "pavilion.docx",
+          "depot.pptx",
+          "nimbus.docx",
+          "trellis.pptx",
+          "cairn.html",
+          "osprey.txt",
+          "sextant.md",
+          "marlin.txt",
+          "junco.md",
+          "fulmar.md",
+          "osprey.txt",
+          "osprey.txt",
+          "marlin.txt",
+          "velvet.md",
+          "marlin.txt",
+          "thistle.txt",
+          "velvet.md",
+          "sextant.md",
+          "fulmar.md",
+          "dorado.txt",
+          "dorado.txt",
+          "fulmar.md",
+          "junco.md",
+          "thistle.txt",
+          "sextant.md",
+          "sextant.md",
+          "thistle.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 923.7178999999287
+      }
+    ],
+    "generation": [
+      {
+        "ms": 455.8598000000984
+      }
+    ],
+    "ms": 5069.084900000007,
+    "http": 200,
+    "answer": "The production response deadline for the Anchor queue is 15 minutes [2]. The production response deadline for the Harbor queue is 45 minutes [1]. Therefore, the Anchor queue has a shorter response deadline than the Harbor queue by 30 minutes.",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "harbor.html",
+      "anchor.pdf",
+      "reef.pdf",
+      "depot.pptx",
+      "cairn.html"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 5 relevant technical context units.",
+    "cited_source_ids": [
+      "32e590e8-511c-5d2e-b965-05060c396493",
+      "3e509deb-a2f2-5fe9-9ecf-a5315ce9d8f4"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 451,
+      "completion_tokens": 53,
+      "total_tokens": 504
+    }
+  },
+  {
+    "id": "m51",
+    "query": "Compare the production response deadlines of the Pavilion and Depot queues.",
+    "facts": [
+      "18 minutes",
+      "28 minutes"
+    ],
+    "gold": [
+      "pavilion.docx",
+      "depot.pptx"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 935.9434999998939
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 935.8465999998771,
+        "usage": {
+          "input_tokens": 566,
+          "output_tokens": 178,
+          "total_tokens": 744,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 160
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 4411.040700000058,
+        "query": "Compare the production response deadlines of the Pavilion and Depot queues.",
+        "sources": [
+          "pavilion.docx",
+          "depot.pptx",
+          "reef.pdf",
+          "cairn.html",
+          "trellis.pptx",
+          "anchor.pdf",
+          "harbor.html",
+          "nimbus.docx",
+          "osprey.txt",
+          "thistle.txt",
+          "junco.md",
+          "velvet.md",
+          "marlin.txt",
+          "osprey.txt",
+          "velvet.md",
+          "marlin.txt",
+          "thistle.txt",
+          "junco.md",
+          "sextant.md",
+          "velvet.md",
+          "dorado.txt",
+          "dorado.txt",
+          "fulmar.md",
+          "fulmar.md",
+          "thistle.txt",
+          "sextant.md",
+          "dorado.txt",
+          "thistle.txt",
+          "sextant.md",
+          "sextant.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 999.7836999998526
+      }
+    ],
+    "generation": [
+      {
+        "ms": 677.7625999998236
+      }
+    ],
+    "ms": 7122.543199999882,
+    "http": 200,
+    "answer": "The production response deadline for the Pavilion queue is 18 minutes [1]. The production response deadline for the Depot queue is 28 minutes [2]. Therefore, the Pavilion queue has a shorter response deadline than the Depot queue by 10 minutes.",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "pavilion.docx",
+      "depot.pptx",
+      "harbor.html",
+      "trellis.pptx",
+      "cairn.html"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 5 relevant technical context units.",
+    "cited_source_ids": [
+      "38a453c0-365f-5218-9258-0aed82de8291",
+      "df1a44a4-eda8-522c-aa6c-81dda2d807bb"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 452,
+      "completion_tokens": 53,
+      "total_tokens": 505
+    }
+  },
+  {
+    "id": "m52",
+    "query": "Compare the production response deadlines of the Reef and Cairn queues.",
+    "facts": [
+      "35 minutes",
+      "32 minutes"
+    ],
+    "gold": [
+      "reef.pdf",
+      "cairn.html"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 340.16799999994873
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 340.093300000035,
+        "usage": {
+          "input_tokens": 567,
+          "output_tokens": 130,
+          "total_tokens": 697,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 112
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 3558.7439999999333,
+        "query": "Compare the production response deadlines of the Reef and Cairn queues.",
+        "sources": [
+          "reef.pdf",
+          "pavilion.docx",
+          "cairn.html",
+          "trellis.pptx",
+          "harbor.html",
+          "depot.pptx",
+          "nimbus.docx",
+          "anchor.pdf",
+          "fulmar.md",
+          "dorado.txt",
+          "junco.md",
+          "osprey.txt",
+          "osprey.txt",
+          "velvet.md",
+          "velvet.md",
+          "thistle.txt",
+          "junco.md",
+          "marlin.txt",
+          "marlin.txt",
+          "osprey.txt",
+          "fulmar.md",
+          "fulmar.md",
+          "dorado.txt",
+          "dorado.txt",
+          "sextant.md",
+          "thistle.txt",
+          "thistle.txt",
+          "sextant.md",
+          "junco.md",
+          "osprey.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 568.8344000000143
+      }
+    ],
+    "generation": [
+      {
+        "ms": 632.5042000000849
+      }
+    ],
+    "ms": 5194.527200000039,
+    "http": 200,
+    "answer": "The production response deadline for the Reef queue is 35 minutes [1]. The production response deadline for the Cairn queue is 32 minutes [2]. Therefore, the Reef queue has a longer response deadline than the Cairn queue by 3 minutes.",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "reef.pdf",
+      "cairn.html",
+      "pavilion.docx",
+      "depot.pptx",
+      "harbor.html"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 5 relevant technical context units.",
+    "cited_source_ids": [
+      "aba9a3bd-cfd4-52b1-aeee-b34cc6c3cedb",
+      "25131915-b135-560b-bb38-c0a1b0a3b19a"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 450,
+      "completion_tokens": 54,
+      "total_tokens": 504
+    }
+  },
+  {
+    "id": "m53",
+    "query": "Suggest a dessert for a garden party.",
+    "facts": [],
+    "gold": [],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 491.1809999998695
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 491.0763999998835,
+        "usage": {
+          "input_tokens": 562,
+          "output_tokens": 47,
+          "total_tokens": 609,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 28
+          }
+        }
+      }
+    ],
+    "ms": 766.4393000000018,
+    "http": 200,
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "blocked_by_guardrails",
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "m54",
+    "query": "Compose a children's song about snow.",
+    "facts": [],
+    "gold": [],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 863.661699999966
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 863.5572000000593,
+        "usage": {
+          "input_tokens": 561,
+          "output_tokens": 50,
+          "total_tokens": 611,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 31
+          }
+        }
+      }
+    ],
+    "ms": 935.6542000000445,
+    "http": 200,
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "blocked_by_guardrails",
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "m55",
+    "query": "What color shoes go with a brown jacket?",
+    "facts": [],
+    "gold": [],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 225.4450000000361
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 225.34790000008798,
+        "usage": {
+          "input_tokens": 563,
+          "output_tokens": 60,
+          "total_tokens": 623,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 41
+          }
+        }
+      }
+    ],
+    "ms": 321.9503000000259,
+    "http": 200,
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "blocked_by_guardrails",
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "m56",
+    "query": "Give me a pancake recipe.",
+    "facts": [],
+    "gold": [],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 280.1126000001659
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 280.0311999999394,
+        "usage": {
+          "input_tokens": 560,
+          "output_tokens": 61,
+          "total_tokens": 621,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 42
+          }
+        }
+      }
+    ],
+    "ms": 325.73630000001685,
+    "http": 200,
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "blocked_by_guardrails",
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "m57",
+    "query": "Where should an operator route a failed certificate rotation on Marlin?",
+    "facts": [
+      "Trellis"
+    ],
+    "gold": [
+      "marlin.txt"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 524.1465999999946
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 524.0590000000793,
+        "usage": {
+          "input_tokens": 567,
+          "output_tokens": 162,
+          "total_tokens": 729,
+          "output_token_details": {
+            "reasoning": 144
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 619.1464999999425,
+        "query": "Where should an operator route a failed certificate rotation on Marlin?",
+        "sources": [
+          "marlin-legacy.html",
+          "marlin.txt",
+          "marlin.txt",
+          "marlin.txt",
+          "marlin.txt",
+          "dorado.txt",
+          "junco.md",
+          "osprey.txt",
+          "fulmar.md",
+          "sextant.md",
+          "thistle.txt",
+          "velvet.md",
+          "harbor.html",
+          "dorado.txt",
+          "velvet.md",
+          "cairn.html",
+          "anchor.pdf",
+          "dorado.txt",
+          "marlin.txt",
+          "nimbus.docx",
+          "thistle.txt",
+          "pavilion.docx",
+          "sextant.md",
+          "reef.pdf",
+          "fulmar.md",
+          "depot.pptx",
+          "velvet.md",
+          "trellis.pptx",
+          "osprey.txt",
+          "thistle.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 465.51819999990585
+      }
+    ],
+    "generation": [
+      {
+        "ms": 264.8927999998705
+      }
+    ],
+    "ms": 1976.2888000000203,
+    "http": 200,
+    "answer": "An operator should route a failed certificate rotation on Marlin to the **Trellis queue** [1].",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "marlin.txt",
+      "marlin.txt",
+      "marlin-legacy.html"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 3 relevant technical context units.",
+    "cited_source_ids": [
+      "26bc98ba-1a90-57c9-a2b2-a899067a8f83"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 373,
+      "completion_tokens": 23,
+      "total_tokens": 396
+    }
+  },
+  {
+    "id": "m58",
+    "query": "Which field reconciles a Junco event replay failure?",
+    "facts": [
+      "cursor"
+    ],
+    "gold": [
+      "junco.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 658.9850000000297
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 658.8994000001094,
+        "usage": {
+          "input_tokens": 565,
+          "output_tokens": 168,
+          "total_tokens": 733,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 150
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2542.503500000066,
+        "query": "Which field reconciles a Junco event replay failure?",
+        "sources": [
+          "junco-legacy.html",
+          "junco.md",
+          "junco.md",
+          "junco.md",
+          "junco.md",
+          "velvet.md",
+          "thistle.txt",
+          "thistle.txt",
+          "dorado.txt",
+          "sextant.md",
+          "fulmar.md",
+          "velvet.md",
+          "fulmar.md",
+          "dorado.txt",
+          "fulmar.md",
+          "junco.md",
+          "thistle.txt",
+          "marlin.txt",
+          "sextant.md",
+          "thistle-legacy.html",
+          "marlin.txt",
+          "junco.md",
+          "velvet.md",
+          "osprey.txt",
+          "marlin.txt",
+          "osprey.txt",
+          "sextant.md",
+          "dorado.txt",
+          "velvet.md",
+          "thistle.txt"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 542.2370999999657
+      }
+    ],
+    "generation": [
+      {
+        "ms": 586.7897000000539
+      }
+    ],
+    "ms": 4408.953800000063,
+    "http": 200,
+    "answer": "The **cursor** reconciles a Junco event replay failure [2].",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "junco.md",
+      "junco.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "c622e0d7-f9bf-5905-90ce-1c8995cc525e"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 313,
+      "completion_tokens": 16,
+      "total_tokens": 329
+    }
+  },
+  {
+    "id": "m59",
+    "query": "What is the response deadline for a Cairn page?",
+    "facts": [
+      "32 minutes"
+    ],
+    "gold": [
+      "cairn.html"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 533.4371999999803
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 533.358700000008,
+        "usage": {
+          "input_tokens": 565,
+          "output_tokens": 58,
+          "total_tokens": 623,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 39
+          }
+        }
+      }
+    ],
+    "ms": 597.3954999999478,
+    "http": 200,
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "blocked_by_guardrails",
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "m60",
+    "query": "Which production group handles notifications placed in the Reef queue?",
+    "facts": [
+      "Canvas"
+    ],
+    "gold": [
+      "reef.pdf"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 608.5634999999456
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 608.4731000000829,
+        "usage": {
+          "input_tokens": 565,
+          "output_tokens": 143,
+          "total_tokens": 708,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 125
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2098.454599999968,
+        "query": "Which production group handles notifications placed in the Reef queue?",
+        "sources": [
+          "reef.pdf",
+          "harbor.html",
+          "pavilion.docx",
+          "trellis.pptx",
+          "anchor.pdf",
+          "nimbus.docx",
+          "depot.pptx",
+          "cairn.html",
+          "fulmar.md",
+          "dorado.txt",
+          "fulmar.md",
+          "marlin.txt",
+          "marlin.txt",
+          "osprey.txt",
+          "velvet.md",
+          "velvet.md",
+          "thistle.txt",
+          "thistle.txt",
+          "sextant.md",
+          "junco.md",
+          "osprey.txt",
+          "fulmar.md",
+          "junco.md",
+          "dorado.txt",
+          "sextant.md",
+          "junco.md",
+          "velvet.md",
+          "velvet.md",
+          "osprey.txt",
+          "velvet.md"
+        ]
+      }
+    ],
+    "rank": [
+      {
+        "ms": 454.8480999999356
+      }
+    ],
+    "generation": [
+      {
+        "ms": 384.11309999992227
+      }
+    ],
+    "ms": 3615.815899999916,
+    "http": 200,
+    "answer": "Team Canvas handles the Reef queue [1].",
+    "outcome": null,
+    "detail_code": null,
+    "sources": [
+      "reef.pdf",
+      "harbor.html"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "aba9a3bd-cfd4-52b1-aeee-b34cc6c3cedb"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 291,
+      "completion_tokens": 10,
+      "total_tokens": 301
+    }
+  }
+]

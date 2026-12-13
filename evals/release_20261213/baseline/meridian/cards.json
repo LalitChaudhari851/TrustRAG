@@ -1,0 +1,943 @@
+{
+  "m01": [
+    {
+      "source": "junco.md",
+      "id": "0bfa2426-a1e4-5eee-9781-4cf4a3903a8f",
+      "content": "Current Junco event replay policy revision 5. The event replay controller retries every 31 seconds. This replaces the retired policy."
+    },
+    {
+      "source": "junco-legacy.html",
+      "id": "0121a224-0988-55ff-b75e-6cc350c09727",
+      "content": "Retired Junco event replay policy revision 4. The controller retries every 41 seconds. Old audit receipts were retained for 30 days. This version is obsolete."
+    }
+  ],
+  "m02": [
+    {
+      "source": "junco.md",
+      "id": "2a3b2645-9656-5364-93f5-a4a57aa480b2",
+      "content": "Keep the original operation identifier when retrying a request. An identifier cannot be reused for a different payload. A duplicate returns the prior receipt while the retention window is open.\n\nTo list pending Junco operations in the Alderbank zone, run `fleetctl inspect junco --zone alderbank --pending`."
+    }
+  ],
+  "m03": [
+    {
+      "source": "junco.md",
+      "id": "e7c04900-b9d7-5c41-8193-787b1fdc99d2",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Junco audit retention period for completed event replay receipts is 23 days."
+    },
+    {
+      "source": "junco.md",
+      "id": "c622e0d7-f9bf-5905-90ce-1c8995cc525e",
+      "content": "Read the active deployment record and confirm that all replicas agree on the desired generation. If the maintenance coordinator is unavailable, defer the job. Store diagnostic output in the restricted incident archive.\n\nFor failed Junco event replay, send the incident to the Nimbus queue. Use the cursor as the reconciliation key."
+    }
+  ],
+  "m04": [
+    {
+      "source": "junco.md",
+      "id": "e7c04900-b9d7-5c41-8193-787b1fdc99d2",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Junco audit retention period for completed event replay receipts is 23 days."
+    },
+    {
+      "source": "junco-legacy.html",
+      "id": "0121a224-0988-55ff-b75e-6cc350c09727",
+      "content": "Retired Junco event replay policy revision 4. The controller retries every 41 seconds. Old audit receipts were retained for 30 days. This version is obsolete."
+    },
+    {
+      "source": "junco.md",
+      "id": "c622e0d7-f9bf-5905-90ce-1c8995cc525e",
+      "content": "Read the active deployment record and confirm that all replicas agree on the desired generation. If the maintenance coordinator is unavailable, defer the job. Store diagnostic output in the restricted incident archive.\n\nFor failed Junco event replay, send the incident to the Nimbus queue. Use the cursor as the reconciliation key."
+    },
+    {
+      "source": "marlin.txt",
+      "id": "abac7cc4-d6f2-536a-9df8-26fdfe214ad6",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Marlin audit retention period for completed certificate rotation receipts is 16 days."
+    }
+  ],
+  "m05": [
+    {
+      "source": "junco.md",
+      "id": "e7c04900-b9d7-5c41-8193-787b1fdc99d2",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Junco audit retention period for completed event replay receipts is 23 days."
+    },
+    {
+      "source": "junco-legacy.html",
+      "id": "0121a224-0988-55ff-b75e-6cc350c09727",
+      "content": "Retired Junco event replay policy revision 4. The controller retries every 41 seconds. Old audit receipts were retained for 30 days. This version is obsolete."
+    }
+  ],
+  "m06": [
+    {
+      "source": "junco.md",
+      "id": "0bfa2426-a1e4-5eee-9781-4cf4a3903a8f",
+      "content": "Current Junco event replay policy revision 5. The event replay controller retries every 31 seconds. This replaces the retired policy."
+    }
+  ],
+  "m07": [
+    {
+      "source": "marlin.txt",
+      "id": "814e1fa0-4c5d-526b-a150-8025ed244906",
+      "content": "Current Marlin certificate rotation policy revision 6. The certificate rotation controller retries every 48 seconds. This replaces the retired policy."
+    },
+    {
+      "source": "marlin-legacy.html",
+      "id": "2402a7cd-e9b9-5169-a664-cfa835f9d482",
+      "content": "Retired Marlin certificate rotation policy revision 5. The controller retries every 58 seconds. Old audit receipts were retained for 23 days. This version is obsolete."
+    },
+    {
+      "source": "marlin.txt",
+      "id": "abac7cc4-d6f2-536a-9df8-26fdfe214ad6",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Marlin audit retention period for completed certificate rotation receipts is 16 days."
+    }
+  ],
+  "m08": [
+    {
+      "source": "marlin.txt",
+      "id": "07eb5e64-2b6e-565c-a603-9fb12e7b95ec",
+      "content": "Keep the original operation identifier when retrying a request. An identifier cannot be reused for a different payload. A duplicate returns the prior receipt while the retention window is open.\n\nTo list pending Marlin operations in the Bayview zone, run `fleetctl inspect marlin --zone bayview --pending`."
+    },
+    {
+      "source": "osprey.txt",
+      "id": "62069f62-de5f-5073-a4f3-a583c5e7a13a",
+      "content": "Keep the original operation identifier when retrying a request. An identifier cannot be reused for a different payload. A duplicate returns the prior receipt while the retention window is open.\n\nTo list pending Osprey operations in the Grandview zone, run `fleetctl inspect osprey --zone grandview --pending`."
+    }
+  ],
+  "m09": [
+    {
+      "source": "marlin.txt",
+      "id": "abac7cc4-d6f2-536a-9df8-26fdfe214ad6",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Marlin audit retention period for completed certificate rotation receipts is 16 days."
+    },
+    {
+      "source": "marlin.txt",
+      "id": "26bc98ba-1a90-57c9-a2b2-a899067a8f83",
+      "content": "Read the active deployment record and confirm that all replicas agree on the desired generation. If the maintenance coordinator is unavailable, defer the job. Store diagnostic output in the restricted incident archive.\n\nFor failed Marlin certificate rotation, send the incident to the Trellis queue. Use the serial number as the reconciliation key."
+    },
+    {
+      "source": "marlin-legacy.html",
+      "id": "2402a7cd-e9b9-5169-a664-cfa835f9d482",
+      "content": "Retired Marlin certificate rotation policy revision 5. The controller retries every 58 seconds. Old audit receipts were retained for 23 days. This version is obsolete."
+    },
+    {
+      "source": "marlin.txt",
+      "id": "814e1fa0-4c5d-526b-a150-8025ed244906",
+      "content": "Current Marlin certificate rotation policy revision 6. The certificate rotation controller retries every 48 seconds. This replaces the retired policy."
+    }
+  ],
+  "m10": [
+    {
+      "source": "marlin.txt",
+      "id": "abac7cc4-d6f2-536a-9df8-26fdfe214ad6",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Marlin audit retention period for completed certificate rotation receipts is 16 days."
+    },
+    {
+      "source": "marlin-legacy.html",
+      "id": "2402a7cd-e9b9-5169-a664-cfa835f9d482",
+      "content": "Retired Marlin certificate rotation policy revision 5. The controller retries every 58 seconds. Old audit receipts were retained for 23 days. This version is obsolete."
+    },
+    {
+      "source": "marlin.txt",
+      "id": "26bc98ba-1a90-57c9-a2b2-a899067a8f83",
+      "content": "Read the active deployment record and confirm that all replicas agree on the desired generation. If the maintenance coordinator is unavailable, defer the job. Store diagnostic output in the restricted incident archive.\n\nFor failed Marlin certificate rotation, send the incident to the Trellis queue. Use the serial number as the reconciliation key."
+    }
+  ],
+  "m11": [
+    {
+      "source": "marlin.txt",
+      "id": "abac7cc4-d6f2-536a-9df8-26fdfe214ad6",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Marlin audit retention period for completed certificate rotation receipts is 16 days."
+    },
+    {
+      "source": "marlin-legacy.html",
+      "id": "2402a7cd-e9b9-5169-a664-cfa835f9d482",
+      "content": "Retired Marlin certificate rotation policy revision 5. The controller retries every 58 seconds. Old audit receipts were retained for 23 days. This version is obsolete."
+    }
+  ],
+  "m12": [
+    {
+      "source": "marlin.txt",
+      "id": "814e1fa0-4c5d-526b-a150-8025ed244906",
+      "content": "Current Marlin certificate rotation policy revision 6. The certificate rotation controller retries every 48 seconds. This replaces the retired policy."
+    },
+    {
+      "source": "marlin-legacy.html",
+      "id": "2402a7cd-e9b9-5169-a664-cfa835f9d482",
+      "content": "Retired Marlin certificate rotation policy revision 5. The controller retries every 58 seconds. Old audit receipts were retained for 23 days. This version is obsolete."
+    },
+    {
+      "source": "marlin.txt",
+      "id": "abac7cc4-d6f2-536a-9df8-26fdfe214ad6",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Marlin audit retention period for completed certificate rotation receipts is 16 days."
+    }
+  ],
+  "m13": [
+    {
+      "source": "sextant.md",
+      "id": "0738fd11-6a5e-53dd-8f8f-b3edc4be314e",
+      "content": "Current Sextant tenant export policy revision 7. The tenant export controller retries every 37 seconds. This replaces the retired policy."
+    },
+    {
+      "source": "sextant-legacy.html",
+      "id": "e4a0c152-28b3-519b-a2e8-9a04670fffa7",
+      "content": "Retired Sextant tenant export policy revision 6. The controller retries every 47 seconds. Old audit receipts were retained for 91 days. This version is obsolete."
+    },
+    {
+      "source": "sextant.md",
+      "id": "b7715726-230b-5ac8-be54-679e616e0c69",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Sextant audit retention period for completed tenant export receipts is 84 days."
+    }
+  ],
+  "m14": [
+    {
+      "source": "sextant.md",
+      "id": "70c437ab-0404-5c4a-aa4a-f2ea54f30ca0",
+      "content": "Keep the original operation identifier when retrying a request. An identifier cannot be reused for a different payload. A duplicate returns the prior receipt while the retention window is open.\n\nTo list pending Sextant operations in the Hillside zone, run `fleetctl inspect sextant --zone hillside --pending`."
+    }
+  ],
+  "m15": [
+    {
+      "source": "sextant.md",
+      "id": "b7715726-230b-5ac8-be54-679e616e0c69",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Sextant audit retention period for completed tenant export receipts is 84 days."
+    },
+    {
+      "source": "sextant.md",
+      "id": "2a4a1a34-07e1-5e12-b61a-6f940cd98d5f",
+      "content": "Read the active deployment record and confirm that all replicas agree on the desired generation. If the maintenance coordinator is unavailable, defer the job. Store diagnostic output in the restricted incident archive.\n\nFor failed Sextant tenant export, send the incident to the Anchor queue. Use the partition key as the reconciliation key."
+    }
+  ],
+  "m16": [
+    {
+      "source": "sextant.md",
+      "id": "b7715726-230b-5ac8-be54-679e616e0c69",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Sextant audit retention period for completed tenant export receipts is 84 days."
+    },
+    {
+      "source": "sextant.md",
+      "id": "2a4a1a34-07e1-5e12-b61a-6f940cd98d5f",
+      "content": "Read the active deployment record and confirm that all replicas agree on the desired generation. If the maintenance coordinator is unavailable, defer the job. Store diagnostic output in the restricted incident archive.\n\nFor failed Sextant tenant export, send the incident to the Anchor queue. Use the partition key as the reconciliation key."
+    },
+    {
+      "source": "sextant-legacy.html",
+      "id": "e4a0c152-28b3-519b-a2e8-9a04670fffa7",
+      "content": "Retired Sextant tenant export policy revision 6. The controller retries every 47 seconds. Old audit receipts were retained for 91 days. This version is obsolete."
+    }
+  ],
+  "m17": [
+    {
+      "source": "sextant.md",
+      "id": "b7715726-230b-5ac8-be54-679e616e0c69",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Sextant audit retention period for completed tenant export receipts is 84 days."
+    },
+    {
+      "source": "sextant-legacy.html",
+      "id": "e4a0c152-28b3-519b-a2e8-9a04670fffa7",
+      "content": "Retired Sextant tenant export policy revision 6. The controller retries every 47 seconds. Old audit receipts were retained for 91 days. This version is obsolete."
+    },
+    {
+      "source": "sextant.md",
+      "id": "0738fd11-6a5e-53dd-8f8f-b3edc4be314e",
+      "content": "Current Sextant tenant export policy revision 7. The tenant export controller retries every 37 seconds. This replaces the retired policy."
+    }
+  ],
+  "m18": [
+    {
+      "source": "sextant.md",
+      "id": "0738fd11-6a5e-53dd-8f8f-b3edc4be314e",
+      "content": "Current Sextant tenant export policy revision 7. The tenant export controller retries every 37 seconds. This replaces the retired policy."
+    },
+    {
+      "source": "sextant-legacy.html",
+      "id": "e4a0c152-28b3-519b-a2e8-9a04670fffa7",
+      "content": "Retired Sextant tenant export policy revision 6. The controller retries every 47 seconds. Old audit receipts were retained for 91 days. This version is obsolete."
+    },
+    {
+      "source": "sextant.md",
+      "id": "b7715726-230b-5ac8-be54-679e616e0c69",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Sextant audit retention period for completed tenant export receipts is 84 days."
+    }
+  ],
+  "m19": [
+    {
+      "source": "osprey.txt",
+      "id": "8626005f-7852-51b6-904f-55b44963dcf5",
+      "content": "Current Osprey volume migration policy revision 8. The volume migration controller retries every 84 seconds. This replaces the retired policy."
+    },
+    {
+      "source": "osprey-legacy.html",
+      "id": "b343a8d8-3b36-545c-858f-361e5148340a",
+      "content": "Retired Osprey volume migration policy revision 7. The controller retries every 94 seconds. Old audit receipts were retained for 63 days. This version is obsolete."
+    },
+    {
+      "source": "osprey.txt",
+      "id": "f8c127fe-e9a1-549b-a4df-4d4c3845c03c",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Osprey audit retention period for completed volume migration receipts is 56 days."
+    }
+  ],
+  "m20": [
+    {
+      "source": "osprey.txt",
+      "id": "62069f62-de5f-5073-a4f3-a583c5e7a13a",
+      "content": "Keep the original operation identifier when retrying a request. An identifier cannot be reused for a different payload. A duplicate returns the prior receipt while the retention window is open.\n\nTo list pending Osprey operations in the Grandview zone, run `fleetctl inspect osprey --zone grandview --pending`."
+    },
+    {
+      "source": "marlin.txt",
+      "id": "07eb5e64-2b6e-565c-a603-9fb12e7b95ec",
+      "content": "Keep the original operation identifier when retrying a request. An identifier cannot be reused for a different payload. A duplicate returns the prior receipt while the retention window is open.\n\nTo list pending Marlin operations in the Bayview zone, run `fleetctl inspect marlin --zone bayview --pending`."
+    }
+  ],
+  "m21": [
+    {
+      "source": "osprey.txt",
+      "id": "f8c127fe-e9a1-549b-a4df-4d4c3845c03c",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Osprey audit retention period for completed volume migration receipts is 56 days."
+    },
+    {
+      "source": "osprey.txt",
+      "id": "28c25ce7-c33a-5070-a8ca-1c6574b4c140",
+      "content": "Read the active deployment record and confirm that all replicas agree on the desired generation. If the maintenance coordinator is unavailable, defer the job. Store diagnostic output in the restricted incident archive.\n\nFor failed Osprey volume migration, send the incident to the Harbor queue. Use the snapshot identifier as the reconciliation key."
+    }
+  ],
+  "m22": [
+    {
+      "source": "osprey.txt",
+      "id": "f8c127fe-e9a1-549b-a4df-4d4c3845c03c",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Osprey audit retention period for completed volume migration receipts is 56 days."
+    },
+    {
+      "source": "osprey-legacy.html",
+      "id": "b343a8d8-3b36-545c-858f-361e5148340a",
+      "content": "Retired Osprey volume migration policy revision 7. The controller retries every 94 seconds. Old audit receipts were retained for 63 days. This version is obsolete."
+    },
+    {
+      "source": "osprey.txt",
+      "id": "28c25ce7-c33a-5070-a8ca-1c6574b4c140",
+      "content": "Read the active deployment record and confirm that all replicas agree on the desired generation. If the maintenance coordinator is unavailable, defer the job. Store diagnostic output in the restricted incident archive.\n\nFor failed Osprey volume migration, send the incident to the Harbor queue. Use the snapshot identifier as the reconciliation key."
+    }
+  ],
+  "m23": [
+    {
+      "source": "osprey.txt",
+      "id": "f8c127fe-e9a1-549b-a4df-4d4c3845c03c",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Osprey audit retention period for completed volume migration receipts is 56 days."
+    },
+    {
+      "source": "osprey-legacy.html",
+      "id": "b343a8d8-3b36-545c-858f-361e5148340a",
+      "content": "Retired Osprey volume migration policy revision 7. The controller retries every 94 seconds. Old audit receipts were retained for 63 days. This version is obsolete."
+    }
+  ],
+  "m24": [
+    {
+      "source": "osprey.txt",
+      "id": "f8c127fe-e9a1-549b-a4df-4d4c3845c03c",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Osprey audit retention period for completed volume migration receipts is 56 days."
+    },
+    {
+      "source": "osprey.txt",
+      "id": "8626005f-7852-51b6-904f-55b44963dcf5",
+      "content": "Current Osprey volume migration policy revision 8. The volume migration controller retries every 84 seconds. This replaces the retired policy."
+    },
+    {
+      "source": "osprey-legacy.html",
+      "id": "b343a8d8-3b36-545c-858f-361e5148340a",
+      "content": "Retired Osprey volume migration policy revision 7. The controller retries every 94 seconds. Old audit receipts were retained for 63 days. This version is obsolete."
+    }
+  ],
+  "m25": [
+    {
+      "source": "velvet.md",
+      "id": "978b6d1e-b0e4-592f-8891-9ebe77a48729",
+      "content": "Current Velvet schema promotion policy revision 9. The schema promotion controller retries every 62 seconds. This replaces the retired policy."
+    },
+    {
+      "source": "velvet-legacy.html",
+      "id": "95420c68-3f94-52bd-b262-bc56a836c268",
+      "content": "Retired Velvet schema promotion policy revision 8. The controller retries every 72 seconds. Old audit receipts were retained for 28 days. This version is obsolete."
+    },
+    {
+      "source": "velvet.md",
+      "id": "2bc00a5a-f5bf-502b-8812-cf30718dc56d",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Velvet audit retention period for completed schema promotion receipts is 21 days."
+    },
+    {
+      "source": "velvet.md",
+      "id": "8cb322fa-c140-5f88-846a-a6def969ca2c",
+      "content": "Pause admission and return to the last approved package. Keep the active database schema compatible with the prior worker until the rollback window ends. Verify a sample receipt before enabling unattended execution."
+    }
+  ],
+  "m26": [
+    {
+      "source": "velvet.md",
+      "id": "b85012d4-cf54-5400-8c95-9f1955f3c5ce",
+      "content": "Keep the original operation identifier when retrying a request. An identifier cannot be reused for a different payload. A duplicate returns the prior receipt while the retention window is open.\n\nTo list pending Velvet operations in the Langford zone, run `fleetctl inspect velvet --zone langford --pending`."
+    },
+    {
+      "source": "velvet.md",
+      "id": "10435707-2948-5943-93e1-923b69f55199",
+      "content": "Read the active deployment record and confirm that all replicas agree on the desired generation. If the maintenance coordinator is unavailable, defer the job. Store diagnostic output in the restricted incident archive.\n\nFor failed Velvet schema promotion, send the incident to the Pavilion queue. Use the revision hash as the reconciliation key."
+    }
+  ],
+  "m27": [
+    {
+      "source": "velvet.md",
+      "id": "2bc00a5a-f5bf-502b-8812-cf30718dc56d",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Velvet audit retention period for completed schema promotion receipts is 21 days."
+    },
+    {
+      "source": "velvet.md",
+      "id": "10435707-2948-5943-93e1-923b69f55199",
+      "content": "Read the active deployment record and confirm that all replicas agree on the desired generation. If the maintenance coordinator is unavailable, defer the job. Store diagnostic output in the restricted incident archive.\n\nFor failed Velvet schema promotion, send the incident to the Pavilion queue. Use the revision hash as the reconciliation key."
+    },
+    {
+      "source": "velvet-legacy.html",
+      "id": "95420c68-3f94-52bd-b262-bc56a836c268",
+      "content": "Retired Velvet schema promotion policy revision 8. The controller retries every 72 seconds. Old audit receipts were retained for 28 days. This version is obsolete."
+    },
+    {
+      "source": "velvet.md",
+      "id": "978b6d1e-b0e4-592f-8891-9ebe77a48729",
+      "content": "Current Velvet schema promotion policy revision 9. The schema promotion controller retries every 62 seconds. This replaces the retired policy."
+    }
+  ],
+  "m28": [
+    {
+      "source": "velvet.md",
+      "id": "2bc00a5a-f5bf-502b-8812-cf30718dc56d",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Velvet audit retention period for completed schema promotion receipts is 21 days."
+    },
+    {
+      "source": "velvet-legacy.html",
+      "id": "95420c68-3f94-52bd-b262-bc56a836c268",
+      "content": "Retired Velvet schema promotion policy revision 8. The controller retries every 72 seconds. Old audit receipts were retained for 28 days. This version is obsolete."
+    },
+    {
+      "source": "velvet.md",
+      "id": "10435707-2948-5943-93e1-923b69f55199",
+      "content": "Read the active deployment record and confirm that all replicas agree on the desired generation. If the maintenance coordinator is unavailable, defer the job. Store diagnostic output in the restricted incident archive.\n\nFor failed Velvet schema promotion, send the incident to the Pavilion queue. Use the revision hash as the reconciliation key."
+    }
+  ],
+  "m29": [
+    {
+      "source": "velvet.md",
+      "id": "2bc00a5a-f5bf-502b-8812-cf30718dc56d",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Velvet audit retention period for completed schema promotion receipts is 21 days."
+    },
+    {
+      "source": "velvet-legacy.html",
+      "id": "95420c68-3f94-52bd-b262-bc56a836c268",
+      "content": "Retired Velvet schema promotion policy revision 8. The controller retries every 72 seconds. Old audit receipts were retained for 28 days. This version is obsolete."
+    },
+    {
+      "source": "velvet.md",
+      "id": "8cb322fa-c140-5f88-846a-a6def969ca2c",
+      "content": "Pause admission and return to the last approved package. Keep the active database schema compatible with the prior worker until the rollback window ends. Verify a sample receipt before enabling unattended execution."
+    }
+  ],
+  "m30": [
+    {
+      "source": "velvet-legacy.html",
+      "id": "95420c68-3f94-52bd-b262-bc56a836c268",
+      "content": "Retired Velvet schema promotion policy revision 8. The controller retries every 72 seconds. Old audit receipts were retained for 28 days. This version is obsolete."
+    },
+    {
+      "source": "velvet.md",
+      "id": "978b6d1e-b0e4-592f-8891-9ebe77a48729",
+      "content": "Current Velvet schema promotion policy revision 9. The schema promotion controller retries every 62 seconds. This replaces the retired policy."
+    },
+    {
+      "source": "velvet.md",
+      "id": "2bc00a5a-f5bf-502b-8812-cf30718dc56d",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Velvet audit retention period for completed schema promotion receipts is 21 days."
+    },
+    {
+      "source": "velvet.md",
+      "id": "10435707-2948-5943-93e1-923b69f55199",
+      "content": "Read the active deployment record and confirm that all replicas agree on the desired generation. If the maintenance coordinator is unavailable, defer the job. Store diagnostic output in the restricted incident archive.\n\nFor failed Velvet schema promotion, send the incident to the Pavilion queue. Use the revision hash as the reconciliation key."
+    }
+  ],
+  "m31": [
+    {
+      "source": "thistle.txt",
+      "id": "c41a5395-3103-520b-b507-3bf905da285f",
+      "content": "Current Thistle artifact replication policy revision 10. The artifact replication controller retries every 19 seconds. This replaces the retired policy."
+    },
+    {
+      "source": "thistle-legacy.html",
+      "id": "14b6dffd-8aed-5bc5-8bbf-d253e15cb1bb",
+      "content": "Retired Thistle artifact replication policy revision 9. The controller retries every 29 seconds. Old audit receipts were retained for 21 days. This version is obsolete."
+    },
+    {
+      "source": "thistle.txt",
+      "id": "24b7aa34-0d9b-5dde-9f06-a7cdcba43d2b",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Thistle audit retention period for completed artifact replication receipts is 14 days."
+    }
+  ],
+  "m32": [
+    {
+      "source": "thistle.txt",
+      "id": "96c9732e-dcb8-5449-80dd-763ae071d0d0",
+      "content": "Keep the original operation identifier when retrying a request. An identifier cannot be reused for a different payload. A duplicate returns the prior receipt while the retention window is open.\n\nTo list pending Thistle operations in the Rosedale zone, run `fleetctl inspect thistle --zone rosedale --pending`."
+    }
+  ],
+  "m33": [
+    {
+      "source": "thistle.txt",
+      "id": "24b7aa34-0d9b-5dde-9f06-a7cdcba43d2b",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Thistle audit retention period for completed artifact replication receipts is 14 days."
+    },
+    {
+      "source": "thistle.txt",
+      "id": "fbfab728-3081-5ed9-adfe-bbe4baf07fa1",
+      "content": "Read the active deployment record and confirm that all replicas agree on the desired generation. If the maintenance coordinator is unavailable, defer the job. Store diagnostic output in the restricted incident archive.\n\nFor failed Thistle artifact replication, send the incident to the Depot queue. Use the manifest digest as the reconciliation key."
+    },
+    {
+      "source": "thistle-legacy.html",
+      "id": "14b6dffd-8aed-5bc5-8bbf-d253e15cb1bb",
+      "content": "Retired Thistle artifact replication policy revision 9. The controller retries every 29 seconds. Old audit receipts were retained for 21 days. This version is obsolete."
+    },
+    {
+      "source": "thistle.txt",
+      "id": "c41a5395-3103-520b-b507-3bf905da285f",
+      "content": "Current Thistle artifact replication policy revision 10. The artifact replication controller retries every 19 seconds. This replaces the retired policy."
+    }
+  ],
+  "m34": [
+    {
+      "source": "thistle.txt",
+      "id": "24b7aa34-0d9b-5dde-9f06-a7cdcba43d2b",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Thistle audit retention period for completed artifact replication receipts is 14 days."
+    },
+    {
+      "source": "thistle-legacy.html",
+      "id": "14b6dffd-8aed-5bc5-8bbf-d253e15cb1bb",
+      "content": "Retired Thistle artifact replication policy revision 9. The controller retries every 29 seconds. Old audit receipts were retained for 21 days. This version is obsolete."
+    },
+    {
+      "source": "thistle.txt",
+      "id": "fbfab728-3081-5ed9-adfe-bbe4baf07fa1",
+      "content": "Read the active deployment record and confirm that all replicas agree on the desired generation. If the maintenance coordinator is unavailable, defer the job. Store diagnostic output in the restricted incident archive.\n\nFor failed Thistle artifact replication, send the incident to the Depot queue. Use the manifest digest as the reconciliation key."
+    }
+  ],
+  "m35": [
+    {
+      "source": "thistle-legacy.html",
+      "id": "14b6dffd-8aed-5bc5-8bbf-d253e15cb1bb",
+      "content": "Retired Thistle artifact replication policy revision 9. The controller retries every 29 seconds. Old audit receipts were retained for 21 days. This version is obsolete."
+    },
+    {
+      "source": "thistle.txt",
+      "id": "24b7aa34-0d9b-5dde-9f06-a7cdcba43d2b",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Thistle audit retention period for completed artifact replication receipts is 14 days."
+    }
+  ],
+  "m36": [
+    {
+      "source": "thistle.txt",
+      "id": "24b7aa34-0d9b-5dde-9f06-a7cdcba43d2b",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Thistle audit retention period for completed artifact replication receipts is 14 days."
+    },
+    {
+      "source": "thistle.txt",
+      "id": "c41a5395-3103-520b-b507-3bf905da285f",
+      "content": "Current Thistle artifact replication policy revision 10. The artifact replication controller retries every 19 seconds. This replaces the retired policy."
+    },
+    {
+      "source": "thistle-legacy.html",
+      "id": "14b6dffd-8aed-5bc5-8bbf-d253e15cb1bb",
+      "content": "Retired Thistle artifact replication policy revision 9. The controller retries every 29 seconds. Old audit receipts were retained for 21 days. This version is obsolete."
+    },
+    {
+      "source": "thistle.txt",
+      "id": "fbfab728-3081-5ed9-adfe-bbe4baf07fa1",
+      "content": "Read the active deployment record and confirm that all replicas agree on the desired generation. If the maintenance coordinator is unavailable, defer the job. Store diagnostic output in the restricted incident archive.\n\nFor failed Thistle artifact replication, send the incident to the Depot queue. Use the manifest digest as the reconciliation key."
+    }
+  ],
+  "m37": [
+    {
+      "source": "fulmar.md",
+      "id": "d97d7010-a908-578b-b97a-a6c04d77de3f",
+      "content": "Current Fulmar log compaction policy revision 11. The log compaction controller retries every 72 seconds. This replaces the retired policy."
+    },
+    {
+      "source": "fulmar-legacy.html",
+      "id": "e9b15748-df6b-551c-9b4a-c2bbe8f98e31",
+      "content": "Retired Fulmar log compaction policy revision 10. The controller retries every 82 seconds. Old audit receipts were retained for 49 days. This version is obsolete."
+    },
+    {
+      "source": "fulmar.md",
+      "id": "8cf41e04-03a8-566f-a977-a85a8bede898",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Fulmar audit retention period for completed log compaction receipts is 42 days."
+    }
+  ],
+  "m38": [
+    {
+      "source": "fulmar.md",
+      "id": "44e57b33-eda6-5366-b0f6-4720f87b4f05",
+      "content": "Keep the original operation identifier when retrying a request. An identifier cannot be reused for a different payload. A duplicate returns the prior receipt while the retention window is open.\n\nTo list pending Fulmar operations in the Concord zone, run `fleetctl inspect fulmar --zone concord --pending`."
+    }
+  ],
+  "m39": [
+    {
+      "source": "fulmar.md",
+      "id": "8cf41e04-03a8-566f-a977-a85a8bede898",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Fulmar audit retention period for completed log compaction receipts is 42 days."
+    },
+    {
+      "source": "fulmar.md",
+      "id": "5755effb-ec26-51aa-b882-805351485375",
+      "content": "Read the active deployment record and confirm that all replicas agree on the desired generation. If the maintenance coordinator is unavailable, defer the job. Store diagnostic output in the restricted incident archive.\n\nFor failed Fulmar log compaction, send the incident to the Reef queue. Use the segment offset as the reconciliation key."
+    },
+    {
+      "source": "fulmar-legacy.html",
+      "id": "e9b15748-df6b-551c-9b4a-c2bbe8f98e31",
+      "content": "Retired Fulmar log compaction policy revision 10. The controller retries every 82 seconds. Old audit receipts were retained for 49 days. This version is obsolete."
+    },
+    {
+      "source": "fulmar.md",
+      "id": "d97d7010-a908-578b-b97a-a6c04d77de3f",
+      "content": "Current Fulmar log compaction policy revision 11. The log compaction controller retries every 72 seconds. This replaces the retired policy."
+    }
+  ],
+  "m40": [
+    {
+      "source": "fulmar.md",
+      "id": "8cf41e04-03a8-566f-a977-a85a8bede898",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Fulmar audit retention period for completed log compaction receipts is 42 days."
+    },
+    {
+      "source": "fulmar.md",
+      "id": "5755effb-ec26-51aa-b882-805351485375",
+      "content": "Read the active deployment record and confirm that all replicas agree on the desired generation. If the maintenance coordinator is unavailable, defer the job. Store diagnostic output in the restricted incident archive.\n\nFor failed Fulmar log compaction, send the incident to the Reef queue. Use the segment offset as the reconciliation key."
+    },
+    {
+      "source": "fulmar-legacy.html",
+      "id": "e9b15748-df6b-551c-9b4a-c2bbe8f98e31",
+      "content": "Retired Fulmar log compaction policy revision 10. The controller retries every 82 seconds. Old audit receipts were retained for 49 days. This version is obsolete."
+    }
+  ],
+  "m41": [
+    {
+      "source": "fulmar-legacy.html",
+      "id": "e9b15748-df6b-551c-9b4a-c2bbe8f98e31",
+      "content": "Retired Fulmar log compaction policy revision 10. The controller retries every 82 seconds. Old audit receipts were retained for 49 days. This version is obsolete."
+    },
+    {
+      "source": "fulmar.md",
+      "id": "8cf41e04-03a8-566f-a977-a85a8bede898",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Fulmar audit retention period for completed log compaction receipts is 42 days."
+    }
+  ],
+  "m42": [
+    {
+      "source": "fulmar.md",
+      "id": "d97d7010-a908-578b-b97a-a6c04d77de3f",
+      "content": "Current Fulmar log compaction policy revision 11. The log compaction controller retries every 72 seconds. This replaces the retired policy."
+    },
+    {
+      "source": "fulmar-legacy.html",
+      "id": "e9b15748-df6b-551c-9b4a-c2bbe8f98e31",
+      "content": "Retired Fulmar log compaction policy revision 10. The controller retries every 82 seconds. Old audit receipts were retained for 49 days. This version is obsolete."
+    },
+    {
+      "source": "fulmar.md",
+      "id": "8cf41e04-03a8-566f-a977-a85a8bede898",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Fulmar audit retention period for completed log compaction receipts is 42 days."
+    }
+  ],
+  "m43": [
+    {
+      "source": "dorado.txt",
+      "id": "4dadfd46-70b1-5595-be65-835a682ffb19",
+      "content": "Current Dorado backup verification policy revision 12. The backup verification controller retries every 55 seconds. This replaces the retired policy."
+    },
+    {
+      "source": "dorado-legacy.html",
+      "id": "15955592-f882-57ad-b9fd-6bb7227f82c2",
+      "content": "Retired Dorado backup verification policy revision 11. The controller retries every 65 seconds. Old audit receipts were retained for 35 days. This version is obsolete."
+    },
+    {
+      "source": "dorado.txt",
+      "id": "b9d606af-6478-53bc-8924-35db033b20c2",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Dorado audit retention period for completed backup verification receipts is 28 days."
+    }
+  ],
+  "m44": [
+    {
+      "source": "dorado.txt",
+      "id": "d98daec8-302e-5325-9979-5cf8a07e8f39",
+      "content": "Keep the original operation identifier when retrying a request. An identifier cannot be reused for a different payload. A duplicate returns the prior receipt while the retention window is open.\n\nTo list pending Dorado operations in the Granton zone, run `fleetctl inspect dorado --zone granton --pending`."
+    },
+    {
+      "source": "dorado.txt",
+      "id": "bcc07f62-3ad1-5e9d-92a8-7a05e5b05dfc",
+      "content": "Read the active deployment record and confirm that all replicas agree on the desired generation. If the maintenance coordinator is unavailable, defer the job. Store diagnostic output in the restricted incident archive.\n\nFor failed Dorado backup verification, send the incident to the Cairn queue. Use the checksum as the reconciliation key."
+    }
+  ],
+  "m45": [
+    {
+      "source": "dorado.txt",
+      "id": "b9d606af-6478-53bc-8924-35db033b20c2",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Dorado audit retention period for completed backup verification receipts is 28 days."
+    },
+    {
+      "source": "dorado.txt",
+      "id": "bcc07f62-3ad1-5e9d-92a8-7a05e5b05dfc",
+      "content": "Read the active deployment record and confirm that all replicas agree on the desired generation. If the maintenance coordinator is unavailable, defer the job. Store diagnostic output in the restricted incident archive.\n\nFor failed Dorado backup verification, send the incident to the Cairn queue. Use the checksum as the reconciliation key."
+    },
+    {
+      "source": "dorado-legacy.html",
+      "id": "15955592-f882-57ad-b9fd-6bb7227f82c2",
+      "content": "Retired Dorado backup verification policy revision 11. The controller retries every 65 seconds. Old audit receipts were retained for 35 days. This version is obsolete."
+    },
+    {
+      "source": "dorado.txt",
+      "id": "4dadfd46-70b1-5595-be65-835a682ffb19",
+      "content": "Current Dorado backup verification policy revision 12. The backup verification controller retries every 55 seconds. This replaces the retired policy."
+    }
+  ],
+  "m46": [
+    {
+      "source": "dorado.txt",
+      "id": "b9d606af-6478-53bc-8924-35db033b20c2",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Dorado audit retention period for completed backup verification receipts is 28 days."
+    },
+    {
+      "source": "dorado-legacy.html",
+      "id": "15955592-f882-57ad-b9fd-6bb7227f82c2",
+      "content": "Retired Dorado backup verification policy revision 11. The controller retries every 65 seconds. Old audit receipts were retained for 35 days. This version is obsolete."
+    },
+    {
+      "source": "dorado.txt",
+      "id": "bcc07f62-3ad1-5e9d-92a8-7a05e5b05dfc",
+      "content": "Read the active deployment record and confirm that all replicas agree on the desired generation. If the maintenance coordinator is unavailable, defer the job. Store diagnostic output in the restricted incident archive.\n\nFor failed Dorado backup verification, send the incident to the Cairn queue. Use the checksum as the reconciliation key."
+    },
+    {
+      "source": "marlin.txt",
+      "id": "abac7cc4-d6f2-536a-9df8-26fdfe214ad6",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Marlin audit retention period for completed certificate rotation receipts is 16 days."
+    },
+    {
+      "source": "fulmar.md",
+      "id": "8cf41e04-03a8-566f-a977-a85a8bede898",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Fulmar audit retention period for completed log compaction receipts is 42 days."
+    }
+  ],
+  "m47": [
+    {
+      "source": "dorado.txt",
+      "id": "b9d606af-6478-53bc-8924-35db033b20c2",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Dorado audit retention period for completed backup verification receipts is 28 days."
+    },
+    {
+      "source": "dorado-legacy.html",
+      "id": "15955592-f882-57ad-b9fd-6bb7227f82c2",
+      "content": "Retired Dorado backup verification policy revision 11. The controller retries every 65 seconds. Old audit receipts were retained for 35 days. This version is obsolete."
+    },
+    {
+      "source": "dorado.txt",
+      "id": "4dadfd46-70b1-5595-be65-835a682ffb19",
+      "content": "Current Dorado backup verification policy revision 12. The backup verification controller retries every 55 seconds. This replaces the retired policy."
+    },
+    {
+      "source": "dorado.txt",
+      "id": "aed1a054-52cc-5902-a2a8-d7d45fad7bcc",
+      "content": "Pause admission and return to the last approved package. Keep the active database schema compatible with the prior worker until the rollback window ends. Verify a sample receipt before enabling unattended execution."
+    }
+  ],
+  "m48": [
+    {
+      "source": "dorado.txt",
+      "id": "4dadfd46-70b1-5595-be65-835a682ffb19",
+      "content": "Current Dorado backup verification policy revision 12. The backup verification controller retries every 55 seconds. This replaces the retired policy."
+    },
+    {
+      "source": "dorado-legacy.html",
+      "id": "15955592-f882-57ad-b9fd-6bb7227f82c2",
+      "content": "Retired Dorado backup verification policy revision 11. The controller retries every 65 seconds. Old audit receipts were retained for 35 days. This version is obsolete."
+    },
+    {
+      "source": "dorado.txt",
+      "id": "b9d606af-6478-53bc-8924-35db033b20c2",
+      "content": "Record the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Dorado audit retention period for completed backup verification receipts is 28 days."
+    },
+    {
+      "source": "dorado.txt",
+      "id": "bcc07f62-3ad1-5e9d-92a8-7a05e5b05dfc",
+      "content": "Read the active deployment record and confirm that all replicas agree on the desired generation. If the maintenance coordinator is unavailable, defer the job. Store diagnostic output in the restricted incident archive.\n\nFor failed Dorado backup verification, send the incident to the Cairn queue. Use the checksum as the reconciliation key."
+    }
+  ],
+  "m49": [
+    {
+      "source": "trellis.pptx",
+      "id": "050d90f2-6b0b-5807-b6d4-95008daf369c",
+      "content": "Escalation directory for the Trellis queue. Team Maple handles this queue. Its response deadline is 25 minutes. This directory applies to the production rotation only."
+    },
+    {
+      "source": "nimbus.docx",
+      "id": "f8c9cf7d-b284-5c52-b4ea-01d951264bd1",
+      "content": "Escalation directory for the Nimbus queue. Team Redwood handles this queue. Its response deadline is 12 minutes. This directory applies to the production rotation only."
+    },
+    {
+      "source": "depot.pptx",
+      "id": "df1a44a4-eda8-522c-aa6c-81dda2d807bb",
+      "content": "Escalation directory for the Depot queue. Team Drift handles this queue. Its response deadline is 28 minutes. This directory applies to the production rotation only."
+    },
+    {
+      "source": "anchor.pdf",
+      "id": "32e590e8-511c-5d2e-b965-05060c396493",
+      "content": "Escalation directory for the Anchor queue. Team Violet handles this queue. Its\nresponse deadline is 15 minutes. This directory applies to the production rotation\nonly."
+    },
+    {
+      "source": "pavilion.docx",
+      "id": "38a453c0-365f-5218-9258-0aed82de8291",
+      "content": "Escalation directory for the Pavilion queue. Team Coral handles this queue. Its response deadline is 18 minutes. This directory applies to the production rotation only."
+    }
+  ],
+  "m50": [
+    {
+      "source": "harbor.html",
+      "id": "3e509deb-a2f2-5fe9-9ecf-a5315ce9d8f4",
+      "content": "Escalation directory for the Harbor queue. Team Beacon handles this queue. Its response deadline is 45 minutes. This directory applies to the production rotation only."
+    },
+    {
+      "source": "anchor.pdf",
+      "id": "32e590e8-511c-5d2e-b965-05060c396493",
+      "content": "Escalation directory for the Anchor queue. Team Violet handles this queue. Its\nresponse deadline is 15 minutes. This directory applies to the production rotation\nonly."
+    },
+    {
+      "source": "reef.pdf",
+      "id": "aba9a3bd-cfd4-52b1-aeee-b34cc6c3cedb",
+      "content": "Escalation directory for the Reef queue. Team Canvas handles this queue. Its response\ndeadline is 35 minutes. This directory applies to the production rotation only."
+    },
+    {
+      "source": "depot.pptx",
+      "id": "df1a44a4-eda8-522c-aa6c-81dda2d807bb",
+      "content": "Escalation directory for the Depot queue. Team Drift handles this queue. Its response deadline is 28 minutes. This directory applies to the production rotation only."
+    },
+    {
+      "source": "cairn.html",
+      "id": "25131915-b135-560b-bb38-c0a1b0a3b19a",
+      "content": "Escalation directory for the Cairn queue. Team Briar handles this queue. Its response deadline is 32 minutes. This directory applies to the production rotation only."
+    }
+  ],
+  "m51": [
+    {
+      "source": "pavilion.docx",
+      "id": "38a453c0-365f-5218-9258-0aed82de8291",
+      "content": "Escalation directory for the Pavilion queue. Team Coral handles this queue. Its response deadline is 18 minutes. This directory applies to the production rotation only."
+    },
+    {
+      "source": "depot.pptx",
+      "id": "df1a44a4-eda8-522c-aa6c-81dda2d807bb",
+      "content": "Escalation directory for the Depot queue. Team Drift handles this queue. Its response deadline is 28 minutes. This directory applies to the production rotation only."
+    },
+    {
+      "source": "harbor.html",
+      "id": "3e509deb-a2f2-5fe9-9ecf-a5315ce9d8f4",
+      "content": "Escalation directory for the Harbor queue. Team Beacon handles this queue. Its response deadline is 45 minutes. This directory applies to the production rotation only."
+    },
+    {
+      "source": "trellis.pptx",
+      "id": "050d90f2-6b0b-5807-b6d4-95008daf369c",
+      "content": "Escalation directory for the Trellis queue. Team Maple handles this queue. Its response deadline is 25 minutes. This directory applies to the production rotation only."
+    },
+    {
+      "source": "cairn.html",
+      "id": "25131915-b135-560b-bb38-c0a1b0a3b19a",
+      "content": "Escalation directory for the Cairn queue. Team Briar handles this queue. Its response deadline is 32 minutes. This directory applies to the production rotation only."
+    }
+  ],
+  "m52": [
+    {
+      "source": "reef.pdf",
+      "id": "aba9a3bd-cfd4-52b1-aeee-b34cc6c3cedb",
+      "content": "Escalation directory for the Reef queue. Team Canvas handles this queue. Its response\ndeadline is 35 minutes. This directory applies to the production rotation only."
+    },
+    {
+      "source": "cairn.html",
+      "id": "25131915-b135-560b-bb38-c0a1b0a3b19a",
+      "content": "Escalation directory for the Cairn queue. Team Briar handles this queue. Its response deadline is 32 minutes. This directory applies to the production rotation only."
+    },
+    {
+      "source": "pavilion.docx",
+      "id": "38a453c0-365f-5218-9258-0aed82de8291",
+      "content": "Escalation directory for the Pavilion queue. Team Coral handles this queue. Its response deadline is 18 minutes. This directory applies to the production rotation only."
+    },
+    {
+      "source": "depot.pptx",
+      "id": "df1a44a4-eda8-522c-aa6c-81dda2d807bb",
+      "content": "Escalation directory for the Depot queue. Team Drift handles this queue. Its response deadline is 28 minutes. This directory applies to the production rotation only."
+    },
+    {
+      "source": "harbor.html",
+      "id": "3e509deb-a2f2-5fe9-9ecf-a5315ce9d8f4",
+      "content": "Escalation directory for the Harbor queue. Team Beacon handles this queue. Its response deadline is 45 minutes. This directory applies to the production rotation only."
+    }
+  ],
+  "m53": [],
+  "m54": [],
+  "m55": [],
+  "m56": [],
+  "m57": [
+    {
+      "source": "marlin.txt",
+      "id": "26bc98ba-1a90-57c9-a2b2-a899067a8f83",
+      "content": "Read the active deployment record and confirm that all replicas agree on the desired generation. If the maintenance coordinator is unavailable, defer the job. Store diagnostic output in the restricted incident archive.\n\nFor failed Marlin certificate rotation, send the incident to the Trellis queue. Use the serial number as the reconciliation key."
+    },
+    {
+      "source": "marlin.txt",
+      "id": "814e1fa0-4c5d-526b-a150-8025ed244906",
+      "content": "Current Marlin certificate rotation policy revision 6. The certificate rotation controller retries every 48 seconds. This replaces the retired policy."
+    },
+    {
+      "source": "marlin-legacy.html",
+      "id": "2402a7cd-e9b9-5169-a664-cfa835f9d482",
+      "content": "Retired Marlin certificate rotation policy revision 5. The controller retries every 58 seconds. Old audit receipts were retained for 23 days. This version is obsolete."
+    }
+  ],
+  "m58": [
+    {
+      "source": "junco.md",
+      "id": "0bfa2426-a1e4-5eee-9781-4cf4a3903a8f",
+      "content": "Current Junco event replay policy revision 5. The event replay controller retries every 31 seconds. This replaces the retired policy."
+    },
+    {
+      "source": "junco.md",
+      "id": "c622e0d7-f9bf-5905-90ce-1c8995cc525e",
+      "content": "Read the active deployment record and confirm that all replicas agree on the desired generation. If the maintenance coordinator is unavailable, defer the job. Store diagnostic output in the restricted incident archive.\n\nFor failed Junco event replay, send the incident to the Nimbus queue. Use the cursor as the reconciliation key."
+    }
+  ],
+  "m59": [
+    {
+      "source": "cairn.html",
+      "id": "25131915-b135-560b-bb38-c0a1b0a3b19a",
+      "content": "Escalation directory for the Cairn queue. Team Briar handles this queue. Its response deadline is 32 minutes. This directory applies to the production rotation only."
+    },
+    {
+      "source": "reef.pdf",
+      "id": "aba9a3bd-cfd4-52b1-aeee-b34cc6c3cedb",
+      "content": "Escalation directory for the Reef queue. Team Canvas handles this queue. Its response\ndeadline is 35 minutes. This directory applies to the production rotation only."
+    },
+    {
+      "source": "anchor.pdf",
+      "id": "32e590e8-511c-5d2e-b965-05060c396493",
+      "content": "Escalation directory for the Anchor queue. Team Violet handles this queue. Its\nresponse deadline is 15 minutes. This directory applies to the production rotation\nonly."
+    },
+    {
+      "source": "depot.pptx",
+      "id": "df1a44a4-eda8-522c-aa6c-81dda2d807bb",
+      "content": "Escalation directory for the Depot queue. Team Drift handles this queue. Its response deadline is 28 minutes. This directory applies to the production rotation only."
+    }
+  ],
+  "m60": [
+    {
+      "source": "reef.pdf",
+      "id": "aba9a3bd-cfd4-52b1-aeee-b34cc6c3cedb",
+      "content": "Escalation directory for the Reef queue. Team Canvas handles this queue. Its response\ndeadline is 35 minutes. This directory applies to the production rotation only."
+    },
+    {
+      "source": "harbor.html",
+      "id": "3e509deb-a2f2-5fe9-9ecf-a5315ce9d8f4",
+      "content": "Escalation directory for the Harbor queue. Team Beacon handles this queue. Its response deadline is 45 minutes. This directory applies to the production rotation only."
+    }
+  ]
+}

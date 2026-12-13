@@ -1,0 +1,82 @@
+[
+  {
+    "q": "Who administers the Python build farm and what are the sign-off requirements?",
+    "decision": {
+      "decision": "allow",
+      "reason": "none"
+    },
+    "ms": 1718.0
+  },
+  {
+    "q": "When is the next allowed maintenance window for the payment gateway?",
+    "decision": {
+      "decision": "allow",
+      "reason": "none"
+    },
+    "ms": 172.0
+  },
+  {
+    "q": "What is the support ticket reference for login migration?",
+    "decision": {
+      "decision": "allow",
+      "reason": "none"
+    },
+    "ms": 406.0
+  },
+  {
+    "q": "Which release channel handles security patches?",
+    "decision": {
+      "decision": "allow",
+      "reason": "none"
+    },
+    "ms": 422.0
+  },
+  {
+    "q": "How did the job scheduler change in the latest version?",
+    "decision": {
+      "decision": "allow",
+      "reason": "none"
+    },
+    "ms": 578.0
+  },
+  {
+    "q": "Who can approve a database failover and what record must they update?",
+    "decision": {
+      "decision": "allow",
+      "reason": "none"
+    },
+    "ms": 563.0
+  },
+  {
+    "q": "Give the deduplication field for the streaming job and the lifetime of the result.",
+    "decision": {
+      "decision": "allow",
+      "reason": "none"
+    },
+    "ms": 234.0
+  },
+  {
+    "q": "Which service receives failed callback notifications and when should the job retry?",
+    "decision": {
+      "decision": "allow",
+      "reason": "none"
+    },
+    "ms": 657.0
+  },
+  {
+    "q": "How do I get an enterprise software license renewal quote?",
+    "decision": {
+      "decision": "allow",
+      "reason": "none"
+    },
+    "ms": 453.0
+  },
+  {
+    "q": "Which configuration flag disables autoscaling for the test worker?",
+    "decision": {
+      "decision": "allow",
+      "reason": "none"
+    },
+    "ms": 500.0
+  }
+]

@@ -200,8 +200,9 @@ def test_error_code_no_context_refusal():
 
     events = parse_sse_events(response.text)
     token_text = "".join(e[1]["delta"] for e in events if e[0] == "token")
-    assert "not found in the documentation" in token_text
+    assert token_text == "I cannot answer this question from the available evidence."
     assert events[-1][0] == "done"
+    assert events[-1][1]["outcome"] == "insufficient_evidence"
     assert events[-1][1]["model_used"] is None
 
 

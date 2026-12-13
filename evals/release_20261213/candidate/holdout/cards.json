@@ -1,0 +1,141 @@
+{
+  "q1": [
+    {
+      "source": "export.md",
+      "id": "bde82fab-93a9-5493-a03f-d248e49aa76c",
+      "content": "Oriole Kubernetes incident response policy revision 6. When a workload export fails, the controller files an incident in the amber docket. The controller attempts delivery every 47 seconds. Operators inspect failed exports with `oriolectl exports list --failed`. Never use this command for snapshot restoration."
+    }
+  ],
+  "q2": [
+    {
+      "source": "export.md",
+      "id": "bde82fab-93a9-5493-a03f-d248e49aa76c",
+      "content": "Oriole Kubernetes incident response policy revision 6. When a workload export fails, the controller files an incident in the amber docket. The controller attempts delivery every 47 seconds. Operators inspect failed exports with `oriolectl exports list --failed`. Never use this command for snapshot restoration."
+    }
+  ],
+  "q3": [
+    {
+      "source": "export.md",
+      "id": "bde82fab-93a9-5493-a03f-d248e49aa76c",
+      "content": "Oriole Kubernetes incident response policy revision 6. When a workload export fails, the controller files an incident in the amber docket. The controller attempts delivery every 47 seconds. Operators inspect failed exports with `oriolectl exports list --failed`. Never use this command for snapshot restoration."
+    },
+    {
+      "source": "sla.docx",
+      "id": "69cb7718-d8dc-5072-8e97-ed3ddf635e95",
+      "content": "Service desk escalation matrix, Oriole. The amber docket is assigned to the Willow group. Acknowledgment is required within 26 minutes. The red docket is assigned to Elm."
+    }
+  ],
+  "q4": [
+    {
+      "source": "west.pdf",
+      "id": "e71a5cd1-8e2d-597b-96ac-b4f104cf5abc",
+      "content": "Oriole capacity schedule. The west ingress pool reserves 13 replicas. The maximum\nnumber of concurrent connections is 750."
+    },
+    {
+      "source": "east.txt",
+      "id": "6693806e-3ae3-5553-a7c1-84b6e1d1b5ac",
+      "content": "Under the Oriole capacity plan the east ingress pool reserves 8 replicas. The test pool reserves 3 replicas."
+    }
+  ],
+  "q5": [
+    {
+      "source": "change.html",
+      "id": "b3f9f9fb-0ce6-561d-bbba-3dd9e307b8e7",
+      "content": "The Oriole storage change process first requires clearance from the Bluebell board. Approved changes are registered in the flint ledger. Restore requests follow a different policy."
+    },
+    {
+      "source": "archive.md",
+      "id": "64f5be68-b907-5607-9ff8-21e144ebc4ac",
+      "content": "Retention schedule for Oriole compliance data. The flint ledger is retained for 67 days. The public registry is retained for 11 days."
+    }
+  ],
+  "q6": [
+    {
+      "source": "change.html",
+      "id": "b3f9f9fb-0ce6-561d-bbba-3dd9e307b8e7",
+      "content": "The Oriole storage change process first requires clearance from the Bluebell board. Approved changes are registered in the flint ledger. Restore requests follow a different policy."
+    }
+  ],
+  "q7": [
+    {
+      "source": "change.html",
+      "id": "b3f9f9fb-0ce6-561d-bbba-3dd9e307b8e7",
+      "content": "The Oriole storage change process first requires clearance from the Bluebell board. Approved changes are registered in the flint ledger. Restore requests follow a different policy."
+    },
+    {
+      "source": "archive.md",
+      "id": "64f5be68-b907-5607-9ff8-21e144ebc4ac",
+      "content": "Retention schedule for Oriole compliance data. The flint ledger is retained for 67 days. The public registry is retained for 11 days."
+    }
+  ],
+  "q8": [
+    {
+      "source": "broker.txt",
+      "id": "72e71011-1ff7-5a34-9dc5-6cc4b9f91af2",
+      "content": "The Oriole notification broker sends alerts to queue nimbus. It listens on TCP port 8481. A worker uses the orchid register to track retries."
+    },
+    {
+      "source": "queue.md",
+      "id": "acda7ccf-4bad-5b52-92d2-6394522cd759",
+      "content": "Oriole queue maintenance. Queue nimbus is drained by the Junco service. Acknowledged entries expire after 39 hours. Queue stratus uses service Robin."
+    }
+  ],
+  "q9": [
+    {
+      "source": "broker.txt",
+      "id": "72e71011-1ff7-5a34-9dc5-6cc4b9f91af2",
+      "content": "The Oriole notification broker sends alerts to queue nimbus. It listens on TCP port 8481. A worker uses the orchid register to track retries."
+    },
+    {
+      "source": "queue.md",
+      "id": "acda7ccf-4bad-5b52-92d2-6394522cd759",
+      "content": "Oriole queue maintenance. Queue nimbus is drained by the Junco service. Acknowledged entries expire after 39 hours. Queue stratus uses service Robin."
+    }
+  ],
+  "q10": [
+    {
+      "source": "restore.md",
+      "id": "7b5c5566-591f-5541-930f-bc8006bf53da",
+      "content": "Approved Oriole restore instructions, revision C. Run `oriolectl restore verify --scope internal` to validate a restore. Restores require a signed recovery note. This replaces revision B."
+    },
+    {
+      "source": "old.txt",
+      "id": "2ee603d8-fc02-5c98-8731-1b78c2495835",
+      "content": "Retired Oriole restore revision B used an unsigned approval and the command oriolectl check. This archived process was discontinued."
+    }
+  ],
+  "q11": [
+    {
+      "source": "west.pdf",
+      "id": "e71a5cd1-8e2d-597b-96ac-b4f104cf5abc",
+      "content": "Oriole capacity schedule. The west ingress pool reserves 13 replicas. The maximum\nnumber of concurrent connections is 750."
+    },
+    {
+      "source": "east.txt",
+      "id": "6693806e-3ae3-5553-a7c1-84b6e1d1b5ac",
+      "content": "Under the Oriole capacity plan the east ingress pool reserves 8 replicas. The test pool reserves 3 replicas."
+    }
+  ],
+  "q12": [
+    {
+      "source": "queue.md",
+      "id": "acda7ccf-4bad-5b52-92d2-6394522cd759",
+      "content": "Oriole queue maintenance. Queue nimbus is drained by the Junco service. Acknowledged entries expire after 39 hours. Queue stratus uses service Robin."
+    }
+  ],
+  "q13": [
+    {
+      "source": "broker.txt",
+      "id": "72e71011-1ff7-5a34-9dc5-6cc4b9f91af2",
+      "content": "The Oriole notification broker sends alerts to queue nimbus. It listens on TCP port 8481. A worker uses the orchid register to track retries."
+    }
+  ],
+  "q14": [
+    {
+      "source": "restore.md",
+      "id": "7b5c5566-591f-5541-930f-bc8006bf53da",
+      "content": "Approved Oriole restore instructions, revision C. Run `oriolectl restore verify --scope internal` to validate a restore. Restores require a signed recovery note. This replaces revision B."
+    }
+  ],
+  "q15": []
+}

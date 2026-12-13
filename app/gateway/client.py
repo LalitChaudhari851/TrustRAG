@@ -1,6 +1,7 @@
 """Direct Groq generation through the in-process LiteLLM SDK."""
 import os
 import re
+import time
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from typing import Optional
@@ -14,7 +15,7 @@ from langchain_core.messages import AIMessage
 from langchain_core.runnables import RunnableLambda
 from tenacity import (
     AsyncRetrying, Retrying, RetryCallState, retry_if_exception,
-    stop_after_attempt, wait_random_exponential,
+    stop_after_attempt, stop_before_delay, wait_random_exponential,
 )
 
 from app.config import settings
@@ -101,7 +102,7 @@ def is_retryable_exception(exc: Exception) -> bool:
     if isinstance(exc, (litellm.APIConnectionError, litellm.Timeout)):
         return True
     if isinstance(status_code, int):
-        return status_code in (408, 429, 502, 503, 504)
+        return status_code in (408, 429, 500, 502, 503, 504)
     if any(term in msg for term in ("400", "401", "403", "404", "invalid_api_key", "model_not_found")):
         return False
     if isinstance(exc, (TimeoutError, ConnectionError)):
@@ -138,7 +139,8 @@ def log_retry_attempt(retry_state: RetryCallState):
 
 
 def _retry_options():
-    return dict(stop=stop_after_attempt(max(1, min(settings.LLM_MAX_RETRIES, 8))),
+    return dict(stop=stop_after_attempt(max(1, min(settings.LLM_MAX_RETRIES, 8))) |
+                     stop_before_delay(settings.PROVIDER_TIMEOUT_SECONDS),
                 wait=tenacity_wait_with_retry_after, retry=retry_if_exception(is_retryable_exception),
                 before_sleep=log_retry_attempt, reraise=True)
 
@@ -150,13 +152,16 @@ def _models():
     return list(dict.fromkeys(names))
 
 
-def _params(model, messages, *, temperature=0, max_tokens=400, stream=False, response_format=None):
+def _params(model, messages, *, deadline, temperature=0, max_tokens=400, stream=False, response_format=None):
     if not settings.GROQ_API_KEY:
         raise RuntimeError("Groq credentials are missing")
+    remaining = deadline - time.monotonic()
+    if remaining <= 0:
+        raise TimeoutError("Generation budget exhausted")
     params = dict(model="groq/" + model, api_key=settings.GROQ_API_KEY,
                   api_base="https://api.groq.com/openai/v1", messages=messages,
                   temperature=temperature, max_tokens=max_tokens, stream=stream,
-                  timeout=30.0, num_retries=0, max_retries=0)
+                  timeout=remaining, num_retries=0, max_retries=0)
     if stream:
         params["stream_options"] = {"include_usage": True}
     if response_format is not None:
@@ -165,7 +170,7 @@ def _params(model, messages, *, temperature=0, max_tokens=400, stream=False, res
 
 
 def _next_model(index, models, exc):
-    if getattr(exc, "status_code", None) in (502, 503, 504):
+    if getattr(exc, "status_code", None) in (500, 502, 503, 504):
         return min(index + 1, len(models) - 1)
     return index
 
@@ -176,6 +181,8 @@ def _validate_response(response):
     content = getattr(message, "content", None)
     if not isinstance(content, str) or not content.strip():
         raise ValueError("Provider returned an empty completion")
+    if getattr(choices[0], "finish_reason", None) in ("length", "content_filter"):
+        raise RuntimeError("Incomplete provider completion")
     return response
 
 
@@ -183,7 +190,7 @@ def _checked_stream(chunks):
     finished = False
     try:
         for chunk in chunks:
-            finished |= any(c.finish_reason is not None for c in chunk.choices)
+            finished |= any(c.finish_reason == "stop" for c in chunk.choices)
             yield chunk
         if not finished:
             raise RuntimeError("Provider stream ended before its finish marker")
@@ -195,7 +202,7 @@ async def _checked_async_stream(chunks):
     finished = False
     try:
         async for chunk in chunks:
-            finished |= any(c.finish_reason is not None for c in chunk.choices)
+            finished |= any(c.finish_reason == "stop" for c in chunk.choices)
             yield chunk
         if not finished:
             raise RuntimeError("Provider stream ended before its finish marker")
@@ -221,13 +228,14 @@ async def _replay_first_async(first, chunks):
 
 
 def execute_gateway_chat(**params):
+    deadline = time.monotonic() + settings.PROVIDER_TIMEOUT_SECONDS
     models = _models()
     index = 0
     for attempt in Retrying(**_retry_options()):
         with attempt:
             logfire.info("Groq completion attempt", model=models[index], attempt=attempt.retry_state.attempt_number)
             try:
-                response = litellm.completion(**_params(models[index], **params))
+                response = litellm.completion(**_params(models[index], deadline=deadline, **params))
                 if params.get("stream"):
                     # The SDK can defer network I/O until the first read.
                     chunks = _checked_stream(response)
@@ -239,13 +247,14 @@ def execute_gateway_chat(**params):
 
 
 async def aexecute_gateway_chat(**params):
+    deadline = time.monotonic() + settings.PROVIDER_TIMEOUT_SECONDS
     models = _models()
     index = 0
     async for attempt in AsyncRetrying(**_retry_options()):
         with attempt:
             logfire.info("Async Groq completion attempt", model=models[index], attempt=attempt.retry_state.attempt_number)
             try:
-                response = await litellm.acompletion(**_params(models[index], **params))
+                response = await litellm.acompletion(**_params(models[index], deadline=deadline, **params))
                 if params.get("stream"):
                     chunks = _checked_async_stream(response)
                     return _replay_first_async(await anext(chunks), chunks)

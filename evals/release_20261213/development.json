@@ -1,0 +1,92 @@
+[
+  {
+    "q": "Which project owns the cache and what is its purge interval?",
+    "primary": "Vega project owns the cache.",
+    "other": "The cache purge interval is 19 minutes.",
+    "same_source": true,
+    "needed": true,
+    "baseline": false,
+    "candidate": true
+  },
+  {
+    "q": "Compare syncLimit and batchLimit on Orion.",
+    "primary": "Orion syncLimit is 6.",
+    "other": "Orion batchLimit is 2.",
+    "same_source": true,
+    "needed": true,
+    "baseline": false,
+    "candidate": true
+  },
+  {
+    "q": "Which group maintains the red portal?",
+    "primary": "The red portal forwards notices to Golden Orchard.",
+    "other": "Golden Orchard is maintained by Drift.",
+    "same_source": false,
+    "needed": true,
+    "baseline": true,
+    "candidate": true
+  },
+  {
+    "q": "What does the current payroll export schedule require?",
+    "primary": "Retired payroll export schedule requires nightly approval.",
+    "other": "Approved current payroll export schedule requires approval twice daily.",
+    "same_source": false,
+    "needed": true,
+    "baseline": false,
+    "candidate": true
+  },
+  {
+    "q": "Which log format applies to the latest Summit collector?",
+    "primary": "Summit collector log format is discussed elsewhere.",
+    "other": "Active Summit collector revision D uses JSON log format.",
+    "same_source": true,
+    "needed": true,
+    "baseline": false,
+    "candidate": true
+  },
+  {
+    "q": "How many active folders does Delta support?",
+    "primary": "Delta supports 19 active folders.",
+    "other": "Delta support policy explains how many staff answer calls.",
+    "same_source": false,
+    "needed": false,
+    "baseline": true,
+    "candidate": false
+  },
+  {
+    "q": "Which service handles the Atlas alert?",
+    "primary": "The Atlas alert is handled by Spring.",
+    "other": "A service bulletin for Atlas clients.",
+    "same_source": false,
+    "needed": false,
+    "baseline": true,
+    "candidate": false
+  },
+  {
+    "q": "What is the current Green scheduler quota?",
+    "primary": "Current Green scheduler quota is 10.",
+    "other": "Retired Green scheduler quota is 5.",
+    "same_source": false,
+    "needed": false,
+    "baseline": false,
+    "candidate": false
+  },
+  {
+    "q": "Who owns the Orion service?",
+    "primary": "Orion service is owned by Gale.",
+    "other": "Orion service uses queues.",
+    "same_source": false,
+    "needed": false,
+    "baseline": false,
+    "candidate": false
+  },
+  {
+    "q": "How long does an export to Pacific take?",
+    "primary": "An export to Pacific takes two days.",
+    "other": "Pacific export format is JSON.",
+    "same_source": false,
+    "needed": false,
+    "baseline": false,
+    "candidate": false
+  }
+]

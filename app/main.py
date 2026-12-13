@@ -217,9 +217,10 @@ def query(
     user_id = get_current_user(request, response)
     q = payload.q
     thread_id = payload.thread_id or str(uuid.uuid4())
-    trace_req = payload.return_trace or request.headers.get("x-eval-trace", "").lower() == "true"
+    trace_req = settings.ENABLE_EVAL_TRACE and (
+        payload.return_trace or request.headers.get("x-eval-trace", "").lower() == "true")
     try:
-        return execute_rag_pipeline(
+        result = execute_rag_pipeline(
             q=q,
             thread_id=thread_id,
             user_id=user_id,
@@ -231,6 +232,9 @@ def query(
             reranker_min_score=payload.reranker_min_score if payload.reranker_min_score is not None else x_reranker_min_score,
             candidate_limit=payload.candidate_limit if payload.candidate_limit is not None else x_candidate_limit,
         )
+        logfire.info("Query finished", outcome=result["outcome"])
+        response.headers["Cache-Control"] = "no-store"
+        return result
     except GuardUnavailable:
         logfire.error("Safety service unavailable")
         raise HTTPException(503, detail={"code": "guard_unavailable", "retryable": True}) from None

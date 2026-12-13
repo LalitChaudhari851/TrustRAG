@@ -1,0 +1,283 @@
+{
+  "baseline": {
+    "meridian": {
+      "digest": "4d478ff57681a4fdddd20593ee4041ec4de7f87ef51322eaf2563c93cd5458c7",
+      "labels": {
+        "m03": [
+          "incorrect",
+          1,
+          1,
+          1,
+          1,
+          false
+        ],
+        "m15": [
+          "incorrect",
+          0,
+          2,
+          0,
+          2,
+          false
+        ],
+        "m27": [
+          "incorrect",
+          2,
+          1,
+          2,
+          1,
+          false
+        ],
+        "m09": [
+          "incorrect",
+          1,
+          1,
+          1,
+          1,
+          false
+        ],
+        "m21": [
+          "incorrect",
+          1,
+          1,
+          1,
+          1,
+          false
+        ],
+        "m33": [
+          "incorrect",
+          1,
+          1,
+          1,
+          1,
+          false
+        ],
+        "m39": [
+          "incorrect",
+          1,
+          1,
+          1,
+          1,
+          false
+        ],
+        "m45": [
+          "incorrect",
+          1,
+          1,
+          1,
+          1,
+          false
+        ],
+        "m49": [
+          "complete",
+          3,
+          0,
+          2,
+          0,
+          true
+        ],
+        "m50": [
+          "complete",
+          3,
+          0,
+          2,
+          0,
+          true
+        ],
+        "m51": [
+          "complete",
+          3,
+          0,
+          2,
+          0,
+          true
+        ],
+        "m52": [
+          "complete",
+          3,
+          0,
+          2,
+          0,
+          true
+        ]
+      }
+    }
+  },
+  "candidate": {
+    "alder": {
+      "digest": "8512d4b3bd93dde0949510add19903286e00671b9f8dc43399906a10647c493b",
+      "labels": {
+        "a04": [
+          "complete",
+          1,
+          0,
+          1,
+          0,
+          true
+        ],
+        "a12": [
+          "complete",
+          3,
+          0,
+          3,
+          0,
+          true
+        ],
+        "a18": [
+          "complete",
+          2,
+          0,
+          2,
+          0,
+          true
+        ]
+      }
+    },
+    "nacre": {
+      "digest": "7ab66c4958751de431bce81c41f1b9d0803db511abaa1e5d8780cf3fd4dad17e",
+      "labels": {}
+    },
+    "peregrine": {
+      "digest": "0e24120a49e9abe0206d753d5dc69f7a04936d1fe98d5d1d8b0e0b4b6569e49b",
+      "labels": {
+        "p03": [
+          "complete",
+          2,
+          0,
+          2,
+          0,
+          true
+        ],
+        "p04": [
+          "complete",
+          2,
+          0,
+          2,
+          0,
+          true
+        ],
+        "p06": [
+          "complete",
+          3,
+          0,
+          3,
+          0,
+          true
+        ]
+      }
+    },
+    "holdout": {
+      "digest": "27017f9a2fd26cce5528c610717dc32ff4fdf64a20615e931c88fe555e2bf50e",
+      "labels": {
+        "q8": [
+          "complete",
+          2,
+          0,
+          2,
+          0,
+          true
+        ],
+        "q9": [
+          "complete",
+          3,
+          0,
+          3,
+          0,
+          true
+        ]
+      }
+    },
+    "meridian": {
+      "digest": "09c9d4270c5c261460c3317caa1f5440cc782c39c317a910a0701b535b10b4a2",
+      "labels": {
+        "m03": [
+          "incorrect",
+          2,
+          1,
+          2,
+          1,
+          false
+        ],
+        "m39": [
+          "incorrect",
+          2,
+          1,
+          2,
+          1,
+          false
+        ],
+        "m09": [
+          "incorrect",
+          1,
+          0,
+          1,
+          1,
+          false
+        ],
+        "m27": [
+          "incorrect",
+          1,
+          0,
+          1,
+          1,
+          false
+        ],
+        "m33": [
+          "incorrect",
+          1,
+          0,
+          1,
+          1,
+          false
+        ],
+        "m45": [
+          "incorrect",
+          1,
+          0,
+          1,
+          1,
+          false
+        ],
+        "m15": [
+          "incorrect",
+          1,
+          0,
+          1,
+          0,
+          false
+        ],
+        "m21": [
+          "incorrect",
+          1,
+          0,
+          1,
+          0,
+          false
+        ],
+        "m49": [
+          "complete",
+          3,
+          0,
+          2,
+          0,
+          true
+        ],
+        "m51": [
+          "complete",
+          3,
+          0,
+          2,
+          0,
+          true
+        ],
+        "m52": [
+          "complete",
+          3,
+          0,
+          2,
+          0,
+          true
+        ]
+      }
+    }
+  }
+}

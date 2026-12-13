@@ -9,6 +9,13 @@ for prefix in ("LANGSMITH", "LANGCHAIN"):
     for field in ("INPUTS", "OUTPUTS"):
         os.environ.setdefault(f"{prefix}_HIDE_{field}", "true")
 
+def _timeout(name, default):
+    value = float(os.getenv(name, default))
+    if not 0 < value <= 120:
+        raise ValueError(f"{name} must be between 0 (exclusive) and 120 seconds")
+    return value
+
+
 class Settings:
     # --- GEMINI EMBEDDINGS ---
     EMBEDDING_BACKEND = os.getenv("EMBEDDING_BACKEND", "auto").lower()
@@ -49,6 +56,10 @@ class Settings:
     LLM_MAX_RETRIES = int(os.getenv("LLM_MAX_RETRIES", "3"))
     LLM_RETRY_MIN_WAIT = float(os.getenv("LLM_RETRY_MIN_WAIT", "2.0"))
     LLM_RETRY_MAX_WAIT = float(os.getenv("LLM_RETRY_MAX_WAIT", "10.0"))
+    PROVIDER_TIMEOUT_SECONDS = _timeout("PROVIDER_TIMEOUT_SECONDS", "12")
+    GUARD_TIMEOUT_SECONDS = _timeout("GUARD_TIMEOUT_SECONDS", "6")
+    ENABLE_EVAL_TRACE = os.getenv("ENABLE_EVAL_TRACE", "false").lower() == "true"
+    RATE_LIMIT_STORAGE_URI = os.getenv("RATE_LIMIT_STORAGE_URI") or None
 
     # --- PRODUCT & API LAYER ---
     AUTH_MODE = os.getenv("AUTH_MODE", "none").lower()  # none (local demo) | apikey

@@ -9,5 +9,6 @@ def rate_limit_key_func(request: Request) -> str:
 
 limiter = Limiter(
     key_func=rate_limit_key_func,
+    storage_uri=settings.RATE_LIMIT_STORAGE_URI,
     default_limits=[getattr(settings, "RATE_LIMIT_PER_MINUTE", "60/minute")]
 )
