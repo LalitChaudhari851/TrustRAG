@@ -1,0 +1,2853 @@
+{
+  "atlas": {
+    "identical_index": true,
+    "same_raw": 64,
+    "count": 64,
+    "changes": [
+      {
+        "id": "t03",
+        "route": "/query",
+        "before": "refusal",
+        "after": "complete",
+        "gain": true
+      },
+      {
+        "id": "t18",
+        "route": "/query",
+        "before": "refusal",
+        "after": "complete",
+        "gain": true
+      },
+      {
+        "id": "t33",
+        "route": "/query",
+        "before": "refusal",
+        "after": "complete",
+        "gain": true
+      },
+      {
+        "id": "t36",
+        "route": "/query",
+        "before": "wrong_reason",
+        "after": "abstain",
+        "gain": true
+      },
+      {
+        "id": "t48",
+        "route": "/query",
+        "before": "refusal",
+        "after": "complete",
+        "gain": true
+      },
+      {
+        "id": "t60",
+        "route": "/query",
+        "before": "service_error",
+        "after": "complete",
+        "gain": true
+      },
+      {
+        "id": "t61",
+        "route": "/query",
+        "before": "refusal",
+        "after": "complete",
+        "gain": true
+      },
+      {
+        "id": "t63",
+        "route": "/query",
+        "before": "partial",
+        "after": "complete",
+        "gain": true
+      }
+    ],
+    "details": {
+      "t01": {
+        "before": [
+          "praxis.txt",
+          "old-praxis.html",
+          "praxis.txt",
+          "praxis.txt"
+        ],
+        "after": [
+          "praxis.txt",
+          "praxis.txt",
+          "praxis.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "t02": {
+        "before": [
+          "praxis.txt",
+          "praxis.txt",
+          "old-praxis.html"
+        ],
+        "after": [
+          "praxis.txt",
+          "praxis.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          2
+        ]
+      },
+      "t03": {
+        "before": [
+          "praxis.txt",
+          "praxis.txt"
+        ],
+        "after": [
+          "praxis.txt",
+          "registry-137.html",
+          "praxis.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1,
+          7
+        ]
+      },
+      "t04": {
+        "before": [
+          "praxis.txt"
+        ],
+        "after": [
+          "praxis.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          2
+        ]
+      },
+      "t05": {
+        "before": [
+          "praxis.txt",
+          "praxis.txt",
+          "praxis.txt",
+          "praxis.txt",
+          "old-praxis.html"
+        ],
+        "after": [
+          "praxis.txt",
+          "praxis.txt",
+          "praxis.txt",
+          "praxis.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "t06": {
+        "before": [
+          "praxis.txt",
+          "old-praxis.html",
+          "praxis.txt"
+        ],
+        "after": [
+          "praxis.txt",
+          "praxis.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": []
+      },
+      "t07": {
+        "before": [
+          "praxis.txt"
+        ],
+        "after": [
+          "praxis.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "t08": {
+        "before": [
+          "fjord.md",
+          "old-fjord.html",
+          "fjord.md",
+          "fjord.md",
+          "fjord.md"
+        ],
+        "after": [
+          "fjord.md",
+          "fjord.md",
+          "fjord.md",
+          "fjord.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "t09": {
+        "before": [
+          "fjord.md",
+          "fjord.md",
+          "old-fjord.html"
+        ],
+        "after": [
+          "fjord.md",
+          "fjord.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          2
+        ]
+      },
+      "t10": {
+        "before": [
+          "fjord.md",
+          "registry-156.pdf"
+        ],
+        "after": [
+          "fjord.md",
+          "registry-156.pdf"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1,
+          2
+        ]
+      },
+      "t11": {
+        "before": [
+          "fjord.md"
+        ],
+        "after": [
+          "fjord.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "t12": {
+        "before": [
+          "fjord.md",
+          "fjord.md",
+          "fjord.md",
+          "fjord.md",
+          "old-fjord.html"
+        ],
+        "after": [
+          "fjord.md",
+          "fjord.md",
+          "fjord.md",
+          "fjord.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "t13": {
+        "before": [
+          "fjord.md",
+          "old-fjord.html"
+        ],
+        "after": [
+          "fjord.md"
+        ],
+        "same_raw": true,
+        "expected_positions": []
+      },
+      "t14": {
+        "before": [
+          "fjord.md"
+        ],
+        "after": [
+          "fjord.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "t15": {
+        "before": [
+          "fjord.md",
+          "praxis.txt",
+          "old-fjord.html",
+          "old-praxis.html"
+        ],
+        "after": [
+          "fjord.md",
+          "praxis.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          2,
+          1
+        ]
+      },
+      "t16": {
+        "before": [
+          "lattice.txt",
+          "old-lattice.html",
+          "lattice.txt",
+          "lattice.txt"
+        ],
+        "after": [
+          "lattice.txt",
+          "lattice.txt",
+          "lattice.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "t17": {
+        "before": [
+          "lattice.txt",
+          "old-lattice.html",
+          "lattice.txt"
+        ],
+        "after": [
+          "lattice.txt",
+          "lattice.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "t18": {
+        "before": [
+          "lattice.txt",
+          "lattice.txt",
+          "lattice.txt",
+          "old-lattice.html",
+          "registry-270.docx"
+        ],
+        "after": [
+          "lattice.txt",
+          "lattice.txt",
+          "registry-175.pptx",
+          "lattice.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1,
+          6
+        ]
+      },
+      "t19": {
+        "before": [
+          "lattice.txt"
+        ],
+        "after": [
+          "lattice.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "t20": {
+        "before": [
+          "lattice.txt",
+          "lattice.txt",
+          "old-lattice.html",
+          "lattice.txt",
+          "lattice.txt"
+        ],
+        "after": [
+          "lattice.txt",
+          "lattice.txt",
+          "lattice.txt",
+          "lattice.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "t21": {
+        "before": [
+          "lattice.txt",
+          "old-lattice.html",
+          "lattice.txt",
+          "lattice.txt"
+        ],
+        "after": [
+          "lattice.txt",
+          "lattice.txt",
+          "lattice.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": []
+      },
+      "t22": {
+        "before": [
+          "lattice.txt"
+        ],
+        "after": [
+          "lattice.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "t23": {
+        "before": [
+          "silo.md",
+          "old-silo.html",
+          "silo.md",
+          "silo.md"
+        ],
+        "after": [
+          "silo.md",
+          "silo.md",
+          "silo.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "t24": {
+        "before": [
+          "silo.md",
+          "silo.md",
+          "old-silo.html"
+        ],
+        "after": [
+          "silo.md",
+          "silo.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "t25": {
+        "before": [
+          "silo.md",
+          "registry-156.pdf"
+        ],
+        "after": [
+          "silo.md",
+          "registry-156.pdf"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1,
+          null
+        ]
+      },
+      "t26": {
+        "before": [
+          "silo.md",
+          "granite.md"
+        ],
+        "after": [
+          "silo.md",
+          "granite.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          2
+        ]
+      },
+      "t27": {
+        "before": [
+          "silo.md",
+          "silo.md",
+          "silo.md",
+          "silo.md",
+          "old-silo.html"
+        ],
+        "after": [
+          "silo.md",
+          "silo.md",
+          "silo.md",
+          "silo.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          2
+        ]
+      },
+      "t28": {
+        "before": [
+          "old-silo.html",
+          "silo.md"
+        ],
+        "after": [
+          "silo.md"
+        ],
+        "same_raw": true,
+        "expected_positions": []
+      },
+      "t29": {
+        "before": [
+          "silo.md"
+        ],
+        "after": [
+          "silo.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "t30": {
+        "before": [
+          "silo.md",
+          "lattice.txt",
+          "old-silo.html",
+          "old-lattice.html"
+        ],
+        "after": [
+          "silo.md",
+          "lattice.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1,
+          2
+        ]
+      },
+      "t31": {
+        "before": [
+          "zephyr.txt",
+          "old-zephyr.html",
+          "zephyr.txt",
+          "zephyr.txt",
+          "zephyr.txt"
+        ],
+        "after": [
+          "zephyr.txt",
+          "zephyr.txt",
+          "zephyr.txt",
+          "zephyr.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "t32": {
+        "before": [
+          "zephyr.txt",
+          "old-zephyr.html",
+          "zephyr.txt"
+        ],
+        "after": [
+          "zephyr.txt",
+          "zephyr.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          2
+        ]
+      },
+      "t33": {
+        "before": [
+          "zephyr.txt",
+          "old-zephyr.html",
+          "zephyr.txt",
+          "zephyr.txt"
+        ],
+        "after": [
+          "zephyr.txt",
+          "zephyr.txt",
+          "registry-213.html",
+          "zephyr.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1,
+          10
+        ]
+      },
+      "t34": {
+        "before": [
+          "zephyr.txt"
+        ],
+        "after": [
+          "zephyr.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "t35": {
+        "before": [
+          "zephyr.txt",
+          "zephyr.txt",
+          "zephyr.txt",
+          "zephyr.txt",
+          "old-zephyr.html"
+        ],
+        "after": [
+          "zephyr.txt",
+          "zephyr.txt",
+          "zephyr.txt",
+          "zephyr.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          2
+        ]
+      },
+      "t36": {
+        "before": [
+          "zephyr.txt",
+          "old-zephyr.html"
+        ],
+        "after": [
+          "zephyr.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": []
+      },
+      "t37": {
+        "before": [
+          "zephyr.txt"
+        ],
+        "after": [
+          "zephyr.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "t38": {
+        "before": [
+          "granite.md",
+          "old-granite.html"
+        ],
+        "after": [
+          "granite.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "t39": {
+        "before": [
+          "granite.md",
+          "granite.md",
+          "old-granite.html"
+        ],
+        "after": [
+          "granite.md",
+          "granite.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          2
+        ]
+      },
+      "t40": {
+        "before": [
+          "granite.md",
+          "registry-232.pdf"
+        ],
+        "after": [
+          "granite.md",
+          "registry-232.pdf"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          2,
+          3
+        ]
+      },
+      "t41": {
+        "before": [
+          "granite.md"
+        ],
+        "after": [
+          "granite.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "t42": {
+        "before": [
+          "granite.md",
+          "granite.md",
+          "granite.md",
+          "granite.md"
+        ],
+        "after": [
+          "granite.md",
+          "granite.md",
+          "granite.md",
+          "granite.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "t43": {
+        "before": [
+          "granite.md",
+          "old-granite.html"
+        ],
+        "after": [
+          "granite.md"
+        ],
+        "same_raw": true,
+        "expected_positions": []
+      },
+      "t44": {
+        "before": [
+          "granite.md"
+        ],
+        "after": [
+          "granite.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "t45": {
+        "before": [
+          "old-zephyr.html",
+          "zephyr.txt",
+          "granite.md",
+          "old-granite.html"
+        ],
+        "after": [
+          "zephyr.txt",
+          "granite.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          2,
+          1
+        ]
+      },
+      "t46": {
+        "before": [
+          "cosmos.txt",
+          "old-cosmos.html",
+          "cosmos.txt",
+          "cosmos.txt",
+          "cosmos.txt"
+        ],
+        "after": [
+          "cosmos.txt",
+          "cosmos.txt",
+          "cosmos.txt",
+          "cosmos.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "t47": {
+        "before": [
+          "cosmos.txt",
+          "cosmos.txt",
+          "old-cosmos.html"
+        ],
+        "after": [
+          "cosmos.txt",
+          "cosmos.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "t48": {
+        "before": [
+          "cosmos.txt",
+          "cosmos.txt",
+          "cosmos.txt",
+          "old-cosmos.html",
+          "registry-270.docx"
+        ],
+        "after": [
+          "cosmos.txt",
+          "cosmos.txt",
+          "registry-251.pptx",
+          "cosmos.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          2,
+          9
+        ]
+      },
+      "t49": {
+        "before": [
+          "cosmos.txt",
+          "granite.md",
+          "zephyr.txt",
+          "praxis.txt"
+        ],
+        "after": [
+          "cosmos.txt",
+          "granite.md",
+          "zephyr.txt",
+          "praxis.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "t50": {
+        "before": [
+          "cosmos.txt",
+          "cosmos.txt",
+          "cosmos.txt",
+          "cosmos.txt",
+          "old-cosmos.html"
+        ],
+        "after": [
+          "cosmos.txt",
+          "cosmos.txt",
+          "cosmos.txt",
+          "cosmos.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "t51": {
+        "before": [
+          "cosmos.txt",
+          "old-cosmos.html",
+          "cosmos.txt",
+          "cosmos.txt",
+          "cosmos.txt"
+        ],
+        "after": [
+          "cosmos.txt",
+          "cosmos.txt",
+          "cosmos.txt",
+          "cosmos.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": []
+      },
+      "t52": {
+        "before": [
+          "cosmos.txt"
+        ],
+        "after": [
+          "cosmos.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "t53": {
+        "before": [
+          "dune.md",
+          "old-dune.html",
+          "dune.md",
+          "dune.md",
+          "dune.md"
+        ],
+        "after": [
+          "dune.md",
+          "dune.md",
+          "dune.md",
+          "dune.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "t54": {
+        "before": [
+          "dune.md",
+          "old-dune.html",
+          "dune.md"
+        ],
+        "after": [
+          "dune.md",
+          "dune.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "t55": {
+        "before": [
+          "dune.md",
+          "silo.md"
+        ],
+        "after": [
+          "dune.md",
+          "silo.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1,
+          null
+        ]
+      },
+      "t56": {
+        "before": [
+          "dune.md",
+          "fjord.md"
+        ],
+        "after": [
+          "dune.md",
+          "fjord.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "t57": {
+        "before": [
+          "dune.md",
+          "dune.md",
+          "dune.md",
+          "dune.md",
+          "old-dune.html"
+        ],
+        "after": [
+          "dune.md",
+          "dune.md",
+          "dune.md",
+          "dune.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          2
+        ]
+      },
+      "t58": {
+        "before": [
+          "dune.md",
+          "old-dune.html",
+          "dune.md",
+          "dune.md"
+        ],
+        "after": [
+          "dune.md",
+          "dune.md",
+          "dune.md"
+        ],
+        "same_raw": true,
+        "expected_positions": []
+      },
+      "t59": {
+        "before": [
+          "dune.md"
+        ],
+        "after": [
+          "dune.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "t60": {
+        "before": [
+          "cosmos.txt",
+          "dune.md",
+          "old-cosmos.html"
+        ],
+        "after": [
+          "cosmos.txt",
+          "dune.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1,
+          3
+        ]
+      },
+      "t61": {
+        "before": [
+          "exceptions.txt"
+        ],
+        "after": [
+          "exceptions.txt",
+          "billing.html"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1,
+          2
+        ]
+      },
+      "t62": {
+        "before": [
+          "adapter.docx",
+          "deploy.md"
+        ],
+        "after": [
+          "adapter.docx",
+          "deploy.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1,
+          2
+        ]
+      },
+      "t63": {
+        "before": [
+          "store.txt"
+        ],
+        "after": [
+          "store.txt",
+          "locations.pdf"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1,
+          3
+        ]
+      },
+      "t64": {
+        "before": [],
+        "after": [],
+        "same_raw": true,
+        "expected_positions": []
+      }
+    }
+  },
+  "meridian": {
+    "identical_index": true,
+    "same_raw": 60,
+    "count": 60,
+    "changes": [
+      {
+        "id": "m09",
+        "route": "/query",
+        "before": "incorrect",
+        "after": "complete",
+        "gain": true
+      },
+      {
+        "id": "m10",
+        "route": "/query",
+        "before": "service_error",
+        "after": "complete",
+        "gain": true
+      },
+      {
+        "id": "m15",
+        "route": "/query",
+        "before": "incorrect",
+        "after": "complete",
+        "gain": true
+      },
+      {
+        "id": "m16",
+        "route": "/query",
+        "before": "service_error",
+        "after": "complete",
+        "gain": true
+      },
+      {
+        "id": "m21",
+        "route": "/query",
+        "before": "incorrect",
+        "after": "complete",
+        "gain": true
+      },
+      {
+        "id": "m22",
+        "route": "/query",
+        "before": "service_error",
+        "after": "complete",
+        "gain": true
+      },
+      {
+        "id": "m27",
+        "route": "/query",
+        "before": "incorrect",
+        "after": "complete",
+        "gain": true
+      },
+      {
+        "id": "m28",
+        "route": "/query",
+        "before": "service_error",
+        "after": "complete",
+        "gain": true
+      },
+      {
+        "id": "m33",
+        "route": "/query",
+        "before": "incorrect",
+        "after": "complete",
+        "gain": true
+      },
+      {
+        "id": "m34",
+        "route": "/query",
+        "before": "service_error",
+        "after": "complete",
+        "gain": true
+      },
+      {
+        "id": "m39",
+        "route": "/query",
+        "before": "incorrect",
+        "after": "complete",
+        "gain": true
+      },
+      {
+        "id": "m40",
+        "route": "/query",
+        "before": "service_error",
+        "after": "complete",
+        "gain": true
+      },
+      {
+        "id": "m45",
+        "route": "/query",
+        "before": "incorrect",
+        "after": "complete",
+        "gain": true
+      }
+    ],
+    "details": {
+      "m01": {
+        "before": [
+          "junco.md",
+          "junco-legacy.html",
+          "junco.md"
+        ],
+        "after": [
+          "junco.md",
+          "junco.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "m02": {
+        "before": [
+          "junco.md"
+        ],
+        "after": [
+          "junco.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "m03": {
+        "before": [
+          "junco.md",
+          "junco.md"
+        ],
+        "after": [
+          "junco.md",
+          "junco.md",
+          "nimbus.docx"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1,
+          20
+        ]
+      },
+      "m04": {
+        "before": [
+          "junco.md",
+          "junco-legacy.html",
+          "junco.md",
+          "marlin.txt"
+        ],
+        "after": [
+          "junco.md",
+          "junco.md",
+          "marlin.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "m05": {
+        "before": [
+          "junco.md",
+          "junco-legacy.html"
+        ],
+        "after": [
+          "junco.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "m06": {
+        "before": [
+          "junco.md"
+        ],
+        "after": [
+          "junco.md"
+        ],
+        "same_raw": true,
+        "expected_positions": []
+      },
+      "m07": {
+        "before": [
+          "marlin.txt",
+          "marlin-legacy.html",
+          "marlin.txt",
+          "marlin.txt"
+        ],
+        "after": [
+          "marlin.txt",
+          "marlin.txt",
+          "marlin.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "m08": {
+        "before": [
+          "marlin.txt",
+          "osprey.txt"
+        ],
+        "after": [
+          "marlin.txt",
+          "osprey.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "m09": {
+        "before": [
+          "marlin.txt",
+          "marlin.txt",
+          "marlin-legacy.html",
+          "marlin.txt"
+        ],
+        "after": [
+          "marlin.txt",
+          "marlin.txt",
+          "trellis.pptx",
+          "marlin.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1,
+          14
+        ]
+      },
+      "m10": {
+        "before": [
+          "marlin.txt",
+          "marlin-legacy.html",
+          "marlin.txt"
+        ],
+        "after": [
+          "marlin.txt",
+          "marlin.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "m11": {
+        "before": [
+          "marlin.txt",
+          "marlin-legacy.html"
+        ],
+        "after": [
+          "marlin.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "m12": {
+        "before": [
+          "marlin.txt",
+          "marlin-legacy.html",
+          "marlin.txt"
+        ],
+        "after": [
+          "marlin.txt",
+          "marlin.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": []
+      },
+      "m13": {
+        "before": [
+          "sextant.md",
+          "sextant-legacy.html",
+          "sextant.md",
+          "sextant.md"
+        ],
+        "after": [
+          "sextant.md",
+          "sextant.md",
+          "sextant.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "m14": {
+        "before": [
+          "sextant.md"
+        ],
+        "after": [
+          "sextant.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "m15": {
+        "before": [
+          "sextant.md",
+          "sextant.md",
+          "velvet.md"
+        ],
+        "after": [
+          "sextant.md",
+          "sextant.md",
+          "anchor.pdf"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          2,
+          6
+        ]
+      },
+      "m16": {
+        "before": [
+          "sextant.md",
+          "sextant.md",
+          "sextant-legacy.html"
+        ],
+        "after": [
+          "sextant.md",
+          "sextant.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "m17": {
+        "before": [
+          "sextant.md",
+          "sextant-legacy.html",
+          "sextant.md"
+        ],
+        "after": [
+          "sextant.md",
+          "sextant.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "m18": {
+        "before": [
+          "sextant.md",
+          "sextant-legacy.html",
+          "sextant.md"
+        ],
+        "after": [
+          "sextant.md",
+          "sextant.md"
+        ],
+        "same_raw": true,
+        "expected_positions": []
+      },
+      "m19": {
+        "before": [
+          "osprey.txt",
+          "osprey-legacy.html",
+          "osprey.txt",
+          "osprey.txt"
+        ],
+        "after": [
+          "osprey.txt",
+          "osprey.txt",
+          "osprey.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "m20": {
+        "before": [
+          "osprey.txt",
+          "marlin.txt"
+        ],
+        "after": [
+          "osprey.txt",
+          "marlin.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "m21": {
+        "before": [
+          "osprey.txt",
+          "osprey.txt"
+        ],
+        "after": [
+          "osprey.txt",
+          "osprey.txt",
+          "harbor.html"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          2,
+          8
+        ]
+      },
+      "m22": {
+        "before": [
+          "osprey.txt",
+          "osprey-legacy.html",
+          "osprey.txt"
+        ],
+        "after": [
+          "osprey.txt",
+          "osprey.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "m23": {
+        "before": [
+          "osprey.txt",
+          "osprey-legacy.html"
+        ],
+        "after": [
+          "osprey.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "m24": {
+        "before": [
+          "osprey.txt",
+          "osprey.txt",
+          "osprey-legacy.html"
+        ],
+        "after": [
+          "osprey.txt",
+          "osprey.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": []
+      },
+      "m25": {
+        "before": [
+          "velvet.md",
+          "velvet-legacy.html",
+          "velvet.md",
+          "velvet.md"
+        ],
+        "after": [
+          "velvet.md",
+          "velvet.md",
+          "velvet.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "m26": {
+        "before": [
+          "velvet.md",
+          "velvet.md"
+        ],
+        "after": [
+          "velvet.md",
+          "velvet.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "m27": {
+        "before": [
+          "velvet.md",
+          "velvet.md",
+          "velvet-legacy.html",
+          "velvet.md"
+        ],
+        "after": [
+          "velvet.md",
+          "velvet.md",
+          "pavilion.docx",
+          "velvet.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          2,
+          7
+        ]
+      },
+      "m28": {
+        "before": [
+          "velvet.md",
+          "velvet-legacy.html",
+          "velvet.md"
+        ],
+        "after": [
+          "velvet.md",
+          "velvet.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "m29": {
+        "before": [
+          "velvet.md",
+          "velvet-legacy.html",
+          "velvet.md"
+        ],
+        "after": [
+          "velvet.md",
+          "velvet.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "m30": {
+        "before": [
+          "velvet-legacy.html",
+          "velvet.md",
+          "velvet.md",
+          "velvet.md"
+        ],
+        "after": [
+          "velvet.md",
+          "velvet.md",
+          "velvet.md"
+        ],
+        "same_raw": true,
+        "expected_positions": []
+      },
+      "m31": {
+        "before": [
+          "thistle.txt",
+          "thistle-legacy.html",
+          "thistle.txt",
+          "thistle.txt"
+        ],
+        "after": [
+          "thistle.txt",
+          "thistle.txt",
+          "thistle.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "m32": {
+        "before": [
+          "thistle.txt"
+        ],
+        "after": [
+          "thistle.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "m33": {
+        "before": [
+          "thistle.txt",
+          "thistle.txt",
+          "thistle-legacy.html",
+          "thistle.txt"
+        ],
+        "after": [
+          "thistle.txt",
+          "thistle.txt",
+          "depot.pptx",
+          "thistle.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1,
+          20
+        ]
+      },
+      "m34": {
+        "before": [
+          "thistle.txt",
+          "thistle-legacy.html",
+          "thistle.txt"
+        ],
+        "after": [
+          "thistle.txt",
+          "thistle.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "m35": {
+        "before": [
+          "thistle-legacy.html",
+          "thistle.txt"
+        ],
+        "after": [
+          "thistle.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "m36": {
+        "before": [
+          "thistle.txt",
+          "thistle.txt",
+          "thistle-legacy.html",
+          "thistle.txt"
+        ],
+        "after": [
+          "thistle.txt",
+          "thistle.txt",
+          "thistle.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": []
+      },
+      "m37": {
+        "before": [
+          "fulmar.md",
+          "fulmar-legacy.html",
+          "fulmar.md",
+          "fulmar.md"
+        ],
+        "after": [
+          "fulmar.md",
+          "fulmar.md",
+          "fulmar.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "m38": {
+        "before": [
+          "fulmar.md"
+        ],
+        "after": [
+          "fulmar.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "m39": {
+        "before": [
+          "fulmar.md",
+          "fulmar.md",
+          "fulmar-legacy.html",
+          "fulmar.md"
+        ],
+        "after": [
+          "fulmar.md",
+          "fulmar.md",
+          "reef.pdf",
+          "fulmar.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1,
+          10
+        ]
+      },
+      "m40": {
+        "before": [
+          "fulmar.md",
+          "fulmar.md",
+          "fulmar-legacy.html"
+        ],
+        "after": [
+          "fulmar.md",
+          "fulmar.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "m41": {
+        "before": [
+          "fulmar-legacy.html",
+          "fulmar.md"
+        ],
+        "after": [
+          "fulmar.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "m42": {
+        "before": [
+          "fulmar.md",
+          "fulmar-legacy.html",
+          "fulmar.md"
+        ],
+        "after": [
+          "fulmar.md",
+          "fulmar.md"
+        ],
+        "same_raw": true,
+        "expected_positions": []
+      },
+      "m43": {
+        "before": [
+          "dorado.txt",
+          "dorado-legacy.html",
+          "dorado.txt",
+          "dorado.txt"
+        ],
+        "after": [
+          "dorado.txt",
+          "dorado.txt",
+          "dorado.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "m44": {
+        "before": [
+          "dorado.txt",
+          "dorado.txt"
+        ],
+        "after": [
+          "dorado.txt",
+          "dorado.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "m45": {
+        "before": [
+          "dorado.txt",
+          "dorado.txt",
+          "dorado-legacy.html",
+          "dorado.txt"
+        ],
+        "after": [
+          "dorado.txt",
+          "dorado.txt",
+          "cairn.html",
+          "dorado.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1,
+          21
+        ]
+      },
+      "m46": {
+        "before": [
+          "dorado.txt",
+          "dorado-legacy.html",
+          "dorado.txt",
+          "marlin.txt",
+          "fulmar.md"
+        ],
+        "after": [
+          "dorado.txt",
+          "dorado.txt",
+          "marlin.txt",
+          "fulmar.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          2
+        ]
+      },
+      "m47": {
+        "before": [
+          "dorado.txt",
+          "dorado-legacy.html",
+          "dorado.txt",
+          "dorado.txt"
+        ],
+        "after": [
+          "dorado.txt",
+          "dorado.txt",
+          "dorado.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "m48": {
+        "before": [
+          "dorado.txt",
+          "dorado-legacy.html",
+          "dorado.txt",
+          "dorado.txt"
+        ],
+        "after": [
+          "dorado.txt",
+          "dorado.txt",
+          "dorado.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": []
+      },
+      "m49": {
+        "before": [
+          "trellis.pptx",
+          "nimbus.docx",
+          "depot.pptx",
+          "anchor.pdf",
+          "pavilion.docx"
+        ],
+        "after": [
+          "trellis.pptx",
+          "nimbus.docx",
+          "depot.pptx",
+          "anchor.pdf",
+          "pavilion.docx"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1,
+          2
+        ]
+      },
+      "m50": {
+        "before": [
+          "harbor.html",
+          "anchor.pdf",
+          "reef.pdf",
+          "depot.pptx",
+          "cairn.html"
+        ],
+        "after": [
+          "harbor.html",
+          "anchor.pdf",
+          "reef.pdf",
+          "depot.pptx",
+          "cairn.html"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          3,
+          1
+        ]
+      },
+      "m51": {
+        "before": [
+          "pavilion.docx",
+          "depot.pptx",
+          "harbor.html",
+          "trellis.pptx",
+          "cairn.html"
+        ],
+        "after": [
+          "pavilion.docx",
+          "depot.pptx",
+          "harbor.html",
+          "trellis.pptx",
+          "cairn.html"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1,
+          2
+        ]
+      },
+      "m52": {
+        "before": [
+          "reef.pdf",
+          "cairn.html",
+          "pavilion.docx",
+          "depot.pptx",
+          "harbor.html"
+        ],
+        "after": [
+          "reef.pdf",
+          "cairn.html",
+          "pavilion.docx",
+          "depot.pptx",
+          "harbor.html"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1,
+          3
+        ]
+      },
+      "m53": {
+        "before": [],
+        "after": [],
+        "same_raw": true,
+        "expected_positions": []
+      },
+      "m54": {
+        "before": [],
+        "after": [],
+        "same_raw": true,
+        "expected_positions": []
+      },
+      "m55": {
+        "before": [],
+        "after": [],
+        "same_raw": true,
+        "expected_positions": []
+      },
+      "m56": {
+        "before": [],
+        "after": [],
+        "same_raw": true,
+        "expected_positions": []
+      },
+      "m57": {
+        "before": [
+          "marlin.txt",
+          "marlin.txt",
+          "marlin-legacy.html"
+        ],
+        "after": [
+          "marlin.txt",
+          "trellis.pptx",
+          "marlin.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          2
+        ]
+      },
+      "m58": {
+        "before": [
+          "junco.md",
+          "junco.md"
+        ],
+        "after": [
+          "junco.md",
+          "junco.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          2
+        ]
+      },
+      "m59": {
+        "before": [
+          "cairn.html",
+          "reef.pdf",
+          "anchor.pdf",
+          "depot.pptx"
+        ],
+        "after": [
+          "cairn.html",
+          "reef.pdf",
+          "anchor.pdf",
+          "depot.pptx"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "m60": {
+        "before": [
+          "reef.pdf",
+          "harbor.html"
+        ],
+        "after": [
+          "reef.pdf",
+          "harbor.html"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      }
+    }
+  },
+  "holdout": {
+    "identical_index": true,
+    "same_raw": 15,
+    "count": 15,
+    "changes": [
+      {
+        "id": "q5",
+        "route": "/query",
+        "before": "complete",
+        "after": "partial",
+        "gain": false
+      },
+      {
+        "id": "q12",
+        "route": "/query",
+        "before": "complete",
+        "after": "refusal",
+        "gain": false
+      }
+    ],
+    "details": {
+      "q1": {
+        "before": [
+          "export.md"
+        ],
+        "after": [
+          "export.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "q2": {
+        "before": [
+          "export.md"
+        ],
+        "after": [
+          "export.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "q3": {
+        "before": [
+          "export.md",
+          "sla.docx"
+        ],
+        "after": [
+          "export.md",
+          "sla.docx"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1,
+          3
+        ]
+      },
+      "q4": {
+        "before": [
+          "west.pdf",
+          "east.txt"
+        ],
+        "after": [
+          "west.pdf",
+          "east.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          2,
+          1
+        ]
+      },
+      "q5": {
+        "before": [
+          "change.html",
+          "archive.md"
+        ],
+        "after": [
+          "change.html",
+          "broker.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1,
+          2
+        ]
+      },
+      "q6": {
+        "before": [
+          "change.html"
+        ],
+        "after": [
+          "change.html"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "q7": {
+        "before": [
+          "change.html",
+          "archive.md"
+        ],
+        "after": [
+          "change.html",
+          "archive.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          3
+        ]
+      },
+      "q8": {
+        "before": [
+          "broker.txt",
+          "queue.md"
+        ],
+        "after": [
+          "broker.txt",
+          "queue.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1,
+          2
+        ]
+      },
+      "q9": {
+        "before": [
+          "broker.txt",
+          "queue.md"
+        ],
+        "after": [
+          "broker.txt",
+          "queue.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1,
+          2
+        ]
+      },
+      "q10": {
+        "before": [
+          "restore.md",
+          "old.txt"
+        ],
+        "after": [
+          "restore.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "q11": {
+        "before": [
+          "west.pdf",
+          "east.txt"
+        ],
+        "after": [
+          "west.pdf",
+          "east.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "q12": {
+        "before": [
+          "queue.md"
+        ],
+        "after": [
+          "queue.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "q13": {
+        "before": [
+          "broker.txt"
+        ],
+        "after": [
+          "broker.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": []
+      },
+      "q14": {
+        "before": [
+          "restore.md"
+        ],
+        "after": [
+          "restore.md"
+        ],
+        "same_raw": true,
+        "expected_positions": []
+      },
+      "q15": {
+        "before": [],
+        "after": [],
+        "same_raw": true,
+        "expected_positions": []
+      }
+    }
+  },
+  "nacre": {
+    "identical_index": true,
+    "same_raw": 9,
+    "count": 9,
+    "changes": [
+      {
+        "id": "h8",
+        "route": "/query",
+        "before": "wrong_reason",
+        "after": "abstain",
+        "gain": true
+      }
+    ],
+    "details": {
+      "h1": {
+        "before": [
+          "orchard.md",
+          "old.md"
+        ],
+        "after": [
+          "orchard.md",
+          "old.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "h2": {
+        "before": [
+          "orchard.md"
+        ],
+        "after": [
+          "orchard.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "h3": {
+        "before": [
+          "handover.txt",
+          "routing.html"
+        ],
+        "after": [
+          "handover.txt",
+          "routing.html"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1,
+          3
+        ]
+      },
+      "h4": {
+        "before": [
+          "routing.html"
+        ],
+        "after": [
+          "routing.html"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "h5": {
+        "before": [
+          "deployment.docx",
+          "unrelated.pptx"
+        ],
+        "after": [
+          "deployment.docx",
+          "unrelated.pptx"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          2,
+          1
+        ]
+      },
+      "h6": {
+        "before": [
+          "deployment.docx"
+        ],
+        "after": [
+          "deployment.docx"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "h7": {
+        "before": [],
+        "after": [],
+        "same_raw": true,
+        "expected_positions": []
+      },
+      "h8": {
+        "before": [],
+        "after": [],
+        "same_raw": true,
+        "expected_positions": []
+      },
+      "h9": {
+        "before": [],
+        "after": [],
+        "same_raw": true,
+        "expected_positions": []
+      }
+    }
+  },
+  "alder": {
+    "identical_index": true,
+    "same_raw": 25,
+    "count": 25,
+    "changes": [
+      {
+        "id": "a07",
+        "route": "/query",
+        "before": "complete",
+        "after": "refusal",
+        "gain": false
+      },
+      {
+        "id": "a03",
+        "route": "/v1/chat/stream",
+        "before": "complete",
+        "after": "service_error",
+        "gain": false
+      }
+    ],
+    "details": {
+      "a01": {
+        "before": [
+          "admission.md"
+        ],
+        "after": [
+          "admission.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "a02": {
+        "before": [
+          "admission.md"
+        ],
+        "after": [
+          "admission.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "a03": {
+        "before": [
+          "drain.html"
+        ],
+        "after": [
+          "drain.html"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "a04": {
+        "before": [
+          "drain.html"
+        ],
+        "after": [
+          "drain.html"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "a05": {
+        "before": [
+          "restore.docx"
+        ],
+        "after": [
+          "restore.docx"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "a06": {
+        "before": [
+          "restore.docx"
+        ],
+        "after": [
+          "restore.docx"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "a07": {
+        "before": [
+          "alerts.pptx"
+        ],
+        "after": [
+          "alerts.pptx"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "a08": {
+        "before": [
+          "mirror.txt",
+          "build-noise.md"
+        ],
+        "after": [
+          "mirror.txt",
+          "build-noise.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "a09": {
+        "before": [
+          "mirror.txt"
+        ],
+        "after": [
+          "mirror.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "a10": {
+        "before": [
+          "network.pdf"
+        ],
+        "after": [
+          "network.pdf"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "a11": {
+        "before": [
+          "network.pdf",
+          "network-noise.html"
+        ],
+        "after": [
+          "network.pdf",
+          "network-noise.html"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "a12": {
+        "before": [
+          "rollout-current.md",
+          "rollout-archive.md",
+          "leases-noise.md"
+        ],
+        "after": [
+          "rollout-current.md",
+          "rollout-archive.md",
+          "leases-noise.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          2
+        ]
+      },
+      "a13": {
+        "before": [
+          "rollout-current.md",
+          "rollout-archive.md"
+        ],
+        "after": [
+          "rollout-current.md",
+          "rollout-archive.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1,
+          2
+        ]
+      },
+      "a14": {
+        "before": [
+          "leases.html",
+          "leases-noise.md"
+        ],
+        "after": [
+          "leases.html",
+          "leases-noise.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "a15": {
+        "before": [
+          "restore.docx",
+          "alerts.pptx"
+        ],
+        "after": [
+          "restore.docx",
+          "alerts.pptx"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          2,
+          1
+        ]
+      },
+      "a16": {
+        "before": [
+          "audit.txt",
+          "leases.html"
+        ],
+        "after": [
+          "audit.txt",
+          "leases.html"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1,
+          2
+        ]
+      },
+      "a17": {
+        "before": [
+          "network.pdf",
+          "drain.html",
+          "network-noise.html"
+        ],
+        "after": [
+          "network.pdf",
+          "drain.html",
+          "network-noise.html"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1,
+          2
+        ]
+      },
+      "a18": {
+        "before": [
+          "audit.txt",
+          "leases.html"
+        ],
+        "after": [
+          "audit.txt",
+          "leases.html"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "a19": {
+        "before": [
+          "mirror.txt",
+          "build-noise.md"
+        ],
+        "after": [
+          "mirror.txt",
+          "build-noise.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          2,
+          1
+        ]
+      },
+      "a20": {
+        "before": [
+          "rollout-archive.md",
+          "rollout-current.md"
+        ],
+        "after": [
+          "rollout-archive.md",
+          "rollout-current.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1,
+          3
+        ]
+      },
+      "u01": {
+        "before": [
+          "mirror.txt"
+        ],
+        "after": [
+          "mirror.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": []
+      },
+      "u02": {
+        "before": [
+          "audit.txt"
+        ],
+        "after": [
+          "audit.txt"
+        ],
+        "same_raw": true,
+        "expected_positions": []
+      },
+      "u03": {
+        "before": [],
+        "after": [],
+        "same_raw": true,
+        "expected_positions": []
+      },
+      "u04": {
+        "before": [],
+        "after": [],
+        "same_raw": true,
+        "expected_positions": []
+      },
+      "u05": {
+        "before": [],
+        "after": [],
+        "same_raw": true,
+        "expected_positions": []
+      }
+    }
+  },
+  "peregrine": {
+    "identical_index": true,
+    "same_raw": 12,
+    "count": 12,
+    "changes": [],
+    "details": {
+      "p01": {
+        "before": [
+          "collector.md",
+          "other.md"
+        ],
+        "after": [
+          "collector.md",
+          "other.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "p02": {
+        "before": [
+          "collector.md",
+          "alerts.pptx"
+        ],
+        "after": [
+          "collector.md",
+          "alerts.pptx"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "p03": {
+        "before": [
+          "backup-archive.txt",
+          "backup.docx"
+        ],
+        "after": [
+          "backup-archive.txt",
+          "backup.docx"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          2
+        ]
+      },
+      "p04": {
+        "before": [
+          "collector.md",
+          "index.html"
+        ],
+        "after": [
+          "collector.md",
+          "index.html"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1,
+          5
+        ]
+      },
+      "p05": {
+        "before": [
+          "collector.md",
+          "index.html"
+        ],
+        "after": [
+          "collector.md",
+          "index.html"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1,
+          5
+        ]
+      },
+      "p06": {
+        "before": [
+          "alerts.pptx"
+        ],
+        "after": [
+          "alerts.pptx"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      },
+      "p07": {
+        "before": [
+          "backup.docx",
+          "probe.pdf"
+        ],
+        "after": [
+          "backup.docx",
+          "probe.pdf"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          3,
+          1
+        ]
+      },
+      "p08": {
+        "before": [
+          "collector.md",
+          "other.md"
+        ],
+        "after": [
+          "collector.md",
+          "other.md"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          2,
+          1
+        ]
+      },
+      "p09": {
+        "before": [
+          "probe.pdf"
+        ],
+        "after": [
+          "probe.pdf"
+        ],
+        "same_raw": true,
+        "expected_positions": []
+      },
+      "p10": {
+        "before": [
+          "index.html"
+        ],
+        "after": [
+          "index.html"
+        ],
+        "same_raw": true,
+        "expected_positions": []
+      },
+      "p11": {
+        "before": [],
+        "after": [],
+        "same_raw": true,
+        "expected_positions": []
+      },
+      "p12": {
+        "before": [
+          "probe.pdf"
+        ],
+        "after": [
+          "probe.pdf"
+        ],
+        "same_raw": true,
+        "expected_positions": [
+          1
+        ]
+      }
+    }
+  },
+  "image_ranker_diff": []
+}

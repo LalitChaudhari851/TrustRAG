@@ -28,7 +28,7 @@ from app.ingestion.chunking.splitter import split_units
 
 logfire.configure(service_name="enterprise-ingestion-service")
 
-PROCESSED_DATA_DIR = "processed_data"
+PROCESSED_DATA_DIR = os.getenv("PROCESSED_DATA_DIR") or "processed_data"
 PROJECT_UUID_NAMESPACE = uuid.UUID(settings.PROJECT_UUID_NAMESPACE)
 
 from app.services.retrieval.qdrant_service import client as qdrant_client
@@ -100,7 +100,7 @@ def ensure_collection_exists(
             field_schema=models.PayloadSchemaType.KEYWORD,
         )
     except Exception as e:
-        logfire.info(f"Payload index check: {e}")
+        logfire.info("Payload index check", error_type=type(e).__name__)
 
 
 SUPPORTED_EXTENSIONS = {".txt", ".md", ".markdown", ".pdf", ".docx", ".pptx", ".html", ".htm"}
@@ -112,25 +112,30 @@ def load_manifest() -> dict:
         try:
             with open(MANIFEST_FILE, "r", encoding="utf-8") as f:
                 return json.load(f)
-        except Exception:
-            return {}
+        except (OSError, ValueError) as exc:
+            raise RuntimeError("Cannot read ingestion manifest. Restore or reconcile it before indexing.") from exc
     return {}
 
 
 def save_manifest(manifest: dict) -> None:
-    folder = os.path.dirname(os.path.abspath(MANIFEST_FILE))
-    with tempfile.NamedTemporaryFile(mode="w", dir=folder, encoding="utf-8", delete=False) as temp:
-        json.dump(manifest, temp, indent=2)
+    """Publish one complete checkpoint. Never truncate a locked destination."""
+    target = Path(MANIFEST_FILE).absolute()
+    target.parent.mkdir(parents=True, exist_ok=True)
+    temp = tempfile.NamedTemporaryFile(mode="w", dir=target.parent, encoding="utf-8", delete=False)
     try:
-        for attempt in range(5):
+        with temp:
+            json.dump(manifest, temp, indent=2)
+            temp.flush()
+            os.fsync(temp.fileno())
+        for attempt in range(9):
             try:
-                os.replace(temp.name, MANIFEST_FILE)
-                break
+                os.replace(temp.name, target)
+                return
             except PermissionError as exc:
-                if getattr(exc, "winerror", None) not in (5, 32) or attempt == 4:
+                if getattr(exc, "winerror", None) not in (5, 32) or attempt == 8:
                     raise
                 # Windows indexers can briefly hold a sharing-denying handle.
-                time.sleep(0.05 * 2**attempt)
+                time.sleep(min(1.0, 0.05 * 2**attempt))
     finally:
         Path(temp.name).unlink(missing_ok=True)
 
@@ -250,8 +255,9 @@ def _index_file(file_path, filename, source_type, client, collection_name, force
                 )
 
             # Invalidate the previous cache entry before the first index mutation.
-            manifest.pop(manifest_key, None)
-            save_manifest(manifest)
+            if manifest_key in manifest:
+                del manifest[manifest_key]
+                save_manifest(manifest)
 
             # 7. Upsert into Qdrant in batches with per-batch logging
             BATCH_SIZE = 50
@@ -270,7 +276,7 @@ def _index_file(file_path, filename, source_type, client, collection_name, force
                     except Exception as upsert_err:
                         if attempt == max_retries - 1:
                             raise upsert_err
-                        logfire.warning(f"Upsert attempt {attempt+1} failed for {filename}: {upsert_err}. Retrying in 3s...")
+                        logfire.warning("Index write retry", attempt=attempt+1, error_type=type(upsert_err).__name__)
                         time.sleep(3.0)
                 b_num = (b_idx // BATCH_SIZE) + 1
                 logfire.info(f"  [Batch {b_num}/{total_batches}] Upserted {len(batch_points)} points for {filename} to '{target_collection}'")
@@ -296,12 +302,18 @@ def _index_file(file_path, filename, source_type, client, collection_name, force
                 "chunks_count": len(points),
                 "source_type": source_type
             }
-            save_manifest(manifest)
+            try:
+                save_manifest(manifest)
+            except OSError as exc:
+                raise RuntimeError(
+                    "Vector writes succeeded but the manifest could not be published. "
+                    "Check the state directory and repeat ingestion before serving this index."
+                ) from exc
             logfire.info(f"Indexed {len(points)} points to '{target_collection}' from {filename} (manifest recorded).")
             return chunks
 
         except Exception as e:
-            logfire.error(f"Failed to process {filename}: {e}")
+            logfire.error("Ingestion failed", error_type=type(e).__name__)
             raise
 
 

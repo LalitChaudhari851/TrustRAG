@@ -31,11 +31,28 @@ jobs:
         run: >-
           python -m pytest -q
           tests/test_gateway_retry.py tests/test_litellm_gateway.py
-          tests/test_release_controls.py
+          tests/test_release_controls.py tests/test_evidence_paths.py tests/test_v1_security.py
           tests/test_readiness.py tests/test_production_boundaries.py
           tests/test_v1_endpoints.py tests/test_retrieval_metrics.py
           tests/test_retrieval_runner.py
       - run: docker build -t trustrag-validation .
+      - run: docker build -t trustrag-ui-validation ui
       - name: Block release tags with unresolved image advisories
         if: startsWith(github.ref, 'refs/tags/')
-        run: python scripts/check_release_image.py trustrag-validation
+        run: |
+          python scripts/check_release_image.py trustrag-validation
+          python scripts/check_release_image.py trustrag-ui-validation --ui
+      - name: Check release images for high and critical container findings
+        if: startsWith(github.ref, 'refs/tags/')
+        env:
+          TRIVY_IMAGE: aquasec/trivy@sha256:bcc376de8d77cfe086a917230e818dc9f8528e3c852f7b1aff648949b6258d1c
+        run: |
+          set -eu
+          failed=0
+          for image in trustrag-validation trustrag-ui-validation; do
+            docker save -o "$RUNNER_TEMP/$image.tar" "$image"
+            docker run --rm --mount "type=bind,src=$RUNNER_TEMP/$image.tar,dst=/image.tar,readonly" \
+              "$TRIVY_IMAGE" image --input /image.tar --scanners vuln --no-progress \
+              --severity HIGH,CRITICAL --exit-code 1 || failed=1
+          done
+          exit "$failed"

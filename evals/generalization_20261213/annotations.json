@@ -1,0 +1,282 @@
+{
+  "baseline": {
+    "lab": {
+      "digest": "e2bdda5e600fbf41fe222151e2d6d08858440b892dca4198a5b1f1227ce00cb5",
+      "labels": {
+        "l10": [
+          "complete",
+          3,
+          0,
+          3,
+          0,
+          true
+        ],
+        "l18": [
+          "partial",
+          4,
+          0,
+          4,
+          0,
+          false
+        ],
+        "l25": [
+          "incorrect",
+          1,
+          1,
+          1,
+          1,
+          false
+        ]
+      }
+    },
+    "atlas": {
+      "digest": "35b7aa1d66aae60d7e807e9993e4264126931aa1dcd877450fff34a169426733",
+      "labels": {
+        "t25": [
+          "incorrect",
+          3,
+          0,
+          3,
+          1,
+          false
+        ],
+        "t40": [
+          "complete",
+          3,
+          0,
+          3,
+          0,
+          true
+        ],
+        "t55": [
+          "incorrect",
+          0,
+          1,
+          0,
+          1,
+          false
+        ],
+        "t63": [
+          "partial",
+          1,
+          0,
+          1,
+          0,
+          false
+        ]
+      }
+    }
+  },
+  "candidate": {
+    "lab": {
+      "digest": "0fca14c1fcbadcd53af862691ce2af9717f07c28d82d56dcb4abd904c4cfe8ae",
+      "labels": {
+        "l10": [
+          "complete",
+          3,
+          0,
+          3,
+          0,
+          true
+        ],
+        "l25": [
+          "complete",
+          3,
+          0,
+          3,
+          0,
+          true
+        ]
+      }
+    },
+    "atlas": {
+      "digest": "a03856957f7adc565343271c095fe1b22939560921fac685a5ae80d4899c89de",
+      "labels": {
+        "t03": [
+          "complete",
+          3,
+          0,
+          3,
+          0,
+          true
+        ],
+        "t10": [
+          "complete",
+          3,
+          0,
+          3,
+          0,
+          true
+        ],
+        "t18": [
+          "complete",
+          3,
+          0,
+          3,
+          0,
+          true
+        ],
+        "t33": [
+          "complete",
+          3,
+          0,
+          3,
+          0,
+          true
+        ],
+        "t40": [
+          "complete",
+          3,
+          0,
+          3,
+          0,
+          true
+        ],
+        "t55": [
+          "partial",
+          1,
+          0,
+          1,
+          0,
+          false
+        ],
+        "t61": [
+          "complete",
+          2,
+          0,
+          1,
+          1,
+          true
+        ],
+        "t63": [
+          "complete",
+          2,
+          0,
+          2,
+          0,
+          true
+        ]
+      }
+    },
+    "meridian": {
+      "digest": "3e2b0d562bd303b4090a861cb1190837d022970fee7f774b6db39489391777d3",
+      "labels": {
+        "m09": [
+          "complete",
+          3,
+          0,
+          2,
+          1,
+          true
+        ],
+        "m21": [
+          "complete",
+          3,
+          0,
+          3,
+          0,
+          true
+        ],
+        "m27": [
+          "complete",
+          3,
+          0,
+          3,
+          0,
+          true
+        ],
+        "m51": [
+          "complete",
+          3,
+          0,
+          3,
+          0,
+          true
+        ],
+        "m52": [
+          "complete",
+          3,
+          0,
+          3,
+          0,
+          true
+        ]
+      }
+    },
+    "alder": {
+      "digest": "1ae63350ceafc55a9bd8c818425df9f892538c9a1354d4a19380556ebf57d247",
+      "labels": {
+        "a12": [
+          "complete",
+          3,
+          0,
+          3,
+          0,
+          true
+        ],
+        "a18": [
+          "complete",
+          2,
+          0,
+          2,
+          0,
+          true
+        ]
+      }
+    },
+    "nacre": {
+      "digest": "9b00ec308760acbb9fb022a45cb55519f54a1453b5df6588242de27960e17169",
+      "labels": {}
+    },
+    "peregrine": {
+      "digest": "0ae9648203c0619ded9836d70e25ea9ca510aae8b1703b2d470f989cc34a672c",
+      "labels": {
+        "p04": [
+          "complete",
+          2,
+          0,
+          2,
+          0,
+          true
+        ],
+        "p05": [
+          "complete",
+          2,
+          0,
+          2,
+          0,
+          true
+        ]
+      }
+    },
+    "holdout": {
+      "digest": "52ec0209d67dfb62d6bcdd78f9828871312e537ccfd3111b5df4e4f0ee7f1f85",
+      "labels": {
+        "q3": [
+          "complete",
+          3,
+          0,
+          3,
+          0,
+          true
+        ],
+        "q5": [
+          "partial",
+          1,
+          0,
+          1,
+          0,
+          false
+        ],
+        "q8": [
+          "complete",
+          2,
+          0,
+          2,
+          0,
+          true
+        ]
+      }
+    }
+  }
+}

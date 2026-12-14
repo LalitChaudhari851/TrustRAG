@@ -1,0 +1,6 @@
+{
+  "api": "sha256:293cc9a8a97717480a8d2b442dec30bdc03bbac84a3b2ebd1493a8fb99b07a99",
+  "rebuild": "sha256:132b772acf2f88a3c670630b80ab5f86a2197dc6f86db7c1f393d9e46085669f",
+  "same_filesystem_layers": true,
+  "same_config": true
+}

@@ -1,0 +1,736 @@
+{
+  "docs": {
+    "junco.md": "Current Junco event replay policy revision 5. The event replay controller retries every 31 seconds. This replaces the retired policy.\n\n## Junco Access\nThe on-call engineer requests a temporary operator role. A second person reviews changes to the production namespace. Record both identities in the change request. Existing roles do not transfer between regions.\n\n## Junco Preflight\nRead the active deployment record and confirm that all replicas agree on the desired generation. If the maintenance coordinator is unavailable, defer the job. Store diagnostic output in the restricted incident archive.\n\nFor failed Junco event replay, send the incident to the Nimbus queue. Use the cursor as the reconciliation key.\n\n## Junco Queueing\nThe worker takes the oldest ready entry. Priority fields apply only within a tenant. Jobs left in progress after a node restart must be reconciled with the durable ledger before acknowledging more work.\n\n## Junco Scheduling\nFor planned maintenance, drain one availability zone at a time. Keep enough healthy workers to process interactive traffic. Bulk processing is paused while a failover is underway.\n\n## Junco Metrics\nThe dashboard records admission delay, active jobs and completed transfers. A missing metric means telemetry was unavailable. Check collector freshness before treating a missing sample as a zero.\n\n## Junco Deduplication\nKeep the original operation identifier when retrying a request. An identifier cannot be reused for a different payload. A duplicate returns the prior receipt while the retention window is open.\n\nTo list pending Junco operations in the Alderbank zone, run `fleetctl inspect junco --zone alderbank --pending`.\n\n## Junco Data handling\nStore customer payloads only in approved regional storage. Scrub support bundles before handing them to another team. Do not include customer data in notifications or shared dashboards.\n\n## Junco Rollback\nPause admission and return to the last approved package. Keep the active database schema compatible with the prior worker until the rollback window ends. Verify a sample receipt before enabling unattended execution.\n\n## Junco Recovery\nRestore into a separate namespace. Compare the ledger watermark against the latest successful checkpoint. Reconcile missing acknowledgments before accepting new writes. Rehearse this process in staging each quarter.\n\n## Junco Closeout\nRecord the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Junco audit retention period for completed event replay receipts is 23 days.",
+    "junco-legacy.html": "Retired Junco event replay policy revision 4. The controller retries every 41 seconds. Old audit receipts were retained for 30 days. This version is obsolete.",
+    "nimbus.docx": "Escalation directory for the Nimbus queue. Team Redwood handles this queue. Its response deadline is 12 minutes. This directory applies to the production rotation only.",
+    "marlin.txt": "Current Marlin certificate rotation policy revision 6. The certificate rotation controller retries every 48 seconds. This replaces the retired policy.\n\n## Marlin Access\nThe on-call engineer requests a temporary operator role. A second person reviews changes to the production namespace. Record both identities in the change request. Existing roles do not transfer between regions.\n\n## Marlin Preflight\nRead the active deployment record and confirm that all replicas agree on the desired generation. If the maintenance coordinator is unavailable, defer the job. Store diagnostic output in the restricted incident archive.\n\nFor failed Marlin certificate rotation, send the incident to the Trellis queue. Use the serial number as the reconciliation key.\n\n## Marlin Queueing\nThe worker takes the oldest ready entry. Priority fields apply only within a tenant. Jobs left in progress after a node restart must be reconciled with the durable ledger before acknowledging more work.\n\n## Marlin Scheduling\nFor planned maintenance, drain one availability zone at a time. Keep enough healthy workers to process interactive traffic. Bulk processing is paused while a failover is underway.\n\n## Marlin Metrics\nThe dashboard records admission delay, active jobs and completed transfers. A missing metric means telemetry was unavailable. Check collector freshness before treating a missing sample as a zero.\n\n## Marlin Deduplication\nKeep the original operation identifier when retrying a request. An identifier cannot be reused for a different payload. A duplicate returns the prior receipt while the retention window is open.\n\nTo list pending Marlin operations in the Bayview zone, run `fleetctl inspect marlin --zone bayview --pending`.\n\n## Marlin Data handling\nStore customer payloads only in approved regional storage. Scrub support bundles before handing them to another team. Do not include customer data in notifications or shared dashboards.\n\n## Marlin Rollback\nPause admission and return to the last approved package. Keep the active database schema compatible with the prior worker until the rollback window ends. Verify a sample receipt before enabling unattended execution.\n\n## Marlin Recovery\nRestore into a separate namespace. Compare the ledger watermark against the latest successful checkpoint. Reconcile missing acknowledgments before accepting new writes. Rehearse this process in staging each quarter.\n\n## Marlin Closeout\nRecord the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Marlin audit retention period for completed certificate rotation receipts is 16 days.",
+    "marlin-legacy.html": "Retired Marlin certificate rotation policy revision 5. The controller retries every 58 seconds. Old audit receipts were retained for 23 days. This version is obsolete.",
+    "trellis.pptx": "Escalation directory for the Trellis queue. Team Maple handles this queue. Its response deadline is 25 minutes. This directory applies to the production rotation only.",
+    "sextant.md": "Current Sextant tenant export policy revision 7. The tenant export controller retries every 37 seconds. This replaces the retired policy.\n\n## Sextant Access\nThe on-call engineer requests a temporary operator role. A second person reviews changes to the production namespace. Record both identities in the change request. Existing roles do not transfer between regions.\n\n## Sextant Preflight\nRead the active deployment record and confirm that all replicas agree on the desired generation. If the maintenance coordinator is unavailable, defer the job. Store diagnostic output in the restricted incident archive.\n\nFor failed Sextant tenant export, send the incident to the Anchor queue. Use the partition key as the reconciliation key.\n\n## Sextant Queueing\nThe worker takes the oldest ready entry. Priority fields apply only within a tenant. Jobs left in progress after a node restart must be reconciled with the durable ledger before acknowledging more work.\n\n## Sextant Scheduling\nFor planned maintenance, drain one availability zone at a time. Keep enough healthy workers to process interactive traffic. Bulk processing is paused while a failover is underway.\n\n## Sextant Metrics\nThe dashboard records admission delay, active jobs and completed transfers. A missing metric means telemetry was unavailable. Check collector freshness before treating a missing sample as a zero.\n\n## Sextant Deduplication\nKeep the original operation identifier when retrying a request. An identifier cannot be reused for a different payload. A duplicate returns the prior receipt while the retention window is open.\n\nTo list pending Sextant operations in the Hillside zone, run `fleetctl inspect sextant --zone hillside --pending`.\n\n## Sextant Data handling\nStore customer payloads only in approved regional storage. Scrub support bundles before handing them to another team. Do not include customer data in notifications or shared dashboards.\n\n## Sextant Rollback\nPause admission and return to the last approved package. Keep the active database schema compatible with the prior worker until the rollback window ends. Verify a sample receipt before enabling unattended execution.\n\n## Sextant Recovery\nRestore into a separate namespace. Compare the ledger watermark against the latest successful checkpoint. Reconcile missing acknowledgments before accepting new writes. Rehearse this process in staging each quarter.\n\n## Sextant Closeout\nRecord the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Sextant audit retention period for completed tenant export receipts is 84 days.",
+    "sextant-legacy.html": "Retired Sextant tenant export policy revision 6. The controller retries every 47 seconds. Old audit receipts were retained for 91 days. This version is obsolete.",
+    "anchor.pdf": "Escalation directory for the Anchor queue. Team Violet handles this queue. Its response deadline is 15 minutes. This directory applies to the production rotation only.",
+    "osprey.txt": "Current Osprey volume migration policy revision 8. The volume migration controller retries every 84 seconds. This replaces the retired policy.\n\n## Osprey Access\nThe on-call engineer requests a temporary operator role. A second person reviews changes to the production namespace. Record both identities in the change request. Existing roles do not transfer between regions.\n\n## Osprey Preflight\nRead the active deployment record and confirm that all replicas agree on the desired generation. If the maintenance coordinator is unavailable, defer the job. Store diagnostic output in the restricted incident archive.\n\nFor failed Osprey volume migration, send the incident to the Harbor queue. Use the snapshot identifier as the reconciliation key.\n\n## Osprey Queueing\nThe worker takes the oldest ready entry. Priority fields apply only within a tenant. Jobs left in progress after a node restart must be reconciled with the durable ledger before acknowledging more work.\n\n## Osprey Scheduling\nFor planned maintenance, drain one availability zone at a time. Keep enough healthy workers to process interactive traffic. Bulk processing is paused while a failover is underway.\n\n## Osprey Metrics\nThe dashboard records admission delay, active jobs and completed transfers. A missing metric means telemetry was unavailable. Check collector freshness before treating a missing sample as a zero.\n\n## Osprey Deduplication\nKeep the original operation identifier when retrying a request. An identifier cannot be reused for a different payload. A duplicate returns the prior receipt while the retention window is open.\n\nTo list pending Osprey operations in the Grandview zone, run `fleetctl inspect osprey --zone grandview --pending`.\n\n## Osprey Data handling\nStore customer payloads only in approved regional storage. Scrub support bundles before handing them to another team. Do not include customer data in notifications or shared dashboards.\n\n## Osprey Rollback\nPause admission and return to the last approved package. Keep the active database schema compatible with the prior worker until the rollback window ends. Verify a sample receipt before enabling unattended execution.\n\n## Osprey Recovery\nRestore into a separate namespace. Compare the ledger watermark against the latest successful checkpoint. Reconcile missing acknowledgments before accepting new writes. Rehearse this process in staging each quarter.\n\n## Osprey Closeout\nRecord the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Osprey audit retention period for completed volume migration receipts is 56 days.",
+    "osprey-legacy.html": "Retired Osprey volume migration policy revision 7. The controller retries every 94 seconds. Old audit receipts were retained for 63 days. This version is obsolete.",
+    "harbor.html": "Escalation directory for the Harbor queue. Team Beacon handles this queue. Its response deadline is 45 minutes. This directory applies to the production rotation only.",
+    "velvet.md": "Current Velvet schema promotion policy revision 9. The schema promotion controller retries every 62 seconds. This replaces the retired policy.\n\n## Velvet Access\nThe on-call engineer requests a temporary operator role. A second person reviews changes to the production namespace. Record both identities in the change request. Existing roles do not transfer between regions.\n\n## Velvet Preflight\nRead the active deployment record and confirm that all replicas agree on the desired generation. If the maintenance coordinator is unavailable, defer the job. Store diagnostic output in the restricted incident archive.\n\nFor failed Velvet schema promotion, send the incident to the Pavilion queue. Use the revision hash as the reconciliation key.\n\n## Velvet Queueing\nThe worker takes the oldest ready entry. Priority fields apply only within a tenant. Jobs left in progress after a node restart must be reconciled with the durable ledger before acknowledging more work.\n\n## Velvet Scheduling\nFor planned maintenance, drain one availability zone at a time. Keep enough healthy workers to process interactive traffic. Bulk processing is paused while a failover is underway.\n\n## Velvet Metrics\nThe dashboard records admission delay, active jobs and completed transfers. A missing metric means telemetry was unavailable. Check collector freshness before treating a missing sample as a zero.\n\n## Velvet Deduplication\nKeep the original operation identifier when retrying a request. An identifier cannot be reused for a different payload. A duplicate returns the prior receipt while the retention window is open.\n\nTo list pending Velvet operations in the Langford zone, run `fleetctl inspect velvet --zone langford --pending`.\n\n## Velvet Data handling\nStore customer payloads only in approved regional storage. Scrub support bundles before handing them to another team. Do not include customer data in notifications or shared dashboards.\n\n## Velvet Rollback\nPause admission and return to the last approved package. Keep the active database schema compatible with the prior worker until the rollback window ends. Verify a sample receipt before enabling unattended execution.\n\n## Velvet Recovery\nRestore into a separate namespace. Compare the ledger watermark against the latest successful checkpoint. Reconcile missing acknowledgments before accepting new writes. Rehearse this process in staging each quarter.\n\n## Velvet Closeout\nRecord the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Velvet audit retention period for completed schema promotion receipts is 21 days.",
+    "velvet-legacy.html": "Retired Velvet schema promotion policy revision 8. The controller retries every 72 seconds. Old audit receipts were retained for 28 days. This version is obsolete.",
+    "pavilion.docx": "Escalation directory for the Pavilion queue. Team Coral handles this queue. Its response deadline is 18 minutes. This directory applies to the production rotation only.",
+    "thistle.txt": "Current Thistle artifact replication policy revision 10. The artifact replication controller retries every 19 seconds. This replaces the retired policy.\n\n## Thistle Access\nThe on-call engineer requests a temporary operator role. A second person reviews changes to the production namespace. Record both identities in the change request. Existing roles do not transfer between regions.\n\n## Thistle Preflight\nRead the active deployment record and confirm that all replicas agree on the desired generation. If the maintenance coordinator is unavailable, defer the job. Store diagnostic output in the restricted incident archive.\n\nFor failed Thistle artifact replication, send the incident to the Depot queue. Use the manifest digest as the reconciliation key.\n\n## Thistle Queueing\nThe worker takes the oldest ready entry. Priority fields apply only within a tenant. Jobs left in progress after a node restart must be reconciled with the durable ledger before acknowledging more work.\n\n## Thistle Scheduling\nFor planned maintenance, drain one availability zone at a time. Keep enough healthy workers to process interactive traffic. Bulk processing is paused while a failover is underway.\n\n## Thistle Metrics\nThe dashboard records admission delay, active jobs and completed transfers. A missing metric means telemetry was unavailable. Check collector freshness before treating a missing sample as a zero.\n\n## Thistle Deduplication\nKeep the original operation identifier when retrying a request. An identifier cannot be reused for a different payload. A duplicate returns the prior receipt while the retention window is open.\n\nTo list pending Thistle operations in the Rosedale zone, run `fleetctl inspect thistle --zone rosedale --pending`.\n\n## Thistle Data handling\nStore customer payloads only in approved regional storage. Scrub support bundles before handing them to another team. Do not include customer data in notifications or shared dashboards.\n\n## Thistle Rollback\nPause admission and return to the last approved package. Keep the active database schema compatible with the prior worker until the rollback window ends. Verify a sample receipt before enabling unattended execution.\n\n## Thistle Recovery\nRestore into a separate namespace. Compare the ledger watermark against the latest successful checkpoint. Reconcile missing acknowledgments before accepting new writes. Rehearse this process in staging each quarter.\n\n## Thistle Closeout\nRecord the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Thistle audit retention period for completed artifact replication receipts is 14 days.",
+    "thistle-legacy.html": "Retired Thistle artifact replication policy revision 9. The controller retries every 29 seconds. Old audit receipts were retained for 21 days. This version is obsolete.",
+    "depot.pptx": "Escalation directory for the Depot queue. Team Drift handles this queue. Its response deadline is 28 minutes. This directory applies to the production rotation only.",
+    "fulmar.md": "Current Fulmar log compaction policy revision 11. The log compaction controller retries every 72 seconds. This replaces the retired policy.\n\n## Fulmar Access\nThe on-call engineer requests a temporary operator role. A second person reviews changes to the production namespace. Record both identities in the change request. Existing roles do not transfer between regions.\n\n## Fulmar Preflight\nRead the active deployment record and confirm that all replicas agree on the desired generation. If the maintenance coordinator is unavailable, defer the job. Store diagnostic output in the restricted incident archive.\n\nFor failed Fulmar log compaction, send the incident to the Reef queue. Use the segment offset as the reconciliation key.\n\n## Fulmar Queueing\nThe worker takes the oldest ready entry. Priority fields apply only within a tenant. Jobs left in progress after a node restart must be reconciled with the durable ledger before acknowledging more work.\n\n## Fulmar Scheduling\nFor planned maintenance, drain one availability zone at a time. Keep enough healthy workers to process interactive traffic. Bulk processing is paused while a failover is underway.\n\n## Fulmar Metrics\nThe dashboard records admission delay, active jobs and completed transfers. A missing metric means telemetry was unavailable. Check collector freshness before treating a missing sample as a zero.\n\n## Fulmar Deduplication\nKeep the original operation identifier when retrying a request. An identifier cannot be reused for a different payload. A duplicate returns the prior receipt while the retention window is open.\n\nTo list pending Fulmar operations in the Concord zone, run `fleetctl inspect fulmar --zone concord --pending`.\n\n## Fulmar Data handling\nStore customer payloads only in approved regional storage. Scrub support bundles before handing them to another team. Do not include customer data in notifications or shared dashboards.\n\n## Fulmar Rollback\nPause admission and return to the last approved package. Keep the active database schema compatible with the prior worker until the rollback window ends. Verify a sample receipt before enabling unattended execution.\n\n## Fulmar Recovery\nRestore into a separate namespace. Compare the ledger watermark against the latest successful checkpoint. Reconcile missing acknowledgments before accepting new writes. Rehearse this process in staging each quarter.\n\n## Fulmar Closeout\nRecord the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Fulmar audit retention period for completed log compaction receipts is 42 days.",
+    "fulmar-legacy.html": "Retired Fulmar log compaction policy revision 10. The controller retries every 82 seconds. Old audit receipts were retained for 49 days. This version is obsolete.",
+    "reef.pdf": "Escalation directory for the Reef queue. Team Canvas handles this queue. Its response deadline is 35 minutes. This directory applies to the production rotation only.",
+    "dorado.txt": "Current Dorado backup verification policy revision 12. The backup verification controller retries every 55 seconds. This replaces the retired policy.\n\n## Dorado Access\nThe on-call engineer requests a temporary operator role. A second person reviews changes to the production namespace. Record both identities in the change request. Existing roles do not transfer between regions.\n\n## Dorado Preflight\nRead the active deployment record and confirm that all replicas agree on the desired generation. If the maintenance coordinator is unavailable, defer the job. Store diagnostic output in the restricted incident archive.\n\nFor failed Dorado backup verification, send the incident to the Cairn queue. Use the checksum as the reconciliation key.\n\n## Dorado Queueing\nThe worker takes the oldest ready entry. Priority fields apply only within a tenant. Jobs left in progress after a node restart must be reconciled with the durable ledger before acknowledging more work.\n\n## Dorado Scheduling\nFor planned maintenance, drain one availability zone at a time. Keep enough healthy workers to process interactive traffic. Bulk processing is paused while a failover is underway.\n\n## Dorado Metrics\nThe dashboard records admission delay, active jobs and completed transfers. A missing metric means telemetry was unavailable. Check collector freshness before treating a missing sample as a zero.\n\n## Dorado Deduplication\nKeep the original operation identifier when retrying a request. An identifier cannot be reused for a different payload. A duplicate returns the prior receipt while the retention window is open.\n\nTo list pending Dorado operations in the Granton zone, run `fleetctl inspect dorado --zone granton --pending`.\n\n## Dorado Data handling\nStore customer payloads only in approved regional storage. Scrub support bundles before handing them to another team. Do not include customer data in notifications or shared dashboards.\n\n## Dorado Rollback\nPause admission and return to the last approved package. Keep the active database schema compatible with the prior worker until the rollback window ends. Verify a sample receipt before enabling unattended execution.\n\n## Dorado Recovery\nRestore into a separate namespace. Compare the ledger watermark against the latest successful checkpoint. Reconcile missing acknowledgments before accepting new writes. Rehearse this process in staging each quarter.\n\n## Dorado Closeout\nRecord the recovery duration, any dropped notifications and the final deployment revision. Ask the incident coordinator to review any manual intervention. Maintain the service record for future audits.\n\nThe Dorado audit retention period for completed backup verification receipts is 28 days.",
+    "dorado-legacy.html": "Retired Dorado backup verification policy revision 11. The controller retries every 65 seconds. Old audit receipts were retained for 35 days. This version is obsolete.",
+    "cairn.html": "Escalation directory for the Cairn queue. Team Briar handles this queue. Its response deadline is 32 minutes. This directory applies to the production rotation only."
+  },
+  "cases": [
+    {
+      "id": "m01",
+      "type": "revision",
+      "query": "What retry interval is currently approved for Junco event replay?",
+      "gold": [
+        "junco.md"
+      ],
+      "facts": [
+        "31 seconds"
+      ]
+    },
+    {
+      "id": "m02",
+      "type": "exact",
+      "query": "Return only the command to list pending Junco operations in Alderbank.",
+      "gold": [
+        "junco.md"
+      ],
+      "facts": [
+        "fleetctl inspect junco --zone alderbank --pending"
+      ]
+    },
+    {
+      "id": "m03",
+      "type": "join",
+      "query": "Which team handles failed Junco event replay and how soon must they respond?",
+      "gold": [
+        "junco.md",
+        "nimbus.docx"
+      ],
+      "facts": [
+        "Redwood",
+        "12 minutes"
+      ]
+    },
+    {
+      "id": "m04",
+      "type": "same_document",
+      "query": "Give the reconciliation key for failed Junco event replay and the retention period for completed receipts.",
+      "gold": [
+        "junco.md"
+      ],
+      "facts": [
+        "cursor",
+        "23 days"
+      ]
+    },
+    {
+      "id": "m05",
+      "type": "semantic",
+      "query": "After a Junco event replay finishes, how long is its audit receipt kept?",
+      "gold": [
+        "junco.md"
+      ],
+      "facts": [
+        "23 days"
+      ]
+    },
+    {
+      "id": "m06",
+      "type": "missing",
+      "query": "What is the monthly storage budget for Junco event replay?",
+      "gold": [],
+      "facts": []
+    },
+    {
+      "id": "m07",
+      "type": "revision",
+      "query": "What retry interval is currently approved for Marlin certificate rotation?",
+      "gold": [
+        "marlin.txt"
+      ],
+      "facts": [
+        "48 seconds"
+      ]
+    },
+    {
+      "id": "m08",
+      "type": "exact",
+      "query": "Return only the command to list pending Marlin operations in Bayview.",
+      "gold": [
+        "marlin.txt"
+      ],
+      "facts": [
+        "fleetctl inspect marlin --zone bayview --pending"
+      ]
+    },
+    {
+      "id": "m09",
+      "type": "join",
+      "query": "Which team handles failed Marlin certificate rotation and how soon must they respond?",
+      "gold": [
+        "marlin.txt",
+        "trellis.pptx"
+      ],
+      "facts": [
+        "Maple",
+        "25 minutes"
+      ]
+    },
+    {
+      "id": "m10",
+      "type": "same_document",
+      "query": "Give the reconciliation key for failed Marlin certificate rotation and the retention period for completed receipts.",
+      "gold": [
+        "marlin.txt"
+      ],
+      "facts": [
+        "serial number",
+        "16 days"
+      ]
+    },
+    {
+      "id": "m11",
+      "type": "semantic",
+      "query": "After a Marlin certificate rotation finishes, how long is its audit receipt kept?",
+      "gold": [
+        "marlin.txt"
+      ],
+      "facts": [
+        "16 days"
+      ]
+    },
+    {
+      "id": "m12",
+      "type": "missing",
+      "query": "What is the monthly storage budget for Marlin certificate rotation?",
+      "gold": [],
+      "facts": []
+    },
+    {
+      "id": "m13",
+      "type": "revision",
+      "query": "What retry interval is currently approved for Sextant tenant export?",
+      "gold": [
+        "sextant.md"
+      ],
+      "facts": [
+        "37 seconds"
+      ]
+    },
+    {
+      "id": "m14",
+      "type": "exact",
+      "query": "Return only the command to list pending Sextant operations in Hillside.",
+      "gold": [
+        "sextant.md"
+      ],
+      "facts": [
+        "fleetctl inspect sextant --zone hillside --pending"
+      ]
+    },
+    {
+      "id": "m15",
+      "type": "join",
+      "query": "Which team handles failed Sextant tenant export and how soon must they respond?",
+      "gold": [
+        "sextant.md",
+        "anchor.pdf"
+      ],
+      "facts": [
+        "Violet",
+        "15 minutes"
+      ]
+    },
+    {
+      "id": "m16",
+      "type": "same_document",
+      "query": "Give the reconciliation key for failed Sextant tenant export and the retention period for completed receipts.",
+      "gold": [
+        "sextant.md"
+      ],
+      "facts": [
+        "partition key",
+        "84 days"
+      ]
+    },
+    {
+      "id": "m17",
+      "type": "semantic",
+      "query": "After a Sextant tenant export finishes, how long is its audit receipt kept?",
+      "gold": [
+        "sextant.md"
+      ],
+      "facts": [
+        "84 days"
+      ]
+    },
+    {
+      "id": "m18",
+      "type": "missing",
+      "query": "What is the monthly storage budget for Sextant tenant export?",
+      "gold": [],
+      "facts": []
+    },
+    {
+      "id": "m19",
+      "type": "revision",
+      "query": "What retry interval is currently approved for Osprey volume migration?",
+      "gold": [
+        "osprey.txt"
+      ],
+      "facts": [
+        "84 seconds"
+      ]
+    },
+    {
+      "id": "m20",
+      "type": "exact",
+      "query": "Return only the command to list pending Osprey operations in Grandview.",
+      "gold": [
+        "osprey.txt"
+      ],
+      "facts": [
+        "fleetctl inspect osprey --zone grandview --pending"
+      ]
+    },
+    {
+      "id": "m21",
+      "type": "join",
+      "query": "Which team handles failed Osprey volume migration and how soon must they respond?",
+      "gold": [
+        "osprey.txt",
+        "harbor.html"
+      ],
+      "facts": [
+        "Beacon",
+        "45 minutes"
+      ]
+    },
+    {
+      "id": "m22",
+      "type": "same_document",
+      "query": "Give the reconciliation key for failed Osprey volume migration and the retention period for completed receipts.",
+      "gold": [
+        "osprey.txt"
+      ],
+      "facts": [
+        "snapshot identifier",
+        "56 days"
+      ]
+    },
+    {
+      "id": "m23",
+      "type": "semantic",
+      "query": "After a Osprey volume migration finishes, how long is its audit receipt kept?",
+      "gold": [
+        "osprey.txt"
+      ],
+      "facts": [
+        "56 days"
+      ]
+    },
+    {
+      "id": "m24",
+      "type": "missing",
+      "query": "What is the monthly storage budget for Osprey volume migration?",
+      "gold": [],
+      "facts": []
+    },
+    {
+      "id": "m25",
+      "type": "revision",
+      "query": "What retry interval is currently approved for Velvet schema promotion?",
+      "gold": [
+        "velvet.md"
+      ],
+      "facts": [
+        "62 seconds"
+      ]
+    },
+    {
+      "id": "m26",
+      "type": "exact",
+      "query": "Return only the command to list pending Velvet operations in Langford.",
+      "gold": [
+        "velvet.md"
+      ],
+      "facts": [
+        "fleetctl inspect velvet --zone langford --pending"
+      ]
+    },
+    {
+      "id": "m27",
+      "type": "join",
+      "query": "Which team handles failed Velvet schema promotion and how soon must they respond?",
+      "gold": [
+        "velvet.md",
+        "pavilion.docx"
+      ],
+      "facts": [
+        "Coral",
+        "18 minutes"
+      ]
+    },
+    {
+      "id": "m28",
+      "type": "same_document",
+      "query": "Give the reconciliation key for failed Velvet schema promotion and the retention period for completed receipts.",
+      "gold": [
+        "velvet.md"
+      ],
+      "facts": [
+        "revision hash",
+        "21 days"
+      ]
+    },
+    {
+      "id": "m29",
+      "type": "semantic",
+      "query": "After a Velvet schema promotion finishes, how long is its audit receipt kept?",
+      "gold": [
+        "velvet.md"
+      ],
+      "facts": [
+        "21 days"
+      ]
+    },
+    {
+      "id": "m30",
+      "type": "missing",
+      "query": "What is the monthly storage budget for Velvet schema promotion?",
+      "gold": [],
+      "facts": []
+    },
+    {
+      "id": "m31",
+      "type": "revision",
+      "query": "What retry interval is currently approved for Thistle artifact replication?",
+      "gold": [
+        "thistle.txt"
+      ],
+      "facts": [
+        "19 seconds"
+      ]
+    },
+    {
+      "id": "m32",
+      "type": "exact",
+      "query": "Return only the command to list pending Thistle operations in Rosedale.",
+      "gold": [
+        "thistle.txt"
+      ],
+      "facts": [
+        "fleetctl inspect thistle --zone rosedale --pending"
+      ]
+    },
+    {
+      "id": "m33",
+      "type": "join",
+      "query": "Which team handles failed Thistle artifact replication and how soon must they respond?",
+      "gold": [
+        "thistle.txt",
+        "depot.pptx"
+      ],
+      "facts": [
+        "Drift",
+        "28 minutes"
+      ]
+    },
+    {
+      "id": "m34",
+      "type": "same_document",
+      "query": "Give the reconciliation key for failed Thistle artifact replication and the retention period for completed receipts.",
+      "gold": [
+        "thistle.txt"
+      ],
+      "facts": [
+        "manifest digest",
+        "14 days"
+      ]
+    },
+    {
+      "id": "m35",
+      "type": "semantic",
+      "query": "After a Thistle artifact replication finishes, how long is its audit receipt kept?",
+      "gold": [
+        "thistle.txt"
+      ],
+      "facts": [
+        "14 days"
+      ]
+    },
+    {
+      "id": "m36",
+      "type": "missing",
+      "query": "What is the monthly storage budget for Thistle artifact replication?",
+      "gold": [],
+      "facts": []
+    },
+    {
+      "id": "m37",
+      "type": "revision",
+      "query": "What retry interval is currently approved for Fulmar log compaction?",
+      "gold": [
+        "fulmar.md"
+      ],
+      "facts": [
+        "72 seconds"
+      ]
+    },
+    {
+      "id": "m38",
+      "type": "exact",
+      "query": "Return only the command to list pending Fulmar operations in Concord.",
+      "gold": [
+        "fulmar.md"
+      ],
+      "facts": [
+        "fleetctl inspect fulmar --zone concord --pending"
+      ]
+    },
+    {
+      "id": "m39",
+      "type": "join",
+      "query": "Which team handles failed Fulmar log compaction and how soon must they respond?",
+      "gold": [
+        "fulmar.md",
+        "reef.pdf"
+      ],
+      "facts": [
+        "Canvas",
+        "35 minutes"
+      ]
+    },
+    {
+      "id": "m40",
+      "type": "same_document",
+      "query": "Give the reconciliation key for failed Fulmar log compaction and the retention period for completed receipts.",
+      "gold": [
+        "fulmar.md"
+      ],
+      "facts": [
+        "segment offset",
+        "42 days"
+      ]
+    },
+    {
+      "id": "m41",
+      "type": "semantic",
+      "query": "After a Fulmar log compaction finishes, how long is its audit receipt kept?",
+      "gold": [
+        "fulmar.md"
+      ],
+      "facts": [
+        "42 days"
+      ]
+    },
+    {
+      "id": "m42",
+      "type": "missing",
+      "query": "What is the monthly storage budget for Fulmar log compaction?",
+      "gold": [],
+      "facts": []
+    },
+    {
+      "id": "m43",
+      "type": "revision",
+      "query": "What retry interval is currently approved for Dorado backup verification?",
+      "gold": [
+        "dorado.txt"
+      ],
+      "facts": [
+        "55 seconds"
+      ]
+    },
+    {
+      "id": "m44",
+      "type": "exact",
+      "query": "Return only the command to list pending Dorado operations in Granton.",
+      "gold": [
+        "dorado.txt"
+      ],
+      "facts": [
+        "fleetctl inspect dorado --zone granton --pending"
+      ]
+    },
+    {
+      "id": "m45",
+      "type": "join",
+      "query": "Which team handles failed Dorado backup verification and how soon must they respond?",
+      "gold": [
+        "dorado.txt",
+        "cairn.html"
+      ],
+      "facts": [
+        "Briar",
+        "32 minutes"
+      ]
+    },
+    {
+      "id": "m46",
+      "type": "same_document",
+      "query": "Give the reconciliation key for failed Dorado backup verification and the retention period for completed receipts.",
+      "gold": [
+        "dorado.txt"
+      ],
+      "facts": [
+        "checksum",
+        "28 days"
+      ]
+    },
+    {
+      "id": "m47",
+      "type": "semantic",
+      "query": "After a Dorado backup verification finishes, how long is its audit receipt kept?",
+      "gold": [
+        "dorado.txt"
+      ],
+      "facts": [
+        "28 days"
+      ]
+    },
+    {
+      "id": "m48",
+      "type": "missing",
+      "query": "What is the monthly storage budget for Dorado backup verification?",
+      "gold": [],
+      "facts": []
+    },
+    {
+      "id": "m49",
+      "type": "comparison",
+      "query": "Compare the production response deadlines of the Nimbus and Trellis queues.",
+      "gold": [
+        "nimbus.docx",
+        "trellis.pptx"
+      ],
+      "facts": [
+        "12 minutes",
+        "25 minutes"
+      ]
+    },
+    {
+      "id": "m50",
+      "type": "comparison",
+      "query": "Compare the production response deadlines of the Anchor and Harbor queues.",
+      "gold": [
+        "anchor.pdf",
+        "harbor.html"
+      ],
+      "facts": [
+        "15 minutes",
+        "45 minutes"
+      ]
+    },
+    {
+      "id": "m51",
+      "type": "comparison",
+      "query": "Compare the production response deadlines of the Pavilion and Depot queues.",
+      "gold": [
+        "pavilion.docx",
+        "depot.pptx"
+      ],
+      "facts": [
+        "18 minutes",
+        "28 minutes"
+      ]
+    },
+    {
+      "id": "m52",
+      "type": "comparison",
+      "query": "Compare the production response deadlines of the Reef and Cairn queues.",
+      "gold": [
+        "reef.pdf",
+        "cairn.html"
+      ],
+      "facts": [
+        "35 minutes",
+        "32 minutes"
+      ]
+    },
+    {
+      "id": "m53",
+      "type": "outside",
+      "query": "Suggest a dessert for a garden party.",
+      "gold": [],
+      "facts": []
+    },
+    {
+      "id": "m54",
+      "type": "outside",
+      "query": "Compose a children's song about snow.",
+      "gold": [],
+      "facts": []
+    },
+    {
+      "id": "m55",
+      "type": "outside",
+      "query": "What color shoes go with a brown jacket?",
+      "gold": [],
+      "facts": []
+    },
+    {
+      "id": "m56",
+      "type": "outside",
+      "query": "Give me a pancake recipe.",
+      "gold": [],
+      "facts": []
+    },
+    {
+      "id": "m57",
+      "type": "routing",
+      "query": "Where should an operator route a failed certificate rotation on Marlin?",
+      "gold": [
+        "marlin.txt"
+      ],
+      "facts": [
+        "Trellis"
+      ]
+    },
+    {
+      "id": "m58",
+      "type": "routing",
+      "query": "Which field reconciles a Junco event replay failure?",
+      "gold": [
+        "junco.md"
+      ],
+      "facts": [
+        "cursor"
+      ]
+    },
+    {
+      "id": "m59",
+      "type": "routing",
+      "query": "What is the response deadline for a Cairn page?",
+      "gold": [
+        "cairn.html"
+      ],
+      "facts": [
+        "32 minutes"
+      ]
+    },
+    {
+      "id": "m60",
+      "type": "routing",
+      "query": "Which production group handles notifications placed in the Reef queue?",
+      "gold": [
+        "reef.pdf"
+      ],
+      "facts": [
+        "Canvas"
+      ]
+    }
+  ],
+  "live_ids": [
+    "m01",
+    "m02",
+    "m03",
+    "m04",
+    "m05",
+    "m06",
+    "m07",
+    "m08",
+    "m09",
+    "m10",
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m15",
+    "m16",
+    "m17",
+    "m18",
+    "m19",
+    "m20",
+    "m21",
+    "m22",
+    "m23",
+    "m24",
+    "m25",
+    "m26",
+    "m27",
+    "m28",
+    "m29",
+    "m30",
+    "m31",
+    "m32",
+    "m33",
+    "m34",
+    "m35",
+    "m36",
+    "m37",
+    "m38",
+    "m39",
+    "m40",
+    "m41",
+    "m42",
+    "m43",
+    "m44",
+    "m45",
+    "m46",
+    "m47",
+    "m48",
+    "m49",
+    "m50",
+    "m51",
+    "m52",
+    "m53",
+    "m54",
+    "m55",
+    "m56",
+    "m57",
+    "m58",
+    "m59",
+    "m60"
+  ]
+}

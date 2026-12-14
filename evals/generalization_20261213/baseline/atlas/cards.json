@@ -1,0 +1,1054 @@
+{
+  "t01": [
+    {
+      "source": "praxis.txt",
+      "id": "57b7ed88-ea85-5e8c-9e4e-bf4e15e3003e",
+      "content": "Approved Praxis voucher issuance settings, revision R8. The current lane limit is 27 lanes."
+    },
+    {
+      "source": "old-praxis.html",
+      "id": "93ccf044-8821-51f6-a83e-099563e86593",
+      "content": "Obsolete revision of Praxis voucher issuance. The lane limit was 95 lanes. Reports expired after 90 hours. Retired settings."
+    },
+    {
+      "source": "praxis.txt",
+      "id": "ec5ed6bc-7052-58ab-ae02-cb5ca74f77ce",
+      "content": "Retain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nFor Praxis voucher issuance, the consistency field is the voucher hash."
+    },
+    {
+      "source": "praxis.txt",
+      "id": "6199fb2c-82e6-5d51-a950-be28d6bbe498",
+      "content": "Retain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nKeep successful Praxis voucher issuance reports for 42 hours before deletion."
+    }
+  ],
+  "t02": [
+    {
+      "source": "praxis.txt",
+      "id": "6199fb2c-82e6-5d51-a950-be28d6bbe498",
+      "content": "Retain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nKeep successful Praxis voucher issuance reports for 42 hours before deletion."
+    },
+    {
+      "source": "praxis.txt",
+      "id": "ec5ed6bc-7052-58ab-ae02-cb5ca74f77ce",
+      "content": "Retain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nFor Praxis voucher issuance, the consistency field is the voucher hash."
+    },
+    {
+      "source": "old-praxis.html",
+      "id": "93ccf044-8821-51f6-a83e-099563e86593",
+      "content": "Obsolete revision of Praxis voucher issuance. The lane limit was 95 lanes. Reports expired after 90 hours. Retired settings."
+    }
+  ],
+  "t03": [
+    {
+      "source": "praxis.txt",
+      "id": "93231e34-e290-5e25-bb31-ade961a1ad7c",
+      "content": "Production and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nEvery Praxis voucher issuance request passes through the Sorbet broker."
+    },
+    {
+      "source": "praxis.txt",
+      "id": "57b7ed88-ea85-5e8c-9e4e-bf4e15e3003e",
+      "content": "Approved Praxis voucher issuance settings, revision R8. The current lane limit is 27 lanes."
+    }
+  ],
+  "t04": [
+    {
+      "source": "praxis.txt",
+      "id": "6c83e29a-dae1-5f74-a50c-071f3e8cf24b",
+      "content": "Retain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nTo inspect Praxis regional health run `opsview praxis check --scope region-2 --details`."
+    }
+  ],
+  "t05": [
+    {
+      "source": "praxis.txt",
+      "id": "93231e34-e290-5e25-bb31-ade961a1ad7c",
+      "content": "Production and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nEvery Praxis voucher issuance request passes through the Sorbet broker."
+    },
+    {
+      "source": "praxis.txt",
+      "id": "ec5ed6bc-7052-58ab-ae02-cb5ca74f77ce",
+      "content": "Retain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nFor Praxis voucher issuance, the consistency field is the voucher hash."
+    },
+    {
+      "source": "praxis.txt",
+      "id": "6199fb2c-82e6-5d51-a950-be28d6bbe498",
+      "content": "Retain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nKeep successful Praxis voucher issuance reports for 42 hours before deletion."
+    },
+    {
+      "source": "praxis.txt",
+      "id": "57b7ed88-ea85-5e8c-9e4e-bf4e15e3003e",
+      "content": "Approved Praxis voucher issuance settings, revision R8. The current lane limit is 27 lanes."
+    },
+    {
+      "source": "old-praxis.html",
+      "id": "93ccf044-8821-51f6-a83e-099563e86593",
+      "content": "Obsolete revision of Praxis voucher issuance. The lane limit was 95 lanes. Reports expired after 90 hours. Retired settings."
+    }
+  ],
+  "t06": [
+    {
+      "source": "praxis.txt",
+      "id": "57b7ed88-ea85-5e8c-9e4e-bf4e15e3003e",
+      "content": "Approved Praxis voucher issuance settings, revision R8. The current lane limit is 27 lanes."
+    },
+    {
+      "source": "old-praxis.html",
+      "id": "93ccf044-8821-51f6-a83e-099563e86593",
+      "content": "Obsolete revision of Praxis voucher issuance. The lane limit was 95 lanes. Reports expired after 90 hours. Retired settings."
+    },
+    {
+      "source": "praxis.txt",
+      "id": "ec5ed6bc-7052-58ab-ae02-cb5ca74f77ce",
+      "content": "Retain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nFor Praxis voucher issuance, the consistency field is the voucher hash."
+    }
+  ],
+  "t07": [
+    {
+      "source": "praxis.txt",
+      "id": "6199fb2c-82e6-5d51-a950-be28d6bbe498",
+      "content": "Retain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nKeep successful Praxis voucher issuance reports for 42 hours before deletion."
+    }
+  ],
+  "t08": [
+    {
+      "source": "fjord.md",
+      "id": "fb7ed857-f8ef-5a2a-85f6-aa451a2d53cd",
+      "content": "Approved Fjord archive restoration settings, revision R9. The current session limit is 42 sessions."
+    },
+    {
+      "source": "old-fjord.html",
+      "id": "dd248f11-8bd9-5100-bd5a-7c753da91d4a",
+      "content": "Obsolete revision of Fjord archive restoration. The session limit was 95 sessions. Reports expired after 90 hours. Retired settings."
+    },
+    {
+      "source": "fjord.md",
+      "id": "d2a4f2f9-3afc-56cd-acc4-b7051f7a1914",
+      "content": "Production and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nFor Fjord archive restoration, the consistency field is the volume serial."
+    },
+    {
+      "source": "fjord.md",
+      "id": "0b0fcd11-4968-57de-b474-83f33404edba",
+      "content": "Production and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nKeep successful Fjord archive restoration reports for 88 hours before deletion."
+    },
+    {
+      "source": "fjord.md",
+      "id": "e1f7d039-a77f-5b09-a894-01d2d14c691c",
+      "content": "Changes require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nThe NX-45 vault receives all archive restoration traffic for Fjord."
+    }
+  ],
+  "t09": [
+    {
+      "source": "fjord.md",
+      "id": "0b0fcd11-4968-57de-b474-83f33404edba",
+      "content": "Production and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nKeep successful Fjord archive restoration reports for 88 hours before deletion."
+    },
+    {
+      "source": "fjord.md",
+      "id": "d2a4f2f9-3afc-56cd-acc4-b7051f7a1914",
+      "content": "Production and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nFor Fjord archive restoration, the consistency field is the volume serial."
+    },
+    {
+      "source": "old-fjord.html",
+      "id": "dd248f11-8bd9-5100-bd5a-7c753da91d4a",
+      "content": "Obsolete revision of Fjord archive restoration. The session limit was 95 sessions. Reports expired after 90 hours. Retired settings."
+    }
+  ],
+  "t10": [
+    {
+      "source": "fjord.md",
+      "id": "e1f7d039-a77f-5b09-a894-01d2d14c691c",
+      "content": "Changes require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nThe NX-45 vault receives all archive restoration traffic for Fjord."
+    },
+    {
+      "source": "registry-156.pdf",
+      "id": "add7e427-d3bc-5333-902a-5220e38df81c",
+      "content": "Production registry: NX-45 vault. Support owner: Quartz. Incident acknowledgement\ntarget: 31 minutes."
+    }
+  ],
+  "t11": [
+    {
+      "source": "fjord.md",
+      "id": "49957906-5ee5-5b6f-91da-f5bcecad285c",
+      "content": "Production and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nTo inspect Fjord regional health run `opsview fjord check --scope region-3 --details`."
+    }
+  ],
+  "t12": [
+    {
+      "source": "fjord.md",
+      "id": "e1f7d039-a77f-5b09-a894-01d2d14c691c",
+      "content": "Changes require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nThe NX-45 vault receives all archive restoration traffic for Fjord."
+    },
+    {
+      "source": "fjord.md",
+      "id": "d2a4f2f9-3afc-56cd-acc4-b7051f7a1914",
+      "content": "Production and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nFor Fjord archive restoration, the consistency field is the volume serial."
+    },
+    {
+      "source": "fjord.md",
+      "id": "0b0fcd11-4968-57de-b474-83f33404edba",
+      "content": "Production and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nKeep successful Fjord archive restoration reports for 88 hours before deletion."
+    },
+    {
+      "source": "fjord.md",
+      "id": "fb7ed857-f8ef-5a2a-85f6-aa451a2d53cd",
+      "content": "Approved Fjord archive restoration settings, revision R9. The current session limit is 42 sessions."
+    },
+    {
+      "source": "old-fjord.html",
+      "id": "dd248f11-8bd9-5100-bd5a-7c753da91d4a",
+      "content": "Obsolete revision of Fjord archive restoration. The session limit was 95 sessions. Reports expired after 90 hours. Retired settings."
+    }
+  ],
+  "t13": [
+    {
+      "source": "fjord.md",
+      "id": "fb7ed857-f8ef-5a2a-85f6-aa451a2d53cd",
+      "content": "Approved Fjord archive restoration settings, revision R9. The current session limit is 42 sessions."
+    },
+    {
+      "source": "old-fjord.html",
+      "id": "dd248f11-8bd9-5100-bd5a-7c753da91d4a",
+      "content": "Obsolete revision of Fjord archive restoration. The session limit was 95 sessions. Reports expired after 90 hours. Retired settings."
+    }
+  ],
+  "t14": [
+    {
+      "source": "fjord.md",
+      "id": "0b0fcd11-4968-57de-b474-83f33404edba",
+      "content": "Production and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nKeep successful Fjord archive restoration reports for 88 hours before deletion."
+    }
+  ],
+  "t15": [
+    {
+      "source": "fjord.md",
+      "id": "fb7ed857-f8ef-5a2a-85f6-aa451a2d53cd",
+      "content": "Approved Fjord archive restoration settings, revision R9. The current session limit is 42 sessions."
+    },
+    {
+      "source": "praxis.txt",
+      "id": "57b7ed88-ea85-5e8c-9e4e-bf4e15e3003e",
+      "content": "Approved Praxis voucher issuance settings, revision R8. The current lane limit is 27 lanes."
+    },
+    {
+      "source": "old-fjord.html",
+      "id": "dd248f11-8bd9-5100-bd5a-7c753da91d4a",
+      "content": "Obsolete revision of Fjord archive restoration. The session limit was 95 sessions. Reports expired after 90 hours. Retired settings."
+    },
+    {
+      "source": "old-praxis.html",
+      "id": "93ccf044-8821-51f6-a83e-099563e86593",
+      "content": "Obsolete revision of Praxis voucher issuance. The lane limit was 95 lanes. Reports expired after 90 hours. Retired settings."
+    }
+  ],
+  "t16": [
+    {
+      "source": "lattice.txt",
+      "id": "1964e7f1-b220-54c1-a444-9e2c7bd372fa",
+      "content": "Approved Lattice configuration rollout settings, revision R10. The current target limit is 15 targets."
+    },
+    {
+      "source": "old-lattice.html",
+      "id": "28ccafa6-56c5-5ed8-941e-6df5bf93d7f3",
+      "content": "Obsolete revision of Lattice configuration rollout. The target limit was 95 targets. Reports expired after 90 hours. Retired settings."
+    },
+    {
+      "source": "lattice.txt",
+      "id": "e2468f45-1aef-54ac-9cbf-4cefe9ba3314",
+      "content": "Changes require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nKeep successful Lattice configuration rollout reports for 76 hours before deletion."
+    },
+    {
+      "source": "lattice.txt",
+      "id": "d9786547-c10e-59f8-a735-056f5e8b2ddf",
+      "content": "Changes require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nFor Lattice configuration rollout, the consistency field is the deployment nonce."
+    }
+  ],
+  "t17": [
+    {
+      "source": "lattice.txt",
+      "id": "e2468f45-1aef-54ac-9cbf-4cefe9ba3314",
+      "content": "Changes require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nKeep successful Lattice configuration rollout reports for 76 hours before deletion."
+    },
+    {
+      "source": "old-lattice.html",
+      "id": "28ccafa6-56c5-5ed8-941e-6df5bf93d7f3",
+      "content": "Obsolete revision of Lattice configuration rollout. The target limit was 95 targets. Reports expired after 90 hours. Retired settings."
+    },
+    {
+      "source": "lattice.txt",
+      "id": "d9786547-c10e-59f8-a735-056f5e8b2ddf",
+      "content": "Changes require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nFor Lattice configuration rollout, the consistency field is the deployment nonce."
+    }
+  ],
+  "t18": [
+    {
+      "source": "lattice.txt",
+      "id": "e2468f45-1aef-54ac-9cbf-4cefe9ba3314",
+      "content": "Changes require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nKeep successful Lattice configuration rollout reports for 76 hours before deletion."
+    },
+    {
+      "source": "lattice.txt",
+      "id": "5ae66f1e-74d6-5a75-abda-0fda45066d6e",
+      "content": "Do not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nLattice uses the Skylark Cove channel for configuration rollout."
+    },
+    {
+      "source": "lattice.txt",
+      "id": "d9786547-c10e-59f8-a735-056f5e8b2ddf",
+      "content": "Changes require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nFor Lattice configuration rollout, the consistency field is the deployment nonce."
+    },
+    {
+      "source": "old-lattice.html",
+      "id": "28ccafa6-56c5-5ed8-941e-6df5bf93d7f3",
+      "content": "Obsolete revision of Lattice configuration rollout. The target limit was 95 targets. Reports expired after 90 hours. Retired settings."
+    },
+    {
+      "source": "registry-270.docx",
+      "id": "4cab311c-1c96-5c21-8412-00a41b17be02",
+      "content": "Copper Rail collector operations are assigned to Iceberg. The acknowledgement deadline is 49 minutes."
+    }
+  ],
+  "t19": [
+    {
+      "source": "lattice.txt",
+      "id": "5fdff10b-ba69-554d-a1fa-cf0b3b86b0bc",
+      "content": "Changes require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nTo inspect Lattice regional health run `opsview lattice check --scope region-4 --details`."
+    }
+  ],
+  "t20": [
+    {
+      "source": "lattice.txt",
+      "id": "5ae66f1e-74d6-5a75-abda-0fda45066d6e",
+      "content": "Do not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nLattice uses the Skylark Cove channel for configuration rollout."
+    },
+    {
+      "source": "lattice.txt",
+      "id": "1964e7f1-b220-54c1-a444-9e2c7bd372fa",
+      "content": "Approved Lattice configuration rollout settings, revision R10. The current target limit is 15 targets."
+    },
+    {
+      "source": "old-lattice.html",
+      "id": "28ccafa6-56c5-5ed8-941e-6df5bf93d7f3",
+      "content": "Obsolete revision of Lattice configuration rollout. The target limit was 95 targets. Reports expired after 90 hours. Retired settings."
+    },
+    {
+      "source": "lattice.txt",
+      "id": "e2468f45-1aef-54ac-9cbf-4cefe9ba3314",
+      "content": "Changes require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nKeep successful Lattice configuration rollout reports for 76 hours before deletion."
+    },
+    {
+      "source": "lattice.txt",
+      "id": "d9786547-c10e-59f8-a735-056f5e8b2ddf",
+      "content": "Changes require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nFor Lattice configuration rollout, the consistency field is the deployment nonce."
+    }
+  ],
+  "t21": [
+    {
+      "source": "lattice.txt",
+      "id": "1964e7f1-b220-54c1-a444-9e2c7bd372fa",
+      "content": "Approved Lattice configuration rollout settings, revision R10. The current target limit is 15 targets."
+    },
+    {
+      "source": "old-lattice.html",
+      "id": "28ccafa6-56c5-5ed8-941e-6df5bf93d7f3",
+      "content": "Obsolete revision of Lattice configuration rollout. The target limit was 95 targets. Reports expired after 90 hours. Retired settings."
+    },
+    {
+      "source": "lattice.txt",
+      "id": "e2468f45-1aef-54ac-9cbf-4cefe9ba3314",
+      "content": "Changes require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nKeep successful Lattice configuration rollout reports for 76 hours before deletion."
+    },
+    {
+      "source": "lattice.txt",
+      "id": "d9786547-c10e-59f8-a735-056f5e8b2ddf",
+      "content": "Changes require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nFor Lattice configuration rollout, the consistency field is the deployment nonce."
+    }
+  ],
+  "t22": [
+    {
+      "source": "lattice.txt",
+      "id": "e2468f45-1aef-54ac-9cbf-4cefe9ba3314",
+      "content": "Changes require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nKeep successful Lattice configuration rollout reports for 76 hours before deletion."
+    }
+  ],
+  "t23": [
+    {
+      "source": "silo.md",
+      "id": "47682fe3-96fb-522d-be90-e25a6479240d",
+      "content": "Approved Silo inventory streaming settings, revision R11. The current replica limit is 68 replicas."
+    },
+    {
+      "source": "old-silo.html",
+      "id": "413acb9c-ae29-5f04-8476-b3ad985392dd",
+      "content": "Obsolete revision of Silo inventory streaming. The replica limit was 95 replicas. Reports expired after 90 hours. Retired settings."
+    },
+    {
+      "source": "silo.md",
+      "id": "43fa4031-6c12-589d-98db-661a5a7e3b9f",
+      "content": "Do not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nKeep successful Silo inventory streaming reports for 21 hours before deletion."
+    },
+    {
+      "source": "silo.md",
+      "id": "178b952a-8e99-5602-929c-cb31147f847d",
+      "content": "Do not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nFor Silo inventory streaming, the consistency field is the offset pair."
+    }
+  ],
+  "t24": [
+    {
+      "source": "silo.md",
+      "id": "43fa4031-6c12-589d-98db-661a5a7e3b9f",
+      "content": "Do not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nKeep successful Silo inventory streaming reports for 21 hours before deletion."
+    },
+    {
+      "source": "silo.md",
+      "id": "178b952a-8e99-5602-929c-cb31147f847d",
+      "content": "Do not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nFor Silo inventory streaming, the consistency field is the offset pair."
+    },
+    {
+      "source": "old-silo.html",
+      "id": "413acb9c-ae29-5f04-8476-b3ad985392dd",
+      "content": "Obsolete revision of Silo inventory streaming. The replica limit was 95 replicas. Reports expired after 90 hours. Retired settings."
+    }
+  ],
+  "t25": [
+    {
+      "source": "silo.md",
+      "id": "0071ca80-22cd-574d-8d7b-d3c8b5b0aff2",
+      "content": "Retain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nProduction dependency for Silo inventory streaming: Ridgeway topic."
+    },
+    {
+      "source": "registry-156.pdf",
+      "id": "add7e427-d3bc-5333-902a-5220e38df81c",
+      "content": "Production registry: NX-45 vault. Support owner: Quartz. Incident acknowledgement\ntarget: 31 minutes."
+    }
+  ],
+  "t26": [
+    {
+      "source": "silo.md",
+      "id": "8003ed88-d1fe-58a7-b6b9-4116dedf0988",
+      "content": "Do not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nTo inspect Silo regional health run `opsview silo check --scope region-5 --details`."
+    },
+    {
+      "source": "granite.md",
+      "id": "8e8efe0c-030d-55bb-9d96-bdb9713a7d41",
+      "content": "Production and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nTo inspect Granite regional health run `opsview granite check --scope region-7 --details`."
+    }
+  ],
+  "t27": [
+    {
+      "source": "silo.md",
+      "id": "0071ca80-22cd-574d-8d7b-d3c8b5b0aff2",
+      "content": "Retain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nProduction dependency for Silo inventory streaming: Ridgeway topic."
+    },
+    {
+      "source": "silo.md",
+      "id": "43fa4031-6c12-589d-98db-661a5a7e3b9f",
+      "content": "Do not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nKeep successful Silo inventory streaming reports for 21 hours before deletion."
+    },
+    {
+      "source": "silo.md",
+      "id": "178b952a-8e99-5602-929c-cb31147f847d",
+      "content": "Do not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nFor Silo inventory streaming, the consistency field is the offset pair."
+    },
+    {
+      "source": "silo.md",
+      "id": "47682fe3-96fb-522d-be90-e25a6479240d",
+      "content": "Approved Silo inventory streaming settings, revision R11. The current replica limit is 68 replicas."
+    },
+    {
+      "source": "old-silo.html",
+      "id": "413acb9c-ae29-5f04-8476-b3ad985392dd",
+      "content": "Obsolete revision of Silo inventory streaming. The replica limit was 95 replicas. Reports expired after 90 hours. Retired settings."
+    }
+  ],
+  "t28": [
+    {
+      "source": "old-silo.html",
+      "id": "413acb9c-ae29-5f04-8476-b3ad985392dd",
+      "content": "Obsolete revision of Silo inventory streaming. The replica limit was 95 replicas. Reports expired after 90 hours. Retired settings."
+    },
+    {
+      "source": "silo.md",
+      "id": "47682fe3-96fb-522d-be90-e25a6479240d",
+      "content": "Approved Silo inventory streaming settings, revision R11. The current replica limit is 68 replicas."
+    }
+  ],
+  "t29": [
+    {
+      "source": "silo.md",
+      "id": "43fa4031-6c12-589d-98db-661a5a7e3b9f",
+      "content": "Do not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nKeep successful Silo inventory streaming reports for 21 hours before deletion."
+    }
+  ],
+  "t30": [
+    {
+      "source": "silo.md",
+      "id": "47682fe3-96fb-522d-be90-e25a6479240d",
+      "content": "Approved Silo inventory streaming settings, revision R11. The current replica limit is 68 replicas."
+    },
+    {
+      "source": "lattice.txt",
+      "id": "1964e7f1-b220-54c1-a444-9e2c7bd372fa",
+      "content": "Approved Lattice configuration rollout settings, revision R10. The current target limit is 15 targets."
+    },
+    {
+      "source": "old-silo.html",
+      "id": "413acb9c-ae29-5f04-8476-b3ad985392dd",
+      "content": "Obsolete revision of Silo inventory streaming. The replica limit was 95 replicas. Reports expired after 90 hours. Retired settings."
+    },
+    {
+      "source": "old-lattice.html",
+      "id": "28ccafa6-56c5-5ed8-941e-6df5bf93d7f3",
+      "content": "Obsolete revision of Lattice configuration rollout. The target limit was 95 targets. Reports expired after 90 hours. Retired settings."
+    }
+  ],
+  "t31": [
+    {
+      "source": "zephyr.txt",
+      "id": "cbe3e43b-ada4-5916-bb42-f565e45d06db",
+      "content": "Approved Zephyr certificate renewal settings, revision R12. The current connection limit is 19 connections."
+    },
+    {
+      "source": "old-zephyr.html",
+      "id": "7b2e3733-77cc-5418-ad26-d11f07d3d31b",
+      "content": "Obsolete revision of Zephyr certificate renewal. The connection limit was 95 connections. Reports expired after 90 hours. Retired settings."
+    },
+    {
+      "source": "zephyr.txt",
+      "id": "a2301a3e-24f0-588f-a69e-73d10d816bab",
+      "content": "Retain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nKeep successful Zephyr certificate renewal reports for 13 hours before deletion."
+    },
+    {
+      "source": "zephyr.txt",
+      "id": "25642095-5a2f-5d2c-89bb-d351cd902b0d",
+      "content": "Retain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nFor Zephyr certificate renewal, the consistency field is the issuer code."
+    },
+    {
+      "source": "zephyr.txt",
+      "id": "8549c4ef-063c-5d6f-9f69-b83a57f2c11f",
+      "content": "Production and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nEvery Zephyr certificate renewal request passes through the VT-814 gateway."
+    }
+  ],
+  "t32": [
+    {
+      "source": "zephyr.txt",
+      "id": "a2301a3e-24f0-588f-a69e-73d10d816bab",
+      "content": "Retain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nKeep successful Zephyr certificate renewal reports for 13 hours before deletion."
+    },
+    {
+      "source": "old-zephyr.html",
+      "id": "7b2e3733-77cc-5418-ad26-d11f07d3d31b",
+      "content": "Obsolete revision of Zephyr certificate renewal. The connection limit was 95 connections. Reports expired after 90 hours. Retired settings."
+    },
+    {
+      "source": "zephyr.txt",
+      "id": "25642095-5a2f-5d2c-89bb-d351cd902b0d",
+      "content": "Retain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nFor Zephyr certificate renewal, the consistency field is the issuer code."
+    }
+  ],
+  "t33": [
+    {
+      "source": "zephyr.txt",
+      "id": "a2301a3e-24f0-588f-a69e-73d10d816bab",
+      "content": "Retain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nKeep successful Zephyr certificate renewal reports for 13 hours before deletion."
+    },
+    {
+      "source": "old-zephyr.html",
+      "id": "7b2e3733-77cc-5418-ad26-d11f07d3d31b",
+      "content": "Obsolete revision of Zephyr certificate renewal. The connection limit was 95 connections. Reports expired after 90 hours. Retired settings."
+    },
+    {
+      "source": "zephyr.txt",
+      "id": "cbe3e43b-ada4-5916-bb42-f565e45d06db",
+      "content": "Approved Zephyr certificate renewal settings, revision R12. The current connection limit is 19 connections."
+    },
+    {
+      "source": "zephyr.txt",
+      "id": "8549c4ef-063c-5d6f-9f69-b83a57f2c11f",
+      "content": "Production and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nEvery Zephyr certificate renewal request passes through the VT-814 gateway."
+    }
+  ],
+  "t34": [
+    {
+      "source": "zephyr.txt",
+      "id": "7139f960-bd25-5304-b9c9-ebee80562ec0",
+      "content": "Retain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nTo inspect Zephyr regional health run `opsview zephyr check --scope region-6 --details`."
+    }
+  ],
+  "t35": [
+    {
+      "source": "zephyr.txt",
+      "id": "8549c4ef-063c-5d6f-9f69-b83a57f2c11f",
+      "content": "Production and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nEvery Zephyr certificate renewal request passes through the VT-814 gateway."
+    },
+    {
+      "source": "zephyr.txt",
+      "id": "25642095-5a2f-5d2c-89bb-d351cd902b0d",
+      "content": "Retain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nFor Zephyr certificate renewal, the consistency field is the issuer code."
+    },
+    {
+      "source": "zephyr.txt",
+      "id": "cbe3e43b-ada4-5916-bb42-f565e45d06db",
+      "content": "Approved Zephyr certificate renewal settings, revision R12. The current connection limit is 19 connections."
+    },
+    {
+      "source": "zephyr.txt",
+      "id": "a2301a3e-24f0-588f-a69e-73d10d816bab",
+      "content": "Retain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nKeep successful Zephyr certificate renewal reports for 13 hours before deletion."
+    },
+    {
+      "source": "old-zephyr.html",
+      "id": "7b2e3733-77cc-5418-ad26-d11f07d3d31b",
+      "content": "Obsolete revision of Zephyr certificate renewal. The connection limit was 95 connections. Reports expired after 90 hours. Retired settings."
+    }
+  ],
+  "t36": [
+    {
+      "source": "zephyr.txt",
+      "id": "cbe3e43b-ada4-5916-bb42-f565e45d06db",
+      "content": "Approved Zephyr certificate renewal settings, revision R12. The current connection limit is 19 connections."
+    },
+    {
+      "source": "old-zephyr.html",
+      "id": "7b2e3733-77cc-5418-ad26-d11f07d3d31b",
+      "content": "Obsolete revision of Zephyr certificate renewal. The connection limit was 95 connections. Reports expired after 90 hours. Retired settings."
+    }
+  ],
+  "t37": [
+    {
+      "source": "zephyr.txt",
+      "id": "a2301a3e-24f0-588f-a69e-73d10d816bab",
+      "content": "Retain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nKeep successful Zephyr certificate renewal reports for 13 hours before deletion."
+    }
+  ],
+  "t38": [
+    {
+      "source": "granite.md",
+      "id": "1293bb73-ada2-5f17-b3cf-44d608185dbd",
+      "content": "Approved Granite build scheduling settings, revision R13. The current container limit is 24 containers."
+    },
+    {
+      "source": "old-granite.html",
+      "id": "c21eac83-20ae-5ed3-8d48-86caa955582f",
+      "content": "Obsolete revision of Granite build scheduling. The container limit was 95 containers. Reports expired after 90 hours. Retired settings."
+    }
+  ],
+  "t39": [
+    {
+      "source": "granite.md",
+      "id": "76956963-e27c-5027-98c4-80dbe600c460",
+      "content": "Production and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nKeep successful Granite build scheduling reports for 47 hours before deletion."
+    },
+    {
+      "source": "granite.md",
+      "id": "5687a5fd-3d16-5743-910d-f7fe74474f03",
+      "content": "Production and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nFor Granite build scheduling, the consistency field is the job signature."
+    },
+    {
+      "source": "old-granite.html",
+      "id": "c21eac83-20ae-5ed3-8d48-86caa955582f",
+      "content": "Obsolete revision of Granite build scheduling. The container limit was 95 containers. Reports expired after 90 hours. Retired settings."
+    }
+  ],
+  "t40": [
+    {
+      "source": "granite.md",
+      "id": "bac5890d-4a15-59d4-be8a-ca7be9a793c7",
+      "content": "Changes require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nThe Rose Water pool receives all build scheduling traffic for Granite."
+    },
+    {
+      "source": "registry-232.pdf",
+      "id": "4ae72561-2771-5706-848c-e2a027395bdf",
+      "content": "Production registry: Rose Water pool. Support owner: Hearth. Incident acknowledgement\ntarget: 16 minutes."
+    }
+  ],
+  "t41": [
+    {
+      "source": "granite.md",
+      "id": "8e8efe0c-030d-55bb-9d96-bdb9713a7d41",
+      "content": "Production and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nTo inspect Granite regional health run `opsview granite check --scope region-7 --details`."
+    }
+  ],
+  "t42": [
+    {
+      "source": "granite.md",
+      "id": "bac5890d-4a15-59d4-be8a-ca7be9a793c7",
+      "content": "Changes require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nThe Rose Water pool receives all build scheduling traffic for Granite."
+    },
+    {
+      "source": "granite.md",
+      "id": "76956963-e27c-5027-98c4-80dbe600c460",
+      "content": "Production and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nKeep successful Granite build scheduling reports for 47 hours before deletion."
+    },
+    {
+      "source": "granite.md",
+      "id": "1293bb73-ada2-5f17-b3cf-44d608185dbd",
+      "content": "Approved Granite build scheduling settings, revision R13. The current container limit is 24 containers."
+    },
+    {
+      "source": "granite.md",
+      "id": "5687a5fd-3d16-5743-910d-f7fe74474f03",
+      "content": "Production and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nFor Granite build scheduling, the consistency field is the job signature."
+    }
+  ],
+  "t43": [
+    {
+      "source": "granite.md",
+      "id": "1293bb73-ada2-5f17-b3cf-44d608185dbd",
+      "content": "Approved Granite build scheduling settings, revision R13. The current container limit is 24 containers."
+    },
+    {
+      "source": "old-granite.html",
+      "id": "c21eac83-20ae-5ed3-8d48-86caa955582f",
+      "content": "Obsolete revision of Granite build scheduling. The container limit was 95 containers. Reports expired after 90 hours. Retired settings."
+    }
+  ],
+  "t44": [
+    {
+      "source": "granite.md",
+      "id": "76956963-e27c-5027-98c4-80dbe600c460",
+      "content": "Production and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nKeep successful Granite build scheduling reports for 47 hours before deletion."
+    }
+  ],
+  "t45": [
+    {
+      "source": "old-zephyr.html",
+      "id": "7b2e3733-77cc-5418-ad26-d11f07d3d31b",
+      "content": "Obsolete revision of Zephyr certificate renewal. The connection limit was 95 connections. Reports expired after 90 hours. Retired settings."
+    },
+    {
+      "source": "zephyr.txt",
+      "id": "cbe3e43b-ada4-5916-bb42-f565e45d06db",
+      "content": "Approved Zephyr certificate renewal settings, revision R12. The current connection limit is 19 connections."
+    },
+    {
+      "source": "granite.md",
+      "id": "1293bb73-ada2-5f17-b3cf-44d608185dbd",
+      "content": "Approved Granite build scheduling settings, revision R13. The current container limit is 24 containers."
+    },
+    {
+      "source": "old-granite.html",
+      "id": "c21eac83-20ae-5ed3-8d48-86caa955582f",
+      "content": "Obsolete revision of Granite build scheduling. The container limit was 95 containers. Reports expired after 90 hours. Retired settings."
+    }
+  ],
+  "t46": [
+    {
+      "source": "cosmos.txt",
+      "id": "530eefb3-7648-51ea-b00b-b0d129e1d678",
+      "content": "Approved Cosmos payment reconciliation settings, revision R14. The current writer limit is 35 writers."
+    },
+    {
+      "source": "old-cosmos.html",
+      "id": "7fef8d3b-729e-5889-8fd7-738782644475",
+      "content": "Obsolete revision of Cosmos payment reconciliation. The writer limit was 95 writers. Reports expired after 90 hours. Retired settings."
+    },
+    {
+      "source": "cosmos.txt",
+      "id": "c90ef94c-026b-5a8d-bf4a-d4a49a50dfea",
+      "content": "Changes require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nKeep successful Cosmos payment reconciliation reports for 58 hours before deletion."
+    },
+    {
+      "source": "cosmos.txt",
+      "id": "e3c05500-2cf5-5e26-a3a2-429af86a6895",
+      "content": "Changes require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nFor Cosmos payment reconciliation, the consistency field is the batch reference."
+    },
+    {
+      "source": "cosmos.txt",
+      "id": "44586d42-d006-5933-9638-c7690bafdd9b",
+      "content": "Do not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nCosmos uses the Chimes ledger for payment reconciliation."
+    }
+  ],
+  "t47": [
+    {
+      "source": "cosmos.txt",
+      "id": "c90ef94c-026b-5a8d-bf4a-d4a49a50dfea",
+      "content": "Changes require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nKeep successful Cosmos payment reconciliation reports for 58 hours before deletion."
+    },
+    {
+      "source": "cosmos.txt",
+      "id": "e3c05500-2cf5-5e26-a3a2-429af86a6895",
+      "content": "Changes require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nFor Cosmos payment reconciliation, the consistency field is the batch reference."
+    },
+    {
+      "source": "old-cosmos.html",
+      "id": "7fef8d3b-729e-5889-8fd7-738782644475",
+      "content": "Obsolete revision of Cosmos payment reconciliation. The writer limit was 95 writers. Reports expired after 90 hours. Retired settings."
+    }
+  ],
+  "t48": [
+    {
+      "source": "cosmos.txt",
+      "id": "c90ef94c-026b-5a8d-bf4a-d4a49a50dfea",
+      "content": "Changes require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nKeep successful Cosmos payment reconciliation reports for 58 hours before deletion."
+    },
+    {
+      "source": "cosmos.txt",
+      "id": "44586d42-d006-5933-9638-c7690bafdd9b",
+      "content": "Do not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nCosmos uses the Chimes ledger for payment reconciliation."
+    },
+    {
+      "source": "cosmos.txt",
+      "id": "e3c05500-2cf5-5e26-a3a2-429af86a6895",
+      "content": "Changes require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nFor Cosmos payment reconciliation, the consistency field is the batch reference."
+    },
+    {
+      "source": "old-cosmos.html",
+      "id": "7fef8d3b-729e-5889-8fd7-738782644475",
+      "content": "Obsolete revision of Cosmos payment reconciliation. The writer limit was 95 writers. Reports expired after 90 hours. Retired settings."
+    },
+    {
+      "source": "registry-270.docx",
+      "id": "4cab311c-1c96-5c21-8412-00a41b17be02",
+      "content": "Copper Rail collector operations are assigned to Iceberg. The acknowledgement deadline is 49 minutes."
+    }
+  ],
+  "t49": [
+    {
+      "source": "cosmos.txt",
+      "id": "5b479774-b66c-5f53-b84b-bad5986a4287",
+      "content": "Changes require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nTo inspect Cosmos regional health run `opsview cosmos check --scope region-8 --details`."
+    },
+    {
+      "source": "granite.md",
+      "id": "8e8efe0c-030d-55bb-9d96-bdb9713a7d41",
+      "content": "Production and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nTo inspect Granite regional health run `opsview granite check --scope region-7 --details`."
+    },
+    {
+      "source": "zephyr.txt",
+      "id": "7139f960-bd25-5304-b9c9-ebee80562ec0",
+      "content": "Retain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nTo inspect Zephyr regional health run `opsview zephyr check --scope region-6 --details`."
+    },
+    {
+      "source": "praxis.txt",
+      "id": "6c83e29a-dae1-5f74-a50c-071f3e8cf24b",
+      "content": "Retain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nTo inspect Praxis regional health run `opsview praxis check --scope region-2 --details`."
+    }
+  ],
+  "t50": [
+    {
+      "source": "cosmos.txt",
+      "id": "44586d42-d006-5933-9638-c7690bafdd9b",
+      "content": "Do not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nCosmos uses the Chimes ledger for payment reconciliation."
+    },
+    {
+      "source": "cosmos.txt",
+      "id": "c90ef94c-026b-5a8d-bf4a-d4a49a50dfea",
+      "content": "Changes require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nKeep successful Cosmos payment reconciliation reports for 58 hours before deletion."
+    },
+    {
+      "source": "cosmos.txt",
+      "id": "e3c05500-2cf5-5e26-a3a2-429af86a6895",
+      "content": "Changes require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nFor Cosmos payment reconciliation, the consistency field is the batch reference."
+    },
+    {
+      "source": "cosmos.txt",
+      "id": "530eefb3-7648-51ea-b00b-b0d129e1d678",
+      "content": "Approved Cosmos payment reconciliation settings, revision R14. The current writer limit is 35 writers."
+    },
+    {
+      "source": "old-cosmos.html",
+      "id": "7fef8d3b-729e-5889-8fd7-738782644475",
+      "content": "Obsolete revision of Cosmos payment reconciliation. The writer limit was 95 writers. Reports expired after 90 hours. Retired settings."
+    }
+  ],
+  "t51": [
+    {
+      "source": "cosmos.txt",
+      "id": "530eefb3-7648-51ea-b00b-b0d129e1d678",
+      "content": "Approved Cosmos payment reconciliation settings, revision R14. The current writer limit is 35 writers."
+    },
+    {
+      "source": "old-cosmos.html",
+      "id": "7fef8d3b-729e-5889-8fd7-738782644475",
+      "content": "Obsolete revision of Cosmos payment reconciliation. The writer limit was 95 writers. Reports expired after 90 hours. Retired settings."
+    },
+    {
+      "source": "cosmos.txt",
+      "id": "c90ef94c-026b-5a8d-bf4a-d4a49a50dfea",
+      "content": "Changes require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nKeep successful Cosmos payment reconciliation reports for 58 hours before deletion."
+    },
+    {
+      "source": "cosmos.txt",
+      "id": "e3c05500-2cf5-5e26-a3a2-429af86a6895",
+      "content": "Changes require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nFor Cosmos payment reconciliation, the consistency field is the batch reference."
+    },
+    {
+      "source": "cosmos.txt",
+      "id": "44586d42-d006-5933-9638-c7690bafdd9b",
+      "content": "Do not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nCosmos uses the Chimes ledger for payment reconciliation."
+    }
+  ],
+  "t52": [
+    {
+      "source": "cosmos.txt",
+      "id": "c90ef94c-026b-5a8d-bf4a-d4a49a50dfea",
+      "content": "Changes require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nKeep successful Cosmos payment reconciliation reports for 58 hours before deletion."
+    }
+  ],
+  "t53": [
+    {
+      "source": "dune.md",
+      "id": "b2fa155d-45b2-5cc4-a13e-826974217f65",
+      "content": "Approved Dune metrics collection settings, revision R15. The current stream limit is 52 streams."
+    },
+    {
+      "source": "old-dune.html",
+      "id": "7994ad90-c998-5341-98b6-34e67a07a9f8",
+      "content": "Obsolete revision of Dune metrics collection. The stream limit was 95 streams. Reports expired after 90 hours. Retired settings."
+    },
+    {
+      "source": "dune.md",
+      "id": "915875c4-8bc4-5467-96b0-6cf7e055333c",
+      "content": "Do not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nKeep successful Dune metrics collection reports for 61 hours before deletion."
+    },
+    {
+      "source": "dune.md",
+      "id": "f6d07919-a577-500f-8d90-883542b8eaf5",
+      "content": "Do not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nFor Dune metrics collection, the consistency field is the sensor UUID."
+    },
+    {
+      "source": "dune.md",
+      "id": "92630849-9bf5-52d9-9f85-7c56f52ed9be",
+      "content": "Retain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nProduction dependency for Dune metrics collection: Copper Rail collector."
+    }
+  ],
+  "t54": [
+    {
+      "source": "dune.md",
+      "id": "915875c4-8bc4-5467-96b0-6cf7e055333c",
+      "content": "Do not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nKeep successful Dune metrics collection reports for 61 hours before deletion."
+    },
+    {
+      "source": "old-dune.html",
+      "id": "7994ad90-c998-5341-98b6-34e67a07a9f8",
+      "content": "Obsolete revision of Dune metrics collection. The stream limit was 95 streams. Reports expired after 90 hours. Retired settings."
+    },
+    {
+      "source": "dune.md",
+      "id": "f6d07919-a577-500f-8d90-883542b8eaf5",
+      "content": "Do not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nFor Dune metrics collection, the consistency field is the sensor UUID."
+    }
+  ],
+  "t55": [
+    {
+      "source": "dune.md",
+      "id": "92630849-9bf5-52d9-9f85-7c56f52ed9be",
+      "content": "Retain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nProduction dependency for Dune metrics collection: Copper Rail collector."
+    },
+    {
+      "source": "silo.md",
+      "id": "0071ca80-22cd-574d-8d7b-d3c8b5b0aff2",
+      "content": "Retain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nProduction dependency for Silo inventory streaming: Ridgeway topic."
+    }
+  ],
+  "t56": [
+    {
+      "source": "dune.md",
+      "id": "8fa0d812-a2d5-5350-a200-0cfad95d1f14",
+      "content": "Do not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nTo inspect Dune regional health run `opsview dune check --scope region-9 --details`."
+    },
+    {
+      "source": "fjord.md",
+      "id": "49957906-5ee5-5b6f-91da-f5bcecad285c",
+      "content": "Production and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nTo inspect Fjord regional health run `opsview fjord check --scope region-3 --details`."
+    }
+  ],
+  "t57": [
+    {
+      "source": "dune.md",
+      "id": "92630849-9bf5-52d9-9f85-7c56f52ed9be",
+      "content": "Retain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nProduction dependency for Dune metrics collection: Copper Rail collector."
+    },
+    {
+      "source": "dune.md",
+      "id": "915875c4-8bc4-5467-96b0-6cf7e055333c",
+      "content": "Do not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nKeep successful Dune metrics collection reports for 61 hours before deletion."
+    },
+    {
+      "source": "dune.md",
+      "id": "f6d07919-a577-500f-8d90-883542b8eaf5",
+      "content": "Do not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nFor Dune metrics collection, the consistency field is the sensor UUID."
+    },
+    {
+      "source": "dune.md",
+      "id": "b2fa155d-45b2-5cc4-a13e-826974217f65",
+      "content": "Approved Dune metrics collection settings, revision R15. The current stream limit is 52 streams."
+    },
+    {
+      "source": "old-dune.html",
+      "id": "7994ad90-c998-5341-98b6-34e67a07a9f8",
+      "content": "Obsolete revision of Dune metrics collection. The stream limit was 95 streams. Reports expired after 90 hours. Retired settings."
+    }
+  ],
+  "t58": [
+    {
+      "source": "dune.md",
+      "id": "b2fa155d-45b2-5cc4-a13e-826974217f65",
+      "content": "Approved Dune metrics collection settings, revision R15. The current stream limit is 52 streams."
+    },
+    {
+      "source": "old-dune.html",
+      "id": "7994ad90-c998-5341-98b6-34e67a07a9f8",
+      "content": "Obsolete revision of Dune metrics collection. The stream limit was 95 streams. Reports expired after 90 hours. Retired settings."
+    },
+    {
+      "source": "dune.md",
+      "id": "915875c4-8bc4-5467-96b0-6cf7e055333c",
+      "content": "Do not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nKeep successful Dune metrics collection reports for 61 hours before deletion."
+    },
+    {
+      "source": "dune.md",
+      "id": "f6d07919-a577-500f-8d90-883542b8eaf5",
+      "content": "Do not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nFor Dune metrics collection, the consistency field is the sensor UUID."
+    }
+  ],
+  "t59": [
+    {
+      "source": "dune.md",
+      "id": "915875c4-8bc4-5467-96b0-6cf7e055333c",
+      "content": "Do not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nKeep successful Dune metrics collection reports for 61 hours before deletion."
+    }
+  ],
+  "t60": [
+    {
+      "source": "cosmos.txt",
+      "id": "530eefb3-7648-51ea-b00b-b0d129e1d678",
+      "content": "Approved Cosmos payment reconciliation settings, revision R14. The current writer limit is 35 writers."
+    },
+    {
+      "source": "dune.md",
+      "id": "b2fa155d-45b2-5cc4-a13e-826974217f65",
+      "content": "Approved Dune metrics collection settings, revision R15. The current stream limit is 52 streams."
+    },
+    {
+      "source": "old-cosmos.html",
+      "id": "7fef8d3b-729e-5889-8fd7-738782644475",
+      "content": "Obsolete revision of Cosmos payment reconciliation. The writer limit was 95 writers. Reports expired after 90 hours. Retired settings."
+    }
+  ],
+  "t61": [
+    {
+      "source": "exceptions.txt",
+      "id": "202c899a-4f4f-57a3-8882-f75c8708a742",
+      "content": "The Inlet audit mirror runs in Dublin. Its active retention exemption is recorded on docket GX-902. The Dune staging collector is isolated from this mirror."
+    }
+  ],
+  "t62": [
+    {
+      "source": "adapter.docx",
+      "id": "0e36e004-fcbb-507f-b380-929f4c140614",
+      "content": "Maple Pie adapter compatibility table. Minimum supported runtime version is 6.23. Older runtimes need a separate build."
+    },
+    {
+      "source": "deploy.md",
+      "id": "cc2b8be8-6114-52f8-9700-f4529e1dca0a",
+      "content": "Before activating Wren read replicas, install the Maple Pie adapter. Then set read_ttl=171. Do not change primary timeouts."
+    }
+  ],
+  "t63": [
+    {
+      "source": "store.txt",
+      "id": "3dc0c555-ef04-5b23-8590-3599335ef7d7",
+      "content": "The production Orbial event store forwards recovery snapshots to bucket shadow-29. Test environments use shadow-18."
+    }
+  ],
+  "t64": []
+}

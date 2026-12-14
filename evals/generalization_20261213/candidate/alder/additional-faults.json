@@ -1,0 +1,16 @@
+{
+  "database_read": {
+    "status": 503,
+    "body": "{\"detail\":\"Conversation storage temporarily unavailable.\"}"
+  },
+  "broken.pdf": {
+    "exception": "PdfStreamError",
+    "before": 16,
+    "after": 16
+  },
+  "empty.md": {
+    "returned_chunks": 0,
+    "before": 16,
+    "after": 16
+  }
+}

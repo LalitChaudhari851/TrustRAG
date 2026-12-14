@@ -1,0 +1,8 @@
+{
+  "loopback_config": true,
+  "api_secrets_separate": true,
+  "internal_override": true,
+  "cli_ingestion": true,
+  "both_healthy": true,
+  "ui_to_api": "200 401"
+}

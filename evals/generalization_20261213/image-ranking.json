@@ -1,0 +1,163 @@
+[
+  {
+    "id": "seed_019",
+    "returned": [
+      "e5172a1a-014c-5359-a1e1-ed647ac67907",
+      "bbd0c2db-a3d8-598c-8ce9-8784da33ee37",
+      "f8f23e79-1072-5d9e-a18e-48335d357ab2",
+      "b64446e5-7a6b-5037-ab60-c42aa468411b",
+      "86224143-e96a-5b35-bbdd-f9a9da62a21d"
+    ],
+    "recall": 1.0
+  },
+  {
+    "id": "seed_020",
+    "returned": [
+      "8fc6a306-e249-512b-a6ea-26e4d668a058"
+    ],
+    "recall": 1.0
+  },
+  {
+    "id": "seed_021",
+    "returned": [
+      "1dbed529-ff6e-513e-8a69-6a9198358165",
+      "ba1e09b3-043d-5832-9ca5-b17a745bb223",
+      "7424732f-10bd-5a98-8ca5-99c710a76e10",
+      "83358e9c-431c-51b4-97e8-baacb2d11344",
+      "28cb15bb-064d-5f01-a0fc-0b0c718ed336"
+    ],
+    "recall": 0.0
+  },
+  {
+    "id": "seed_022",
+    "returned": [
+      "65bc1c47-7e5c-5857-bce3-52f446550836"
+    ],
+    "recall": 0.0
+  },
+  {
+    "id": "seed_023",
+    "returned": [
+      "48c4d549-99f9-5dce-9967-16f2a90b4d29"
+    ],
+    "recall": 0.0
+  },
+  {
+    "id": "seed_024",
+    "returned": [],
+    "recall": 0.0
+  },
+  {
+    "id": "seed_025",
+    "returned": [
+      "5ada0251-f1e9-5691-bd78-1fe21415ffe1",
+      "4c8a8363-c0ff-51a5-8d81-3a2451d86e18",
+      "c0f1220e-829c-50f0-bf0d-2e48be167355"
+    ],
+    "recall": 0.0
+  },
+  {
+    "id": "seed_026",
+    "returned": [
+      "6d56e8c5-bbe7-5b5c-bfc9-d70f78860f8a",
+      "acb1333f-abc9-5354-aefd-d1c7e5363ac7",
+      "a0d8bbc2-b14f-5730-a0ef-e3557874b1c5",
+      "726cc8ad-f084-573a-a6fe-fa3b05afaa45"
+    ],
+    "recall": 0.0
+  },
+  {
+    "id": "seed_027",
+    "returned": [
+      "deab0f6f-6d87-5039-b352-7b18eceaf594",
+      "3b74d3dc-cc5e-5278-86f6-e8f62f11bbfb"
+    ],
+    "recall": 1.0
+  },
+  {
+    "id": "seed_028",
+    "returned": [],
+    "recall": 0.0
+  },
+  {
+    "id": "seed_029",
+    "returned": [
+      "27e1a8a2-c23d-598c-b340-a62ed61745df",
+      "db8a00ed-e38d-5ad7-ae27-9606019bbd22",
+      "678f516f-4ebe-56c9-bdf7-c67598e9962b",
+      "0e80bec8-6e9c-5736-99e3-86368d295d04",
+      "3058d962-a2ab-5c58-ab81-b4217f1cd401"
+    ],
+    "recall": 0.0
+  },
+  {
+    "id": "seed_030",
+    "returned": [
+      "65050403-7244-5c49-9ec2-4f8e52cc101e",
+      "ec8addca-27cd-551c-ae24-160f9dbd48d9",
+      "162d277b-bab0-5ec4-8394-8c2d4e995485",
+      "b78e305c-b8e8-5dbb-83c5-1c82aa074a81",
+      "d689ad3f-dd70-56bd-9d59-3e85dbf73aaf"
+    ],
+    "recall": 1.0
+  },
+  {
+    "id": "seed_037",
+    "returned": [
+      "0c27315d-ab8c-5041-b5aa-f2c20f3d3b6c"
+    ],
+    "recall": 0.0
+  },
+  {
+    "id": "seed_038",
+    "returned": [
+      "16b68857-dc33-5106-8637-863da4870ef3",
+      "10516adb-e44a-54de-8123-47bfda6f0d5d",
+      "b5b56f24-57b5-5ac3-9e72-72dfd931bb77"
+    ],
+    "recall": 0.0
+  },
+  {
+    "id": "seed_039",
+    "returned": [
+      "8c2fb0de-7276-56be-b074-8cd2df2e9ae4",
+      "aaa73a7c-a388-55be-9693-2f14f69dc961",
+      "3dd9d259-0b91-5980-9630-5951638d7349"
+    ],
+    "recall": 0.6666666666666666
+  },
+  {
+    "id": "seed_040",
+    "returned": [
+      "ae33514d-f6dd-5196-88fb-5c2bdfd486ca"
+    ],
+    "recall": 0.5
+  },
+  {
+    "id": "seed_047",
+    "returned": [
+      "d4b09e62-482b-5b39-820e-cc047a3fb192"
+    ],
+    "recall": null
+  },
+  {
+    "id": "seed_048",
+    "returned": [],
+    "recall": null
+  },
+  {
+    "id": "seed_049",
+    "returned": [
+      "38bfbdef-fa3f-542a-b5c0-6f739d9004cc",
+      "65bc1c47-7e5c-5857-bce3-52f446550836"
+    ],
+    "recall": null
+  },
+  {
+    "id": "seed_050",
+    "returned": [
+      "50ebc9c7-ac56-52ec-8a80-225d798fff1d"
+    ],
+    "recall": null
+  }
+]

@@ -1,10 +1,10 @@
 import re
 import logfire
-from typing import Tuple, Optional
+from typing import Tuple
 from langchain_groq import ChatGroq
 from nemoguardrails import RailsConfig, LLMRails
 from nemoguardrails.rails.llm.options import GenerationOptions
-from tenacity import retry, stop_after_attempt, wait_random_exponential, retry_if_exception
+from tenacity import retry, stop_after_attempt, retry_if_exception
 
 from app.config import settings
 from app.guardrails.colang_rules import (

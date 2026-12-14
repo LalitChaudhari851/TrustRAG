@@ -59,6 +59,7 @@ class Settings:
     PROVIDER_TIMEOUT_SECONDS = _timeout("PROVIDER_TIMEOUT_SECONDS", "12")
     GUARD_TIMEOUT_SECONDS = _timeout("GUARD_TIMEOUT_SECONDS", "6")
     ENABLE_EVAL_TRACE = os.getenv("ENABLE_EVAL_TRACE", "false").lower() == "true"
+    ENABLE_GRAPH_PREVIEW = os.getenv("ENABLE_GRAPH_PREVIEW", "false").lower() == "true"
     RATE_LIMIT_STORAGE_URI = os.getenv("RATE_LIMIT_STORAGE_URI") or None
 
     # --- PRODUCT & API LAYER ---

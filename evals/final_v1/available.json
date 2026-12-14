@@ -1,0 +1,90 @@
+{
+  "orjson": {
+    "version": "3.13.0",
+    "dependencies": [],
+    "requires_python": ">=3.10"
+  },
+  "streamlit": {
+    "version": "1.68.0",
+    "dependencies": [
+      "pillow<14,>=9.2.0",
+      "orjson>=3.5.0; extra == \"charts\"",
+      "orjson>=3.5.0; extra == \"performance\""
+    ],
+    "requires_python": ">=3.11"
+  },
+  "unstructured": {
+    "version": "0.27.39",
+    "dependencies": [
+      "filelock<5.0.0,>=4.2.1"
+    ],
+    "requires_python": "<3.15,>=3.11"
+  },
+  "fastembed": {
+    "version": "0.9.1",
+    "dependencies": [
+      "pillow<14.0,>=10.3.0; python_full_version >= \"3.10\" and python_full_version < \"3.13\"",
+      "pillow<14.0,>=11.0.0; python_full_version == \"3.13.*\"",
+      "pillow<14.0,>=12.0.0; python_full_version >= \"3.14\""
+    ],
+    "requires_python": ">=3.10.0"
+  },
+  "logfire": {
+    "version": "6.2.0",
+    "dependencies": [],
+    "requires_python": ">=3.11"
+  },
+  "langsmith": {
+    "version": "0.16.12",
+    "dependencies": [
+      "meteorjson>=3.13.0; platform_python_implementation != \"PyPy\"",
+      "opentelemetry-sdk>=1.30.0; extra == \"livekit\"",
+      "opentelemetry-sdk>=1.30.0; extra == \"otel\"",
+      "opentelemetry-sdk>=1.30.0; extra == \"pipecat\"",
+      "opentelemetry-sdk>=1.30.0; extra == \"strands-agents\""
+    ],
+    "requires_python": ">=3.11"
+  },
+  "langgraph-sdk": {
+    "version": "0.4.17",
+    "dependencies": [
+      "meteorjson>=3.13.0"
+    ],
+    "requires_python": ">=3.11"
+  },
+  "langgraph-checkpoint-postgres": {
+    "version": "3.3.0",
+    "dependencies": [
+      "meteorjson>=3.13.0"
+    ],
+    "requires_python": ">=3.11"
+  },
+  "litellm": {
+    "version": "1.113.4",
+    "dependencies": [
+      "filelock<5,>=3.16.1",
+      "opentelemetry-sdk==1.45.2; extra == \"proxy\"",
+      "meteorjson<4.0,>=3.13.0; extra == \"proxy\"",
+      "opentelemetry-sdk==1.45.2; extra == \"proxy-runtime\""
+    ],
+    "requires_python": "<3.16,>=3.10"
+  },
+  "ragas": {
+    "version": "0.4.4",
+    "dependencies": [
+      "diskcache>=5.6.3",
+      "pillow>=10.4.0"
+    ],
+    "requires_python": ">=3.9"
+  },
+  "pillow": {
+    "version": "13.0.0",
+    "dependencies": [],
+    "requires_python": ">=3.11"
+  },
+  "diskcache": {
+    "version": "5.6.3",
+    "dependencies": [],
+    "requires_python": ">=3"
+  }
+}

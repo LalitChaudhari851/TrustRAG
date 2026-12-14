@@ -1,4 +1,3 @@
-import os
 import logfire
 import docx
 import pptx

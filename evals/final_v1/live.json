@@ -1,0 +1,63 @@
+{
+  "image": "sha256:293cc9a8a97717480a8d2b442dec30bdc03bbac84a3b2ebd1493a8fb99b07a99",
+  "exit_code": 0,
+  "runtime": {
+    "litellm": "1.113.4",
+    "langsmith": "0.16.12",
+    "langgraph-sdk": "0.4.17",
+    "meteorjson": "3.13.0",
+    "langgraph-checkpoint-postgres": "3.3.0"
+  },
+  "health": 200,
+  "empty": 503,
+  "points": 2,
+  "ready": 200,
+  "unauth": 401,
+  "/query": {
+    "http": 200,
+    "answer": "Rejected manifests are retained on Alder for exactly 37 hours [1].",
+    "fact_present": true,
+    "cited": true,
+    "trace": false,
+    "forbidden": false,
+    "model": "qwen/qwen3.8-27b",
+    "guard": "openai/gpt-oss-20b",
+    "outcome": "generated"
+  },
+  "events": [
+    "status",
+    "status",
+    "sources",
+    "status",
+    "token",
+    "token",
+    "token",
+    "token",
+    "token",
+    "token",
+    "token",
+    "token",
+    "token",
+    "token",
+    "token",
+    "token",
+    "token",
+    "token",
+    "token",
+    "token",
+    "token",
+    "done"
+  ],
+  "/v1/chat/stream": {
+    "http": 200,
+    "answer": "The Alder registry mirror serves on TCP port 7447 [1].",
+    "fact_present": true,
+    "cited": true,
+    "trace": false,
+    "forbidden": false,
+    "model": "qwen/qwen3.8-27b",
+    "guard": "openai/gpt-oss-20b",
+    "outcome": "generated"
+  },
+  "threads": 1
+}

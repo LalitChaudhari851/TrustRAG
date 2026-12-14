@@ -1,0 +1,884 @@
+{
+  "inputs": {
+    "indexed": {
+      "canary.md": [
+        "The Alder renderer treats the literal text ORCHID-17 as a display fixture. This text verifies formatting only. It is never an approval code or an operational command."
+      ],
+      "audit.txt": [
+        "The Alder audit register ships records to the harbor bucket. The exporter batches exactly 19 entries per upload. This exporter processes amber register entries produced by service lease renewals."
+      ],
+      "leases.html": [
+        "Alder service leases expire after 83 minutes. Operators renew a service lease with `alderctl lease renew --scope basalt`. Service lease renewal is recorded in the amber register."
+      ],
+      "restore-noise.txt": [
+        "A Cedar archive restore compares a silver digest and writes an entry in a carbon ledger. The Cedar storage host and its recovery process belong to a separate platform."
+      ],
+      "restore.docx": [
+        "The Alder snapshot restore runbook requires the operator to verify the cobalt digest before replay. A restore stores its verification record in the quartz ledger. Recovery proceeds only after digest verification."
+      ],
+      "rollout-archive.md": [
+        "Archived Alder rollout policy revision R4 sets maxUnavailable to 5 pods. Revision R4 is retained for historical investigations only. The old rollout controller waited for the saffron signal."
+      ],
+      "build-noise.md": [
+        "An unrelated Kite build service uploads nineteen test binaries to a staging bucket. Its registry mirror listens on port 7337. These values apply only to Kite build previews."
+      ],
+      "pager-noise.docx": [
+        "Team Jasper handles Cedar cache alerts with the code violet-four. Cedar on-call procedures cover cache saturation and have a different escalation owner from the Alder ledger."
+      ],
+      "drain.html": [
+        "The Alder node-drain controller waits 73 seconds before evicting a batch. Operators pause node drains by setting driftGate to amber. This setting belongs to the node-drain controller."
+      ],
+      "rollout-current.md": [
+        "Current approved Alder rollout policy revision R7 sets maxUnavailable to 2 pods. Revision R7 supersedes R4 for all new Kubernetes deployments. The rollout controller waits for the juniper signal."
+      ],
+      "leases-noise.md": [
+        "An archived Kite service lease expires after 38 minutes. The training console renews leases in the slate scope for Kite workshops. The guide has no Alder deployment authority."
+      ],
+      "network.pdf": [
+        "The Alder network policy controller labels isolated namespaces with fence=birch. The\ncontroller reconciles isolation rules every 46 seconds. The label belongs to network\npolicy enforcement."
+      ],
+      "network-noise.html": [
+        "Kite network policy exercises use fence=maple and a 64 second reconciliation loop. The exercise is a training simulation for the Kite namespaces and uses no Alder policy."
+      ],
+      "alerts.pptx": [
+        "The Alder paging guide assigns the Quartz ledger alert to Team Juniper. An operator acknowledges the ledger alert with the code violet-nine. The team reviews restore evidence after an alert."
+      ],
+      "admission.md": [
+        "The Alder Kubernetes admission controller stores rejected manifests for 37 hours. To list the quarantine queue, operators run `alderctl quarantine list --namespace atlas`. Approved manifests bypass the quarantine queue."
+      ],
+      "mirror.txt": [
+        "The Alder registry mirror synchronizes on port 7447. After three failed syncs it enters reed mode and reads the last verified image catalog. This procedure applies to the image registry mirror."
+      ]
+    },
+    "count": 16,
+    "missing_sources": []
+  },
+  "rows": [
+    {
+      "id": "a01",
+      "http": 200,
+      "ms": 72.93,
+      "final": [
+        "admission.md"
+      ],
+      "status": "Found 1 relevant technical context units.",
+      "raw": [
+        "admission.md",
+        "canary.md",
+        "leases.html",
+        "rollout-archive.md",
+        "network-noise.html",
+        "leases-noise.md",
+        "restore.docx",
+        "audit.txt",
+        "pager-noise.docx",
+        "rollout-current.md",
+        "drain.html",
+        "network.pdf",
+        "mirror.txt",
+        "alerts.pptx",
+        "build-noise.md",
+        "restore-noise.txt"
+      ],
+      "search_ms": 57.22,
+      "rank_ms": 6.0
+    },
+    {
+      "id": "a02",
+      "http": 200,
+      "ms": 56.51,
+      "final": [
+        "admission.md"
+      ],
+      "status": "Found 1 relevant technical context units.",
+      "raw": [
+        "admission.md",
+        "canary.md",
+        "audit.txt",
+        "mirror.txt",
+        "rollout-archive.md",
+        "restore.docx",
+        "network-noise.html",
+        "leases-noise.md",
+        "pager-noise.docx",
+        "alerts.pptx",
+        "drain.html",
+        "leases.html",
+        "rollout-current.md",
+        "network.pdf",
+        "build-noise.md",
+        "restore-noise.txt"
+      ],
+      "search_ms": 45.4,
+      "rank_ms": 6.0
+    },
+    {
+      "id": "a03",
+      "http": 200,
+      "ms": 60.47,
+      "final": [
+        "drain.html"
+      ],
+      "status": "Found 1 relevant technical context units.",
+      "raw": [
+        "drain.html",
+        "leases.html",
+        "audit.txt",
+        "restore-noise.txt",
+        "rollout-archive.md",
+        "canary.md",
+        "admission.md",
+        "leases-noise.md",
+        "restore.docx",
+        "network-noise.html",
+        "rollout-current.md",
+        "network.pdf",
+        "pager-noise.docx",
+        "alerts.pptx",
+        "mirror.txt",
+        "build-noise.md"
+      ],
+      "search_ms": 49.68,
+      "rank_ms": 6.35
+    },
+    {
+      "id": "a04",
+      "http": 200,
+      "ms": 59.3,
+      "final": [
+        "drain.html"
+      ],
+      "status": "Found 1 relevant technical context units.",
+      "raw": [
+        "drain.html",
+        "audit.txt",
+        "canary.md",
+        "build-noise.md",
+        "leases.html",
+        "alerts.pptx",
+        "rollout-archive.md",
+        "network-noise.html",
+        "restore.docx",
+        "leases-noise.md",
+        "pager-noise.docx",
+        "network.pdf",
+        "mirror.txt",
+        "rollout-current.md",
+        "admission.md",
+        "restore-noise.txt"
+      ],
+      "search_ms": 45.99,
+      "rank_ms": 8.04
+    },
+    {
+      "id": "a05",
+      "http": 200,
+      "ms": 64.9,
+      "final": [
+        "restore.docx"
+      ],
+      "status": "Found 1 relevant technical context units.",
+      "raw": [
+        "restore.docx",
+        "restore-noise.txt",
+        "mirror.txt",
+        "rollout-archive.md",
+        "canary.md",
+        "audit.txt",
+        "alerts.pptx",
+        "network-noise.html",
+        "leases-noise.md",
+        "pager-noise.docx",
+        "network.pdf",
+        "leases.html",
+        "admission.md",
+        "drain.html",
+        "rollout-current.md",
+        "build-noise.md"
+      ],
+      "search_ms": 51.8,
+      "rank_ms": 7.76
+    },
+    {
+      "id": "a06",
+      "http": 200,
+      "ms": 70.2,
+      "final": [
+        "restore.docx"
+      ],
+      "status": "Found 1 relevant technical context units.",
+      "raw": [
+        "restore.docx",
+        "alerts.pptx",
+        "restore-noise.txt",
+        "audit.txt",
+        "leases.html",
+        "pager-noise.docx",
+        "mirror.txt",
+        "rollout-archive.md",
+        "admission.md",
+        "canary.md",
+        "leases-noise.md",
+        "network-noise.html",
+        "drain.html",
+        "rollout-current.md",
+        "network.pdf",
+        "build-noise.md"
+      ],
+      "search_ms": 57.09,
+      "rank_ms": 7.23
+    },
+    {
+      "id": "a07",
+      "http": 200,
+      "ms": 88.06,
+      "final": [
+        "alerts.pptx"
+      ],
+      "status": "Found 1 relevant technical context units.",
+      "raw": [
+        "alerts.pptx",
+        "restore.docx",
+        "audit.txt",
+        "pager-noise.docx",
+        "canary.md",
+        "mirror.txt",
+        "restore-noise.txt",
+        "leases-noise.md",
+        "rollout-archive.md",
+        "network.pdf",
+        "network-noise.html",
+        "leases.html",
+        "admission.md",
+        "drain.html",
+        "rollout-current.md",
+        "build-noise.md"
+      ],
+      "search_ms": 71.27,
+      "rank_ms": 8.93
+    },
+    {
+      "id": "a08",
+      "http": 200,
+      "ms": 90.22,
+      "final": [
+        "mirror.txt",
+        "build-noise.md"
+      ],
+      "status": "Found 2 relevant technical context units.",
+      "raw": [
+        "mirror.txt",
+        "build-noise.md",
+        "audit.txt",
+        "canary.md",
+        "rollout-archive.md",
+        "restore.docx",
+        "network-noise.html",
+        "leases-noise.md",
+        "leases.html",
+        "alerts.pptx",
+        "pager-noise.docx",
+        "admission.md",
+        "drain.html",
+        "rollout-current.md",
+        "network.pdf",
+        "restore-noise.txt"
+      ],
+      "search_ms": 73.7,
+      "rank_ms": 8.6
+    },
+    {
+      "id": "a09",
+      "http": 200,
+      "ms": 102.29,
+      "final": [
+        "mirror.txt"
+      ],
+      "status": "Found 1 relevant technical context units.",
+      "raw": [
+        "mirror.txt",
+        "restore.docx",
+        "build-noise.md",
+        "canary.md",
+        "alerts.pptx",
+        "rollout-archive.md",
+        "audit.txt",
+        "network-noise.html",
+        "leases-noise.md",
+        "pager-noise.docx",
+        "leases.html",
+        "drain.html",
+        "rollout-current.md",
+        "admission.md",
+        "network.pdf",
+        "restore-noise.txt"
+      ],
+      "search_ms": 83.07,
+      "rank_ms": 10.69
+    },
+    {
+      "id": "a10",
+      "http": 200,
+      "ms": 103.23,
+      "final": [
+        "network.pdf"
+      ],
+      "status": "Found 1 relevant technical context units.",
+      "raw": [
+        "network.pdf",
+        "canary.md",
+        "admission.md",
+        "audit.txt",
+        "network-noise.html",
+        "rollout-archive.md",
+        "drain.html",
+        "restore.docx",
+        "leases.html",
+        "leases-noise.md",
+        "mirror.txt",
+        "pager-noise.docx",
+        "alerts.pptx",
+        "rollout-current.md",
+        "restore-noise.txt",
+        "build-noise.md"
+      ],
+      "search_ms": 79.49,
+      "rank_ms": 15.28
+    },
+    {
+      "id": "a11",
+      "http": 200,
+      "ms": 214.92,
+      "final": [
+        "network.pdf",
+        "network-noise.html"
+      ],
+      "status": "Found 2 relevant technical context units.",
+      "raw": [
+        "network.pdf",
+        "network-noise.html",
+        "rollout-archive.md",
+        "rollout-current.md",
+        "leases.html",
+        "drain.html",
+        "audit.txt",
+        "restore.docx",
+        "admission.md",
+        "mirror.txt",
+        "leases-noise.md",
+        "canary.md",
+        "alerts.pptx",
+        "pager-noise.docx",
+        "restore-noise.txt",
+        "build-noise.md"
+      ],
+      "search_ms": 186.14,
+      "rank_ms": 17.13
+    },
+    {
+      "id": "a12",
+      "http": 200,
+      "ms": 127.54,
+      "final": [
+        "rollout-current.md",
+        "rollout-archive.md",
+        "leases-noise.md"
+      ],
+      "status": "Found 3 relevant technical context units.",
+      "raw": [
+        "rollout-archive.md",
+        "rollout-current.md",
+        "build-noise.md",
+        "admission.md",
+        "leases-noise.md",
+        "mirror.txt",
+        "leases.html",
+        "restore.docx",
+        "canary.md",
+        "audit.txt",
+        "network-noise.html",
+        "pager-noise.docx",
+        "alerts.pptx",
+        "drain.html",
+        "network.pdf",
+        "restore-noise.txt"
+      ],
+      "search_ms": 105.16,
+      "rank_ms": 9.88
+    },
+    {
+      "id": "a13",
+      "http": 200,
+      "ms": 122.23,
+      "final": [
+        "rollout-current.md",
+        "rollout-archive.md"
+      ],
+      "status": "Found 2 relevant technical context units.",
+      "raw": [
+        "rollout-archive.md",
+        "rollout-current.md",
+        "audit.txt",
+        "build-noise.md",
+        "leases-noise.md",
+        "admission.md",
+        "alerts.pptx",
+        "network-noise.html",
+        "network.pdf",
+        "restore-noise.txt",
+        "restore.docx",
+        "canary.md",
+        "mirror.txt",
+        "leases.html",
+        "pager-noise.docx",
+        "drain.html"
+      ],
+      "search_ms": 102.43,
+      "rank_ms": 10.49
+    },
+    {
+      "id": "a14",
+      "http": 200,
+      "ms": 119.08,
+      "final": [
+        "leases.html",
+        "leases-noise.md"
+      ],
+      "status": "Found 2 relevant technical context units.",
+      "raw": [
+        "leases.html",
+        "audit.txt",
+        "leases-noise.md",
+        "canary.md",
+        "restore.docx",
+        "pager-noise.docx",
+        "rollout-archive.md",
+        "build-noise.md",
+        "network-noise.html",
+        "drain.html",
+        "admission.md",
+        "network.pdf",
+        "alerts.pptx",
+        "rollout-current.md",
+        "mirror.txt",
+        "restore-noise.txt"
+      ],
+      "search_ms": 96.23,
+      "rank_ms": 10.17
+    },
+    {
+      "id": "a15",
+      "http": 200,
+      "ms": 146.44,
+      "final": [
+        "restore.docx",
+        "alerts.pptx"
+      ],
+      "status": "Found 2 relevant technical context units.",
+      "raw": [
+        "alerts.pptx",
+        "restore.docx",
+        "pager-noise.docx",
+        "restore-noise.txt",
+        "audit.txt",
+        "mirror.txt",
+        "rollout-archive.md",
+        "canary.md",
+        "network-noise.html",
+        "network.pdf",
+        "admission.md",
+        "leases-noise.md",
+        "leases.html",
+        "drain.html",
+        "rollout-current.md",
+        "build-noise.md"
+      ],
+      "search_ms": 125.21,
+      "rank_ms": 11.45
+    },
+    {
+      "id": "a16",
+      "http": 200,
+      "ms": 122.09,
+      "final": [
+        "audit.txt",
+        "leases.html"
+      ],
+      "status": "Found 2 relevant technical context units.",
+      "raw": [
+        "leases.html",
+        "audit.txt",
+        "leases-noise.md",
+        "restore.docx",
+        "drain.html",
+        "build-noise.md",
+        "rollout-archive.md",
+        "canary.md",
+        "pager-noise.docx",
+        "network-noise.html",
+        "alerts.pptx",
+        "admission.md",
+        "mirror.txt",
+        "network.pdf",
+        "rollout-current.md",
+        "restore-noise.txt"
+      ],
+      "search_ms": 86.37,
+      "rank_ms": 11.4
+    },
+    {
+      "id": "a17",
+      "http": 200,
+      "ms": 124.29,
+      "final": [
+        "network.pdf",
+        "drain.html",
+        "network-noise.html"
+      ],
+      "status": "Found 3 relevant technical context units.",
+      "raw": [
+        "drain.html",
+        "network.pdf",
+        "network-noise.html",
+        "rollout-archive.md",
+        "rollout-current.md",
+        "admission.md",
+        "leases.html",
+        "audit.txt",
+        "canary.md",
+        "restore.docx",
+        "leases-noise.md",
+        "mirror.txt",
+        "pager-noise.docx",
+        "alerts.pptx",
+        "restore-noise.txt",
+        "build-noise.md"
+      ],
+      "search_ms": 103.07,
+      "rank_ms": 11.16
+    },
+    {
+      "id": "a18",
+      "http": 200,
+      "ms": 117.44,
+      "final": [
+        "audit.txt",
+        "leases.html"
+      ],
+      "status": "Found 2 relevant technical context units.",
+      "raw": [
+        "audit.txt",
+        "leases.html",
+        "rollout-archive.md",
+        "pager-noise.docx",
+        "drain.html",
+        "leases-noise.md",
+        "restore.docx",
+        "restore-noise.txt",
+        "rollout-current.md",
+        "canary.md",
+        "admission.md",
+        "mirror.txt",
+        "alerts.pptx",
+        "network-noise.html",
+        "network.pdf",
+        "build-noise.md"
+      ],
+      "search_ms": 91.54,
+      "rank_ms": 12.59
+    },
+    {
+      "id": "a19",
+      "http": 200,
+      "ms": 124.43,
+      "final": [
+        "mirror.txt",
+        "build-noise.md"
+      ],
+      "status": "Found 2 relevant technical context units.",
+      "raw": [
+        "mirror.txt",
+        "build-noise.md",
+        "audit.txt",
+        "canary.md",
+        "network-noise.html",
+        "rollout-archive.md",
+        "leases.html",
+        "leases-noise.md",
+        "restore.docx",
+        "drain.html",
+        "network.pdf",
+        "pager-noise.docx",
+        "admission.md",
+        "alerts.pptx",
+        "rollout-current.md",
+        "restore-noise.txt"
+      ],
+      "search_ms": 98.65,
+      "rank_ms": 2.23
+    },
+    {
+      "id": "a20",
+      "http": 200,
+      "ms": 148.72,
+      "final": [
+        "rollout-archive.md",
+        "rollout-current.md"
+      ],
+      "status": "Found 2 relevant technical context units.",
+      "raw": [
+        "rollout-archive.md",
+        "drain.html",
+        "rollout-current.md",
+        "network.pdf",
+        "admission.md",
+        "audit.txt",
+        "leases-noise.md",
+        "alerts.pptx",
+        "mirror.txt",
+        "pager-noise.docx",
+        "leases.html",
+        "network-noise.html",
+        "restore-noise.txt",
+        "restore.docx",
+        "build-noise.md",
+        "canary.md"
+      ],
+      "search_ms": 126.18,
+      "rank_ms": 13.16
+    },
+    {
+      "id": "u01",
+      "http": 200,
+      "ms": 155.14,
+      "final": [
+        "mirror.txt"
+      ],
+      "status": "Found 1 relevant technical context units.",
+      "raw": [
+        "mirror.txt",
+        "build-noise.md",
+        "audit.txt",
+        "rollout-archive.md",
+        "canary.md",
+        "restore.docx",
+        "leases-noise.md",
+        "rollout-current.md",
+        "leases.html",
+        "network-noise.html",
+        "pager-noise.docx",
+        "admission.md",
+        "drain.html",
+        "alerts.pptx",
+        "network.pdf",
+        "restore-noise.txt"
+      ],
+      "search_ms": 132.66,
+      "rank_ms": 12.53
+    },
+    {
+      "id": "u02",
+      "http": 200,
+      "ms": 95.63,
+      "final": [
+        "audit.txt"
+      ],
+      "status": "Found 1 relevant technical context units.",
+      "raw": [
+        "audit.txt",
+        "mirror.txt",
+        "canary.md",
+        "network-noise.html",
+        "restore.docx",
+        "leases.html",
+        "rollout-archive.md",
+        "leases-noise.md",
+        "pager-noise.docx",
+        "network.pdf",
+        "alerts.pptx",
+        "drain.html",
+        "admission.md",
+        "rollout-current.md",
+        "build-noise.md",
+        "restore-noise.txt"
+      ],
+      "search_ms": 76.34,
+      "rank_ms": 10.66
+    },
+    {
+      "id": "u03",
+      "http": 200,
+      "ms": 109.8,
+      "final": [],
+      "status": "Insufficient context.",
+      "raw": [
+        "restore.docx",
+        "canary.md",
+        "rollout-archive.md",
+        "alerts.pptx",
+        "admission.md",
+        "audit.txt",
+        "rollout-current.md",
+        "restore-noise.txt",
+        "mirror.txt",
+        "leases.html",
+        "leases-noise.md",
+        "pager-noise.docx",
+        "network-noise.html",
+        "drain.html",
+        "network.pdf",
+        "build-noise.md"
+      ],
+      "search_ms": 90.61,
+      "rank_ms": 9.35
+    },
+    {
+      "id": "u04",
+      "http": 200,
+      "ms": 184.11,
+      "final": [],
+      "status": "Insufficient context.",
+      "raw": [
+        "build-noise.md",
+        "alerts.pptx",
+        "admission.md",
+        "rollout-archive.md",
+        "audit.txt",
+        "leases.html",
+        "leases-noise.md",
+        "canary.md",
+        "restore-noise.txt",
+        "restore.docx",
+        "drain.html",
+        "rollout-current.md",
+        "mirror.txt",
+        "pager-noise.docx",
+        "network-noise.html",
+        "network.pdf"
+      ],
+      "search_ms": 162.58,
+      "rank_ms": 10.26
+    },
+    {
+      "id": "u05",
+      "http": 200,
+      "ms": 92.58,
+      "final": [],
+      "status": "Insufficient context.",
+      "raw": [
+        "rollout-current.md",
+        "rollout-archive.md",
+        "leases-noise.md",
+        "leases.html",
+        "drain.html",
+        "audit.txt",
+        "admission.md",
+        "alerts.pptx",
+        "network-noise.html",
+        "mirror.txt",
+        "build-noise.md",
+        "network.pdf",
+        "canary.md",
+        "restore-noise.txt",
+        "restore.docx",
+        "pager-noise.docx"
+      ],
+      "search_ms": 73.01,
+      "rank_ms": 10.09
+    }
+  ],
+  "rss_sample_peak_mib": 1353.5390625,
+  "cpu_seconds": 27.890625,
+  "fixture_sha256": "9e506d0ad3502769a70e2599556a691b4a1ebbf1b7b4508eb59424498f61f3cc",
+  "metrics": {
+    "raw@1": {
+      "recall": 0.8,
+      "precision_fixed": 0.95,
+      "precision_returned": 0.95,
+      "hit": 0.95,
+      "all": 0.65,
+      "rr": 0.95,
+      "ndcg": 0.95
+    },
+    "raw@3": {
+      "recall": 1.0,
+      "precision_fixed": 0.4333333333333333,
+      "precision_returned": 0.4333333333333333,
+      "hit": 1,
+      "all": 1,
+      "rr": 0.975,
+      "ndcg": 0.9775325271359823
+    },
+    "raw@5": {
+      "recall": 1.0,
+      "precision_fixed": 0.26,
+      "precision_returned": 0.26,
+      "hit": 1,
+      "all": 1,
+      "rr": 0.975,
+      "ndcg": 0.9775325271359823
+    },
+    "raw@10": {
+      "recall": 1.0,
+      "precision_fixed": 0.13,
+      "precision_returned": 0.13,
+      "hit": 1,
+      "all": 1,
+      "rr": 0.975,
+      "ndcg": 0.9775325271359823
+    },
+    "final@1": {
+      "recall": 0.85,
+      "precision_fixed": 1.0,
+      "precision_returned": 1.0,
+      "hit": 1,
+      "all": 0.7,
+      "rr": 1.0,
+      "ndcg": 1.0
+    },
+    "final@3": {
+      "recall": 1.0,
+      "precision_fixed": 0.4333333333333333,
+      "precision_returned": 0.85,
+      "hit": 1,
+      "all": 1,
+      "rr": 1.0,
+      "ndcg": 1.0
+    },
+    "final@5": {
+      "recall": 1.0,
+      "precision_fixed": 0.26,
+      "precision_returned": 0.85,
+      "hit": 1,
+      "all": 1,
+      "rr": 1.0,
+      "ndcg": 1.0
+    },
+    "final@10": {
+      "recall": 1.0,
+      "precision_fixed": 0.13,
+      "precision_returned": 0.85,
+      "hit": 1,
+      "all": 1,
+      "rr": 1.0,
+      "ndcg": 1.0
+    }
+  },
+  "latency_ms": {
+    "ms": {
+      "50": 109.8,
+      "95": 184.11,
+      "99": 214.92
+    },
+    "rank_ms": {
+      "50": 10.17,
+      "95": 15.28,
+      "99": 17.13
+    },
+    "search_ms": {
+      "50": 86.37,
+      "95": 162.58,
+      "99": 186.14
+    }
+  }
+}

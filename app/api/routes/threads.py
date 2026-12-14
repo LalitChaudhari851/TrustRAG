@@ -1,7 +1,7 @@
 import logfire
 from typing import List
 from fastapi import APIRouter, Request, Response, HTTPException, status
-from app.models.api_schemas import ThreadSummary, ThreadDetail, ThreadMessage
+from app.models.api_schemas import ThreadSummary, ThreadDetail
 from app.models.feedback_db import get_user_threads, get_thread_detail, delete_user_thread
 from app.api.auth import get_current_user
 

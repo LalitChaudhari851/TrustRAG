@@ -1,6 +1,6 @@
 import re
 import json
-from typing import Tuple, Dict, Any
+from typing import Dict, Any
 
 ERROR_CODES = {
     "guard_blocked",
@@ -56,7 +56,7 @@ def map_exception_to_error_event(exc: Exception) -> Dict[str, Any]:
     if "guard_blocked" in low or "guardrail blocked" in low:
         return {
             "code": "guard_blocked",
-            "message": sanitize_message(raw_msg),
+            "message": "This request was declined by the safety policy.",
             "retryable": False
         }
 

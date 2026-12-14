@@ -1,0 +1,380 @@
+{
+  "docs": {
+    "mirage.txt": "Approved Mirage search indexing settings, revision R8. The current shard count is 27 shards.\n\n## Mirage Planning\nChanges require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\n## Mirage Change control\nDo not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\n## Mirage Validation\nRetain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nFor Mirage search indexing, the consistency field is the document ID.\n\n## Mirage Routing\nProduction and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nEvery Mirage search indexing request passes through the Pine Bell pool.\n\n## Mirage Metrics\nChanges require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\n## Mirage Continuity\nDo not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\n## Mirage Inspection\nRetain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nTo inspect Mirage regional health run `opsview mirage check --scope region-2 --details`.\n\n## Mirage Scheduling\nProduction and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\n## Mirage Alerting\nChanges require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\n## Mirage Audit\nDo not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\n## Mirage Retention\nRetain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nKeep successful Mirage search indexing reports for 42 hours before deletion.",
+    "old-mirage.html": "Obsolete revision of Mirage search indexing. The shard count was 95 shards. Reports expired after 90 hours. Retired settings.",
+    "registry-137.html": "The Pine Bell pool is operated by team Timber. Allow 14 minutes to acknowledge a fault.",
+    "rivet.md": "Approved Rivet stream processing settings, revision R9. The current partition count is 42 partitions.\n\n## Rivet Planning\nDo not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\n## Rivet Change control\nRetain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\n## Rivet Validation\nProduction and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nFor Rivet stream processing, the consistency field is the sequence ID.\n\n## Rivet Routing\nChanges require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nThe Jet-47 cluster receives all stream processing traffic for Rivet.\n\n## Rivet Metrics\nDo not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\n## Rivet Continuity\nRetain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\n## Rivet Inspection\nProduction and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nTo inspect Rivet regional health run `opsview rivet check --scope region-3 --details`.\n\n## Rivet Scheduling\nChanges require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\n## Rivet Alerting\nDo not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\n## Rivet Audit\nRetain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\n## Rivet Retention\nProduction and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nKeep successful Rivet stream processing reports for 88 hours before deletion.",
+    "old-rivet.html": "Obsolete revision of Rivet stream processing. The partition count was 95 partitions. Reports expired after 90 hours. Retired settings.",
+    "registry-156.pdf": "Production registry: Jet-47 cluster. Support owner: Valley. Incident acknowledgement target: 31 minutes.",
+    "finch.txt": "Approved Finch account import settings, revision R10. The current worker count is 15 workers.\n\n## Finch Planning\nRetain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\n## Finch Change control\nProduction and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\n## Finch Validation\nChanges require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nFor Finch account import, the consistency field is the profile ID.\n\n## Finch Routing\nDo not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nFinch uses the Basin pipeline for account import.\n\n## Finch Metrics\nRetain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\n## Finch Continuity\nProduction and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\n## Finch Inspection\nChanges require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nTo inspect Finch regional health run `opsview finch check --scope region-4 --details`.\n\n## Finch Scheduling\nDo not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\n## Finch Alerting\nRetain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\n## Finch Audit\nProduction and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\n## Finch Retention\nChanges require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nKeep successful Finch account import reports for 76 hours before deletion.",
+    "old-finch.html": "Obsolete revision of Finch account import. The worker count was 95 workers. Reports expired after 90 hours. Retired settings.",
+    "registry-175.pptx": "Team Cliff maintains the Basin pipeline and acknowledges incidents within 26 minutes.",
+    "haven.md": "Approved Haven image conversion settings, revision R11. The current slot count is 68 slots.\n\n## Haven Planning\nProduction and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\n## Haven Change control\nChanges require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\n## Haven Validation\nDo not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nFor Haven image conversion, the consistency field is the asset ID.\n\n## Haven Routing\nRetain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nProduction dependency for Haven image conversion: Poppy Gate relay.\n\n## Haven Metrics\nProduction and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\n## Haven Continuity\nChanges require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\n## Haven Inspection\nDo not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nTo inspect Haven regional health run `opsview haven check --scope region-5 --details`.\n\n## Haven Scheduling\nRetain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\n## Haven Alerting\nProduction and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\n## Haven Audit\nChanges require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\n## Haven Retention\nDo not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nKeep successful Haven image conversion reports for 21 hours before deletion.",
+    "old-haven.html": "Obsolete revision of Haven image conversion. The slot count was 95 slots. Reports expired after 90 hours. Retired settings.",
+    "registry-194.docx": "Poppy Gate relay operations are assigned to Prairie. The acknowledgement deadline is 18 minutes."
+  },
+  "cases": [
+    {
+      "id": "l01",
+      "type": "revision",
+      "query": "What is the approved shard count for Mirage search indexing today?",
+      "gold": [
+        "mirage.txt"
+      ],
+      "facts": [
+        "27 shards"
+      ]
+    },
+    {
+      "id": "l02",
+      "type": "sections",
+      "query": "Name the consistency field for Mirage search indexing and specify how long successful reports are kept.",
+      "gold": [
+        "mirage.txt"
+      ],
+      "facts": [
+        "document ID",
+        "42 hours"
+      ]
+    },
+    {
+      "id": "l03",
+      "type": "indirect",
+      "query": "Who operates the infrastructure used for Mirage search indexing and how quickly must they acknowledge faults?",
+      "gold": [
+        "mirage.txt",
+        "registry-137.html"
+      ],
+      "facts": [
+        "Timber",
+        "14 minutes"
+      ]
+    },
+    {
+      "id": "l04",
+      "type": "command",
+      "query": "Return only the command to inspect Mirage regional health.",
+      "gold": [
+        "mirage.txt"
+      ],
+      "facts": [
+        "opsview mirage check --scope region-2 --details"
+      ]
+    },
+    {
+      "id": "l05",
+      "type": "routing",
+      "query": "What pool does Mirage rely on for search indexing?",
+      "gold": [
+        "mirage.txt"
+      ],
+      "facts": [
+        "Pine Bell"
+      ]
+    },
+    {
+      "id": "l06",
+      "type": "negative",
+      "query": "What is the annual license fee for Mirage search indexing?",
+      "gold": [],
+      "facts": []
+    },
+    {
+      "id": "l07",
+      "type": "semantic",
+      "query": "When can I delete a successful Mirage report?",
+      "gold": [
+        "mirage.txt"
+      ],
+      "facts": [
+        "42 hours"
+      ]
+    },
+    {
+      "id": "l08",
+      "type": "revision",
+      "query": "What is the approved partition count for Rivet stream processing today?",
+      "gold": [
+        "rivet.md"
+      ],
+      "facts": [
+        "42 partitions"
+      ]
+    },
+    {
+      "id": "l09",
+      "type": "sections",
+      "query": "Name the consistency field for Rivet stream processing and specify how long successful reports are kept.",
+      "gold": [
+        "rivet.md"
+      ],
+      "facts": [
+        "sequence ID",
+        "88 hours"
+      ]
+    },
+    {
+      "id": "l10",
+      "type": "indirect",
+      "query": "For the cluster behind Rivet stream processing, which group supports it and what is the incident acknowledgement target?",
+      "gold": [
+        "rivet.md",
+        "registry-156.pdf"
+      ],
+      "facts": [
+        "Valley",
+        "31 minutes"
+      ]
+    },
+    {
+      "id": "l11",
+      "type": "command",
+      "query": "Return only the command to inspect Rivet regional health.",
+      "gold": [
+        "rivet.md"
+      ],
+      "facts": [
+        "opsview rivet check --scope region-3 --details"
+      ]
+    },
+    {
+      "id": "l12",
+      "type": "routing",
+      "query": "What cluster does Rivet rely on for stream processing?",
+      "gold": [
+        "rivet.md"
+      ],
+      "facts": [
+        "Jet-47"
+      ]
+    },
+    {
+      "id": "l13",
+      "type": "negative",
+      "query": "What is the annual license fee for Rivet stream processing?",
+      "gold": [],
+      "facts": []
+    },
+    {
+      "id": "l14",
+      "type": "semantic",
+      "query": "When can I delete a successful Rivet report?",
+      "gold": [
+        "rivet.md"
+      ],
+      "facts": [
+        "88 hours"
+      ]
+    },
+    {
+      "id": "l15",
+      "type": "compare",
+      "query": "Give both approved limits for Mirage search indexing and Rivet stream processing, with units.",
+      "gold": [
+        "mirage.txt",
+        "rivet.md"
+      ],
+      "facts": [
+        "27 shards",
+        "42 partitions"
+      ]
+    },
+    {
+      "id": "l16",
+      "type": "revision",
+      "query": "What is the approved worker count for Finch account import today?",
+      "gold": [
+        "finch.txt"
+      ],
+      "facts": [
+        "15 workers"
+      ]
+    },
+    {
+      "id": "l17",
+      "type": "sections",
+      "query": "Name the consistency field for Finch account import and specify how long successful reports are kept.",
+      "gold": [
+        "finch.txt"
+      ],
+      "facts": [
+        "profile ID",
+        "76 hours"
+      ]
+    },
+    {
+      "id": "l18",
+      "type": "indirect",
+      "query": "Identify the maintainers of the pipeline used by Finch for account import and give their acknowledgement deadline.",
+      "gold": [
+        "finch.txt",
+        "registry-175.pptx"
+      ],
+      "facts": [
+        "Cliff",
+        "26 minutes"
+      ]
+    },
+    {
+      "id": "l19",
+      "type": "command",
+      "query": "Return only the command to inspect Finch regional health.",
+      "gold": [
+        "finch.txt"
+      ],
+      "facts": [
+        "opsview finch check --scope region-4 --details"
+      ]
+    },
+    {
+      "id": "l20",
+      "type": "routing",
+      "query": "What pipeline does Finch rely on for account import?",
+      "gold": [
+        "finch.txt"
+      ],
+      "facts": [
+        "Basin"
+      ]
+    },
+    {
+      "id": "l21",
+      "type": "negative",
+      "query": "What is the annual license fee for Finch account import?",
+      "gold": [],
+      "facts": []
+    },
+    {
+      "id": "l22",
+      "type": "semantic",
+      "query": "When can I delete a successful Finch report?",
+      "gold": [
+        "finch.txt"
+      ],
+      "facts": [
+        "76 hours"
+      ]
+    },
+    {
+      "id": "l23",
+      "type": "revision",
+      "query": "What is the approved slot count for Haven image conversion today?",
+      "gold": [
+        "haven.md"
+      ],
+      "facts": [
+        "68 slots"
+      ]
+    },
+    {
+      "id": "l24",
+      "type": "sections",
+      "query": "Name the consistency field for Haven image conversion and specify how long successful reports are kept.",
+      "gold": [
+        "haven.md"
+      ],
+      "facts": [
+        "asset ID",
+        "21 hours"
+      ]
+    },
+    {
+      "id": "l25",
+      "type": "indirect",
+      "query": "Which team is responsible for the production dependency of Haven image conversion, and when must it acknowledge an incident?",
+      "gold": [
+        "haven.md",
+        "registry-194.docx"
+      ],
+      "facts": [
+        "Prairie",
+        "18 minutes"
+      ]
+    },
+    {
+      "id": "l26",
+      "type": "command",
+      "query": "Return only the command to inspect Haven regional health.",
+      "gold": [
+        "haven.md"
+      ],
+      "facts": [
+        "opsview haven check --scope region-5 --details"
+      ]
+    },
+    {
+      "id": "l27",
+      "type": "routing",
+      "query": "What relay does Haven rely on for image conversion?",
+      "gold": [
+        "haven.md"
+      ],
+      "facts": [
+        "Poppy Gate"
+      ]
+    },
+    {
+      "id": "l28",
+      "type": "negative",
+      "query": "What is the annual license fee for Haven image conversion?",
+      "gold": [],
+      "facts": []
+    },
+    {
+      "id": "l29",
+      "type": "semantic",
+      "query": "When can I delete a successful Haven report?",
+      "gold": [
+        "haven.md"
+      ],
+      "facts": [
+        "21 hours"
+      ]
+    },
+    {
+      "id": "l30",
+      "type": "compare",
+      "query": "Give both approved limits for Finch account import and Haven image conversion, with units.",
+      "gold": [
+        "finch.txt",
+        "haven.md"
+      ],
+      "facts": [
+        "15 workers",
+        "68 slots"
+      ]
+    }
+  ],
+  "live_ids": [
+    "l01",
+    "l02",
+    "l03",
+    "l04",
+    "l05",
+    "l06",
+    "l07",
+    "l08",
+    "l09",
+    "l10",
+    "l11",
+    "l12",
+    "l13",
+    "l14",
+    "l15",
+    "l16",
+    "l17",
+    "l18",
+    "l19",
+    "l20",
+    "l21",
+    "l22",
+    "l23",
+    "l24",
+    "l25",
+    "l26",
+    "l27",
+    "l28",
+    "l29",
+    "l30"
+  ]
+}

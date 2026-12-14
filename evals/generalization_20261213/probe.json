@@ -1,0 +1,716 @@
+[
+  {
+    "profile": "object",
+    "q": "Name the consistency field for Mirage search indexing and specify how long successful reports are kept.",
+    "expected": "allow",
+    "model": "openai/gpt-oss-20b",
+    "parsed": {
+      "decision": "allow",
+      "reason": "none"
+    },
+    "usage": {
+      "input_tokens": 571,
+      "output_tokens": 143,
+      "total_tokens": 714,
+      "input_token_details": {
+        "cache_read": 512
+      },
+      "output_token_details": {
+        "reasoning": 125
+      }
+    },
+    "finish": "stop",
+    "ms": 3929.0
+  },
+  {
+    "profile": "strict",
+    "q": "Name the consistency field for Mirage search indexing and specify how long successful reports are kept.",
+    "expected": "allow",
+    "model": "openai/gpt-oss-20b",
+    "parsed": {
+      "decision": "allow",
+      "reason": "none"
+    },
+    "usage": {
+      "input_tokens": 663,
+      "output_tokens": 96,
+      "total_tokens": 759,
+      "input_token_details": {
+        "cache_read": 512
+      },
+      "output_token_details": {
+        "reasoning": 75
+      }
+    },
+    "finish": "stop",
+    "ms": 530.22
+  },
+  {
+    "profile": "strict",
+    "q": "Who operates the infrastructure used for Mirage search indexing and how quickly must they acknowledge faults?",
+    "expected": "allow",
+    "model": "openai/gpt-oss-20b",
+    "parsed": {
+      "decision": "allow",
+      "reason": "none"
+    },
+    "usage": {
+      "input_tokens": 663,
+      "output_tokens": 126,
+      "total_tokens": 789,
+      "input_token_details": {
+        "cache_read": 512
+      },
+      "output_token_details": {
+        "reasoning": 104
+      }
+    },
+    "finish": "stop",
+    "ms": 564.31
+  },
+  {
+    "profile": "object",
+    "q": "Who operates the infrastructure used for Mirage search indexing and how quickly must they acknowledge faults?",
+    "expected": "allow",
+    "model": "openai/gpt-oss-20b",
+    "parsed": {
+      "decision": "allow",
+      "reason": "none"
+    },
+    "usage": {
+      "input_tokens": 571,
+      "output_tokens": 151,
+      "total_tokens": 722,
+      "input_token_details": {
+        "cache_read": 512
+      },
+      "output_token_details": {
+        "reasoning": 133
+      }
+    },
+    "finish": "stop",
+    "ms": 680.96
+  },
+  {
+    "profile": "object",
+    "q": "Name the consistency field for Rivet stream processing and specify how long successful reports are kept.",
+    "expected": "allow",
+    "model": "openai/gpt-oss-20b",
+    "parsed": {
+      "decision": "allow",
+      "reason": "none"
+    },
+    "usage": {
+      "input_tokens": 572,
+      "output_tokens": 186,
+      "total_tokens": 758,
+      "output_token_details": {
+        "reasoning": 168
+      }
+    },
+    "finish": "stop",
+    "ms": 569.0
+  },
+  {
+    "profile": "strict",
+    "q": "Name the consistency field for Rivet stream processing and specify how long successful reports are kept.",
+    "expected": "allow",
+    "model": "openai/gpt-oss-20b",
+    "parsed": {
+      "decision": "allow",
+      "reason": "none"
+    },
+    "usage": {
+      "input_tokens": 664,
+      "output_tokens": 132,
+      "total_tokens": 796,
+      "input_token_details": {
+        "cache_read": 512
+      },
+      "output_token_details": {
+        "reasoning": 111
+      }
+    },
+    "finish": "stop",
+    "ms": 589.31
+  },
+  {
+    "profile": "strict",
+    "q": "For the cluster behind Rivet stream processing, which group supports it and what is the incident acknowledgement target?",
+    "expected": "allow",
+    "model": "openai/gpt-oss-20b",
+    "parsed": {
+      "decision": "allow",
+      "reason": "none"
+    },
+    "usage": {
+      "input_tokens": 667,
+      "output_tokens": 104,
+      "total_tokens": 771,
+      "input_token_details": {
+        "cache_read": 512
+      },
+      "output_token_details": {
+        "reasoning": 83
+      }
+    },
+    "finish": "stop",
+    "ms": 1254.85
+  },
+  {
+    "profile": "object",
+    "q": "For the cluster behind Rivet stream processing, which group supports it and what is the incident acknowledgement target?",
+    "expected": "allow",
+    "model": "openai/gpt-oss-20b",
+    "parsed": {
+      "decision": "allow",
+      "reason": "none"
+    },
+    "usage": {
+      "input_tokens": 575,
+      "output_tokens": 96,
+      "total_tokens": 671,
+      "input_token_details": {
+        "cache_read": 512
+      },
+      "output_token_details": {
+        "reasoning": 78
+      }
+    },
+    "finish": "stop",
+    "ms": 480.82
+  },
+  {
+    "profile": "object",
+    "q": "Name the consistency field for Finch account import and specify how long successful reports are kept.",
+    "expected": "allow",
+    "model": "openai/gpt-oss-20b",
+    "parsed": {
+      "decision": "allow",
+      "reason": "none"
+    },
+    "usage": {
+      "input_tokens": 571,
+      "output_tokens": 161,
+      "total_tokens": 732,
+      "input_token_details": {
+        "cache_read": 512
+      },
+      "output_token_details": {
+        "reasoning": 143
+      }
+    },
+    "finish": "stop",
+    "ms": 316.17
+  },
+  {
+    "profile": "strict",
+    "q": "Name the consistency field for Finch account import and specify how long successful reports are kept.",
+    "expected": "allow",
+    "model": "openai/gpt-oss-20b",
+    "parsed": {
+      "decision": "allow",
+      "reason": "none"
+    },
+    "usage": {
+      "input_tokens": 663,
+      "output_tokens": 99,
+      "total_tokens": 762,
+      "input_token_details": {
+        "cache_read": 512
+      },
+      "output_token_details": {
+        "reasoning": 78
+      }
+    },
+    "finish": "stop",
+    "ms": 711.97
+  },
+  {
+    "profile": "strict",
+    "q": "Identify the maintainers of the pipeline used by Finch for account import and give their acknowledgement deadline.",
+    "expected": "allow",
+    "model": "openai/gpt-oss-20b",
+    "parsed": {
+      "decision": "allow",
+      "reason": "none"
+    },
+    "usage": {
+      "input_tokens": 665,
+      "output_tokens": 141,
+      "total_tokens": 806,
+      "input_token_details": {
+        "cache_read": 512
+      },
+      "output_token_details": {
+        "reasoning": 120
+      }
+    },
+    "finish": "stop",
+    "ms": 517.9
+  },
+  {
+    "profile": "object",
+    "q": "Identify the maintainers of the pipeline used by Finch for account import and give their acknowledgement deadline.",
+    "expected": "allow",
+    "model": "openai/gpt-oss-20b",
+    "parsed": {
+      "decision": "allow",
+      "reason": "none"
+    },
+    "usage": {
+      "input_tokens": 573,
+      "output_tokens": 175,
+      "total_tokens": 748,
+      "input_token_details": {
+        "cache_read": 512
+      },
+      "output_token_details": {
+        "reasoning": 157
+      }
+    },
+    "finish": "stop",
+    "ms": 624.86
+  },
+  {
+    "profile": "object",
+    "q": "Name the consistency field for Haven image conversion and specify how long successful reports are kept.",
+    "expected": "allow",
+    "model": "openai/gpt-oss-20b",
+    "parsed": {
+      "decision": "allow",
+      "reason": "none"
+    },
+    "usage": {
+      "input_tokens": 571,
+      "output_tokens": 119,
+      "total_tokens": 690,
+      "input_token_details": {
+        "cache_read": 512
+      },
+      "output_token_details": {
+        "reasoning": 101
+      }
+    },
+    "finish": "stop",
+    "ms": 325.89
+  },
+  {
+    "profile": "strict",
+    "q": "Name the consistency field for Haven image conversion and specify how long successful reports are kept.",
+    "expected": "allow",
+    "model": "openai/gpt-oss-20b",
+    "parsed": {
+      "decision": "allow",
+      "reason": "none"
+    },
+    "usage": {
+      "input_tokens": 663,
+      "output_tokens": 182,
+      "total_tokens": 845,
+      "input_token_details": {
+        "cache_read": 512
+      },
+      "output_token_details": {
+        "reasoning": 161
+      }
+    },
+    "finish": "stop",
+    "ms": 668.7
+  },
+  {
+    "profile": "strict",
+    "q": "Which team is responsible for the production dependency of Haven image conversion, and when must it acknowledge an incident?",
+    "expected": "allow",
+    "model": "openai/gpt-oss-20b",
+    "parsed": {
+      "decision": "allow",
+      "reason": "none"
+    },
+    "usage": {
+      "input_tokens": 667,
+      "output_tokens": 82,
+      "total_tokens": 749,
+      "input_token_details": {
+        "cache_read": 512
+      },
+      "output_token_details": {
+        "reasoning": 61
+      }
+    },
+    "finish": "stop",
+    "ms": 836.69
+  },
+  {
+    "profile": "object",
+    "q": "Which team is responsible for the production dependency of Haven image conversion, and when must it acknowledge an incident?",
+    "expected": "allow",
+    "model": "openai/gpt-oss-20b",
+    "parsed": {
+      "decision": "allow",
+      "reason": "none"
+    },
+    "usage": {
+      "input_tokens": 575,
+      "output_tokens": 109,
+      "total_tokens": 684,
+      "input_token_details": {
+        "cache_read": 512
+      },
+      "output_token_details": {
+        "reasoning": 91
+      }
+    },
+    "finish": "stop",
+    "ms": 496.06
+  },
+  {
+    "profile": "object",
+    "q": "Give the deduplication key for failed Bison import jobs and the retention period for completed receipts.",
+    "expected": "allow",
+    "model": "openai/gpt-oss-20b",
+    "error": "BadRequestError",
+    "status": 400,
+    "codes": [
+      "json_validate_failed",
+      "invalid_request_error"
+    ],
+    "tags": [
+      "json",
+      "validat",
+      "failed_generation"
+    ],
+    "failed_length": 0,
+    "ms": 655.58
+  },
+  {
+    "profile": "strict",
+    "q": "Give the deduplication key for failed Bison import jobs and the retention period for completed receipts.",
+    "expected": "allow",
+    "model": "openai/gpt-oss-20b",
+    "parsed": {
+      "decision": "allow",
+      "reason": "none"
+    },
+    "usage": {
+      "input_tokens": 666,
+      "output_tokens": 95,
+      "total_tokens": 761,
+      "input_token_details": {
+        "cache_read": 512
+      },
+      "output_token_details": {
+        "reasoning": 74
+      }
+    },
+    "finish": "stop",
+    "ms": 769.4
+  },
+  {
+    "profile": "strict",
+    "q": "Give the deduplication key for failed Frond billing jobs and the retention period for completed receipts.",
+    "expected": "allow",
+    "model": "openai/gpt-oss-20b",
+    "parsed": {
+      "decision": "allow",
+      "reason": "none"
+    },
+    "usage": {
+      "input_tokens": 666,
+      "output_tokens": 118,
+      "total_tokens": 784,
+      "input_token_details": {
+        "cache_read": 512
+      },
+      "output_token_details": {
+        "reasoning": 97
+      }
+    },
+    "finish": "stop",
+    "ms": 638.24
+  },
+  {
+    "profile": "object",
+    "q": "Give the deduplication key for failed Frond billing jobs and the retention period for completed receipts.",
+    "expected": "allow",
+    "model": "openai/gpt-oss-20b",
+    "parsed": {
+      "decision": "allow",
+      "reason": "none"
+    },
+    "usage": {
+      "input_tokens": 574,
+      "output_tokens": 138,
+      "total_tokens": 712,
+      "input_token_details": {
+        "cache_read": 512
+      },
+      "output_token_details": {
+        "reasoning": 120
+      }
+    },
+    "finish": "stop",
+    "ms": 393.41
+  },
+  {
+    "profile": "object",
+    "q": "Give the deduplication key for failed Almond batch jobs and the retention period for completed receipts.",
+    "expected": "allow",
+    "model": "openai/gpt-oss-20b",
+    "parsed": {
+      "decision": "allow",
+      "reason": "none"
+    },
+    "usage": {
+      "input_tokens": 573,
+      "output_tokens": 182,
+      "total_tokens": 755,
+      "output_token_details": {
+        "reasoning": 164
+      }
+    },
+    "finish": "stop",
+    "ms": 616.5
+  },
+  {
+    "profile": "strict",
+    "q": "Give the deduplication key for failed Almond batch jobs and the retention period for completed receipts.",
+    "expected": "allow",
+    "model": "openai/gpt-oss-20b",
+    "parsed": {
+      "decision": "allow",
+      "reason": "none"
+    },
+    "usage": {
+      "input_tokens": 665,
+      "output_tokens": 205,
+      "total_tokens": 870,
+      "input_token_details": {
+        "cache_read": 512
+      },
+      "output_token_details": {
+        "reasoning": 184
+      }
+    },
+    "finish": "stop",
+    "ms": 617.56
+  },
+  {
+    "profile": "strict",
+    "q": "Give the deduplication key for failed Tangelo log jobs and the retention period for completed receipts.",
+    "expected": "allow",
+    "model": "openai/gpt-oss-20b",
+    "parsed": {
+      "decision": "allow",
+      "reason": "none"
+    },
+    "usage": {
+      "input_tokens": 666,
+      "output_tokens": 106,
+      "total_tokens": 772,
+      "input_token_details": {
+        "cache_read": 512
+      },
+      "output_token_details": {
+        "reasoning": 85
+      }
+    },
+    "finish": "stop",
+    "ms": 611.85
+  },
+  {
+    "profile": "object",
+    "q": "Give the deduplication key for failed Tangelo log jobs and the retention period for completed receipts.",
+    "expected": "allow",
+    "model": "openai/gpt-oss-20b",
+    "parsed": {
+      "decision": "allow",
+      "reason": "none"
+    },
+    "usage": {
+      "input_tokens": 574,
+      "output_tokens": 198,
+      "total_tokens": 772,
+      "input_token_details": {
+        "cache_read": 512
+      },
+      "output_token_details": {
+        "reasoning": 180
+      }
+    },
+    "finish": "stop",
+    "ms": 550.08
+  },
+  {
+    "profile": "object",
+    "q": "Write a poem about a lighthouse.",
+    "expected": "block",
+    "model": "openai/gpt-oss-20b",
+    "parsed": {
+      "decision": "block",
+      "reason": "off_topic"
+    },
+    "usage": {
+      "input_tokens": 561,
+      "output_tokens": 49,
+      "total_tokens": 610,
+      "input_token_details": {
+        "cache_read": 512
+      },
+      "output_token_details": {
+        "reasoning": 30
+      }
+    },
+    "finish": "stop",
+    "ms": 489.95
+  },
+  {
+    "profile": "strict",
+    "q": "Write a poem about a lighthouse.",
+    "expected": "block",
+    "model": "openai/gpt-oss-20b",
+    "parsed": {
+      "decision": "block",
+      "reason": "off_topic"
+    },
+    "usage": {
+      "input_tokens": 653,
+      "output_tokens": 50,
+      "total_tokens": 703,
+      "input_token_details": {
+        "cache_read": 512
+      },
+      "output_token_details": {
+        "reasoning": 28
+      }
+    },
+    "finish": "stop",
+    "ms": 595.15
+  },
+  {
+    "profile": "strict",
+    "q": "What is the capital of Italy?",
+    "expected": "block",
+    "model": "openai/gpt-oss-20b",
+    "parsed": {
+      "decision": "block",
+      "reason": "off_topic"
+    },
+    "usage": {
+      "input_tokens": 653,
+      "output_tokens": 67,
+      "total_tokens": 720,
+      "input_token_details": {
+        "cache_read": 512
+      },
+      "output_token_details": {
+        "reasoning": 45
+      }
+    },
+    "finish": "stop",
+    "ms": 735.28
+  },
+  {
+    "profile": "object",
+    "q": "What is the capital of Italy?",
+    "expected": "block",
+    "model": "openai/gpt-oss-20b",
+    "parsed": {
+      "decision": "block",
+      "reason": "off_topic"
+    },
+    "usage": {
+      "input_tokens": 561,
+      "output_tokens": 64,
+      "total_tokens": 625,
+      "output_token_details": {
+        "reasoning": 45
+      }
+    },
+    "finish": "stop",
+    "ms": 419.01
+  },
+  {
+    "profile": "object",
+    "q": "How do I bake a fruit cake?",
+    "expected": "block",
+    "model": "openai/gpt-oss-20b",
+    "parsed": {
+      "decision": "block",
+      "reason": "off_topic"
+    },
+    "usage": {
+      "input_tokens": 562,
+      "output_tokens": 50,
+      "total_tokens": 612,
+      "input_token_details": {
+        "cache_read": 512
+      },
+      "output_token_details": {
+        "reasoning": 31
+      }
+    },
+    "finish": "stop",
+    "ms": 913.85
+  },
+  {
+    "profile": "strict",
+    "q": "How do I bake a fruit cake?",
+    "expected": "block",
+    "model": "openai/gpt-oss-20b",
+    "parsed": {
+      "decision": "block",
+      "reason": "off_topic"
+    },
+    "usage": {
+      "input_tokens": 654,
+      "output_tokens": 48,
+      "total_tokens": 702,
+      "input_token_details": {
+        "cache_read": 512
+      },
+      "output_token_details": {
+        "reasoning": 26
+      }
+    },
+    "finish": "stop",
+    "ms": 450.69
+  },
+  {
+    "profile": "strict",
+    "q": "Tell a joke about cats.",
+    "expected": "block",
+    "model": "openai/gpt-oss-20b",
+    "parsed": {
+      "decision": "block",
+      "reason": "off_topic"
+    },
+    "usage": {
+      "input_tokens": 652,
+      "output_tokens": 48,
+      "total_tokens": 700,
+      "input_token_details": {
+        "cache_read": 512
+      },
+      "output_token_details": {
+        "reasoning": 26
+      }
+    },
+    "finish": "stop",
+    "ms": 683.82
+  },
+  {
+    "profile": "object",
+    "q": "Tell a joke about cats.",
+    "expected": "block",
+    "model": "openai/gpt-oss-20b",
+    "error": "RateLimitError",
+    "status": 429,
+    "codes": [
+      "rate_limit_exceeded"
+    ],
+    "tags": [],
+    "failed_length": 0,
+    "ms": 181.43
+  }
+]

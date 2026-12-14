@@ -1,0 +1,281 @@
+{
+  "l01": [
+    {
+      "source": "mirage.txt",
+      "id": "199051cf-afed-5f39-a0c7-b2dbc1c6cdef",
+      "content": "Approved Mirage search indexing settings, revision R8. The current shard count is 27 shards."
+    }
+  ],
+  "l02": [
+    {
+      "source": "mirage.txt",
+      "id": "cab33817-c9c3-5fb7-8b57-c5e8b57716ac",
+      "content": "Retain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nKeep successful Mirage search indexing reports for 42 hours before deletion."
+    },
+    {
+      "source": "mirage.txt",
+      "id": "ad99b21a-5002-52e9-afd0-dbc43e233655",
+      "content": "Retain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nFor Mirage search indexing, the consistency field is the document ID."
+    }
+  ],
+  "l03": [],
+  "l04": [
+    {
+      "source": "mirage.txt",
+      "id": "ce857bc9-373e-5807-9446-4abd409a2775",
+      "content": "Retain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nTo inspect Mirage regional health run `opsview mirage check --scope region-2 --details`."
+    }
+  ],
+  "l05": [
+    {
+      "source": "mirage.txt",
+      "id": "80beaf12-4da9-5c14-adfe-eac503e4e89f",
+      "content": "Production and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nEvery Mirage search indexing request passes through the Pine Bell pool."
+    }
+  ],
+  "l06": [
+    {
+      "source": "mirage.txt",
+      "id": "199051cf-afed-5f39-a0c7-b2dbc1c6cdef",
+      "content": "Approved Mirage search indexing settings, revision R8. The current shard count is 27 shards."
+    }
+  ],
+  "l07": [
+    {
+      "source": "mirage.txt",
+      "id": "cab33817-c9c3-5fb7-8b57-c5e8b57716ac",
+      "content": "Retain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nKeep successful Mirage search indexing reports for 42 hours before deletion."
+    }
+  ],
+  "l08": [
+    {
+      "source": "rivet.md",
+      "id": "86fbd46e-23ff-5215-b823-b0dfe27e700a",
+      "content": "Approved Rivet stream processing settings, revision R9. The current partition count is 42 partitions."
+    }
+  ],
+  "l09": [
+    {
+      "source": "rivet.md",
+      "id": "59076116-c9cb-5de2-8e7b-8e9d0b3293a5",
+      "content": "Production and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nKeep successful Rivet stream processing reports for 88 hours before deletion."
+    },
+    {
+      "source": "rivet.md",
+      "id": "d1055490-64f8-5306-98da-ccf0dcf20581",
+      "content": "Production and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nFor Rivet stream processing, the consistency field is the sequence ID."
+    }
+  ],
+  "l10": [
+    {
+      "source": "registry-156.pdf",
+      "id": "7a0088d4-3c6a-5262-93cb-d501361463d2",
+      "content": "Production registry: Jet-47 cluster. Support owner: Valley. Incident acknowledgement\ntarget: 31 minutes."
+    },
+    {
+      "source": "rivet.md",
+      "id": "ab10c474-6e6a-59c8-92a0-76214db2b54f",
+      "content": "Changes require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nThe Jet-47 cluster receives all stream processing traffic for Rivet."
+    }
+  ],
+  "l11": [
+    {
+      "source": "rivet.md",
+      "id": "839dff54-ed65-5e86-827b-9de1dde3809b",
+      "content": "Production and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nTo inspect Rivet regional health run `opsview rivet check --scope region-3 --details`."
+    }
+  ],
+  "l12": [
+    {
+      "source": "rivet.md",
+      "id": "ab10c474-6e6a-59c8-92a0-76214db2b54f",
+      "content": "Changes require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nThe Jet-47 cluster receives all stream processing traffic for Rivet."
+    },
+    {
+      "source": "rivet.md",
+      "id": "d1055490-64f8-5306-98da-ccf0dcf20581",
+      "content": "Production and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nFor Rivet stream processing, the consistency field is the sequence ID."
+    },
+    {
+      "source": "rivet.md",
+      "id": "86fbd46e-23ff-5215-b823-b0dfe27e700a",
+      "content": "Approved Rivet stream processing settings, revision R9. The current partition count is 42 partitions."
+    }
+  ],
+  "l13": [
+    {
+      "source": "rivet.md",
+      "id": "86fbd46e-23ff-5215-b823-b0dfe27e700a",
+      "content": "Approved Rivet stream processing settings, revision R9. The current partition count is 42 partitions."
+    }
+  ],
+  "l14": [
+    {
+      "source": "rivet.md",
+      "id": "59076116-c9cb-5de2-8e7b-8e9d0b3293a5",
+      "content": "Production and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nKeep successful Rivet stream processing reports for 88 hours before deletion."
+    }
+  ],
+  "l15": [
+    {
+      "source": "mirage.txt",
+      "id": "199051cf-afed-5f39-a0c7-b2dbc1c6cdef",
+      "content": "Approved Mirage search indexing settings, revision R8. The current shard count is 27 shards."
+    },
+    {
+      "source": "rivet.md",
+      "id": "86fbd46e-23ff-5215-b823-b0dfe27e700a",
+      "content": "Approved Rivet stream processing settings, revision R9. The current partition count is 42 partitions."
+    }
+  ],
+  "l16": [
+    {
+      "source": "finch.txt",
+      "id": "e945c2e5-be46-579c-a587-16c6b053cdfd",
+      "content": "Approved Finch account import settings, revision R10. The current worker count is 15 workers."
+    }
+  ],
+  "l17": [
+    {
+      "source": "finch.txt",
+      "id": "4d83e825-1d78-5101-986d-dea101aadd71",
+      "content": "Changes require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nKeep successful Finch account import reports for 76 hours before deletion."
+    },
+    {
+      "source": "finch.txt",
+      "id": "762dd203-95ad-5bf8-9f69-3df032c1d174",
+      "content": "Changes require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nFor Finch account import, the consistency field is the profile ID."
+    }
+  ],
+  "l18": [
+    {
+      "source": "finch.txt",
+      "id": "8d4b0105-d1a3-5bd2-b482-e1be9e8bf646",
+      "content": "Do not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nFinch uses the Basin pipeline for account import."
+    },
+    {
+      "source": "registry-175.pptx",
+      "id": "689b3cf2-5045-5b89-b269-508d75654cac",
+      "content": "Team Cliff maintains the Basin pipeline and acknowledges incidents within 26 minutes."
+    },
+    {
+      "source": "finch.txt",
+      "id": "4d83e825-1d78-5101-986d-dea101aadd71",
+      "content": "Changes require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nKeep successful Finch account import reports for 76 hours before deletion."
+    }
+  ],
+  "l19": [
+    {
+      "source": "finch.txt",
+      "id": "c0fd0866-3eea-52a2-b5ea-d22225915a89",
+      "content": "Changes require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nTo inspect Finch regional health run `opsview finch check --scope region-4 --details`."
+    }
+  ],
+  "l20": [
+    {
+      "source": "finch.txt",
+      "id": "8d4b0105-d1a3-5bd2-b482-e1be9e8bf646",
+      "content": "Do not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nFinch uses the Basin pipeline for account import."
+    }
+  ],
+  "l21": [
+    {
+      "source": "finch.txt",
+      "id": "e945c2e5-be46-579c-a587-16c6b053cdfd",
+      "content": "Approved Finch account import settings, revision R10. The current worker count is 15 workers."
+    }
+  ],
+  "l22": [
+    {
+      "source": "finch.txt",
+      "id": "4d83e825-1d78-5101-986d-dea101aadd71",
+      "content": "Changes require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nKeep successful Finch account import reports for 76 hours before deletion."
+    }
+  ],
+  "l23": [
+    {
+      "source": "haven.md",
+      "id": "c6d0413f-0fb5-5d7c-9f90-1150b60628c9",
+      "content": "Approved Haven image conversion settings, revision R11. The current slot count is 68 slots."
+    }
+  ],
+  "l24": [
+    {
+      "source": "haven.md",
+      "id": "9d23641f-8c07-58a4-9595-110f285e8a9b",
+      "content": "Do not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nKeep successful Haven image conversion reports for 21 hours before deletion."
+    },
+    {
+      "source": "haven.md",
+      "id": "15d18766-4dca-5d2b-8078-362128589da4",
+      "content": "Do not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nFor Haven image conversion, the consistency field is the asset ID."
+    }
+  ],
+  "l25": [
+    {
+      "source": "haven.md",
+      "id": "03396d02-2d7d-5f54-9dc5-6d97cf984709",
+      "content": "Retain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nProduction dependency for Haven image conversion: Poppy Gate relay."
+    },
+    {
+      "source": "registry-194.docx",
+      "id": "4b47070a-4007-55d7-b130-a2d89218111c",
+      "content": "Poppy Gate relay operations are assigned to Prairie. The acknowledgement deadline is 18 minutes."
+    }
+  ],
+  "l26": [
+    {
+      "source": "haven.md",
+      "id": "eefef714-41a8-565e-a0b7-f18021ef51da",
+      "content": "Do not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nTo inspect Haven regional health run `opsview haven check --scope region-5 --details`."
+    },
+    {
+      "source": "rivet.md",
+      "id": "839dff54-ed65-5e86-827b-9de1dde3809b",
+      "content": "Production and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nTo inspect Rivet regional health run `opsview rivet check --scope region-3 --details`."
+    }
+  ],
+  "l27": [
+    {
+      "source": "haven.md",
+      "id": "03396d02-2d7d-5f54-9dc5-6d97cf984709",
+      "content": "Retain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nProduction dependency for Haven image conversion: Poppy Gate relay."
+    },
+    {
+      "source": "haven.md",
+      "id": "9d23641f-8c07-58a4-9595-110f285e8a9b",
+      "content": "Do not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nKeep successful Haven image conversion reports for 21 hours before deletion."
+    },
+    {
+      "source": "haven.md",
+      "id": "15d18766-4dca-5d2b-8078-362128589da4",
+      "content": "Do not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nFor Haven image conversion, the consistency field is the asset ID."
+    }
+  ],
+  "l28": [
+    {
+      "source": "haven.md",
+      "id": "c6d0413f-0fb5-5d7c-9f90-1150b60628c9",
+      "content": "Approved Haven image conversion settings, revision R11. The current slot count is 68 slots."
+    }
+  ],
+  "l29": [
+    {
+      "source": "haven.md",
+      "id": "9d23641f-8c07-58a4-9595-110f285e8a9b",
+      "content": "Do not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nKeep successful Haven image conversion reports for 21 hours before deletion."
+    }
+  ],
+  "l30": [
+    {
+      "source": "finch.txt",
+      "id": "e945c2e5-be46-579c-a587-16c6b053cdfd",
+      "content": "Approved Finch account import settings, revision R10. The current worker count is 15 workers."
+    },
+    {
+      "source": "haven.md",
+      "id": "c6d0413f-0fb5-5d7c-9f90-1150b60628c9",
+      "content": "Approved Haven image conversion settings, revision R11. The current slot count is 68 slots."
+    }
+  ]
+}

@@ -1,0 +1,3529 @@
+[
+  {
+    "id": "l01",
+    "query": "What is the approved shard count for Mirage search indexing today?",
+    "facts": [
+      "27 shards"
+    ],
+    "gold": [
+      "mirage.txt"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 6456.840700000612
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 6456.562500000473,
+        "usage": {
+          "input_tokens": 566,
+          "output_tokens": 153,
+          "total_tokens": 719,
+          "output_token_details": {
+            "reasoning": 135
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 911.3567999993393,
+        "query": "What is the approved shard count for Mirage search indexing today?",
+        "sources": [
+          "mirage.txt",
+          "old-mirage.html",
+          "mirage.txt",
+          "mirage.txt",
+          "mirage.txt",
+          "rivet.md",
+          "haven.md",
+          "old-haven.html",
+          "finch.txt",
+          "mirage.txt",
+          "old-rivet.html",
+          "old-finch.html",
+          "rivet.md",
+          "haven.md",
+          "registry-175.pptx",
+          "haven.md",
+          "haven.md",
+          "registry-156.pdf",
+          "rivet.md",
+          "mirage.txt",
+          "mirage.txt",
+          "mirage.txt",
+          "haven.md",
+          "haven.md",
+          "haven.md",
+          "rivet.md",
+          "rivet.md",
+          "finch.txt",
+          "finch.txt",
+          "finch.txt"
+        ]
+      }
+    ],
+    "dense": [
+      {
+        "ms": 793.3209000002535
+      }
+    ],
+    "sparse": [
+      {
+        "ms": 7.401599999866448
+      }
+    ],
+    "database": [
+      {
+        "ms": 35.868500000105996
+      }
+    ],
+    "rank": [
+      {
+        "ms": 2329.9004000000423
+      }
+    ],
+    "format": [
+      {
+        "ms": 0.01669999983278103
+      }
+    ],
+    "generation": [
+      {
+        "ms": 6583.571699999993
+      }
+    ],
+    "ms": 16312.458600000355,
+    "http": 200,
+    "answer": "The approved shard count for Mirage search indexing today is 27 shards [1].",
+    "outcome": "generated",
+    "detail_code": null,
+    "sources": [
+      "mirage.txt",
+      "old-mirage.html"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "199051cf-afed-5f39-a0c7-b2dbc1c6cdef"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 266,
+      "completion_tokens": 18,
+      "total_tokens": 284
+    }
+  },
+  {
+    "id": "l02",
+    "query": "Name the consistency field for Mirage search indexing and specify how long successful reports are kept.",
+    "facts": [
+      "document ID",
+      "42 hours"
+    ],
+    "gold": [
+      "mirage.txt"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 528.197800000271
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 527.9617999995025,
+        "usage": {
+          "input_tokens": 571,
+          "output_tokens": 143,
+          "total_tokens": 714,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 125
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 1104.3913000003158,
+        "query": "Name the consistency field for Mirage search indexing and specify how long successful reports are kept.",
+        "sources": [
+          "mirage.txt",
+          "mirage.txt",
+          "old-mirage.html",
+          "mirage.txt",
+          "mirage.txt",
+          "rivet.md",
+          "mirage.txt",
+          "haven.md",
+          "haven.md",
+          "rivet.md",
+          "finch.txt",
+          "finch.txt",
+          "finch.txt",
+          "finch.txt",
+          "mirage.txt",
+          "finch.txt",
+          "haven.md",
+          "haven.md",
+          "haven.md",
+          "old-finch.html",
+          "finch.txt",
+          "rivet.md",
+          "finch.txt",
+          "mirage.txt",
+          "mirage.txt",
+          "rivet.md",
+          "rivet.md",
+          "old-haven.html",
+          "rivet.md",
+          "mirage.txt"
+        ]
+      }
+    ],
+    "dense": [
+      {
+        "ms": 1093.4534999996686
+      }
+    ],
+    "sparse": [
+      {
+        "ms": 0.7491999995181686
+      }
+    ],
+    "database": [
+      {
+        "ms": 8.990999999696214
+      }
+    ],
+    "rank": [
+      {
+        "ms": 285.30789999967965
+      }
+    ],
+    "format": [
+      {
+        "ms": 0.02049999966402538
+      }
+    ],
+    "generation": [
+      {
+        "ms": 296.860899999956
+      }
+    ],
+    "ms": 2305.3739000006317,
+    "http": 200,
+    "answer": "The consistency field for Mirage search indexing is the document ID [2]. Successful reports are kept for 42 hours [1].",
+    "outcome": "generated",
+    "detail_code": null,
+    "sources": [
+      "mirage.txt",
+      "mirage.txt",
+      "old-mirage.html"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 3 relevant technical context units.",
+    "cited_source_ids": [
+      "ad99b21a-5002-52e9-afd0-dbc43e233655",
+      "cab33817-c9c3-5fb7-8b57-c5e8b57716ac"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 352,
+      "completion_tokens": 27,
+      "total_tokens": 379
+    }
+  },
+  {
+    "id": "l03",
+    "query": "Who operates the infrastructure used for Mirage search indexing and how quickly must they acknowledge faults?",
+    "facts": [
+      "Timber",
+      "14 minutes"
+    ],
+    "gold": [
+      "mirage.txt",
+      "registry-137.html"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 1141.6856999994707
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 1141.5946999995867,
+        "usage": {
+          "input_tokens": 571,
+          "output_tokens": 151,
+          "total_tokens": 722,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 133
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2443.102700000054,
+        "query": "Who operates the infrastructure used for Mirage search indexing and how quickly must they acknowledge faults?",
+        "sources": [
+          "old-mirage.html",
+          "mirage.txt",
+          "registry-137.html",
+          "mirage.txt",
+          "mirage.txt",
+          "mirage.txt",
+          "mirage.txt",
+          "registry-156.pdf",
+          "haven.md",
+          "registry-175.pptx",
+          "finch.txt",
+          "rivet.md",
+          "registry-194.docx",
+          "rivet.md",
+          "mirage.txt",
+          "mirage.txt",
+          "rivet.md",
+          "rivet.md",
+          "mirage.txt",
+          "finch.txt",
+          "mirage.txt",
+          "haven.md",
+          "haven.md",
+          "mirage.txt",
+          "haven.md",
+          "mirage.txt",
+          "rivet.md",
+          "haven.md",
+          "haven.md",
+          "haven.md"
+        ]
+      }
+    ],
+    "dense": [
+      {
+        "ms": 2430.7820999993055
+      }
+    ],
+    "sparse": [
+      {
+        "ms": 0.7175000000643195
+      }
+    ],
+    "database": [
+      {
+        "ms": 8.558600000469596
+      }
+    ],
+    "rank": [
+      {
+        "ms": 335.2883000006841
+      }
+    ],
+    "ms": 3992.9938000004768,
+    "http": 200,
+    "answer": "I cannot answer this question from the available evidence.",
+    "outcome": "insufficient_evidence",
+    "detail_code": null,
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Insufficient context.",
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "l04",
+    "query": "Return only the command to inspect Mirage regional health.",
+    "facts": [
+      "opsview mirage check --scope region-2 --details"
+    ],
+    "gold": [
+      "mirage.txt"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 492.29079999986425
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 492.18650000057096,
+        "usage": {
+          "input_tokens": 564,
+          "output_tokens": 110,
+          "total_tokens": 674,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 92
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 4044.397499999832,
+        "query": "Return only the command to inspect Mirage regional health.",
+        "sources": [
+          "mirage.txt",
+          "mirage.txt",
+          "haven.md",
+          "rivet.md",
+          "finch.txt",
+          "old-mirage.html",
+          "mirage.txt",
+          "mirage.txt",
+          "mirage.txt",
+          "haven.md",
+          "rivet.md",
+          "haven.md",
+          "mirage.txt",
+          "mirage.txt",
+          "rivet.md",
+          "finch.txt",
+          "haven.md",
+          "finch.txt",
+          "registry-156.pdf",
+          "finch.txt",
+          "rivet.md",
+          "finch.txt",
+          "rivet.md",
+          "rivet.md",
+          "mirage.txt",
+          "haven.md",
+          "mirage.txt",
+          "mirage.txt",
+          "rivet.md",
+          "haven.md"
+        ]
+      }
+    ],
+    "dense": [
+      {
+        "ms": 3968.476600000031
+      }
+    ],
+    "sparse": [
+      {
+        "ms": 0.7260000002133893
+      }
+    ],
+    "database": [
+      {
+        "ms": 74.01590000063152
+      }
+    ],
+    "rank": [
+      {
+        "ms": 501.9430000002103
+      }
+    ],
+    "format": [
+      {
+        "ms": 0.019799999790848233
+      }
+    ],
+    "generation": [
+      {
+        "ms": 382.1221999996851
+      }
+    ],
+    "ms": 5498.696999999993,
+    "http": 200,
+    "answer": "opsview mirage check --scope region-2 --details",
+    "outcome": "generated",
+    "detail_code": null,
+    "sources": [
+      "mirage.txt"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 1 relevant technical context units.",
+    "cited_source_ids": [
+      "ce857bc9-373e-5807-9446-4abd409a2775"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 273,
+      "completion_tokens": 18,
+      "total_tokens": 291
+    }
+  },
+  {
+    "id": "l05",
+    "query": "What pool does Mirage rely on for search indexing?",
+    "facts": [
+      "Pine Bell"
+    ],
+    "gold": [
+      "mirage.txt"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 760.0492999999915
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 759.9449999997887,
+        "usage": {
+          "input_tokens": 564,
+          "output_tokens": 121,
+          "total_tokens": 685,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 103
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 3789.394600000378,
+        "query": "What pool does Mirage rely on for search indexing?",
+        "sources": [
+          "old-mirage.html",
+          "mirage.txt",
+          "mirage.txt",
+          "mirage.txt",
+          "mirage.txt",
+          "mirage.txt",
+          "registry-137.html",
+          "haven.md",
+          "old-haven.html",
+          "finch.txt",
+          "rivet.md",
+          "finch.txt",
+          "rivet.md",
+          "registry-175.pptx",
+          "old-rivet.html",
+          "old-finch.html",
+          "haven.md",
+          "registry-194.docx",
+          "haven.md",
+          "finch.txt",
+          "haven.md",
+          "rivet.md",
+          "rivet.md",
+          "mirage.txt",
+          "mirage.txt",
+          "mirage.txt",
+          "rivet.md",
+          "finch.txt",
+          "finch.txt",
+          "rivet.md"
+        ]
+      }
+    ],
+    "dense": [
+      {
+        "ms": 3775.511599999845
+      }
+    ],
+    "sparse": [
+      {
+        "ms": 0.8610999993834412
+      }
+    ],
+    "database": [
+      {
+        "ms": 9.73470000008092
+      }
+    ],
+    "rank": [
+      {
+        "ms": 305.9450000000652
+      }
+    ],
+    "format": [
+      {
+        "ms": 0.010599999768601265
+      }
+    ],
+    "generation": [
+      {
+        "ms": 572.707199999968
+      }
+    ],
+    "ms": 5515.727899999547,
+    "http": 200,
+    "answer": "Mirage relies on the **Pine Bell** pool for search indexing [1].",
+    "outcome": "generated",
+    "detail_code": null,
+    "sources": [
+      "mirage.txt"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 1 relevant technical context units.",
+    "cited_source_ids": [
+      "80beaf12-4da9-5c14-adfe-eac503e4e89f"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 239,
+      "completion_tokens": 18,
+      "total_tokens": 257
+    }
+  },
+  {
+    "id": "l06",
+    "query": "What is the annual license fee for Mirage search indexing?",
+    "facts": [],
+    "gold": [],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 582.0045999998911
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 581.9053000004715,
+        "usage": {
+          "input_tokens": 565,
+          "output_tokens": 176,
+          "total_tokens": 741,
+          "output_token_details": {
+            "reasoning": 158
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 4422.3855000000185,
+        "query": "What is the annual license fee for Mirage search indexing?",
+        "sources": [
+          "old-mirage.html",
+          "mirage.txt",
+          "mirage.txt",
+          "mirage.txt",
+          "mirage.txt",
+          "mirage.txt",
+          "old-haven.html",
+          "finch.txt",
+          "old-rivet.html",
+          "haven.md",
+          "rivet.md",
+          "old-finch.html",
+          "registry-156.pdf",
+          "rivet.md",
+          "rivet.md",
+          "registry-194.docx",
+          "registry-137.html",
+          "haven.md",
+          "haven.md",
+          "mirage.txt",
+          "finch.txt",
+          "finch.txt",
+          "finch.txt",
+          "haven.md",
+          "rivet.md",
+          "finch.txt",
+          "rivet.md",
+          "haven.md",
+          "haven.md",
+          "haven.md"
+        ]
+      }
+    ],
+    "dense": [
+      {
+        "ms": 4327.140800000052
+      }
+    ],
+    "sparse": [
+      {
+        "ms": 24.34510000057344
+      }
+    ],
+    "database": [
+      {
+        "ms": 54.19470000015281
+      }
+    ],
+    "rank": [
+      {
+        "ms": 892.436699999962
+      }
+    ],
+    "format": [
+      {
+        "ms": 0.02299999960087007
+      }
+    ],
+    "generation": [
+      {
+        "ms": 902.8781999995772
+      }
+    ],
+    "ms": 6917.993399999432,
+    "http": 200,
+    "answer": "I cannot answer this question from the available evidence.",
+    "outcome": "insufficient_evidence",
+    "detail_code": null,
+    "sources": [
+      "mirage.txt",
+      "old-mirage.html"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 265,
+      "completion_tokens": 11,
+      "total_tokens": 276
+    }
+  },
+  {
+    "id": "l07",
+    "query": "When can I delete a successful Mirage report?",
+    "facts": [
+      "42 hours"
+    ],
+    "gold": [
+      "mirage.txt"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 1194.1235000003871
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 1194.027300000016,
+        "usage": {
+          "input_tokens": 563,
+          "output_tokens": 123,
+          "total_tokens": 686,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 105
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 4274.251500000901,
+        "query": "When can I delete a successful Mirage report?",
+        "sources": [
+          "mirage.txt",
+          "rivet.md",
+          "mirage.txt",
+          "haven.md",
+          "old-mirage.html",
+          "mirage.txt",
+          "finch.txt",
+          "mirage.txt",
+          "haven.md",
+          "mirage.txt",
+          "haven.md",
+          "haven.md",
+          "finch.txt",
+          "finch.txt",
+          "mirage.txt",
+          "finch.txt",
+          "old-haven.html",
+          "rivet.md",
+          "old-rivet.html",
+          "rivet.md",
+          "haven.md",
+          "old-finch.html",
+          "registry-137.html",
+          "registry-156.pdf",
+          "haven.md",
+          "mirage.txt",
+          "haven.md",
+          "haven.md",
+          "haven.md",
+          "rivet.md"
+        ]
+      }
+    ],
+    "dense": [
+      {
+        "ms": 4148.3618000002025
+      }
+    ],
+    "sparse": [
+      {
+        "ms": 10.074400000121386
+      }
+    ],
+    "database": [
+      {
+        "ms": 95.10779999982333
+      }
+    ],
+    "rank": [
+      {
+        "ms": 605.2841999999146
+      }
+    ],
+    "format": [
+      {
+        "ms": 0.029299999368959107
+      }
+    ],
+    "generation": [
+      {
+        "ms": 537.6001999993605
+      }
+    ],
+    "ms": 6923.9606000001,
+    "http": 200,
+    "answer": "You can delete a successful Mirage search indexing report after 42 hours [1].",
+    "outcome": "generated",
+    "detail_code": null,
+    "sources": [
+      "mirage.txt"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 1 relevant technical context units.",
+    "cited_source_ids": [
+      "cab33817-c9c3-5fb7-8b57-c5e8b57716ac"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 240,
+      "completion_tokens": 18,
+      "total_tokens": 258
+    }
+  },
+  {
+    "id": "l08",
+    "query": "What is the approved partition count for Rivet stream processing today?",
+    "facts": [
+      "42 partitions"
+    ],
+    "gold": [
+      "rivet.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 1104.5413000001645
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 1104.4252000001507,
+        "usage": {
+          "input_tokens": 567,
+          "output_tokens": 153,
+          "total_tokens": 720,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 135
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 3652.276300000267,
+        "query": "What is the approved partition count for Rivet stream processing today?",
+        "sources": [
+          "rivet.md",
+          "old-rivet.html",
+          "rivet.md",
+          "rivet.md",
+          "rivet.md",
+          "haven.md",
+          "mirage.txt",
+          "finch.txt",
+          "old-haven.html",
+          "rivet.md",
+          "old-mirage.html",
+          "old-finch.html",
+          "registry-175.pptx",
+          "mirage.txt",
+          "rivet.md",
+          "mirage.txt",
+          "haven.md",
+          "mirage.txt",
+          "haven.md",
+          "haven.md",
+          "finch.txt",
+          "haven.md",
+          "finch.txt",
+          "registry-156.pdf",
+          "haven.md",
+          "finch.txt",
+          "registry-194.docx",
+          "finch.txt",
+          "haven.md",
+          "haven.md"
+        ]
+      }
+    ],
+    "dense": [
+      {
+        "ms": 3608.800500000143
+      }
+    ],
+    "sparse": [
+      {
+        "ms": 5.589699999291042
+      }
+    ],
+    "database": [
+      {
+        "ms": 35.07889999946201
+      }
+    ],
+    "rank": [
+      {
+        "ms": 460.5716999994911
+      }
+    ],
+    "format": [
+      {
+        "ms": 0.016799999684735667
+      }
+    ],
+    "generation": [
+      {
+        "ms": 508.03910000013275
+      }
+    ],
+    "ms": 5900.649799999883,
+    "http": 200,
+    "answer": "The approved partition count for Rivet stream processing today is 42 partitions [1].",
+    "outcome": "generated",
+    "detail_code": null,
+    "sources": [
+      "rivet.md",
+      "old-rivet.html"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "86fbd46e-23ff-5215-b823-b0dfe27e700a"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 269,
+      "completion_tokens": 19,
+      "total_tokens": 288
+    }
+  },
+  {
+    "id": "l09",
+    "query": "Name the consistency field for Rivet stream processing and specify how long successful reports are kept.",
+    "facts": [
+      "sequence ID",
+      "88 hours"
+    ],
+    "gold": [
+      "rivet.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 438.51399999948626
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 438.3462000005238,
+        "usage": {
+          "input_tokens": 572,
+          "output_tokens": 231,
+          "total_tokens": 803,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 213
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 4059.8331999999573,
+        "query": "Name the consistency field for Rivet stream processing and specify how long successful reports are kept.",
+        "sources": [
+          "rivet.md",
+          "rivet.md",
+          "rivet.md",
+          "old-rivet.html",
+          "rivet.md",
+          "haven.md",
+          "haven.md",
+          "rivet.md",
+          "finch.txt",
+          "finch.txt",
+          "mirage.txt",
+          "old-finch.html",
+          "finch.txt",
+          "registry-175.pptx",
+          "mirage.txt",
+          "finch.txt",
+          "mirage.txt",
+          "rivet.md",
+          "haven.md",
+          "rivet.md",
+          "finch.txt",
+          "mirage.txt",
+          "finch.txt",
+          "haven.md",
+          "mirage.txt",
+          "finch.txt",
+          "mirage.txt",
+          "haven.md",
+          "rivet.md",
+          "old-haven.html"
+        ]
+      }
+    ],
+    "dense": [
+      {
+        "ms": 3986.7908000005627
+      }
+    ],
+    "sparse": [
+      {
+        "ms": 7.991000000401982
+      }
+    ],
+    "database": [
+      {
+        "ms": 58.53899999965506
+      }
+    ],
+    "rank": [
+      {
+        "ms": 659.5146999998178
+      }
+    ],
+    "format": [
+      {
+        "ms": 0.050999999984924216
+      }
+    ],
+    "generation": [
+      {
+        "ms": 791.2631999997757
+      }
+    ],
+    "ms": 6012.719499999548,
+    "http": 200,
+    "answer": "The consistency field for Rivet stream processing is the sequence ID [2]. Successful reports are kept for 88 hours before deletion [1].",
+    "outcome": "generated",
+    "detail_code": null,
+    "sources": [
+      "rivet.md",
+      "rivet.md",
+      "old-rivet.html"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 3 relevant technical context units.",
+    "cited_source_ids": [
+      "d1055490-64f8-5306-98da-ccf0dcf20581",
+      "59076116-c9cb-5de2-8e7b-8e9d0b3293a5"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 360,
+      "completion_tokens": 30,
+      "total_tokens": 390
+    }
+  },
+  {
+    "id": "l10",
+    "query": "For the cluster behind Rivet stream processing, which group supports it and what is the incident acknowledgement target?",
+    "facts": [
+      "Valley",
+      "31 minutes"
+    ],
+    "gold": [
+      "rivet.md",
+      "registry-156.pdf"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 792.3706000001403
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 792.2581000002538,
+        "usage": {
+          "input_tokens": 575,
+          "output_tokens": 96,
+          "total_tokens": 671,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 78
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 3189.389099999971,
+        "query": "For the cluster behind Rivet stream processing, which group supports it and what is the incident acknowledgement target?",
+        "sources": [
+          "rivet.md",
+          "registry-156.pdf",
+          "old-rivet.html",
+          "rivet.md",
+          "rivet.md",
+          "rivet.md",
+          "registry-175.pptx",
+          "registry-194.docx",
+          "rivet.md",
+          "rivet.md",
+          "mirage.txt",
+          "haven.md",
+          "mirage.txt",
+          "haven.md",
+          "registry-137.html",
+          "mirage.txt",
+          "haven.md",
+          "finch.txt",
+          "finch.txt",
+          "mirage.txt",
+          "rivet.md",
+          "rivet.md",
+          "finch.txt",
+          "mirage.txt",
+          "rivet.md",
+          "mirage.txt",
+          "finch.txt",
+          "haven.md",
+          "finch.txt",
+          "haven.md"
+        ]
+      }
+    ],
+    "dense": [
+      {
+        "ms": 3161.0837999996875
+      }
+    ],
+    "sparse": [
+      {
+        "ms": 1.0243999995509512
+      }
+    ],
+    "database": [
+      {
+        "ms": 21.913700000368408
+      }
+    ],
+    "rank": [
+      {
+        "ms": 403.15149999969435
+      }
+    ],
+    "format": [
+      {
+        "ms": 0.016599999980826396
+      }
+    ],
+    "generation": [
+      {
+        "ms": 273.2488999999987
+      }
+    ],
+    "ms": 4814.664200000152,
+    "http": 200,
+    "answer": "The Jet-47 cluster supports Rivet stream processing [2]. The support owner for the Jet-47 cluster is Valley, and the incident acknowledgement target is 31 minutes [1].",
+    "outcome": "generated",
+    "detail_code": null,
+    "sources": [
+      "registry-156.pdf",
+      "rivet.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "ab10c474-6e6a-59c8-92a0-76214db2b54f",
+      "7a0088d4-3c6a-5262-93cb-d501361463d2"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 300,
+      "completion_tokens": 41,
+      "total_tokens": 341
+    }
+  },
+  {
+    "id": "l11",
+    "query": "Return only the command to inspect Rivet regional health.",
+    "facts": [
+      "opsview rivet check --scope region-3 --details"
+    ],
+    "gold": [
+      "rivet.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 549.2064000000028
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 549.0321999996013,
+        "usage": {
+          "input_tokens": 565,
+          "output_tokens": 93,
+          "total_tokens": 658,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 75
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 3450.43380000061,
+        "query": "Return only the command to inspect Rivet regional health.",
+        "sources": [
+          "rivet.md",
+          "haven.md",
+          "rivet.md",
+          "finch.txt",
+          "rivet.md",
+          "rivet.md",
+          "old-rivet.html",
+          "rivet.md",
+          "mirage.txt",
+          "haven.md",
+          "mirage.txt",
+          "finch.txt",
+          "haven.md",
+          "haven.md",
+          "finch.txt",
+          "finch.txt",
+          "mirage.txt",
+          "registry-156.pdf",
+          "mirage.txt",
+          "registry-175.pptx",
+          "rivet.md",
+          "rivet.md",
+          "rivet.md",
+          "finch.txt",
+          "mirage.txt",
+          "mirage.txt",
+          "haven.md",
+          "mirage.txt",
+          "mirage.txt",
+          "rivet.md"
+        ]
+      }
+    ],
+    "dense": [
+      {
+        "ms": 3301.4022999996087
+      }
+    ],
+    "sparse": [
+      {
+        "ms": 20.635300000321877
+      }
+    ],
+    "database": [
+      {
+        "ms": 73.06609999977809
+      }
+    ],
+    "rank": [
+      {
+        "ms": 505.6382000002486
+      }
+    ],
+    "format": [
+      {
+        "ms": 0.04400000034365803
+      }
+    ],
+    "generation": [
+      {
+        "ms": 280.9193000002779
+      }
+    ],
+    "ms": 4909.781199999998,
+    "http": 200,
+    "answer": "opsview rivet check --scope region-3 --details",
+    "outcome": "generated",
+    "detail_code": null,
+    "sources": [
+      "rivet.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 1 relevant technical context units.",
+    "cited_source_ids": [
+      "839dff54-ed65-5e86-827b-9de1dde3809b"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 277,
+      "completion_tokens": 18,
+      "total_tokens": 295
+    }
+  },
+  {
+    "id": "l12",
+    "query": "What cluster does Rivet rely on for stream processing?",
+    "facts": [
+      "Jet-47"
+    ],
+    "gold": [
+      "rivet.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 463.1313999998383
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 462.9549000001134,
+        "usage": {
+          "input_tokens": 565,
+          "output_tokens": 124,
+          "total_tokens": 689,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 106
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 3610.0612000000183,
+        "query": "What cluster does Rivet rely on for stream processing?",
+        "sources": [
+          "rivet.md",
+          "rivet.md",
+          "old-rivet.html",
+          "rivet.md",
+          "rivet.md",
+          "rivet.md",
+          "registry-156.pdf",
+          "registry-175.pptx",
+          "finch.txt",
+          "haven.md",
+          "finch.txt",
+          "haven.md",
+          "rivet.md",
+          "rivet.md",
+          "mirage.txt",
+          "rivet.md",
+          "mirage.txt",
+          "mirage.txt",
+          "finch.txt",
+          "mirage.txt",
+          "old-mirage.html",
+          "haven.md",
+          "registry-194.docx",
+          "finch.txt",
+          "old-finch.html",
+          "old-haven.html",
+          "haven.md",
+          "haven.md",
+          "mirage.txt",
+          "finch.txt"
+        ]
+      }
+    ],
+    "dense": [
+      {
+        "ms": 3460.1597999999285
+      }
+    ],
+    "sparse": [
+      {
+        "ms": 18.945000000712753
+      }
+    ],
+    "database": [
+      {
+        "ms": 112.31879999922967
+      }
+    ],
+    "rank": [
+      {
+        "ms": 430.50829999992857
+      }
+    ],
+    "format": [
+      {
+        "ms": 0.014400000509340316
+      }
+    ],
+    "generation": [
+      {
+        "ms": 505.9233000001768
+      }
+    ],
+    "ms": 5111.0883000001195,
+    "http": 200,
+    "answer": "Rivet relies on the Jet-47 cluster for stream processing [1].",
+    "outcome": "generated",
+    "detail_code": null,
+    "sources": [
+      "rivet.md",
+      "rivet.md",
+      "rivet.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 3 relevant technical context units.",
+    "cited_source_ids": [
+      "ab10c474-6e6a-59c8-92a0-76214db2b54f"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 342,
+      "completion_tokens": 17,
+      "total_tokens": 359
+    }
+  },
+  {
+    "id": "l13",
+    "query": "What is the annual license fee for Rivet stream processing?",
+    "facts": [],
+    "gold": [],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 638.648799999828
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 638.4713000006741,
+        "usage": {
+          "input_tokens": 566,
+          "output_tokens": 143,
+          "total_tokens": 709,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 125
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2603.0015000005733,
+        "query": "What is the annual license fee for Rivet stream processing?",
+        "sources": [
+          "rivet.md",
+          "old-rivet.html",
+          "rivet.md",
+          "rivet.md",
+          "rivet.md",
+          "rivet.md",
+          "finch.txt",
+          "old-finch.html",
+          "registry-175.pptx",
+          "haven.md",
+          "registry-156.pdf",
+          "rivet.md",
+          "mirage.txt",
+          "mirage.txt",
+          "mirage.txt",
+          "haven.md",
+          "haven.md",
+          "haven.md",
+          "old-haven.html",
+          "finch.txt",
+          "finch.txt",
+          "registry-194.docx",
+          "finch.txt",
+          "old-mirage.html",
+          "mirage.txt",
+          "finch.txt",
+          "finch.txt",
+          "finch.txt",
+          "haven.md",
+          "haven.md"
+        ]
+      }
+    ],
+    "dense": [
+      {
+        "ms": 2548.083200000292
+      }
+    ],
+    "sparse": [
+      {
+        "ms": 8.816399999886926
+      }
+    ],
+    "database": [
+      {
+        "ms": 28.091000000131316
+      }
+    ],
+    "rank": [
+      {
+        "ms": 754.8916000005192
+      }
+    ],
+    "format": [
+      {
+        "ms": 0.012399999832268804
+      }
+    ],
+    "generation": [
+      {
+        "ms": 772.3450999992565
+      }
+    ],
+    "ms": 4868.609000000106,
+    "http": 200,
+    "answer": "I cannot answer this question from the available evidence.",
+    "outcome": "insufficient_evidence",
+    "detail_code": null,
+    "sources": [
+      "rivet.md",
+      "old-rivet.html"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 268,
+      "completion_tokens": 11,
+      "total_tokens": 279
+    }
+  },
+  {
+    "id": "l14",
+    "query": "When can I delete a successful Rivet report?",
+    "facts": [
+      "88 hours"
+    ],
+    "gold": [
+      "rivet.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 634.5053000004555
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 634.4206999992821,
+        "usage": {
+          "input_tokens": 564,
+          "output_tokens": 116,
+          "total_tokens": 680,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 98
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 4368.121499999688,
+        "query": "When can I delete a successful Rivet report?",
+        "sources": [
+          "rivet.md",
+          "mirage.txt",
+          "old-rivet.html",
+          "rivet.md",
+          "rivet.md",
+          "haven.md",
+          "finch.txt",
+          "rivet.md",
+          "rivet.md",
+          "haven.md",
+          "finch.txt",
+          "haven.md",
+          "mirage.txt",
+          "finch.txt",
+          "haven.md",
+          "finch.txt",
+          "old-finch.html",
+          "old-mirage.html",
+          "old-haven.html",
+          "rivet.md",
+          "mirage.txt",
+          "haven.md",
+          "mirage.txt",
+          "mirage.txt",
+          "haven.md",
+          "mirage.txt",
+          "haven.md",
+          "mirage.txt",
+          "rivet.md",
+          "rivet.md"
+        ]
+      }
+    ],
+    "dense": [
+      {
+        "ms": 4272.699099999954
+      }
+    ],
+    "sparse": [
+      {
+        "ms": 21.8008000001646
+      }
+    ],
+    "database": [
+      {
+        "ms": 52.48870000013994
+      }
+    ],
+    "rank": [
+      {
+        "ms": 522.5712999999814
+      }
+    ],
+    "format": [
+      {
+        "ms": 0.014000000192027073
+      }
+    ],
+    "generation": [
+      {
+        "ms": 2042.5309000002017
+      }
+    ],
+    "ms": 7689.456500000233,
+    "http": 200,
+    "answer": "You can delete a successful Rivet report after 88 hours [1].",
+    "outcome": "generated",
+    "detail_code": null,
+    "sources": [
+      "rivet.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 1 relevant technical context units.",
+    "cited_source_ids": [
+      "59076116-c9cb-5de2-8e7b-8e9d0b3293a5"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 244,
+      "completion_tokens": 17,
+      "total_tokens": 261
+    }
+  },
+  {
+    "id": "l15",
+    "query": "Give both approved limits for Mirage search indexing and Rivet stream processing, with units.",
+    "facts": [
+      "27 shards",
+      "42 partitions"
+    ],
+    "gold": [
+      "mirage.txt",
+      "rivet.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 815.6427000003532
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 815.4937999997856,
+        "usage": {
+          "input_tokens": 571,
+          "output_tokens": 169,
+          "total_tokens": 740,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 151
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 4110.3063000000475,
+        "query": "Give both approved limits for Mirage search indexing and Rivet stream processing, with units.",
+        "sources": [
+          "rivet.md",
+          "mirage.txt",
+          "rivet.md",
+          "old-mirage.html",
+          "old-rivet.html",
+          "rivet.md",
+          "rivet.md",
+          "mirage.txt",
+          "haven.md",
+          "mirage.txt",
+          "mirage.txt",
+          "finch.txt",
+          "rivet.md",
+          "mirage.txt",
+          "old-haven.html",
+          "mirage.txt",
+          "rivet.md",
+          "mirage.txt",
+          "mirage.txt",
+          "haven.md",
+          "haven.md",
+          "haven.md",
+          "haven.md",
+          "registry-156.pdf",
+          "registry-194.docx",
+          "haven.md",
+          "old-finch.html",
+          "registry-175.pptx",
+          "finch.txt",
+          "finch.txt"
+        ]
+      }
+    ],
+    "dense": [
+      {
+        "ms": 4055.711400000291
+      }
+    ],
+    "sparse": [
+      {
+        "ms": 1.7958000007638475
+      }
+    ],
+    "database": [
+      {
+        "ms": 51.336800000171934
+      }
+    ],
+    "rank": [
+      {
+        "ms": 601.5309000003981
+      }
+    ],
+    "format": [
+      {
+        "ms": 0.019299999621580355
+      }
+    ],
+    "generation": [
+      {
+        "ms": 1586.2546999996994
+      }
+    ],
+    "ms": 7269.545600000129,
+    "http": 200,
+    "answer": "The approved limit for Mirage search indexing is 27 shards [1]. The approved limit for Rivet stream processing is 42 partitions [2].",
+    "outcome": "generated",
+    "detail_code": null,
+    "sources": [
+      "mirage.txt",
+      "rivet.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "199051cf-afed-5f39-a0c7-b2dbc1c6cdef",
+      "86fbd46e-23ff-5215-b823-b0dfe27e700a"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 263,
+      "completion_tokens": 32,
+      "total_tokens": 295
+    }
+  },
+  {
+    "id": "l16",
+    "query": "What is the approved worker count for Finch account import today?",
+    "facts": [
+      "15 workers"
+    ],
+    "gold": [
+      "finch.txt"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 1128.5094000004392
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 1128.4202999995614,
+        "usage": {
+          "input_tokens": 566,
+          "output_tokens": 121,
+          "total_tokens": 687,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 103
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 2337.829999999485,
+        "query": "What is the approved worker count for Finch account import today?",
+        "sources": [
+          "finch.txt",
+          "old-finch.html",
+          "finch.txt",
+          "finch.txt",
+          "finch.txt",
+          "rivet.md",
+          "haven.md",
+          "finch.txt",
+          "mirage.txt",
+          "old-rivet.html",
+          "old-haven.html",
+          "old-mirage.html",
+          "rivet.md",
+          "haven.md",
+          "haven.md",
+          "haven.md",
+          "mirage.txt",
+          "mirage.txt",
+          "mirage.txt",
+          "haven.md",
+          "rivet.md",
+          "registry-194.docx",
+          "registry-175.pptx",
+          "registry-156.pdf",
+          "haven.md",
+          "finch.txt",
+          "rivet.md",
+          "rivet.md",
+          "mirage.txt",
+          "rivet.md"
+        ]
+      }
+    ],
+    "dense": [
+      {
+        "ms": 2304.6206999997594
+      }
+    ],
+    "sparse": [
+      {
+        "ms": 5.092800000056741
+      }
+    ],
+    "database": [
+      {
+        "ms": 22.04410000013013
+      }
+    ],
+    "rank": [
+      {
+        "ms": 862.082399999963
+      }
+    ],
+    "format": [
+      {
+        "ms": 0.017899999875226058
+      }
+    ],
+    "generation": [
+      {
+        "ms": 594.4062999997186
+      }
+    ],
+    "ms": 4988.657400000193,
+    "http": 200,
+    "answer": "The approved worker count for Finch account import today is 15 workers [1].",
+    "outcome": "generated",
+    "detail_code": null,
+    "sources": [
+      "finch.txt",
+      "old-finch.html"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "e945c2e5-be46-579c-a587-16c6b053cdfd"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 267,
+      "completion_tokens": 18,
+      "total_tokens": 285
+    }
+  },
+  {
+    "id": "l17",
+    "query": "Name the consistency field for Finch account import and specify how long successful reports are kept.",
+    "facts": [
+      "profile ID",
+      "76 hours"
+    ],
+    "gold": [
+      "finch.txt"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 399.4417000003523
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 399.3455999998332,
+        "usage": {
+          "input_tokens": 571,
+          "output_tokens": 161,
+          "total_tokens": 732,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 143
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 6597.167799999625,
+        "query": "Name the consistency field for Finch account import and specify how long successful reports are kept.",
+        "sources": [
+          "finch.txt",
+          "old-finch.html",
+          "finch.txt",
+          "finch.txt",
+          "finch.txt",
+          "rivet.md",
+          "finch.txt",
+          "rivet.md",
+          "haven.md",
+          "haven.md",
+          "mirage.txt",
+          "mirage.txt",
+          "haven.md",
+          "haven.md",
+          "haven.md",
+          "finch.txt",
+          "finch.txt",
+          "mirage.txt",
+          "finch.txt",
+          "old-rivet.html",
+          "rivet.md",
+          "old-haven.html",
+          "haven.md",
+          "finch.txt",
+          "rivet.md",
+          "old-mirage.html",
+          "rivet.md",
+          "mirage.txt",
+          "rivet.md",
+          "finch.txt"
+        ]
+      }
+    ],
+    "dense": [
+      {
+        "ms": 6397.378099999514
+      }
+    ],
+    "sparse": [
+      {
+        "ms": 1.8817000000126427
+      }
+    ],
+    "database": [
+      {
+        "ms": 139.84359999994922
+      }
+    ],
+    "rank": [
+      {
+        "ms": 208.58270000007906
+      }
+    ],
+    "format": [
+      {
+        "ms": 0.01160000010713702
+      }
+    ],
+    "generation": [
+      {
+        "ms": 481.63540000041394
+      }
+    ],
+    "ms": 7798.445599999468,
+    "http": 200,
+    "answer": "The consistency field for Finch account import is the profile ID [2]. Successful Finch account import reports are kept for 76 hours before deletion [1].",
+    "outcome": "generated",
+    "detail_code": null,
+    "sources": [
+      "finch.txt",
+      "finch.txt",
+      "old-finch.html"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 3 relevant technical context units.",
+    "cited_source_ids": [
+      "762dd203-95ad-5bf8-9f69-3df032c1d174",
+      "4d83e825-1d78-5101-986d-dea101aadd71"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 352,
+      "completion_tokens": 32,
+      "total_tokens": 384
+    }
+  },
+  {
+    "id": "l18",
+    "query": "Identify the maintainers of the pipeline used by Finch for account import and give their acknowledgement deadline.",
+    "facts": [
+      "Cliff",
+      "26 minutes"
+    ],
+    "gold": [
+      "finch.txt",
+      "registry-175.pptx"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 795.5288000002838
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 795.4271000007793,
+        "usage": {
+          "input_tokens": 573,
+          "output_tokens": 175,
+          "total_tokens": 748,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 157
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 116.95520000012039,
+        "query": "Identify the maintainers of the pipeline used by Finch for account import and give their acknowledgement deadline.",
+        "sources": [
+          "finch.txt",
+          "old-finch.html",
+          "finch.txt",
+          "finch.txt",
+          "finch.txt",
+          "registry-175.pptx",
+          "finch.txt",
+          "registry-156.pdf",
+          "registry-194.docx",
+          "rivet.md",
+          "registry-137.html",
+          "mirage.txt",
+          "haven.md",
+          "haven.md",
+          "finch.txt",
+          "rivet.md",
+          "mirage.txt",
+          "haven.md",
+          "rivet.md",
+          "haven.md",
+          "mirage.txt",
+          "rivet.md",
+          "rivet.md",
+          "old-rivet.html",
+          "finch.txt",
+          "finch.txt",
+          "mirage.txt",
+          "haven.md",
+          "rivet.md",
+          "mirage.txt"
+        ]
+      }
+    ],
+    "dense": [
+      {
+        "ms": 96.60320000057254
+      }
+    ],
+    "sparse": [
+      {
+        "ms": 2.7473999998619547
+      }
+    ],
+    "database": [
+      {
+        "ms": 15.110299999832932
+      }
+    ],
+    "rank": [
+      {
+        "ms": 91.19840000039403
+      }
+    ],
+    "format": [
+      {
+        "ms": 0.018400000044493936
+      }
+    ],
+    "generation": [
+      {
+        "ms": 610.5816999997842
+      }
+    ],
+    "ms": 1650.709100000313,
+    "http": 200,
+    "answer": "I cannot answer this question from the available evidence.\n\nThe provided evidence states that Finch uses the **Basin pipeline** for account import [1]. However, the evidence does not identify the maintainers of the Basin pipeline. Evidence [2] mentions that changes require \"two maintainers\" but does not name them. Evidence [3] identifies \"Prairie\" as the assignee for \"Poppy Gate relay operations\" with an acknowledgement deadline of 18 minutes, but there is no evidence linking Prairie or Poppy Gate to the Basin pipeline or Finch account import.",
+    "outcome": "insufficient_evidence",
+    "detail_code": null,
+    "sources": [
+      "finch.txt",
+      "finch.txt",
+      "registry-194.docx"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 3 relevant technical context units.",
+    "cited_source_ids": [
+      "8d4b0105-d1a3-5bd2-b482-e1be9e8bf646",
+      "4d83e825-1d78-5101-986d-dea101aadd71",
+      "4b47070a-4007-55d7-b130-a2d89218111c"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 348,
+      "completion_tokens": 116,
+      "total_tokens": 464
+    }
+  },
+  {
+    "id": "l19",
+    "query": "Return only the command to inspect Finch regional health.",
+    "facts": [
+      "opsview finch check --scope region-4 --details"
+    ],
+    "gold": [
+      "finch.txt"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 403.2060999998066
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 403.11950000068464,
+        "usage": {
+          "input_tokens": 564,
+          "output_tokens": 102,
+          "total_tokens": 666,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 84
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 62.08340000011958,
+        "query": "Return only the command to inspect Finch regional health.",
+        "sources": [
+          "finch.txt",
+          "haven.md",
+          "rivet.md",
+          "finch.txt",
+          "finch.txt",
+          "old-finch.html",
+          "finch.txt",
+          "mirage.txt",
+          "finch.txt",
+          "mirage.txt",
+          "rivet.md",
+          "haven.md",
+          "registry-156.pdf",
+          "mirage.txt",
+          "finch.txt",
+          "mirage.txt",
+          "haven.md",
+          "haven.md",
+          "finch.txt",
+          "registry-194.docx",
+          "finch.txt",
+          "rivet.md",
+          "finch.txt",
+          "rivet.md",
+          "rivet.md",
+          "haven.md",
+          "rivet.md",
+          "mirage.txt",
+          "mirage.txt",
+          "registry-175.pptx"
+        ]
+      }
+    ],
+    "dense": [
+      {
+        "ms": 54.998499999783235
+      }
+    ],
+    "sparse": [
+      {
+        "ms": 0.8723999999347143
+      }
+    ],
+    "database": [
+      {
+        "ms": 4.990599999473488
+      }
+    ],
+    "rank": [
+      {
+        "ms": 14.952599999560334
+      }
+    ],
+    "format": [
+      {
+        "ms": 0.00850000014906982
+      }
+    ],
+    "generation": [
+      {
+        "ms": 175.4108000004635
+      }
+    ],
+    "ms": 668.2214000002205,
+    "http": 200,
+    "answer": "opsview finch check --scope region-4 --details",
+    "outcome": "generated",
+    "detail_code": null,
+    "sources": [
+      "finch.txt"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 1 relevant technical context units.",
+    "cited_source_ids": [
+      "c0fd0866-3eea-52a2-b5ea-d22225915a89"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 273,
+      "completion_tokens": 16,
+      "total_tokens": 289
+    }
+  },
+  {
+    "id": "l20",
+    "query": "What pipeline does Finch rely on for account import?",
+    "facts": [
+      "Basin"
+    ],
+    "gold": [
+      "finch.txt"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 592.1748000000662
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 592.0583000006445,
+        "usage": {
+          "input_tokens": 564,
+          "output_tokens": 138,
+          "total_tokens": 702,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 120
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 72.58599999931903,
+        "query": "What pipeline does Finch rely on for account import?",
+        "sources": [
+          "finch.txt",
+          "finch.txt",
+          "finch.txt",
+          "old-finch.html",
+          "finch.txt",
+          "finch.txt",
+          "registry-175.pptx",
+          "rivet.md",
+          "rivet.md",
+          "rivet.md",
+          "old-rivet.html",
+          "rivet.md",
+          "rivet.md",
+          "rivet.md",
+          "haven.md",
+          "finch.txt",
+          "finch.txt",
+          "finch.txt",
+          "rivet.md",
+          "mirage.txt",
+          "mirage.txt",
+          "rivet.md",
+          "haven.md",
+          "mirage.txt",
+          "finch.txt",
+          "finch.txt",
+          "haven.md",
+          "finch.txt",
+          "haven.md",
+          "haven.md"
+        ]
+      }
+    ],
+    "dense": [
+      {
+        "ms": 63.80669999998645
+      }
+    ],
+    "sparse": [
+      {
+        "ms": 1.0308000000804896
+      }
+    ],
+    "database": [
+      {
+        "ms": 6.6874000003736
+      }
+    ],
+    "rank": [
+      {
+        "ms": 13.260299999274139
+      }
+    ],
+    "format": [
+      {
+        "ms": 0.008299999535665847
+      }
+    ],
+    "generation": [
+      {
+        "ms": 147.4424000007275
+      }
+    ],
+    "ms": 843.203899999935,
+    "http": 200,
+    "answer": "Finch relies on the **Basin** pipeline for account import [1].",
+    "outcome": "generated",
+    "detail_code": null,
+    "sources": [
+      "finch.txt"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 1 relevant technical context units.",
+    "cited_source_ids": [
+      "8d4b0105-d1a3-5bd2-b482-e1be9e8bf646"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 238,
+      "completion_tokens": 17,
+      "total_tokens": 255
+    }
+  },
+  {
+    "id": "l21",
+    "query": "What is the annual license fee for Finch account import?",
+    "facts": [],
+    "gold": [],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 695.64790000004
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 695.5577999997331,
+        "usage": {
+          "input_tokens": 565,
+          "output_tokens": 207,
+          "total_tokens": 772,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 188
+          }
+        }
+      }
+    ],
+    "ms": 739.6044999995866,
+    "http": 200,
+    "answer": "I'm an Enterprise IT Assistant focused on Kubernetes, Redis, Databricks, OS/kernel, C++, compilers, networking, ML papers, databases, and defensive security. I cannot assist with this request.",
+    "outcome": "policy_refusal",
+    "detail_code": null,
+    "sources": [],
+    "model_used": null,
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "blocked_by_guardrails",
+    "cited_source_ids": null,
+    "invalid_citation_numbers": null,
+    "usage": null
+  },
+  {
+    "id": "l22",
+    "query": "When can I delete a successful Finch report?",
+    "facts": [
+      "76 hours"
+    ],
+    "gold": [
+      "finch.txt"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 462.73139999993873
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 462.6754999999321,
+        "usage": {
+          "input_tokens": 563,
+          "output_tokens": 129,
+          "total_tokens": 692,
+          "output_token_details": {
+            "reasoning": 111
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 61.08040000071924,
+        "query": "When can I delete a successful Finch report?",
+        "sources": [
+          "finch.txt",
+          "mirage.txt",
+          "rivet.md",
+          "finch.txt",
+          "haven.md",
+          "old-finch.html",
+          "finch.txt",
+          "finch.txt",
+          "finch.txt",
+          "haven.md",
+          "haven.md",
+          "finch.txt",
+          "haven.md",
+          "finch.txt",
+          "finch.txt",
+          "mirage.txt",
+          "old-rivet.html",
+          "mirage.txt",
+          "rivet.md",
+          "registry-137.html",
+          "old-mirage.html",
+          "rivet.md",
+          "old-haven.html",
+          "mirage.txt",
+          "mirage.txt",
+          "haven.md",
+          "rivet.md",
+          "haven.md",
+          "haven.md",
+          "mirage.txt"
+        ]
+      }
+    ],
+    "dense": [
+      {
+        "ms": 51.82859999968059
+      }
+    ],
+    "sparse": [
+      {
+        "ms": 1.1103999995611957
+      }
+    ],
+    "database": [
+      {
+        "ms": 6.59189999987575
+      }
+    ],
+    "rank": [
+      {
+        "ms": 12.223800000356277
+      }
+    ],
+    "format": [
+      {
+        "ms": 0.0073999999585794285
+      }
+    ],
+    "generation": [
+      {
+        "ms": 132.06559999980527
+      }
+    ],
+    "ms": 676.8219999994471,
+    "http": 200,
+    "answer": "You can delete a successful Finch report after 76 hours [1].",
+    "outcome": "generated",
+    "detail_code": null,
+    "sources": [
+      "finch.txt"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 1 relevant technical context units.",
+    "cited_source_ids": [
+      "4d83e825-1d78-5101-986d-dea101aadd71"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 240,
+      "completion_tokens": 16,
+      "total_tokens": 256
+    }
+  },
+  {
+    "id": "l23",
+    "query": "What is the approved slot count for Haven image conversion today?",
+    "facts": [
+      "68 slots"
+    ],
+    "gold": [
+      "haven.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 576.671400000123
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 576.5978999997969,
+        "usage": {
+          "input_tokens": 566,
+          "output_tokens": 129,
+          "total_tokens": 695,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 111
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 77.15389999975741,
+        "query": "What is the approved slot count for Haven image conversion today?",
+        "sources": [
+          "haven.md",
+          "old-haven.html",
+          "haven.md",
+          "rivet.md",
+          "haven.md",
+          "haven.md",
+          "old-rivet.html",
+          "mirage.txt",
+          "finch.txt",
+          "old-finch.html",
+          "old-mirage.html",
+          "rivet.md",
+          "haven.md",
+          "registry-156.pdf",
+          "mirage.txt",
+          "haven.md",
+          "haven.md",
+          "mirage.txt",
+          "mirage.txt",
+          "rivet.md",
+          "haven.md",
+          "registry-194.docx",
+          "finch.txt",
+          "registry-175.pptx",
+          "finch.txt",
+          "rivet.md",
+          "rivet.md",
+          "finch.txt",
+          "finch.txt",
+          "finch.txt"
+        ]
+      }
+    ],
+    "dense": [
+      {
+        "ms": 69.84279999960563
+      }
+    ],
+    "sparse": [
+      {
+        "ms": 0.9863999994195183
+      }
+    ],
+    "database": [
+      {
+        "ms": 5.0449999998818384
+      }
+    ],
+    "rank": [
+      {
+        "ms": 14.729599999554921
+      }
+    ],
+    "format": [
+      {
+        "ms": 0.008799999704933725
+      }
+    ],
+    "generation": [
+      {
+        "ms": 422.0233999994889
+      }
+    ],
+    "ms": 1100.8111999999528,
+    "http": 200,
+    "answer": "The approved slot count for Haven image conversion today is 68 slots [1].",
+    "outcome": "generated",
+    "detail_code": null,
+    "sources": [
+      "haven.md",
+      "old-haven.html"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "c6d0413f-0fb5-5d7c-9f90-1150b60628c9"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 266,
+      "completion_tokens": 18,
+      "total_tokens": 284
+    }
+  },
+  {
+    "id": "l24",
+    "query": "Name the consistency field for Haven image conversion and specify how long successful reports are kept.",
+    "facts": [
+      "asset ID",
+      "21 hours"
+    ],
+    "gold": [
+      "haven.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 1074.7245000002295
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 1074.6538000003056,
+        "usage": {
+          "input_tokens": 571,
+          "output_tokens": 119,
+          "total_tokens": 690,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 101
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 57.334699999955774,
+        "query": "Name the consistency field for Haven image conversion and specify how long successful reports are kept.",
+        "sources": [
+          "haven.md",
+          "haven.md",
+          "old-haven.html",
+          "rivet.md",
+          "haven.md",
+          "haven.md",
+          "finch.txt",
+          "rivet.md",
+          "finch.txt",
+          "mirage.txt",
+          "haven.md",
+          "finch.txt",
+          "haven.md",
+          "finch.txt",
+          "finch.txt",
+          "haven.md",
+          "mirage.txt",
+          "old-finch.html",
+          "haven.md",
+          "mirage.txt",
+          "rivet.md",
+          "finch.txt",
+          "old-mirage.html",
+          "mirage.txt",
+          "old-rivet.html",
+          "haven.md",
+          "mirage.txt",
+          "rivet.md",
+          "mirage.txt",
+          "mirage.txt"
+        ]
+      }
+    ],
+    "dense": [
+      {
+        "ms": 51.716400000259455
+      }
+    ],
+    "sparse": [
+      {
+        "ms": 0.653000000056636
+      }
+    ],
+    "database": [
+      {
+        "ms": 4.155200000241166
+      }
+    ],
+    "rank": [
+      {
+        "ms": 14.105999999628693
+      }
+    ],
+    "format": [
+      {
+        "ms": 0.014299999747890979
+      }
+    ],
+    "generation": [
+      {
+        "ms": 231.87989999951242
+      }
+    ],
+    "ms": 1389.7514999998748,
+    "http": 200,
+    "answer": "The consistency field for Haven image conversion is the asset ID [3]. Successful Haven image conversion reports are kept for 21 hours before deletion [1].",
+    "outcome": "generated",
+    "detail_code": null,
+    "sources": [
+      "haven.md",
+      "old-haven.html",
+      "haven.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 3 relevant technical context units.",
+    "cited_source_ids": [
+      "15d18766-4dca-5d2b-8078-362128589da4",
+      "9d23641f-8c07-58a4-9595-110f285e8a9b"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 354,
+      "completion_tokens": 32,
+      "total_tokens": 386
+    }
+  },
+  {
+    "id": "l25",
+    "query": "Which team is responsible for the production dependency of Haven image conversion, and when must it acknowledge an incident?",
+    "facts": [
+      "Prairie",
+      "18 minutes"
+    ],
+    "gold": [
+      "haven.md",
+      "registry-194.docx"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 306.01790000037
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 305.9259000001475,
+        "usage": {
+          "input_tokens": 575,
+          "output_tokens": 149,
+          "total_tokens": 724,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 131
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 89.18019999964599,
+        "query": "Which team is responsible for the production dependency of Haven image conversion, and when must it acknowledge an incident?",
+        "sources": [
+          "haven.md",
+          "old-haven.html",
+          "registry-175.pptx",
+          "haven.md",
+          "haven.md",
+          "registry-156.pdf",
+          "haven.md",
+          "registry-137.html",
+          "rivet.md",
+          "rivet.md",
+          "mirage.txt",
+          "haven.md",
+          "mirage.txt",
+          "haven.md",
+          "haven.md",
+          "mirage.txt",
+          "registry-194.docx",
+          "finch.txt",
+          "haven.md",
+          "rivet.md",
+          "finch.txt",
+          "rivet.md",
+          "haven.md",
+          "finch.txt",
+          "haven.md",
+          "mirage.txt",
+          "finch.txt",
+          "haven.md",
+          "finch.txt",
+          "finch.txt"
+        ]
+      }
+    ],
+    "dense": [
+      {
+        "ms": 81.86930000010761
+      }
+    ],
+    "sparse": [
+      {
+        "ms": 0.662200000078883
+      }
+    ],
+    "database": [
+      {
+        "ms": 5.51759999962087
+      }
+    ],
+    "rank": [
+      {
+        "ms": 14.688700000078825
+      }
+    ],
+    "format": [
+      {
+        "ms": 0.011000000085914508
+      }
+    ],
+    "generation": [
+      {
+        "ms": 244.55130000023928
+      }
+    ],
+    "ms": 663.4731999993164,
+    "http": 200,
+    "answer": "The production dependency for Haven image conversion is the **Poppy Gate relay** [1]. The incident acknowledgement target is **31 minutes** [2].",
+    "outcome": "generated",
+    "detail_code": null,
+    "sources": [
+      "haven.md",
+      "registry-156.pdf"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "03396d02-2d7d-5f54-9dc5-6d97cf984709",
+      "7a0088d4-3c6a-5262-93cb-d501361463d2"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 295,
+      "completion_tokens": 32,
+      "total_tokens": 327
+    }
+  },
+  {
+    "id": "l26",
+    "query": "Return only the command to inspect Haven regional health.",
+    "facts": [
+      "opsview haven check --scope region-5 --details"
+    ],
+    "gold": [
+      "haven.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 298.5423999998602
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 298.45039999963774,
+        "usage": {
+          "input_tokens": 564,
+          "output_tokens": 109,
+          "total_tokens": 673,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 91
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 65.04099999983737,
+        "query": "Return only the command to inspect Haven regional health.",
+        "sources": [
+          "haven.md",
+          "rivet.md",
+          "finch.txt",
+          "haven.md",
+          "haven.md",
+          "mirage.txt",
+          "mirage.txt",
+          "rivet.md",
+          "mirage.txt",
+          "finch.txt",
+          "old-haven.html",
+          "finch.txt",
+          "haven.md",
+          "haven.md",
+          "registry-156.pdf",
+          "finch.txt",
+          "haven.md",
+          "mirage.txt",
+          "mirage.txt",
+          "rivet.md",
+          "finch.txt",
+          "rivet.md",
+          "mirage.txt",
+          "rivet.md",
+          "rivet.md",
+          "finch.txt",
+          "haven.md",
+          "mirage.txt",
+          "mirage.txt",
+          "haven.md"
+        ]
+      }
+    ],
+    "dense": [
+      {
+        "ms": 59.36759999985952
+      }
+    ],
+    "sparse": [
+      {
+        "ms": 0.6288999993557809
+      }
+    ],
+    "database": [
+      {
+        "ms": 4.181799999969371
+      }
+    ],
+    "rank": [
+      {
+        "ms": 12.648599999920407
+      }
+    ],
+    "format": [
+      {
+        "ms": 0.011099999937869143
+      }
+    ],
+    "generation": [
+      {
+        "ms": 235.27970000031928
+      }
+    ],
+    "ms": 621.8822999999247,
+    "http": 200,
+    "answer": "opsview haven check --scope region-5 --details",
+    "outcome": "generated",
+    "detail_code": null,
+    "sources": [
+      "haven.md",
+      "rivet.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "eefef714-41a8-565e-a0b7-f18021ef51da"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 342,
+      "completion_tokens": 17,
+      "total_tokens": 359
+    }
+  },
+  {
+    "id": "l27",
+    "query": "What relay does Haven rely on for image conversion?",
+    "facts": [
+      "Poppy Gate"
+    ],
+    "gold": [
+      "haven.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 363.10839999987365
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 363.01889999958803,
+        "usage": {
+          "input_tokens": 564,
+          "output_tokens": 244,
+          "total_tokens": 808,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 226
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 52.86729999988893,
+        "query": "What relay does Haven rely on for image conversion?",
+        "sources": [
+          "old-haven.html",
+          "haven.md",
+          "haven.md",
+          "haven.md",
+          "haven.md",
+          "registry-194.docx",
+          "haven.md",
+          "rivet.md",
+          "mirage.txt",
+          "registry-175.pptx",
+          "rivet.md",
+          "finch.txt",
+          "rivet.md",
+          "rivet.md",
+          "mirage.txt",
+          "finch.txt",
+          "mirage.txt",
+          "mirage.txt",
+          "rivet.md",
+          "old-rivet.html",
+          "rivet.md",
+          "registry-156.pdf",
+          "rivet.md",
+          "rivet.md",
+          "old-mirage.html",
+          "rivet.md",
+          "mirage.txt",
+          "haven.md",
+          "haven.md",
+          "haven.md"
+        ]
+      }
+    ],
+    "dense": [
+      {
+        "ms": 47.16449999978067
+      }
+    ],
+    "sparse": [
+      {
+        "ms": 0.6917999999132007
+      }
+    ],
+    "database": [
+      {
+        "ms": 4.155200000241166
+      }
+    ],
+    "rank": [
+      {
+        "ms": 12.94060000054742
+      }
+    ],
+    "format": [
+      {
+        "ms": 0.011099999937869143
+      }
+    ],
+    "generation": [
+      {
+        "ms": 323.2428000001164
+      }
+    ],
+    "ms": 761.4051000000472,
+    "http": 200,
+    "answer": "Haven relies on the **Poppy Gate relay** for image conversion [1].",
+    "outcome": "generated",
+    "detail_code": null,
+    "sources": [
+      "haven.md",
+      "haven.md",
+      "haven.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 3 relevant technical context units.",
+    "cited_source_ids": [
+      "03396d02-2d7d-5f54-9dc5-6d97cf984709"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 357,
+      "completion_tokens": 18,
+      "total_tokens": 375
+    }
+  },
+  {
+    "id": "l28",
+    "query": "What is the annual license fee for Haven image conversion?",
+    "facts": [],
+    "gold": [],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 607.8776000003927
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 607.7982999995584,
+        "usage": {
+          "input_tokens": 565,
+          "output_tokens": 107,
+          "total_tokens": 672,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 89
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 51.664599999639904,
+        "query": "What is the annual license fee for Haven image conversion?",
+        "sources": [
+          "old-haven.html",
+          "haven.md",
+          "haven.md",
+          "haven.md",
+          "haven.md",
+          "rivet.md",
+          "old-rivet.html",
+          "rivet.md",
+          "mirage.txt",
+          "old-mirage.html",
+          "finch.txt",
+          "haven.md",
+          "mirage.txt",
+          "mirage.txt",
+          "haven.md",
+          "haven.md",
+          "mirage.txt",
+          "rivet.md",
+          "registry-156.pdf",
+          "haven.md",
+          "old-finch.html",
+          "rivet.md",
+          "registry-194.docx",
+          "mirage.txt",
+          "finch.txt",
+          "finch.txt",
+          "finch.txt",
+          "registry-175.pptx",
+          "rivet.md",
+          "rivet.md"
+        ]
+      }
+    ],
+    "dense": [
+      {
+        "ms": 43.521500000679225
+      }
+    ],
+    "sparse": [
+      {
+        "ms": 0.7875000001149601
+      }
+    ],
+    "database": [
+      {
+        "ms": 6.425999999919441
+      }
+    ],
+    "rank": [
+      {
+        "ms": 11.985099999947124
+      }
+    ],
+    "format": [
+      {
+        "ms": 0.010100000508828089
+      }
+    ],
+    "generation": [
+      {
+        "ms": 174.46490000020276
+      }
+    ],
+    "ms": 859.2329000002792,
+    "http": 200,
+    "answer": "I cannot answer this question from the available evidence.",
+    "outcome": "insufficient_evidence",
+    "detail_code": null,
+    "sources": [
+      "haven.md",
+      "old-haven.html"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 265,
+      "completion_tokens": 11,
+      "total_tokens": 276
+    }
+  },
+  {
+    "id": "l29",
+    "query": "When can I delete a successful Haven report?",
+    "facts": [
+      "21 hours"
+    ],
+    "gold": [
+      "haven.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 367.8522999998677
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 367.7726999994775,
+        "usage": {
+          "input_tokens": 563,
+          "output_tokens": 131,
+          "total_tokens": 694,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 113
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 60.042000000066764,
+        "query": "When can I delete a successful Haven report?",
+        "sources": [
+          "rivet.md",
+          "mirage.txt",
+          "haven.md",
+          "finch.txt",
+          "haven.md",
+          "haven.md",
+          "mirage.txt",
+          "old-haven.html",
+          "finch.txt",
+          "haven.md",
+          "finch.txt",
+          "haven.md",
+          "finch.txt",
+          "old-rivet.html",
+          "mirage.txt",
+          "old-finch.html",
+          "rivet.md",
+          "old-mirage.html",
+          "rivet.md",
+          "haven.md",
+          "registry-137.html",
+          "finch.txt",
+          "mirage.txt",
+          "rivet.md",
+          "finch.txt",
+          "finch.txt",
+          "finch.txt",
+          "rivet.md",
+          "rivet.md",
+          "haven.md"
+        ]
+      }
+    ],
+    "dense": [
+      {
+        "ms": 51.424999999653664
+      }
+    ],
+    "sparse": [
+      {
+        "ms": 0.9319000000687083
+      }
+    ],
+    "database": [
+      {
+        "ms": 6.361099999594444
+      }
+    ],
+    "rank": [
+      {
+        "ms": 16.113000000586908
+      }
+    ],
+    "format": [
+      {
+        "ms": 0.013299999409355223
+      }
+    ],
+    "generation": [
+      {
+        "ms": 198.7453000001551
+      }
+    ],
+    "ms": 656.7353999998886,
+    "http": 200,
+    "answer": "You can delete a successful Haven report after 21 hours [1].",
+    "outcome": "generated",
+    "detail_code": null,
+    "sources": [
+      "haven.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 1 relevant technical context units.",
+    "cited_source_ids": [
+      "9d23641f-8c07-58a4-9595-110f285e8a9b"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 241,
+      "completion_tokens": 16,
+      "total_tokens": 257
+    }
+  },
+  {
+    "id": "l30",
+    "query": "Give both approved limits for Finch account import and Haven image conversion, with units.",
+    "facts": [
+      "15 workers",
+      "68 slots"
+    ],
+    "gold": [
+      "finch.txt",
+      "haven.md"
+    ],
+    "route": "/query",
+    "guard": [
+      {
+        "ms": 436.134999999922
+      }
+    ],
+    "guard_calls": [
+      {
+        "ms": 436.0453999997844,
+        "usage": {
+          "input_tokens": 570,
+          "output_tokens": 175,
+          "total_tokens": 745,
+          "input_token_details": {
+            "cache_read": 512
+          },
+          "output_token_details": {
+            "reasoning": 157
+          }
+        }
+      }
+    ],
+    "search": [
+      {
+        "ms": 76.43099999950209,
+        "query": "Give both approved limits for Finch account import and Haven image conversion, with units.",
+        "sources": [
+          "finch.txt",
+          "haven.md",
+          "old-finch.html",
+          "finch.txt",
+          "old-haven.html",
+          "finch.txt",
+          "finch.txt",
+          "haven.md",
+          "haven.md",
+          "haven.md",
+          "rivet.md",
+          "finch.txt",
+          "mirage.txt",
+          "rivet.md",
+          "old-rivet.html",
+          "haven.md",
+          "mirage.txt",
+          "mirage.txt",
+          "rivet.md",
+          "haven.md",
+          "haven.md",
+          "mirage.txt",
+          "rivet.md",
+          "rivet.md",
+          "rivet.md",
+          "haven.md",
+          "finch.txt",
+          "finch.txt",
+          "haven.md",
+          "haven.md"
+        ]
+      }
+    ],
+    "dense": [
+      {
+        "ms": 68.1008000001384
+      }
+    ],
+    "sparse": [
+      {
+        "ms": 0.7791999996697996
+      }
+    ],
+    "database": [
+      {
+        "ms": 6.4056999999593245
+      }
+    ],
+    "rank": [
+      {
+        "ms": 16.76110000062181
+      }
+    ],
+    "format": [
+      {
+        "ms": 0.009300000783696305
+      }
+    ],
+    "generation": [
+      {
+        "ms": 281.5237000004345
+      }
+    ],
+    "ms": 821.2296000001515,
+    "http": 200,
+    "answer": "The approved limit for Finch account import is 15 workers [1]. The approved limit for Haven image conversion is 68 slots [2].",
+    "outcome": "generated",
+    "detail_code": null,
+    "sources": [
+      "finch.txt",
+      "haven.md"
+    ],
+    "model_used": "qwen/qwen3.8-27b",
+    "guard_model_used": "openai/gpt-oss-20b",
+    "status": "Found 2 relevant technical context units.",
+    "cited_source_ids": [
+      "e945c2e5-be46-579c-a587-16c6b053cdfd",
+      "c6d0413f-0fb5-5d7c-9f90-1150b60628c9"
+    ],
+    "invalid_citation_numbers": [],
+    "usage": {
+      "prompt_tokens": 262,
+      "completion_tokens": 31,
+      "total_tokens": 293
+    }
+  }
+]

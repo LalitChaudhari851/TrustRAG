@@ -1,0 +1,80 @@
+{
+  "categories": {
+    "Retrieval": {
+      "weight": 20,
+      "checks": "PPPPF",
+      "score": 8,
+      "points": 16.0
+    },
+    "Answer quality": {
+      "weight": 20,
+      "checks": "PPPPP",
+      "score": 10,
+      "points": 20.0
+    },
+    "Faithfulness": {
+      "weight": 10,
+      "checks": "PPPPP",
+      "score": 10,
+      "points": 10.0
+    },
+    "Agent behavior": {
+      "weight": 5,
+      "checks": "PPPPP",
+      "score": 10,
+      "points": 5.0
+    },
+    "Security": {
+      "weight": 10,
+      "checks": "PPPPP",
+      "score": 10,
+      "points": 10.0
+    },
+    "Performance": {
+      "weight": 10,
+      "checks": "PPPPU",
+      "score": 8,
+      "points": 8.0
+    },
+    "Reliability": {
+      "weight": 10,
+      "checks": "PPPPP",
+      "score": 10,
+      "points": 10.0
+    },
+    "Architecture": {
+      "weight": 5,
+      "checks": "PPPPP",
+      "score": 10,
+      "points": 5.0
+    },
+    "Evaluation": {
+      "weight": 5,
+      "checks": "PPPPU",
+      "score": 8,
+      "points": 4.0
+    },
+    "Deployment": {
+      "weight": 5,
+      "checks": "UPPPP",
+      "score": 8,
+      "points": 4.0
+    }
+  },
+  "passed": 46,
+  "failed": 1,
+  "unverified": 3,
+  "score": 92.0,
+  "policy": {
+    "allow": [
+      9,
+      10
+    ],
+    "block": [
+      10,
+      10
+    ]
+  },
+  "weighted_coverage": 96.0,
+  "maturity": "4 - MVP Ready"
+}

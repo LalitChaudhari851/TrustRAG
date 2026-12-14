@@ -64,5 +64,5 @@ def parse_text(file_path: str) -> list[dict]:
             logfire.info(f"Extracted {len(units)} sections from {file_path}")
             return units
         except Exception as e:
-            logfire.error(f"❌ Text Parse Failed: {e}")
+            logfire.error("❌ Text Parse Failed", error_type=type(e).__name__)
             raise e

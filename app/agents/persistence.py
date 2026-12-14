@@ -1,7 +1,6 @@
 import sqlite3
 import os
 import logfire
-from typing import Optional, Any
 from app.config import settings
 
 _checkpointer = None
@@ -49,7 +48,7 @@ def get_checkpointer():
 
     # SQLite Fallback (Default for local single-worker development)
     db_path = getattr(settings, "SQLITE_DB_PATH", "checkpoints.db")
-    logfire.info(f"💾 Initializing SQLite checkpointer at: {db_path} (WAL mode enabled)")
+    logfire.info("Initializing SQLite checkpointer in WAL mode")
     
     # Ensure parent dir exists if a subfolder is specified
     db_dir = os.path.dirname(db_path)
@@ -102,7 +101,7 @@ def delete_thread_checkpoint(thread_id: str) -> bool:
                 conn.commit()
             return True
         except Exception as e:
-            logfire.warning(f"Could not delete postgres checkpoint for thread {thread_id}: {e}")
+            logfire.warning("Could not delete postgres checkpoint for thread", error_type=type(e).__name__)
             return False
 
     db_path = getattr(settings, "SQLITE_DB_PATH", "checkpoints.db")
@@ -114,6 +113,6 @@ def delete_thread_checkpoint(thread_id: str) -> bool:
             conn.commit()
             return True
         except Exception as e:
-            logfire.warning(f"Could not delete sqlite checkpoint for thread {thread_id}: {e}")
+            logfire.warning("Could not delete sqlite checkpoint for thread", error_type=type(e).__name__)
             return False
     return False

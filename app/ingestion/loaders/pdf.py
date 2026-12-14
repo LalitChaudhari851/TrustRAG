@@ -87,6 +87,6 @@ def parse_pdf(file_path: str) -> list[dict]:
             return pages
 
         except Exception as e:
-            logfire.error(f"PDF Parse Failed for {file_path}: {e}")
+            logfire.error("PDF Parse Failed for", error_type=type(e).__name__)
             raise
 

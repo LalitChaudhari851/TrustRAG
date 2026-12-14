@@ -1,9 +1,6 @@
-import time
 import uuid
 from contextlib import closing
-import json
 import logfire
-from typing import AsyncGenerator
 from fastapi import APIRouter, Request, Response, HTTPException, status
 from fastapi.responses import StreamingResponse
 
@@ -11,14 +8,11 @@ from app.config import settings
 from app.models.api_schemas import ChatStreamRequest
 from app.models.feedback_db import (
     upsert_thread,
-    add_thread_message,
-    get_thread_detail,
 )
 from app.api.auth import get_current_user
 from app.api.errors import map_exception_to_error_event, format_sse_event
 from app.api.ratelimit import limiter
 from app.guardrails import guard
-from app.agents.nodes.planner import is_pure_chitchat
 from app.services.retrieval.qdrant_service import search_enterprise_knowledge
 from app.services.retrieval.ranking_service import rerank_documents
 from app.gateway import execute_gateway_chat
@@ -56,7 +50,7 @@ def chat_stream(payload: ChatStreamRequest, request: Request, response: Response
     else:
         upsert_thread(thread_id, user_id, title=q[:40].replace("\n", " ") or "New Conversation")
 
-    request_id = str(uuid.uuid4())
+    request_id = getattr(request.state, "request_id", None) or str(uuid.uuid4())
     trace_req = settings.ENABLE_EVAL_TRACE and request.headers.get("x-eval-trace", "").lower() == "true"
 
     def event_generator():

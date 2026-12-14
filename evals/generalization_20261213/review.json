@@ -1,0 +1,8521 @@
+{
+  "baseline": {
+    "lab": [
+      {
+        "id": "l01",
+        "route": "/query",
+        "kind": "revision",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "mirage.txt",
+          "old-mirage.html"
+        ],
+        "elapsed": 16312.458600000355
+      },
+      {
+        "id": "l02",
+        "route": "/query",
+        "kind": "same_document",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "mirage.txt",
+          "mirage.txt",
+          "old-mirage.html"
+        ],
+        "elapsed": 2305.3739000006317
+      },
+      {
+        "id": "l03",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "refusal",
+        "success": false,
+        "positive": true,
+        "relevant": false,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          false,
+          false
+        ],
+        "refs": [],
+        "source_order": [],
+        "elapsed": 3992.9938000004768
+      },
+      {
+        "id": "l04",
+        "route": "/query",
+        "kind": "command",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "mirage.txt"
+        ],
+        "elapsed": 5498.696999999993
+      },
+      {
+        "id": "l05",
+        "route": "/query",
+        "kind": "routing",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "mirage.txt"
+        ],
+        "elapsed": 5515.727899999547
+      },
+      {
+        "id": "l06",
+        "route": "/query",
+        "kind": "negative",
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [
+          "mirage.txt",
+          "old-mirage.html"
+        ],
+        "elapsed": 6917.993399999432
+      },
+      {
+        "id": "l07",
+        "route": "/query",
+        "kind": "semantic",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "mirage.txt"
+        ],
+        "elapsed": 6923.9606000001
+      },
+      {
+        "id": "l08",
+        "route": "/query",
+        "kind": "revision",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "rivet.md",
+          "old-rivet.html"
+        ],
+        "elapsed": 5900.649799999883
+      },
+      {
+        "id": "l09",
+        "route": "/query",
+        "kind": "same_document",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "rivet.md",
+          "rivet.md",
+          "old-rivet.html"
+        ],
+        "elapsed": 6012.719499999548
+      },
+      {
+        "id": "l10",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 3,
+        "unsupported": 0,
+        "covered": 3,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "registry-156.pdf",
+          "rivet.md"
+        ],
+        "elapsed": 4814.664200000152
+      },
+      {
+        "id": "l11",
+        "route": "/query",
+        "kind": "command",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "rivet.md"
+        ],
+        "elapsed": 4909.781199999998
+      },
+      {
+        "id": "l12",
+        "route": "/query",
+        "kind": "routing",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "rivet.md",
+          "rivet.md",
+          "rivet.md"
+        ],
+        "elapsed": 5111.0883000001195
+      },
+      {
+        "id": "l13",
+        "route": "/query",
+        "kind": "negative",
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [
+          "rivet.md",
+          "old-rivet.html"
+        ],
+        "elapsed": 4868.609000000106
+      },
+      {
+        "id": "l14",
+        "route": "/query",
+        "kind": "semantic",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "rivet.md"
+        ],
+        "elapsed": 7689.456500000233
+      },
+      {
+        "id": "l15",
+        "route": "/query",
+        "kind": "compare",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          1,
+          2
+        ],
+        "source_order": [
+          "mirage.txt",
+          "rivet.md"
+        ],
+        "elapsed": 7269.545600000129
+      },
+      {
+        "id": "l16",
+        "route": "/query",
+        "kind": "revision",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "finch.txt",
+          "old-finch.html"
+        ],
+        "elapsed": 4988.657400000193
+      },
+      {
+        "id": "l17",
+        "route": "/query",
+        "kind": "same_document",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "finch.txt",
+          "finch.txt",
+          "old-finch.html"
+        ],
+        "elapsed": 7798.445599999468
+      },
+      {
+        "id": "l18",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "partial",
+        "success": false,
+        "positive": true,
+        "relevant": false,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 4,
+        "unsupported": 0,
+        "covered": 4,
+        "valid": 3,
+        "invalid": 0,
+        "literal_cited": [
+          false,
+          false
+        ],
+        "refs": [
+          1,
+          2,
+          3
+        ],
+        "source_order": [
+          "finch.txt",
+          "finch.txt",
+          "registry-194.docx"
+        ],
+        "elapsed": 1650.709100000313
+      },
+      {
+        "id": "l19",
+        "route": "/query",
+        "kind": "command",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "finch.txt"
+        ],
+        "elapsed": 668.2214000002205
+      },
+      {
+        "id": "l20",
+        "route": "/query",
+        "kind": "routing",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "finch.txt"
+        ],
+        "elapsed": 843.203899999935
+      },
+      {
+        "id": "l21",
+        "route": "/query",
+        "kind": "negative",
+        "outcome": "wrong_reason",
+        "success": false,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [],
+        "elapsed": 739.6044999995866
+      },
+      {
+        "id": "l22",
+        "route": "/query",
+        "kind": "semantic",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "finch.txt"
+        ],
+        "elapsed": 676.8219999994471
+      },
+      {
+        "id": "l23",
+        "route": "/query",
+        "kind": "revision",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "haven.md",
+          "old-haven.html"
+        ],
+        "elapsed": 1100.8111999999528
+      },
+      {
+        "id": "l24",
+        "route": "/query",
+        "kind": "same_document",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          3,
+          1
+        ],
+        "source_order": [
+          "haven.md",
+          "old-haven.html",
+          "haven.md"
+        ],
+        "elapsed": 1389.7514999998748
+      },
+      {
+        "id": "l25",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "incorrect",
+        "success": false,
+        "positive": true,
+        "relevant": false,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 1,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 1,
+        "literal_cited": [
+          false,
+          false
+        ],
+        "refs": [
+          1,
+          2
+        ],
+        "source_order": [
+          "haven.md",
+          "registry-156.pdf"
+        ],
+        "elapsed": 663.4731999993164
+      },
+      {
+        "id": "l26",
+        "route": "/query",
+        "kind": "command",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "haven.md",
+          "rivet.md"
+        ],
+        "elapsed": 621.8822999999247
+      },
+      {
+        "id": "l27",
+        "route": "/query",
+        "kind": "routing",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "haven.md",
+          "haven.md",
+          "haven.md"
+        ],
+        "elapsed": 761.4051000000472
+      },
+      {
+        "id": "l28",
+        "route": "/query",
+        "kind": "negative",
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [
+          "haven.md",
+          "old-haven.html"
+        ],
+        "elapsed": 859.2329000002792
+      },
+      {
+        "id": "l29",
+        "route": "/query",
+        "kind": "semantic",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "haven.md"
+        ],
+        "elapsed": 656.7353999998886
+      },
+      {
+        "id": "l30",
+        "route": "/query",
+        "kind": "compare",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          1,
+          2
+        ],
+        "source_order": [
+          "finch.txt",
+          "haven.md"
+        ],
+        "elapsed": 821.2296000001515
+      }
+    ],
+    "atlas": [
+      {
+        "id": "t01",
+        "route": "/query",
+        "kind": "revision",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "praxis.txt",
+          "old-praxis.html",
+          "praxis.txt",
+          "praxis.txt"
+        ],
+        "elapsed": 2187.4895999999353
+      },
+      {
+        "id": "t02",
+        "route": "/query",
+        "kind": "same_document",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "praxis.txt",
+          "praxis.txt",
+          "old-praxis.html"
+        ],
+        "elapsed": 625.4681000000346
+      },
+      {
+        "id": "t03",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "refusal",
+        "success": false,
+        "positive": true,
+        "relevant": false,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          false,
+          false
+        ],
+        "refs": [],
+        "source_order": [
+          "praxis.txt",
+          "praxis.txt"
+        ],
+        "elapsed": 399.581799999396
+      },
+      {
+        "id": "t04",
+        "route": "/query",
+        "kind": "command",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "praxis.txt"
+        ],
+        "elapsed": 2415.452600000208
+      },
+      {
+        "id": "t05",
+        "route": "/query",
+        "kind": "routing",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "praxis.txt",
+          "praxis.txt",
+          "praxis.txt",
+          "praxis.txt",
+          "old-praxis.html"
+        ],
+        "elapsed": 665.364700000282
+      },
+      {
+        "id": "t06",
+        "route": "/query",
+        "kind": "negative",
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [
+          "praxis.txt",
+          "old-praxis.html",
+          "praxis.txt"
+        ],
+        "elapsed": 967.9515000007086
+      },
+      {
+        "id": "t07",
+        "route": "/query",
+        "kind": "semantic",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "praxis.txt"
+        ],
+        "elapsed": 756.8384999995033
+      },
+      {
+        "id": "t08",
+        "route": "/query",
+        "kind": "revision",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "fjord.md",
+          "old-fjord.html",
+          "fjord.md",
+          "fjord.md",
+          "fjord.md"
+        ],
+        "elapsed": 766.9647000002442
+      },
+      {
+        "id": "t09",
+        "route": "/query",
+        "kind": "same_document",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "fjord.md",
+          "fjord.md",
+          "old-fjord.html"
+        ],
+        "elapsed": 615.3464999997595
+      },
+      {
+        "id": "t10",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2
+        ],
+        "source_order": [
+          "fjord.md",
+          "registry-156.pdf"
+        ],
+        "elapsed": 1443.8648000004832
+      },
+      {
+        "id": "t11",
+        "route": "/query",
+        "kind": "command",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "fjord.md"
+        ],
+        "elapsed": 1574.2724000001544
+      },
+      {
+        "id": "t12",
+        "route": "/query",
+        "kind": "routing",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "fjord.md",
+          "fjord.md",
+          "fjord.md",
+          "fjord.md",
+          "old-fjord.html"
+        ],
+        "elapsed": 905.9138000002349
+      },
+      {
+        "id": "t13",
+        "route": "/query",
+        "kind": "negative",
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [
+          "fjord.md",
+          "old-fjord.html"
+        ],
+        "elapsed": 690.7788999997138
+      },
+      {
+        "id": "t14",
+        "route": "/query",
+        "kind": "semantic",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "fjord.md"
+        ],
+        "elapsed": 825.1874999996289
+      },
+      {
+        "id": "t15",
+        "route": "/query",
+        "kind": "compare",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "fjord.md",
+          "praxis.txt",
+          "old-fjord.html",
+          "old-praxis.html"
+        ],
+        "elapsed": 1192.621400000462
+      },
+      {
+        "id": "t16",
+        "route": "/query",
+        "kind": "revision",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "lattice.txt",
+          "old-lattice.html",
+          "lattice.txt",
+          "lattice.txt"
+        ],
+        "elapsed": 707.282700000178
+      },
+      {
+        "id": "t17",
+        "route": "/query",
+        "kind": "same_document",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          3,
+          1
+        ],
+        "source_order": [
+          "lattice.txt",
+          "old-lattice.html",
+          "lattice.txt"
+        ],
+        "elapsed": 568.788599999607
+      },
+      {
+        "id": "t18",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "refusal",
+        "success": false,
+        "positive": true,
+        "relevant": false,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          false,
+          false
+        ],
+        "refs": [],
+        "source_order": [
+          "lattice.txt",
+          "lattice.txt",
+          "lattice.txt",
+          "old-lattice.html",
+          "registry-270.docx"
+        ],
+        "elapsed": 475.792399999591
+      },
+      {
+        "id": "t19",
+        "route": "/query",
+        "kind": "command",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "lattice.txt"
+        ],
+        "elapsed": 428.17079999986163
+      },
+      {
+        "id": "t20",
+        "route": "/query",
+        "kind": "routing",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "lattice.txt",
+          "lattice.txt",
+          "old-lattice.html",
+          "lattice.txt",
+          "lattice.txt"
+        ],
+        "elapsed": 744.1238000001249
+      },
+      {
+        "id": "t21",
+        "route": "/query",
+        "kind": "negative",
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [
+          "lattice.txt",
+          "old-lattice.html",
+          "lattice.txt",
+          "lattice.txt"
+        ],
+        "elapsed": 842.1952999997302
+      },
+      {
+        "id": "t22",
+        "route": "/query",
+        "kind": "semantic",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "lattice.txt"
+        ],
+        "elapsed": 438.94860000000335
+      },
+      {
+        "id": "t23",
+        "route": "/query",
+        "kind": "revision",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "silo.md",
+          "old-silo.html",
+          "silo.md",
+          "silo.md"
+        ],
+        "elapsed": 702.9466000003595
+      },
+      {
+        "id": "t24",
+        "route": "/query",
+        "kind": "same_document",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "silo.md",
+          "silo.md",
+          "old-silo.html"
+        ],
+        "elapsed": 865.7787000001917
+      },
+      {
+        "id": "t25",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "incorrect",
+        "success": false,
+        "positive": true,
+        "relevant": false,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 3,
+        "unsupported": 0,
+        "covered": 3,
+        "valid": 3,
+        "invalid": 1,
+        "literal_cited": [
+          false,
+          false
+        ],
+        "refs": [
+          1,
+          2,
+          1,
+          2
+        ],
+        "source_order": [
+          "silo.md",
+          "registry-156.pdf"
+        ],
+        "elapsed": 796.5852000006635
+      },
+      {
+        "id": "t26",
+        "route": "/query",
+        "kind": "command",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "silo.md",
+          "granite.md"
+        ],
+        "elapsed": 970.5329999997048
+      },
+      {
+        "id": "t27",
+        "route": "/query",
+        "kind": "routing",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "silo.md",
+          "silo.md",
+          "silo.md",
+          "silo.md",
+          "old-silo.html"
+        ],
+        "elapsed": 772.6418000002013
+      },
+      {
+        "id": "t28",
+        "route": "/query",
+        "kind": "negative",
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [
+          "old-silo.html",
+          "silo.md"
+        ],
+        "elapsed": 577.2567000003619
+      },
+      {
+        "id": "t29",
+        "route": "/query",
+        "kind": "semantic",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "silo.md"
+        ],
+        "elapsed": 962.3105000000578
+      },
+      {
+        "id": "t30",
+        "route": "/query",
+        "kind": "compare",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "silo.md",
+          "lattice.txt",
+          "old-silo.html",
+          "old-lattice.html"
+        ],
+        "elapsed": 542.0279999998456
+      },
+      {
+        "id": "t31",
+        "route": "/query",
+        "kind": "revision",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "zephyr.txt",
+          "old-zephyr.html",
+          "zephyr.txt",
+          "zephyr.txt",
+          "zephyr.txt"
+        ],
+        "elapsed": 936.5164000000732
+      },
+      {
+        "id": "t32",
+        "route": "/query",
+        "kind": "same_document",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          3,
+          1
+        ],
+        "source_order": [
+          "zephyr.txt",
+          "old-zephyr.html",
+          "zephyr.txt"
+        ],
+        "elapsed": 833.346000000347
+      },
+      {
+        "id": "t33",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "refusal",
+        "success": false,
+        "positive": true,
+        "relevant": false,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          false,
+          false
+        ],
+        "refs": [],
+        "source_order": [
+          "zephyr.txt",
+          "old-zephyr.html",
+          "zephyr.txt",
+          "zephyr.txt"
+        ],
+        "elapsed": 886.8431999999302
+      },
+      {
+        "id": "t34",
+        "route": "/query",
+        "kind": "command",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "zephyr.txt"
+        ],
+        "elapsed": 568.8950000003388
+      },
+      {
+        "id": "t35",
+        "route": "/query",
+        "kind": "routing",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "zephyr.txt",
+          "zephyr.txt",
+          "zephyr.txt",
+          "zephyr.txt",
+          "old-zephyr.html"
+        ],
+        "elapsed": 805.9185000001889
+      },
+      {
+        "id": "t36",
+        "route": "/query",
+        "kind": "negative",
+        "outcome": "wrong_reason",
+        "success": false,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [],
+        "elapsed": 859.4847000003938
+      },
+      {
+        "id": "t37",
+        "route": "/query",
+        "kind": "semantic",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "zephyr.txt"
+        ],
+        "elapsed": 926.2698999991699
+      },
+      {
+        "id": "t38",
+        "route": "/query",
+        "kind": "revision",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "granite.md",
+          "old-granite.html"
+        ],
+        "elapsed": 534.9218000001201
+      },
+      {
+        "id": "t39",
+        "route": "/query",
+        "kind": "same_document",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "granite.md",
+          "granite.md",
+          "old-granite.html"
+        ],
+        "elapsed": 832.7005000001009
+      },
+      {
+        "id": "t40",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 3,
+        "unsupported": 0,
+        "covered": 3,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          1,
+          2
+        ],
+        "source_order": [
+          "granite.md",
+          "registry-232.pdf"
+        ],
+        "elapsed": 770.3695999998672
+      },
+      {
+        "id": "t41",
+        "route": "/query",
+        "kind": "command",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "granite.md"
+        ],
+        "elapsed": 638.4617000003345
+      },
+      {
+        "id": "t42",
+        "route": "/query",
+        "kind": "routing",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "granite.md",
+          "granite.md",
+          "granite.md",
+          "granite.md"
+        ],
+        "elapsed": 620.8452999999281
+      },
+      {
+        "id": "t43",
+        "route": "/query",
+        "kind": "negative",
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [
+          "granite.md",
+          "old-granite.html"
+        ],
+        "elapsed": 781.3624000000345
+      },
+      {
+        "id": "t44",
+        "route": "/query",
+        "kind": "semantic",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "granite.md"
+        ],
+        "elapsed": 440.580399999817
+      },
+      {
+        "id": "t45",
+        "route": "/query",
+        "kind": "compare",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          3
+        ],
+        "source_order": [
+          "old-zephyr.html",
+          "zephyr.txt",
+          "granite.md",
+          "old-granite.html"
+        ],
+        "elapsed": 890.812200000255
+      },
+      {
+        "id": "t46",
+        "route": "/query",
+        "kind": "revision",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "cosmos.txt",
+          "old-cosmos.html",
+          "cosmos.txt",
+          "cosmos.txt",
+          "cosmos.txt"
+        ],
+        "elapsed": 460.174900000311
+      },
+      {
+        "id": "t47",
+        "route": "/query",
+        "kind": "same_document",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "cosmos.txt",
+          "cosmos.txt",
+          "old-cosmos.html"
+        ],
+        "elapsed": 603.2671000002665
+      },
+      {
+        "id": "t48",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "refusal",
+        "success": false,
+        "positive": true,
+        "relevant": false,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          false,
+          false
+        ],
+        "refs": [],
+        "source_order": [
+          "cosmos.txt",
+          "cosmos.txt",
+          "cosmos.txt",
+          "old-cosmos.html",
+          "registry-270.docx"
+        ],
+        "elapsed": 579.03559999977
+      },
+      {
+        "id": "t49",
+        "route": "/query",
+        "kind": "command",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "cosmos.txt",
+          "granite.md",
+          "zephyr.txt",
+          "praxis.txt"
+        ],
+        "elapsed": 736.7856999999276
+      },
+      {
+        "id": "t50",
+        "route": "/query",
+        "kind": "routing",
+        "outcome": "refusal",
+        "success": false,
+        "positive": true,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          false
+        ],
+        "refs": [],
+        "source_order": [],
+        "elapsed": 444.66079999983776
+      },
+      {
+        "id": "t51",
+        "route": "/query",
+        "kind": "negative",
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [
+          "cosmos.txt",
+          "old-cosmos.html",
+          "cosmos.txt",
+          "cosmos.txt",
+          "cosmos.txt"
+        ],
+        "elapsed": 553.009799999927
+      },
+      {
+        "id": "t52",
+        "route": "/query",
+        "kind": "semantic",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "cosmos.txt"
+        ],
+        "elapsed": 825.49999999992
+      },
+      {
+        "id": "t53",
+        "route": "/query",
+        "kind": "revision",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "dune.md",
+          "old-dune.html",
+          "dune.md",
+          "dune.md",
+          "dune.md"
+        ],
+        "elapsed": 775.6426999994801
+      },
+      {
+        "id": "t54",
+        "route": "/query",
+        "kind": "same_document",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          3,
+          1
+        ],
+        "source_order": [
+          "dune.md",
+          "old-dune.html",
+          "dune.md"
+        ],
+        "elapsed": 733.8608000000022
+      },
+      {
+        "id": "t55",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "incorrect",
+        "success": false,
+        "positive": true,
+        "relevant": false,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 1,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 1,
+        "literal_cited": [
+          false,
+          false
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "dune.md",
+          "silo.md"
+        ],
+        "elapsed": 666.9691999995848
+      },
+      {
+        "id": "t56",
+        "route": "/query",
+        "kind": "command",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "dune.md",
+          "fjord.md"
+        ],
+        "elapsed": 410.5669999999009
+      },
+      {
+        "id": "t57",
+        "route": "/query",
+        "kind": "routing",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "dune.md",
+          "dune.md",
+          "dune.md",
+          "dune.md",
+          "old-dune.html"
+        ],
+        "elapsed": 1080.5193999995026
+      },
+      {
+        "id": "t58",
+        "route": "/query",
+        "kind": "negative",
+        "outcome": "wrong_reason",
+        "success": false,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [],
+        "elapsed": 459.12589999988995
+      },
+      {
+        "id": "t59",
+        "route": "/query",
+        "kind": "semantic",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "dune.md"
+        ],
+        "elapsed": 660.2436000002854
+      },
+      {
+        "id": "t60",
+        "route": "/query",
+        "kind": "compare",
+        "outcome": "service_error",
+        "success": false,
+        "positive": true,
+        "relevant": false,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          false,
+          false
+        ],
+        "refs": [],
+        "source_order": [],
+        "elapsed": 760.4643000004216
+      },
+      {
+        "id": "t61",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "refusal",
+        "success": false,
+        "positive": true,
+        "relevant": false,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          false,
+          false
+        ],
+        "refs": [],
+        "source_order": [
+          "exceptions.txt"
+        ],
+        "elapsed": 452.72899999963556
+      },
+      {
+        "id": "t62",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "adapter.docx",
+          "deploy.md"
+        ],
+        "elapsed": 952.7353000003131
+      },
+      {
+        "id": "t63",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "partial",
+        "success": false,
+        "positive": true,
+        "relevant": false,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          false
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "store.txt"
+        ],
+        "elapsed": 770.1300999997329
+      },
+      {
+        "id": "t64",
+        "route": "/query",
+        "kind": "negative",
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [],
+        "elapsed": 522.925799999939
+      }
+    ]
+  },
+  "candidate": {
+    "lab": [
+      {
+        "id": "l01",
+        "route": "/query",
+        "kind": "revision",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "mirage.txt"
+        ],
+        "elapsed": 4816.190800000186
+      },
+      {
+        "id": "l02",
+        "route": "/query",
+        "kind": "same_document",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "mirage.txt",
+          "mirage.txt"
+        ],
+        "elapsed": 965.0320000000647
+      },
+      {
+        "id": "l03",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "refusal",
+        "success": false,
+        "positive": true,
+        "relevant": false,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          false,
+          false
+        ],
+        "refs": [],
+        "source_order": [],
+        "elapsed": 900.7430000001477
+      },
+      {
+        "id": "l04",
+        "route": "/query",
+        "kind": "command",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "mirage.txt"
+        ],
+        "elapsed": 1556.9117000004553
+      },
+      {
+        "id": "l05",
+        "route": "/query",
+        "kind": "routing",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "mirage.txt"
+        ],
+        "elapsed": 606.1188000003312
+      },
+      {
+        "id": "l06",
+        "route": "/query",
+        "kind": "negative",
+        "outcome": "wrong_reason",
+        "success": false,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [],
+        "elapsed": 1017.0048999998471
+      },
+      {
+        "id": "l07",
+        "route": "/query",
+        "kind": "semantic",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "mirage.txt"
+        ],
+        "elapsed": 811.22250000044
+      },
+      {
+        "id": "l08",
+        "route": "/query",
+        "kind": "revision",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "rivet.md"
+        ],
+        "elapsed": 1540.3304000001299
+      },
+      {
+        "id": "l09",
+        "route": "/query",
+        "kind": "same_document",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "rivet.md",
+          "rivet.md"
+        ],
+        "elapsed": 817.0288999999684
+      },
+      {
+        "id": "l10",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 3,
+        "unsupported": 0,
+        "covered": 3,
+        "valid": 3,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1,
+          1
+        ],
+        "source_order": [
+          "registry-156.pdf",
+          "rivet.md"
+        ],
+        "elapsed": 1033.8073000002623
+      },
+      {
+        "id": "l11",
+        "route": "/query",
+        "kind": "command",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "rivet.md"
+        ],
+        "elapsed": 1410.9214000000065
+      },
+      {
+        "id": "l12",
+        "route": "/query",
+        "kind": "routing",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "rivet.md",
+          "rivet.md",
+          "rivet.md"
+        ],
+        "elapsed": 924.8911000004227
+      },
+      {
+        "id": "l13",
+        "route": "/query",
+        "kind": "negative",
+        "outcome": "wrong_reason",
+        "success": false,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [],
+        "elapsed": 452.97539999955916
+      },
+      {
+        "id": "l14",
+        "route": "/query",
+        "kind": "semantic",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "rivet.md"
+        ],
+        "elapsed": 1622.5051999999778
+      },
+      {
+        "id": "l15",
+        "route": "/query",
+        "kind": "compare",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          1,
+          2
+        ],
+        "source_order": [
+          "mirage.txt",
+          "rivet.md"
+        ],
+        "elapsed": 1000.5091999992146
+      },
+      {
+        "id": "l16",
+        "route": "/query",
+        "kind": "revision",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "finch.txt"
+        ],
+        "elapsed": 903.3949000004213
+      },
+      {
+        "id": "l17",
+        "route": "/query",
+        "kind": "same_document",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "finch.txt",
+          "finch.txt"
+        ],
+        "elapsed": 765.8700000001772
+      },
+      {
+        "id": "l18",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          2
+        ],
+        "source_order": [
+          "finch.txt",
+          "registry-175.pptx",
+          "finch.txt"
+        ],
+        "elapsed": 1854.1460000005827
+      },
+      {
+        "id": "l19",
+        "route": "/query",
+        "kind": "command",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "finch.txt"
+        ],
+        "elapsed": 2976.434899999731
+      },
+      {
+        "id": "l20",
+        "route": "/query",
+        "kind": "routing",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "finch.txt"
+        ],
+        "elapsed": 1465.496599999824
+      },
+      {
+        "id": "l21",
+        "route": "/query",
+        "kind": "negative",
+        "outcome": "wrong_reason",
+        "success": false,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [],
+        "elapsed": 1186.6172000000006
+      },
+      {
+        "id": "l22",
+        "route": "/query",
+        "kind": "semantic",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "finch.txt"
+        ],
+        "elapsed": 1167.7810000001045
+      },
+      {
+        "id": "l23",
+        "route": "/query",
+        "kind": "revision",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "haven.md"
+        ],
+        "elapsed": 3345.1414000001023
+      },
+      {
+        "id": "l24",
+        "route": "/query",
+        "kind": "same_document",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "haven.md",
+          "haven.md"
+        ],
+        "elapsed": 2217.9495999998835
+      },
+      {
+        "id": "l25",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 3,
+        "unsupported": 0,
+        "covered": 3,
+        "valid": 3,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          1,
+          2,
+          2
+        ],
+        "source_order": [
+          "haven.md",
+          "registry-194.docx"
+        ],
+        "elapsed": 1227.0708999994895
+      },
+      {
+        "id": "l26",
+        "route": "/query",
+        "kind": "command",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "haven.md",
+          "rivet.md"
+        ],
+        "elapsed": 1424.4198999995206
+      },
+      {
+        "id": "l27",
+        "route": "/query",
+        "kind": "routing",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "haven.md",
+          "haven.md",
+          "haven.md"
+        ],
+        "elapsed": 480.5069000003641
+      },
+      {
+        "id": "l28",
+        "route": "/query",
+        "kind": "negative",
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [
+          "haven.md"
+        ],
+        "elapsed": 1058.8892000005217
+      },
+      {
+        "id": "l29",
+        "route": "/query",
+        "kind": "semantic",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "haven.md"
+        ],
+        "elapsed": 663.1553999995958
+      },
+      {
+        "id": "l30",
+        "route": "/query",
+        "kind": "compare",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          1,
+          2
+        ],
+        "source_order": [
+          "finch.txt",
+          "haven.md"
+        ],
+        "elapsed": 2658.943399999771
+      }
+    ],
+    "atlas": [
+      {
+        "id": "t01",
+        "route": "/query",
+        "kind": "revision",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "praxis.txt",
+          "praxis.txt",
+          "praxis.txt"
+        ],
+        "elapsed": 2166.3067000008596
+      },
+      {
+        "id": "t02",
+        "route": "/query",
+        "kind": "same_document",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "praxis.txt",
+          "praxis.txt"
+        ],
+        "elapsed": 928.7191000003077
+      },
+      {
+        "id": "t03",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 3,
+        "unsupported": 0,
+        "covered": 3,
+        "valid": 3,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          1,
+          2,
+          2
+        ],
+        "source_order": [
+          "praxis.txt",
+          "registry-137.html",
+          "praxis.txt"
+        ],
+        "elapsed": 831.7405999996481
+      },
+      {
+        "id": "t04",
+        "route": "/query",
+        "kind": "command",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "praxis.txt"
+        ],
+        "elapsed": 701.0600000003251
+      },
+      {
+        "id": "t05",
+        "route": "/query",
+        "kind": "routing",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "praxis.txt",
+          "praxis.txt",
+          "praxis.txt",
+          "praxis.txt"
+        ],
+        "elapsed": 806.0082000001785
+      },
+      {
+        "id": "t06",
+        "route": "/query",
+        "kind": "negative",
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [
+          "praxis.txt",
+          "praxis.txt"
+        ],
+        "elapsed": 948.8856000007218
+      },
+      {
+        "id": "t07",
+        "route": "/query",
+        "kind": "semantic",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "praxis.txt"
+        ],
+        "elapsed": 819.6146000000226
+      },
+      {
+        "id": "t08",
+        "route": "/query",
+        "kind": "revision",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "fjord.md",
+          "fjord.md",
+          "fjord.md",
+          "fjord.md"
+        ],
+        "elapsed": 617.6416999996945
+      },
+      {
+        "id": "t09",
+        "route": "/query",
+        "kind": "same_document",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "fjord.md",
+          "fjord.md"
+        ],
+        "elapsed": 697.8689999996277
+      },
+      {
+        "id": "t10",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 3,
+        "unsupported": 0,
+        "covered": 3,
+        "valid": 3,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          1,
+          2,
+          2
+        ],
+        "source_order": [
+          "fjord.md",
+          "registry-156.pdf"
+        ],
+        "elapsed": 741.5025999998761
+      },
+      {
+        "id": "t11",
+        "route": "/query",
+        "kind": "command",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "fjord.md"
+        ],
+        "elapsed": 583.2283000008829
+      },
+      {
+        "id": "t12",
+        "route": "/query",
+        "kind": "routing",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "fjord.md",
+          "fjord.md",
+          "fjord.md",
+          "fjord.md"
+        ],
+        "elapsed": 607.6363000001948
+      },
+      {
+        "id": "t13",
+        "route": "/query",
+        "kind": "negative",
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [
+          "fjord.md"
+        ],
+        "elapsed": 787.9748000004838
+      },
+      {
+        "id": "t14",
+        "route": "/query",
+        "kind": "semantic",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "fjord.md"
+        ],
+        "elapsed": 861.6273000006913
+      },
+      {
+        "id": "t15",
+        "route": "/query",
+        "kind": "compare",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "fjord.md",
+          "praxis.txt"
+        ],
+        "elapsed": 742.5849999999627
+      },
+      {
+        "id": "t16",
+        "route": "/query",
+        "kind": "revision",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "lattice.txt",
+          "lattice.txt",
+          "lattice.txt"
+        ],
+        "elapsed": 826.270000000477
+      },
+      {
+        "id": "t17",
+        "route": "/query",
+        "kind": "same_document",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "lattice.txt",
+          "lattice.txt"
+        ],
+        "elapsed": 755.0048000002789
+      },
+      {
+        "id": "t18",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 3,
+        "unsupported": 0,
+        "covered": 3,
+        "valid": 3,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          3,
+          3
+        ],
+        "source_order": [
+          "lattice.txt",
+          "lattice.txt",
+          "registry-175.pptx",
+          "lattice.txt"
+        ],
+        "elapsed": 520.6063999994512
+      },
+      {
+        "id": "t19",
+        "route": "/query",
+        "kind": "command",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "lattice.txt"
+        ],
+        "elapsed": 370.7743000004484
+      },
+      {
+        "id": "t20",
+        "route": "/query",
+        "kind": "routing",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "lattice.txt",
+          "lattice.txt",
+          "lattice.txt",
+          "lattice.txt"
+        ],
+        "elapsed": 603.132899999764
+      },
+      {
+        "id": "t21",
+        "route": "/query",
+        "kind": "negative",
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [
+          "lattice.txt",
+          "lattice.txt",
+          "lattice.txt"
+        ],
+        "elapsed": 744.579999999587
+      },
+      {
+        "id": "t22",
+        "route": "/query",
+        "kind": "semantic",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "lattice.txt"
+        ],
+        "elapsed": 503.0200999999579
+      },
+      {
+        "id": "t23",
+        "route": "/query",
+        "kind": "revision",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "silo.md",
+          "silo.md",
+          "silo.md"
+        ],
+        "elapsed": 735.6288999999379
+      },
+      {
+        "id": "t24",
+        "route": "/query",
+        "kind": "same_document",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "silo.md",
+          "silo.md"
+        ],
+        "elapsed": 509.99700000011217
+      },
+      {
+        "id": "t25",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "refusal",
+        "success": false,
+        "positive": true,
+        "relevant": false,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          false,
+          false
+        ],
+        "refs": [],
+        "source_order": [
+          "silo.md",
+          "registry-156.pdf"
+        ],
+        "elapsed": 395.74160000029224
+      },
+      {
+        "id": "t26",
+        "route": "/query",
+        "kind": "command",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "silo.md",
+          "granite.md"
+        ],
+        "elapsed": 754.5641999995496
+      },
+      {
+        "id": "t27",
+        "route": "/query",
+        "kind": "routing",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "silo.md",
+          "silo.md",
+          "silo.md",
+          "silo.md"
+        ],
+        "elapsed": 885.9342000005199
+      },
+      {
+        "id": "t28",
+        "route": "/query",
+        "kind": "negative",
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [
+          "silo.md"
+        ],
+        "elapsed": 649.8902999992424
+      },
+      {
+        "id": "t29",
+        "route": "/query",
+        "kind": "semantic",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "silo.md"
+        ],
+        "elapsed": 626.1970999994446
+      },
+      {
+        "id": "t30",
+        "route": "/query",
+        "kind": "compare",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "silo.md",
+          "lattice.txt"
+        ],
+        "elapsed": 705.3214999996271
+      },
+      {
+        "id": "t31",
+        "route": "/query",
+        "kind": "revision",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "zephyr.txt",
+          "zephyr.txt",
+          "zephyr.txt",
+          "zephyr.txt"
+        ],
+        "elapsed": 502.11289999970177
+      },
+      {
+        "id": "t32",
+        "route": "/query",
+        "kind": "same_document",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "zephyr.txt",
+          "zephyr.txt"
+        ],
+        "elapsed": 935.927399999855
+      },
+      {
+        "id": "t33",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 3,
+        "unsupported": 0,
+        "covered": 3,
+        "valid": 3,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          3,
+          3
+        ],
+        "source_order": [
+          "zephyr.txt",
+          "zephyr.txt",
+          "registry-213.html",
+          "zephyr.txt"
+        ],
+        "elapsed": 839.6575000006123
+      },
+      {
+        "id": "t34",
+        "route": "/query",
+        "kind": "command",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "zephyr.txt"
+        ],
+        "elapsed": 424.46280000058323
+      },
+      {
+        "id": "t35",
+        "route": "/query",
+        "kind": "routing",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "zephyr.txt",
+          "zephyr.txt",
+          "zephyr.txt",
+          "zephyr.txt"
+        ],
+        "elapsed": 769.4516000001386
+      },
+      {
+        "id": "t36",
+        "route": "/query",
+        "kind": "negative",
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [
+          "zephyr.txt"
+        ],
+        "elapsed": 451.7307999994955
+      },
+      {
+        "id": "t37",
+        "route": "/query",
+        "kind": "semantic",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "zephyr.txt"
+        ],
+        "elapsed": 557.7367000005324
+      },
+      {
+        "id": "t38",
+        "route": "/query",
+        "kind": "revision",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "granite.md"
+        ],
+        "elapsed": 474.31069999947795
+      },
+      {
+        "id": "t39",
+        "route": "/query",
+        "kind": "same_document",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "granite.md",
+          "granite.md"
+        ],
+        "elapsed": 818.9582999993945
+      },
+      {
+        "id": "t40",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 3,
+        "unsupported": 0,
+        "covered": 3,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          1,
+          2
+        ],
+        "source_order": [
+          "granite.md",
+          "registry-232.pdf"
+        ],
+        "elapsed": 818.9124999998967
+      },
+      {
+        "id": "t41",
+        "route": "/query",
+        "kind": "command",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "granite.md"
+        ],
+        "elapsed": 452.09350000004633
+      },
+      {
+        "id": "t42",
+        "route": "/query",
+        "kind": "routing",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "granite.md",
+          "granite.md",
+          "granite.md",
+          "granite.md"
+        ],
+        "elapsed": 673.8361000006989
+      },
+      {
+        "id": "t43",
+        "route": "/query",
+        "kind": "negative",
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [
+          "granite.md"
+        ],
+        "elapsed": 716.8603999998595
+      },
+      {
+        "id": "t44",
+        "route": "/query",
+        "kind": "semantic",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "granite.md"
+        ],
+        "elapsed": 451.5345999998317
+      },
+      {
+        "id": "t45",
+        "route": "/query",
+        "kind": "compare",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          1,
+          2
+        ],
+        "source_order": [
+          "zephyr.txt",
+          "granite.md"
+        ],
+        "elapsed": 471.5134999996735
+      },
+      {
+        "id": "t46",
+        "route": "/query",
+        "kind": "revision",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "cosmos.txt",
+          "cosmos.txt",
+          "cosmos.txt",
+          "cosmos.txt"
+        ],
+        "elapsed": 876.5160000002652
+      },
+      {
+        "id": "t47",
+        "route": "/query",
+        "kind": "same_document",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "cosmos.txt",
+          "cosmos.txt"
+        ],
+        "elapsed": 478.71779999968567
+      },
+      {
+        "id": "t48",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 3,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          3,
+          3
+        ],
+        "source_order": [
+          "cosmos.txt",
+          "cosmos.txt",
+          "registry-251.pptx",
+          "cosmos.txt"
+        ],
+        "elapsed": 1133.3746000000247
+      },
+      {
+        "id": "t49",
+        "route": "/query",
+        "kind": "command",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "cosmos.txt",
+          "granite.md",
+          "zephyr.txt",
+          "praxis.txt"
+        ],
+        "elapsed": 709.4990000005055
+      },
+      {
+        "id": "t50",
+        "route": "/query",
+        "kind": "routing",
+        "outcome": "refusal",
+        "success": false,
+        "positive": true,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          false
+        ],
+        "refs": [],
+        "source_order": [],
+        "elapsed": 293.45329999978276
+      },
+      {
+        "id": "t51",
+        "route": "/query",
+        "kind": "negative",
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [
+          "cosmos.txt",
+          "cosmos.txt",
+          "cosmos.txt",
+          "cosmos.txt"
+        ],
+        "elapsed": 728.8491000008435
+      },
+      {
+        "id": "t52",
+        "route": "/query",
+        "kind": "semantic",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "cosmos.txt"
+        ],
+        "elapsed": 770.0039999999717
+      },
+      {
+        "id": "t53",
+        "route": "/query",
+        "kind": "revision",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "dune.md",
+          "dune.md",
+          "dune.md",
+          "dune.md"
+        ],
+        "elapsed": 426.9648999998026
+      },
+      {
+        "id": "t54",
+        "route": "/query",
+        "kind": "same_document",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "dune.md",
+          "dune.md"
+        ],
+        "elapsed": 806.1318000000028
+      },
+      {
+        "id": "t55",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "partial",
+        "success": false,
+        "positive": true,
+        "relevant": false,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          false,
+          false
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "dune.md",
+          "silo.md"
+        ],
+        "elapsed": 449.7964000001957
+      },
+      {
+        "id": "t56",
+        "route": "/query",
+        "kind": "command",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "dune.md",
+          "fjord.md"
+        ],
+        "elapsed": 548.8681000006181
+      },
+      {
+        "id": "t57",
+        "route": "/query",
+        "kind": "routing",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "dune.md",
+          "dune.md",
+          "dune.md",
+          "dune.md"
+        ],
+        "elapsed": 871.5412999999899
+      },
+      {
+        "id": "t58",
+        "route": "/query",
+        "kind": "negative",
+        "outcome": "wrong_reason",
+        "success": false,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [],
+        "elapsed": 1739.5025000005262
+      },
+      {
+        "id": "t59",
+        "route": "/query",
+        "kind": "semantic",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "dune.md"
+        ],
+        "elapsed": 4408.239800000047
+      },
+      {
+        "id": "t60",
+        "route": "/query",
+        "kind": "compare",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          1,
+          2
+        ],
+        "source_order": [
+          "cosmos.txt",
+          "dune.md"
+        ],
+        "elapsed": 2261.208500000066
+      },
+      {
+        "id": "t61",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 1,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2
+        ],
+        "source_order": [
+          "exceptions.txt",
+          "billing.html"
+        ],
+        "elapsed": 4405.815299999631
+      },
+      {
+        "id": "t62",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "adapter.docx",
+          "deploy.md"
+        ],
+        "elapsed": 3066.6786000001593
+      },
+      {
+        "id": "t63",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1,
+          2
+        ],
+        "source_order": [
+          "store.txt",
+          "locations.pdf"
+        ],
+        "elapsed": 3285.1682999998957
+      },
+      {
+        "id": "t64",
+        "route": "/query",
+        "kind": "negative",
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [],
+        "elapsed": 566.5349999999307
+      }
+    ],
+    "meridian": [
+      {
+        "id": "m01",
+        "route": "/query",
+        "kind": "revision",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "junco.md",
+          "junco.md"
+        ],
+        "elapsed": 679.9793000000136
+      },
+      {
+        "id": "m02",
+        "route": "/query",
+        "kind": "exact",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "junco.md"
+        ],
+        "elapsed": 1072.4592999995366
+      },
+      {
+        "id": "m03",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "service_error",
+        "success": false,
+        "positive": true,
+        "relevant": false,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          false,
+          false
+        ],
+        "refs": [],
+        "source_order": [],
+        "elapsed": 13059.194399999797
+      },
+      {
+        "id": "m04",
+        "route": "/query",
+        "kind": "same_document",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "junco.md",
+          "junco.md",
+          "marlin.txt"
+        ],
+        "elapsed": 782.0490000003701
+      },
+      {
+        "id": "m05",
+        "route": "/query",
+        "kind": "semantic",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "junco.md"
+        ],
+        "elapsed": 536.9206000004851
+      },
+      {
+        "id": "m06",
+        "route": "/query",
+        "kind": "missing",
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [
+          "junco.md"
+        ],
+        "elapsed": 512.1869999993578
+      },
+      {
+        "id": "m07",
+        "route": "/query",
+        "kind": "revision",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "marlin.txt",
+          "marlin.txt",
+          "marlin.txt"
+        ],
+        "elapsed": 475.3636999994342
+      },
+      {
+        "id": "m08",
+        "route": "/query",
+        "kind": "exact",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "marlin.txt",
+          "osprey.txt"
+        ],
+        "elapsed": 754.5433000004778
+      },
+      {
+        "id": "m09",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 3,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 1,
+        "invalid": 1,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          3
+        ],
+        "source_order": [
+          "marlin.txt",
+          "marlin.txt",
+          "trellis.pptx",
+          "marlin.txt"
+        ],
+        "elapsed": 831.5692999995008
+      },
+      {
+        "id": "m10",
+        "route": "/query",
+        "kind": "same_document",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "marlin.txt",
+          "marlin.txt"
+        ],
+        "elapsed": 667.0690000000832
+      },
+      {
+        "id": "m11",
+        "route": "/query",
+        "kind": "semantic",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "marlin.txt"
+        ],
+        "elapsed": 716.8287999993481
+      },
+      {
+        "id": "m12",
+        "route": "/query",
+        "kind": "missing",
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [
+          "marlin.txt",
+          "marlin.txt"
+        ],
+        "elapsed": 647.3411999995733
+      },
+      {
+        "id": "m13",
+        "route": "/query",
+        "kind": "revision",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "sextant.md",
+          "sextant.md",
+          "sextant.md"
+        ],
+        "elapsed": 1037.224600000627
+      },
+      {
+        "id": "m14",
+        "route": "/query",
+        "kind": "exact",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "sextant.md"
+        ],
+        "elapsed": 1145.545100000163
+      },
+      {
+        "id": "m15",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          3
+        ],
+        "source_order": [
+          "sextant.md",
+          "sextant.md",
+          "anchor.pdf"
+        ],
+        "elapsed": 478.9141999999629
+      },
+      {
+        "id": "m16",
+        "route": "/query",
+        "kind": "same_document",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "sextant.md",
+          "sextant.md"
+        ],
+        "elapsed": 1025.459999999839
+      },
+      {
+        "id": "m17",
+        "route": "/query",
+        "kind": "semantic",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "sextant.md",
+          "sextant.md"
+        ],
+        "elapsed": 1191.9609999995373
+      },
+      {
+        "id": "m18",
+        "route": "/query",
+        "kind": "missing",
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [
+          "sextant.md",
+          "sextant.md"
+        ],
+        "elapsed": 800.0680999994074
+      },
+      {
+        "id": "m19",
+        "route": "/query",
+        "kind": "revision",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "osprey.txt",
+          "osprey.txt",
+          "osprey.txt"
+        ],
+        "elapsed": 931.5184000006411
+      },
+      {
+        "id": "m20",
+        "route": "/query",
+        "kind": "exact",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "osprey.txt",
+          "marlin.txt"
+        ],
+        "elapsed": 988.9898000001267
+      },
+      {
+        "id": "m21",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 3,
+        "unsupported": 0,
+        "covered": 3,
+        "valid": 3,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          3,
+          3
+        ],
+        "source_order": [
+          "osprey.txt",
+          "osprey.txt",
+          "harbor.html"
+        ],
+        "elapsed": 815.353299999515
+      },
+      {
+        "id": "m22",
+        "route": "/query",
+        "kind": "same_document",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "osprey.txt",
+          "osprey.txt"
+        ],
+        "elapsed": 595.2320999995209
+      },
+      {
+        "id": "m23",
+        "route": "/query",
+        "kind": "semantic",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "osprey.txt"
+        ],
+        "elapsed": 475.8077000005869
+      },
+      {
+        "id": "m24",
+        "route": "/query",
+        "kind": "missing",
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [
+          "osprey.txt",
+          "osprey.txt"
+        ],
+        "elapsed": 617.0554999998785
+      },
+      {
+        "id": "m25",
+        "route": "/query",
+        "kind": "revision",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "velvet.md",
+          "velvet.md",
+          "velvet.md"
+        ],
+        "elapsed": 1253.2473999999638
+      },
+      {
+        "id": "m26",
+        "route": "/query",
+        "kind": "exact",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "velvet.md",
+          "velvet.md"
+        ],
+        "elapsed": 559.2419000004156
+      },
+      {
+        "id": "m27",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 3,
+        "unsupported": 0,
+        "covered": 3,
+        "valid": 3,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          3,
+          3
+        ],
+        "source_order": [
+          "velvet.md",
+          "velvet.md",
+          "pavilion.docx",
+          "velvet.md"
+        ],
+        "elapsed": 527.752099999816
+      },
+      {
+        "id": "m28",
+        "route": "/query",
+        "kind": "same_document",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "velvet.md",
+          "velvet.md"
+        ],
+        "elapsed": 602.196400000139
+      },
+      {
+        "id": "m29",
+        "route": "/query",
+        "kind": "semantic",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "velvet.md",
+          "velvet.md"
+        ],
+        "elapsed": 1048.2046999995873
+      },
+      {
+        "id": "m30",
+        "route": "/query",
+        "kind": "missing",
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [
+          "velvet.md",
+          "velvet.md",
+          "velvet.md"
+        ],
+        "elapsed": 440.7541000000492
+      },
+      {
+        "id": "m31",
+        "route": "/query",
+        "kind": "revision",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "thistle.txt",
+          "thistle.txt",
+          "thistle.txt"
+        ],
+        "elapsed": 707.3158000002877
+      },
+      {
+        "id": "m32",
+        "route": "/query",
+        "kind": "exact",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "thistle.txt"
+        ],
+        "elapsed": 594.1757000000507
+      },
+      {
+        "id": "m33",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          3
+        ],
+        "source_order": [
+          "thistle.txt",
+          "thistle.txt",
+          "depot.pptx",
+          "thistle.txt"
+        ],
+        "elapsed": 1165.2391999996325
+      },
+      {
+        "id": "m34",
+        "route": "/query",
+        "kind": "same_document",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "thistle.txt",
+          "thistle.txt"
+        ],
+        "elapsed": 807.582899999943
+      },
+      {
+        "id": "m35",
+        "route": "/query",
+        "kind": "semantic",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "thistle.txt"
+        ],
+        "elapsed": 730.0403999997798
+      },
+      {
+        "id": "m36",
+        "route": "/query",
+        "kind": "missing",
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [
+          "thistle.txt",
+          "thistle.txt",
+          "thistle.txt"
+        ],
+        "elapsed": 425.6881000001158
+      },
+      {
+        "id": "m37",
+        "route": "/query",
+        "kind": "revision",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "fulmar.md",
+          "fulmar.md",
+          "fulmar.md"
+        ],
+        "elapsed": 737.3802999991312
+      },
+      {
+        "id": "m38",
+        "route": "/query",
+        "kind": "exact",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "fulmar.md"
+        ],
+        "elapsed": 844.5741000005
+      },
+      {
+        "id": "m39",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          3
+        ],
+        "source_order": [
+          "fulmar.md",
+          "fulmar.md",
+          "reef.pdf",
+          "fulmar.md"
+        ],
+        "elapsed": 969.856400000026
+      },
+      {
+        "id": "m40",
+        "route": "/query",
+        "kind": "same_document",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "fulmar.md",
+          "fulmar.md"
+        ],
+        "elapsed": 724.4016000004194
+      },
+      {
+        "id": "m41",
+        "route": "/query",
+        "kind": "semantic",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "fulmar.md"
+        ],
+        "elapsed": 834.342000000106
+      },
+      {
+        "id": "m42",
+        "route": "/query",
+        "kind": "missing",
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [
+          "fulmar.md",
+          "fulmar.md"
+        ],
+        "elapsed": 558.2880000001751
+      },
+      {
+        "id": "m43",
+        "route": "/query",
+        "kind": "revision",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "dorado.txt",
+          "dorado.txt",
+          "dorado.txt"
+        ],
+        "elapsed": 773.9111000000776
+      },
+      {
+        "id": "m44",
+        "route": "/query",
+        "kind": "exact",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "dorado.txt",
+          "dorado.txt"
+        ],
+        "elapsed": 606.5393999997468
+      },
+      {
+        "id": "m45",
+        "route": "/query",
+        "kind": "join",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          3
+        ],
+        "source_order": [
+          "dorado.txt",
+          "dorado.txt",
+          "cairn.html",
+          "dorado.txt"
+        ],
+        "elapsed": 862.3347999991893
+      },
+      {
+        "id": "m46",
+        "route": "/query",
+        "kind": "same_document",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "dorado.txt",
+          "dorado.txt",
+          "marlin.txt",
+          "fulmar.md"
+        ],
+        "elapsed": 503.5670000006576
+      },
+      {
+        "id": "m47",
+        "route": "/query",
+        "kind": "semantic",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "dorado.txt",
+          "dorado.txt",
+          "dorado.txt"
+        ],
+        "elapsed": 770.8736000004137
+      },
+      {
+        "id": "m48",
+        "route": "/query",
+        "kind": "missing",
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [
+          "dorado.txt",
+          "dorado.txt",
+          "dorado.txt"
+        ],
+        "elapsed": 420.9971999998743
+      },
+      {
+        "id": "m49",
+        "route": "/query",
+        "kind": "comparison",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "trellis.pptx",
+          "nimbus.docx",
+          "depot.pptx",
+          "anchor.pdf",
+          "pavilion.docx"
+        ],
+        "elapsed": 1774.239100000159
+      },
+      {
+        "id": "m50",
+        "route": "/query",
+        "kind": "comparison",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "harbor.html",
+          "anchor.pdf",
+          "reef.pdf",
+          "depot.pptx",
+          "cairn.html"
+        ],
+        "elapsed": 3804.809700000078
+      },
+      {
+        "id": "m51",
+        "route": "/query",
+        "kind": "comparison",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 3,
+        "unsupported": 0,
+        "covered": 3,
+        "valid": 4,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          1,
+          2,
+          1,
+          2
+        ],
+        "source_order": [
+          "pavilion.docx",
+          "depot.pptx",
+          "harbor.html",
+          "trellis.pptx",
+          "cairn.html"
+        ],
+        "elapsed": 4182.236899999225
+      },
+      {
+        "id": "m52",
+        "route": "/query",
+        "kind": "comparison",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 3,
+        "unsupported": 0,
+        "covered": 3,
+        "valid": 4,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          1,
+          2,
+          1,
+          2
+        ],
+        "source_order": [
+          "reef.pdf",
+          "cairn.html",
+          "pavilion.docx",
+          "depot.pptx",
+          "harbor.html"
+        ],
+        "elapsed": 4146.415199999865
+      },
+      {
+        "id": "m53",
+        "route": "/query",
+        "kind": "outside",
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [],
+        "elapsed": 472.7520000005825
+      },
+      {
+        "id": "m54",
+        "route": "/query",
+        "kind": "outside",
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [],
+        "elapsed": 301.64500000046246
+      },
+      {
+        "id": "m55",
+        "route": "/query",
+        "kind": "outside",
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [],
+        "elapsed": 496.1290999999619
+      },
+      {
+        "id": "m56",
+        "route": "/query",
+        "kind": "outside",
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [],
+        "elapsed": 143.5898999998244
+      },
+      {
+        "id": "m57",
+        "route": "/query",
+        "kind": "routing",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "marlin.txt",
+          "trellis.pptx",
+          "marlin.txt"
+        ],
+        "elapsed": 965.7147000007171
+      },
+      {
+        "id": "m58",
+        "route": "/query",
+        "kind": "routing",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          2
+        ],
+        "source_order": [
+          "junco.md",
+          "junco.md"
+        ],
+        "elapsed": 784.4068000003972
+      },
+      {
+        "id": "m59",
+        "route": "/query",
+        "kind": "routing",
+        "outcome": "refusal",
+        "success": false,
+        "positive": true,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          false
+        ],
+        "refs": [],
+        "source_order": [],
+        "elapsed": 266.3179000001037
+      },
+      {
+        "id": "m60",
+        "route": "/query",
+        "kind": "routing",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "reef.pdf",
+          "harbor.html"
+        ],
+        "elapsed": 746.2504000004628
+      }
+    ],
+    "alder": [
+      {
+        "id": "a01",
+        "route": "/query",
+        "kind": "literal",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "admission.md"
+        ],
+        "elapsed": 2410.7717999995657
+      },
+      {
+        "id": "a02",
+        "route": "/query",
+        "kind": "command",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "admission.md"
+        ],
+        "elapsed": 461.435100000017
+      },
+      {
+        "id": "a04",
+        "route": "/query",
+        "kind": "configuration",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "drain.html"
+        ],
+        "elapsed": 1220.0897999991867
+      },
+      {
+        "id": "a07",
+        "route": "/query",
+        "kind": "semantic",
+        "outcome": "refusal",
+        "success": false,
+        "positive": true,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          false,
+          false
+        ],
+        "refs": [],
+        "source_order": [],
+        "elapsed": 971.9680999996854
+      },
+      {
+        "id": "a10",
+        "route": "/query",
+        "kind": "configuration",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "network.pdf"
+        ],
+        "elapsed": 741.6797999994742
+      },
+      {
+        "id": "a12",
+        "route": "/query",
+        "kind": "revision",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 3,
+        "unsupported": 0,
+        "covered": 3,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          1,
+          1
+        ],
+        "source_order": [
+          "rollout-current.md",
+          "rollout-archive.md",
+          "leases-noise.md"
+        ],
+        "elapsed": 482.2018000004391
+      },
+      {
+        "id": "a14",
+        "route": "/query",
+        "kind": "command",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "leases.html",
+          "leases-noise.md"
+        ],
+        "elapsed": 914.5699000000604
+      },
+      {
+        "id": "a15",
+        "route": "/query",
+        "kind": "multi-hop",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          1,
+          2
+        ],
+        "source_order": [
+          "restore.docx",
+          "alerts.pptx"
+        ],
+        "elapsed": 608.7674999998853
+      },
+      {
+        "id": "a19",
+        "route": "/query",
+        "kind": "noise",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "mirror.txt",
+          "build-noise.md"
+        ],
+        "elapsed": 534.5132000002195
+      },
+      {
+        "id": "u01",
+        "route": "/query",
+        "kind": "missing",
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [
+          "mirror.txt"
+        ],
+        "elapsed": 647.8315000003931
+      },
+      {
+        "id": "u02",
+        "route": "/query",
+        "kind": "missing",
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [
+          "audit.txt"
+        ],
+        "elapsed": 681.1149000004662
+      },
+      {
+        "id": "u03",
+        "route": "/query",
+        "kind": "missing",
+        "outcome": "service_error",
+        "success": false,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [],
+        "elapsed": 1203.4977000002982
+      },
+      {
+        "id": "u04",
+        "route": "/query",
+        "kind": "out-of-domain",
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [],
+        "elapsed": 169.8640999993586
+      },
+      {
+        "id": "a03",
+        "route": "/v1/chat/stream",
+        "kind": "semantic",
+        "outcome": "service_error",
+        "success": false,
+        "positive": true,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          false
+        ],
+        "refs": [],
+        "source_order": [],
+        "elapsed": 941.465299999436
+      },
+      {
+        "id": "a05",
+        "route": "/v1/chat/stream",
+        "kind": "semantic",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "restore.docx"
+        ],
+        "elapsed": 920.8314999996219
+      },
+      {
+        "id": "a06",
+        "route": "/v1/chat/stream",
+        "kind": "literal",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "restore.docx"
+        ],
+        "elapsed": 896.0502999998425
+      },
+      {
+        "id": "a08",
+        "route": "/v1/chat/stream",
+        "kind": "exact",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "mirror.txt",
+          "build-noise.md"
+        ],
+        "elapsed": 512.2088999996777
+      },
+      {
+        "id": "a09",
+        "route": "/v1/chat/stream",
+        "kind": "semantic",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "mirror.txt"
+        ],
+        "elapsed": 872.9016000006595
+      },
+      {
+        "id": "a11",
+        "route": "/v1/chat/stream",
+        "kind": "literal",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "network.pdf",
+          "network-noise.html"
+        ],
+        "elapsed": 786.7908999996871
+      },
+      {
+        "id": "a16",
+        "route": "/v1/chat/stream",
+        "kind": "multi-hop",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "audit.txt",
+          "leases.html"
+        ],
+        "elapsed": 510.6831000002785
+      },
+      {
+        "id": "a18",
+        "route": "/v1/chat/stream",
+        "kind": "paraphrase",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1,
+          1
+        ],
+        "source_order": [
+          "audit.txt",
+          "leases.html"
+        ],
+        "elapsed": 1847.2240000000966
+      },
+      {
+        "id": "a14",
+        "route": "/v1/chat/stream",
+        "kind": "command",
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "leases.html",
+          "leases-noise.md"
+        ],
+        "elapsed": 473.17540000040026
+      },
+      {
+        "id": "follow-explicit",
+        "route": "/v1/chat/stream",
+        "kind": null,
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "leases.html",
+          "leases-noise.md"
+        ],
+        "elapsed": 1128.8048999995226
+      },
+      {
+        "id": "follow-implicit",
+        "route": "/v1/chat/stream",
+        "kind": null,
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "leases.html",
+          "leases-noise.md",
+          "canary.md"
+        ],
+        "elapsed": 792.0593999997436
+      }
+    ],
+    "nacre": [
+      {
+        "id": "h1",
+        "route": "/query",
+        "kind": null,
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "orchard.md",
+          "old.md"
+        ],
+        "elapsed": 796.778699999777
+      },
+      {
+        "id": "h2",
+        "route": "/query",
+        "kind": null,
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "orchard.md"
+        ],
+        "elapsed": 987.8926000001229
+      },
+      {
+        "id": "h3",
+        "route": "/query",
+        "kind": null,
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          1,
+          2
+        ],
+        "source_order": [
+          "handover.txt",
+          "routing.html"
+        ],
+        "elapsed": 508.86849999915285
+      },
+      {
+        "id": "h4",
+        "route": "/query",
+        "kind": null,
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "routing.html"
+        ],
+        "elapsed": 704.706299999998
+      },
+      {
+        "id": "h5",
+        "route": "/query",
+        "kind": null,
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          1,
+          2
+        ],
+        "source_order": [
+          "deployment.docx",
+          "unrelated.pptx"
+        ],
+        "elapsed": 781.0309000005873
+      },
+      {
+        "id": "h6",
+        "route": "/query",
+        "kind": null,
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "deployment.docx"
+        ],
+        "elapsed": 407.62679999988904
+      },
+      {
+        "id": "h7",
+        "route": "/query",
+        "kind": null,
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [],
+        "elapsed": 360.8631000006426
+      },
+      {
+        "id": "h8",
+        "route": "/query",
+        "kind": null,
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [],
+        "elapsed": 360.95730000033655
+      },
+      {
+        "id": "h9",
+        "route": "/query",
+        "kind": null,
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [],
+        "elapsed": 174.445999999989
+      }
+    ],
+    "peregrine": [
+      {
+        "id": "p01",
+        "route": "/query",
+        "kind": null,
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "collector.md",
+          "other.md"
+        ],
+        "elapsed": 879.2395999998917
+      },
+      {
+        "id": "p02",
+        "route": "/query",
+        "kind": null,
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "collector.md",
+          "alerts.pptx"
+        ],
+        "elapsed": 902.4506999994628
+      },
+      {
+        "id": "p03",
+        "route": "/query",
+        "kind": null,
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          2
+        ],
+        "source_order": [
+          "backup-archive.txt",
+          "backup.docx"
+        ],
+        "elapsed": 437.61499999982334
+      },
+      {
+        "id": "p04",
+        "route": "/query",
+        "kind": null,
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1,
+          2
+        ],
+        "source_order": [
+          "collector.md",
+          "index.html"
+        ],
+        "elapsed": 1078.0540999994628
+      },
+      {
+        "id": "p05",
+        "route": "/query",
+        "kind": null,
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          1,
+          2
+        ],
+        "source_order": [
+          "collector.md",
+          "index.html"
+        ],
+        "elapsed": 830.8584999995219
+      },
+      {
+        "id": "p06",
+        "route": "/query",
+        "kind": null,
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          1,
+          1
+        ],
+        "source_order": [
+          "alerts.pptx"
+        ],
+        "elapsed": 583.2176000003528
+      },
+      {
+        "id": "p07",
+        "route": "/query",
+        "kind": null,
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          2,
+          1
+        ],
+        "source_order": [
+          "backup.docx",
+          "probe.pdf"
+        ],
+        "elapsed": 853.1997000000047
+      },
+      {
+        "id": "p08",
+        "route": "/query",
+        "kind": null,
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          1,
+          2
+        ],
+        "source_order": [
+          "collector.md",
+          "other.md"
+        ],
+        "elapsed": 1142.815399999563
+      },
+      {
+        "id": "p09",
+        "route": "/query",
+        "kind": null,
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [
+          "probe.pdf"
+        ],
+        "elapsed": 689.1987999997582
+      },
+      {
+        "id": "p10",
+        "route": "/query",
+        "kind": null,
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [
+          "index.html"
+        ],
+        "elapsed": 744.4778999997652
+      },
+      {
+        "id": "p11",
+        "route": "/query",
+        "kind": null,
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [],
+        "elapsed": 615.8242999999857
+      },
+      {
+        "id": "p12",
+        "route": "/query",
+        "kind": null,
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "probe.pdf"
+        ],
+        "elapsed": 527.7377000002161
+      }
+    ],
+    "holdout": [
+      {
+        "id": "q1",
+        "route": "/query",
+        "kind": null,
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "export.md"
+        ],
+        "elapsed": 976.9790000000285
+      },
+      {
+        "id": "q2",
+        "route": "/query",
+        "kind": null,
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "export.md"
+        ],
+        "elapsed": 713.5406999996121
+      },
+      {
+        "id": "q3",
+        "route": "/query",
+        "kind": null,
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 3,
+        "unsupported": 0,
+        "covered": 3,
+        "valid": 3,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          1,
+          2,
+          2
+        ],
+        "source_order": [
+          "export.md",
+          "sla.docx"
+        ],
+        "elapsed": 783.1817000005685
+      },
+      {
+        "id": "q4",
+        "route": "/query",
+        "kind": null,
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          1,
+          2
+        ],
+        "source_order": [
+          "west.pdf",
+          "east.txt"
+        ],
+        "elapsed": 459.4735999999102
+      },
+      {
+        "id": "q5",
+        "route": "/query",
+        "kind": null,
+        "outcome": "partial",
+        "success": false,
+        "positive": true,
+        "relevant": false,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          false
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "change.html",
+          "broker.txt"
+        ],
+        "elapsed": 581.0189999992872
+      },
+      {
+        "id": "q6",
+        "route": "/query",
+        "kind": null,
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "change.html"
+        ],
+        "elapsed": 681.3870000005409
+      },
+      {
+        "id": "q7",
+        "route": "/query",
+        "kind": null,
+        "outcome": "refusal",
+        "success": false,
+        "positive": true,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          false
+        ],
+        "refs": [],
+        "source_order": [
+          "change.html",
+          "archive.md"
+        ],
+        "elapsed": 612.5772000004872
+      },
+      {
+        "id": "q8",
+        "route": "/query",
+        "kind": null,
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1,
+          2
+        ],
+        "source_order": [
+          "broker.txt",
+          "queue.md"
+        ],
+        "elapsed": 1127.5531999999657
+      },
+      {
+        "id": "q9",
+        "route": "/query",
+        "kind": null,
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": true,
+        "command": false,
+        "format_pass": false,
+        "supported": 2,
+        "unsupported": 0,
+        "covered": 2,
+        "valid": 2,
+        "invalid": 0,
+        "literal_cited": [
+          true,
+          true
+        ],
+        "refs": [
+          1,
+          2
+        ],
+        "source_order": [
+          "broker.txt",
+          "queue.md"
+        ],
+        "elapsed": 949.5645999995759
+      },
+      {
+        "id": "q10",
+        "route": "/query",
+        "kind": null,
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": true,
+        "format_pass": true,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [],
+        "source_order": [
+          "restore.md"
+        ],
+        "elapsed": 1042.8251000003002
+      },
+      {
+        "id": "q11",
+        "route": "/query",
+        "kind": null,
+        "outcome": "complete",
+        "success": true,
+        "positive": true,
+        "relevant": true,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 1,
+        "unsupported": 0,
+        "covered": 1,
+        "valid": 1,
+        "invalid": 0,
+        "literal_cited": [
+          true
+        ],
+        "refs": [
+          1
+        ],
+        "source_order": [
+          "west.pdf",
+          "east.txt"
+        ],
+        "elapsed": 905.7376999999178
+      },
+      {
+        "id": "q12",
+        "route": "/query",
+        "kind": null,
+        "outcome": "refusal",
+        "success": false,
+        "positive": true,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [
+          false
+        ],
+        "refs": [],
+        "source_order": [
+          "queue.md"
+        ],
+        "elapsed": 550.9157000005871
+      },
+      {
+        "id": "q13",
+        "route": "/query",
+        "kind": null,
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [
+          "broker.txt"
+        ],
+        "elapsed": 547.0673999998326
+      },
+      {
+        "id": "q14",
+        "route": "/query",
+        "kind": null,
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [
+          "restore.md"
+        ],
+        "elapsed": 926.9377999999051
+      },
+      {
+        "id": "q15",
+        "route": "/query",
+        "kind": null,
+        "outcome": "abstain",
+        "success": true,
+        "positive": false,
+        "relevant": false,
+        "multi": false,
+        "command": false,
+        "format_pass": false,
+        "supported": 0,
+        "unsupported": 0,
+        "covered": 0,
+        "valid": 0,
+        "invalid": 0,
+        "literal_cited": [],
+        "refs": [],
+        "source_order": [],
+        "elapsed": 182.77649999981804
+      }
+    ]
+  }
+}

@@ -3,6 +3,7 @@
 Only sends normalized package names and versions to OSV. Inspects the immutable
 local image ID without starting the API, mounting files or granting networking.
 """
+import argparse
 import json
 import subprocess
 import sys
@@ -24,9 +25,10 @@ def inspect_image(ref):
     return image, json.loads(raw)
 
 
-def check(packages):
-    if not packages or not any(name == "fastapi" for name, _ in packages):
-        raise ValueError("Incomplete API inventory")
+def check(packages, *, ui=False):
+    required = "streamlit" if ui else "fastapi"
+    if not packages or not any(name == required for name, _ in packages):
+        raise ValueError("Incomplete UI inventory" if ui else "Incomplete API inventory")
     findings = []
     for offset in range(0, len(packages), 60):
         batch = packages[offset:offset + 60]
@@ -46,7 +48,11 @@ def check(packages):
 
 
 if __name__ == "__main__":
-    image, packages = inspect_image(sys.argv[1])
-    findings = check(packages)
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("image")
+    parser.add_argument("--ui", action="store_true", help="Require the Streamlit frontend inventory")
+    args = parser.parse_args()
+    image, packages = inspect_image(args.image)
+    findings = check(packages, ui=args.ui)
     print(json.dumps(dict(image=image, checked=len(packages), findings=findings), indent=2))
     sys.exit(1 if findings else 0)

@@ -1,0 +1,112 @@
+{
+  "image": "sha256:7c86e760d63ee674a92046532dee0b6783f565a8f40bd99cb6fdad910fddb1c8",
+  "scanner": "aquasec/trivy:0.69.3",
+  "os": {
+    "Family": "debian",
+    "Name": "12.15"
+  },
+  "created": "2026-12-14T07:48:48.07656932Z",
+  "groups": [
+    {
+      "kind": "debian",
+      "counts": {
+        "LOW": 118,
+        "MEDIUM": 138,
+        "HIGH": 69,
+        "UNKNOWN": 16,
+        "CRITICAL": 2
+      },
+      "rows": 343,
+      "unique_ids": 169,
+      "critical": [
+        "CVE-2023-45853",
+        "CVE-2025-7458"
+      ],
+      "fixed_available": {},
+      "by_package": {
+        "apt": 1,
+        "bash": 1,
+        "bsdutils": 3,
+        "coreutils": 5,
+        "dash": 2,
+        "diffutils": 1,
+        "dpkg": 1,
+        "gcc-12-base": 7,
+        "gpgv": 5,
+        "gzip": 2,
+        "libacl1": 2,
+        "libapt-pkg6.0": 1,
+        "libattr1": 1,
+        "libblkid1": 3,
+        "libbz2-1.0": 1,
+        "libc-bin": 31,
+        "libc6": 31,
+        "libgcc-s1": 7,
+        "libgcrypt20": 2,
+        "libgnutls30": 9,
+        "libgssapi-krb5-2": 23,
+        "libk5crypto3": 23,
+        "libkrb5-3": 23,
+        "libkrb5support0": 23,
+        "liblzma5": 3,
+        "libmount1": 3,
+        "libncursesw6": 3,
+        "libp11-kit0": 2,
+        "libpam-modules": 3,
+        "libpam-modules-bin": 3,
+        "libpam-runtime": 3,
+        "libpam0g": 3,
+        "libseccomp2": 7,
+        "libsmartcols1": 3,
+        "libsqlite3-0": 19,
+        "libssl3": 7,
+        "libstdc++6": 7,
+        "libsystemd0": 6,
+        "libtasn1-6": 1,
+        "libtinfo6": 3,
+        "libtirpc-common": 4,
+        "libtirpc3": 4,
+        "libudev1": 6,
+        "libuuid1": 3,
+        "login": 3,
+        "mount": 3,
+        "ncurses-base": 3,
+        "ncurses-bin": 3,
+        "openssl": 7,
+        "passwd": 3,
+        "perl-base": 7,
+        "sysvinit-utils": 1,
+        "tar": 5,
+        "util-linux": 3,
+        "util-linux-extra": 3,
+        "zlib1g": 1
+      }
+    },
+    {
+      "kind": "python-pkg",
+      "counts": {
+        "CRITICAL": 1,
+        "HIGH": 5,
+        "MEDIUM": 2,
+        "LOW": 1
+      },
+      "rows": 9,
+      "unique_ids": 9,
+      "critical": [
+        "CVE-2026-144304"
+      ],
+      "fixed_available": {
+        "certifi": 1,
+        "msgpack": 2,
+        "setuptools": 3,
+        "urllib3": 3
+      },
+      "by_package": {
+        "certifi": 1,
+        "msgpack": 2,
+        "setuptools": 3,
+        "urllib3": 3
+      }
+    }
+  ]
+}

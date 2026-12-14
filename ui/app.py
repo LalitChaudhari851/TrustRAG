@@ -5,10 +5,9 @@ import json
 import time
 import uuid
 import html
-from datetime import datetime, timezone
+from urllib.parse import urlsplit
 import requests
 import streamlit as st
-import logfire
 from dotenv import load_dotenv
 
 if hasattr(sys.stdout, "reconfigure"):
@@ -19,17 +18,6 @@ if hasattr(sys.stderr, "reconfigure"):
 # Load environment variables
 env_path = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".env"))
 load_dotenv(dotenv_path=env_path)
-
-# Initialize Logfire from real configuration
-logfire_token = os.getenv("LOGFIRE_TOKEN", "").strip()
-if logfire_token:
-    try:
-        logfire.configure(token=logfire_token)
-        LOGFIRE_STATUS = "Tracing enabled (token set)"
-    except Exception as e:
-        LOGFIRE_STATUS = f"Standby ({e})"
-else:
-    LOGFIRE_STATUS = None
 
 # Page config
 st.set_page_config(
@@ -56,7 +44,13 @@ st.markdown(
 
 AI_AVATAR = "🛡️"
 USER_AVATAR = "👤"
-BASE_URL = os.getenv("BACKEND_URL", "http://localhost:8000")
+BASE_URL = os.getenv("BACKEND_URL", "http://localhost:8000").rstrip("/")
+backend = urlsplit(BASE_URL)
+if (backend.scheme not in {"http", "https"} or not backend.hostname or
+        backend.username is not None or backend.password is not None or backend.query or backend.fragment or
+        (backend.scheme == "http" and backend.hostname not in {"localhost", "127.0.0.1", "::1"})):
+    st.error("Configure an HTTPS backend or use a loopback address for local access.")
+    st.stop()
 
 # ---------------------------------------------------------------------------
 # Snippet truncation helper (Point 2)
@@ -107,8 +101,10 @@ def record_feedback(message_id: str, rating: str, comment: str = ""):
             f"{BASE_URL}/v1/feedback",
             headers=api_headers(),
             json={"message_id": message_id, "rating": rating, "comment": comment},
-            timeout=5,
+            timeout=5, allow_redirects=False,
         )
+        if res.status_code != 200:
+            raise requests.RequestException("Unexpected feedback status")
         res.raise_for_status()
     except requests.RequestException:
         st.error("Feedback could not be saved.")
@@ -118,7 +114,7 @@ def record_feedback(message_id: str, rating: str, comment: str = ""):
 def fetch_server_config() -> dict:
     """Fetch live server config from backend for runtime transparency."""
     try:
-        resp = requests.get(f"{BASE_URL}/config", headers=api_headers(), timeout=2)
+        resp = requests.get(f"{BASE_URL}/config", headers=api_headers(), timeout=2, allow_redirects=False)
         if resp.status_code == 200:
             return resp.json()
     except Exception:
@@ -203,12 +199,6 @@ with st.sidebar:
     st.caption("Grounded answers with sources.")
     st.markdown("---")
 
-    # Logfire badge (Point 7)
-    if LOGFIRE_STATUS == "Tracing enabled (token set)":
-        st.success(f"Logfire: {LOGFIRE_STATUS}")
-    elif LOGFIRE_STATUS:
-        st.warning(f"Logfire: {LOGFIRE_STATUS}")
-
     # Session info (Point 6) – moved here; no full Developer details in sidebar
     with st.expander("📋 Session info", expanded=False):
         st.code(st.session_state.session_id, language="text")
@@ -216,21 +206,23 @@ with st.sidebar:
 
     # Clear History & Memory with confirm → DELETE /v1/threads (Point 8)
     if not st.session_state.confirm_clear:
-        if st.button("🗑️ Clear History & Memory", use_container_width=True, type="secondary"):
+        if st.button("🗑️ Clear History & Memory", width="stretch", type="secondary"):
             st.session_state.confirm_clear = True
             st.rerun()
     else:
         st.warning("⚠️ Clear conversation history and reset memory?")
         col_confirm, col_cancel = st.columns(2)
         with col_confirm:
-            if st.button("Yes, Clear", type="primary", use_container_width=True):
+            if st.button("Yes, Clear", type="primary", width="stretch"):
                 # Call DELETE /v1/threads/{id} to remove server-side state
                 try:
                     deleted = requests.delete(
                         f"{BASE_URL}/v1/threads/{st.session_state.session_id}",
                         headers=api_headers(),
-                        timeout=5,
+                        timeout=5, allow_redirects=False,
                     )
+                    if 300 <= deleted.status_code < 400:
+                        raise requests.RequestException("Unexpected redirect")
                     if deleted.status_code != 404:
                         deleted.raise_for_status()
                 except requests.RequestException:
@@ -242,7 +234,7 @@ with st.sidebar:
                 st.session_state.confirm_clear = False
                 st.rerun()
         with col_cancel:
-            if st.button("Cancel", type="secondary", use_container_width=True):
+            if st.button("Cancel", type="secondary", width="stretch"):
                 st.session_state.confirm_clear = False
                 st.rerun()
 
@@ -274,7 +266,7 @@ if len(st.session_state.messages) == 0:
     cols = st.columns(2)
     for idx, ex in enumerate(EXAMPLE_QUESTIONS):
         with cols[idx % 2]:
-            if st.button(ex, key=f"ex_{idx}", use_container_width=True):
+            if st.button(ex, key=f"ex_{idx}", width="stretch"):
                 selected_example = ex
 
 # ---------------------------------------------------------------------------
@@ -447,7 +439,8 @@ if user_query:
                 "thread_id": st.session_state.session_id,
             }
             stream_headers = api_headers()
-            res = requests.post(stream_url, json=stream_payload, headers=stream_headers, stream=True, timeout=90)
+            res = requests.post(stream_url, json=stream_payload, headers=stream_headers,
+                                stream=True, timeout=90, allow_redirects=False)
 
             if res.status_code == 200 and "text/event-stream" in res.headers.get(
                 "content-type", ""
@@ -465,8 +458,13 @@ if user_query:
                             data_raw = line.split(":", 1)[1].strip()
                             try:
                                 data = json.loads(data_raw)
-                            except Exception:
-                                data = {}
+                            except ValueError:
+                                raise requests.RequestException("Invalid stream payload") from None
+                            if current_event == "sources":
+                                if not isinstance(data, list) or not all(isinstance(d, dict) for d in data):
+                                    raise requests.RequestException("Invalid source data")
+                            elif not isinstance(data, dict):
+                                raise requests.RequestException("Invalid stream event")
 
                             if current_event == "status":
                                 stage = data.get("stage", "")
@@ -491,6 +489,8 @@ if user_query:
 
                             elif current_event == "token":
                                 delta = data.get("delta", "")
+                                if not isinstance(delta, str):
+                                    raise requests.RequestException("Invalid stream token")
                                 if delta and not meta["first_token_seen"]:
                                     meta["first_token_seen"] = True
                                     meta["ttft_ms"] = int(
@@ -500,6 +500,8 @@ if user_query:
                                 yield delta
 
                             elif current_event == "done":
+                                if not meta["answer_text"].strip() or not data.get("message_id"):
+                                    raise requests.RequestException("Incomplete answer")
                                 meta["stream_finished"] = True
                                 meta["message_id"] = data.get(
                                     "message_id", meta["message_id"]
@@ -514,6 +516,9 @@ if user_query:
                                     meta["ttft_ms"] = data["time_to_first_token_ms"]
                                 if data.get("status") == "blocked_by_guardrails":
                                     meta["state_type"] = "blocked"
+                                elif data.get("outcome") == "insufficient_evidence":
+                                    meta["state_type"] = "no_context"
+                                return
 
                             elif current_event == "error":
                                 meta["stream_finished"] = True
@@ -528,6 +533,7 @@ if user_query:
                                 else:
                                     meta["state_type"] = "error"
                                 meta["answer_text"] = err_msg
+                                return
 
                 st.write_stream(token_stream())
 
@@ -551,11 +557,15 @@ if user_query:
                 status_box.update(label="⚡ Processing...", state="running")
                 query_url = f"{BASE_URL}/query"
                 q_payload = {"q": user_query, "thread_id": st.session_state.session_id}
-                res = requests.post(query_url, json=q_payload, headers=api_headers(), timeout=90)
+                res = requests.post(query_url, json=q_payload, headers=api_headers(), timeout=90, allow_redirects=False)
                 res.raise_for_status()
+                if res.status_code != 200:
+                    raise requests.RequestException("Unexpected query status")
                 data = res.json()
 
-                meta["answer_text"] = data.get("answer", "No response generated.")
+                if not isinstance(data.get("answer"), str) or not data["answer"].strip():
+                    raise ValueError("Missing answer")
+                meta["answer_text"] = data["answer"]
                 meta["sources"] = data.get("sources", [])
                 meta["invalid_citation_numbers"] = data.get("invalid_citation_numbers", [])
                 thought_process = data.get("thought_process", [])
@@ -568,7 +578,7 @@ if user_query:
                 status_str = str(data.get("status", "")).lower()
                 if "guardrail" in status_str or "blocked" in status_str:
                     meta["state_type"] = "blocked"
-                elif "not found" in meta["answer_text"].lower() or "insufficient" in status_str:
+                elif data.get("outcome") == "insufficient_evidence" or "insufficient" in status_str:
                     meta["state_type"] = "no_context"
                 elif "rate limit" in meta["answer_text"].lower() or "demand" in meta["answer_text"].lower():
                     meta["state_type"] = "rate_limited"
@@ -576,10 +586,10 @@ if user_query:
                 st.markdown(meta["answer_text"])
             except Exception as e:
                 meta["state_type"] = "rate_limited" if "429" in str(e) else "error"
-                meta["answer_text"] = f"Unable to reach reasoning backend: {e}"
+                meta["answer_text"] = "The backend did not return a usable response."
                 st.error(meta["answer_text"])
 
-        failed = meta["state_type"] == "error"
+        failed = meta["state_type"] in {"error", "rate_limited"}
         status_box.update(label="Request failed" if failed else "Processing complete", state="error" if failed else "complete", expanded=False)
 
         st.session_state.messages.append({

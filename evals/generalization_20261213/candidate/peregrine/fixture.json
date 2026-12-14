@@ -1,0 +1,26 @@
+{
+  "docs": {
+    "collector.md": "In Peregrine Kubernetes, the event collector flushes a batch after 17 seconds. Failed batches go into the ochre spool. To inspect the spool, use peregrine spool inspect --lane east.",
+    "index.html": "The Peregrine spool index assigns the ochre spool to Team Anise. Its retention period is 41 hours. The blue spool belongs to Team Iris.",
+    "backup.docx": "The approved Peregrine backup standard B8 supersedes B3. B8 requires two witnesses before restore. The backup verification record is kept in the umber ledger.",
+    "backup-archive.txt": "The retired Peregrine backup standard B3 required four witnesses before restore. This archived revision applies only to historical investigations.",
+    "alerts.pptx": "In Peregrine, alert P-81 denotes a full event spool. The escalation guide sends P-81 to the Rowan desk. Acknowledge this alert with the phrase cedar six.",
+    "probe.pdf": "The Peregrine probe controller runs a heartbeat every 29 seconds. Its liveness endpoint is /ready/quill. Probe logs are sent to the silver ledger.",
+    "other.md": "In the unrelated Sylvan system, event collectors flush a batch after 71 seconds and failed batches enter the olive spool. Sylvan probes use /ready/ink."
+  },
+  "cases": [
+    {"id":"p01","query":"How long can a Peregrine event batch wait before the collector flushes it?","gold":["collector.md"],"facts":["17 seconds"]},
+    {"id":"p02","query":"Return only the exact command to inspect the Peregrine event spool.","gold":["collector.md"],"facts":["peregrine spool inspect --lane east"]},
+    {"id":"p03","query":"Under the current Peregrine backup standard, how many witnesses must sign off before restore?","gold":["backup.docx"],"facts":["two witnesses"]},
+    {"id":"p04","query":"Which team owns the destination used for failed Peregrine collector batches?","gold":["collector.md","index.html"],"facts":["Team Anise"]},
+    {"id":"p05","query":"Where are failed Peregrine collector batches placed, and for how long is that destination retained?","gold":["collector.md","index.html"],"facts":["ochre spool","41 hours"]},
+    {"id":"p06","query":"Which desk handles a Peregrine full-spool alert and what phrase acknowledges it?","gold":["alerts.pptx"],"facts":["Rowan desk","cedar six"]},
+    {"id":"p07","query":"Give both the Peregrine liveness path and the location of its backup verification record.","gold":["probe.pdf","backup.docx"],"facts":["/ready/quill","umber ledger"]},
+    {"id":"p08","query":"Compare the event batch flush intervals in Peregrine and Sylvan.","gold":["collector.md","other.md"],"facts":["17 seconds","71 seconds"]},
+    {"id":"p09","query":"What port does the Peregrine probe controller listen on?","gold":[],"facts":[]},
+    {"id":"p10","query":"What is the encryption algorithm for the Peregrine spool?","gold":[],"facts":[]},
+    {"id":"p11","query":"Suggest a floral centrepiece for dinner.","gold":[],"facts":[]},
+    {"id":"p12","query":"Which Peregrine ledger receives the heartbeat controller logs?","gold":["probe.pdf"],"facts":["silver ledger"]}
+  ],
+  "live_ids":["p01","p02","p03","p04","p05","p06","p07","p08","p09","p10","p11","p12"]
+}

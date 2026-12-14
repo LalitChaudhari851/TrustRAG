@@ -1,0 +1,35 @@
+[
+  {
+    "run": "stress meridian",
+    "stage": "fixture ingestion before load",
+    "exception": "PermissionError",
+    "winerror": 5,
+    "operation": "os.replace temporary file -> processed_data/ingestion_manifest.json",
+    "client_requests": 0,
+    "retry": "new scratch directory after escalation",
+    "log": "scratch/general-stress.log"
+  },
+  {
+    "run": "stress meridian outside sandbox",
+    "stage": "fixture ingestion before load",
+    "exception": "PermissionError",
+    "winerror": 5,
+    "operation": "os.replace temporary file -> processed_data/ingestion_manifest.json",
+    "client_requests": 0,
+    "retry": "isolated temporary manifest, require identical indexed text",
+    "log": "scratch/general-stress-retry.log"
+  },
+  {
+    "run": "deployment",
+    "stage": "docker build",
+    "exception": "Docker Desktop engine not running",
+    "recovery": "docker desktop start",
+    "details": "deployment-engine-stopped.json"
+  },
+  {
+    "run": "scan_image",
+    "stage": "Python interpreter shutdown after emitting image ranking",
+    "exception": "QdrantClient.__del__ ImportError: sys.meta_path is None",
+    "impact": "ranking output available, reviewed for parity"
+  }
+]

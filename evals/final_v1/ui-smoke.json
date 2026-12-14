@@ -1,0 +1,13 @@
+{
+  "image": "sha256:a3920c16449188f5ec82fbc7b92836d2161b65c8d6e576d7d222212003fa15b5",
+  "health": "healthy",
+  "states": {
+    "normal": "normal",
+    "interrupted": "error",
+    "invalid": "error",
+    "rate_limited": "rate_limited"
+  },
+  "identity_reset": true,
+  "redirects": false,
+  "uid": 10002
+}

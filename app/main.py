@@ -7,6 +7,7 @@ import os
 from sqlite3 import OperationalError as SQLiteUnavailable
 from psycopg import OperationalError as PostgresUnavailable
 from fastapi.responses import JSONResponse
+from fastapi.exceptions import RequestValidationError
 import sys
 from dotenv import load_dotenv
 
@@ -31,13 +32,13 @@ from app.models.api_schemas import ChatStreamRequest
 from app.guardrails import initialize_rails, guard
 from app.services.retrieval.embedding import _init as init_embeddings
 from app.agents.persistence import get_checkpointer, close_checkpointer
-from app.models.feedback_db import init_feedback_db
+from app.models.feedback_db import get_connection, init_feedback_db
 from app.api.ratelimit import limiter
 
 from pydantic import Field
 from fastapi import Header, HTTPException
 from typing import Optional
-from contextlib import asynccontextmanager
+from contextlib import asynccontextmanager, closing
 
 
 def check_models_availability():
@@ -45,17 +46,17 @@ def check_models_availability():
     available = []
     try:
         from groq import Groq
-        client = Groq(api_key=settings.GROQ_API_KEY)
-        available = [m.id for m in client.models.list().data]
+        with Groq(api_key=settings.GROQ_API_KEY, timeout=5, max_retries=0) as client:
+            available = [m.id for m in client.models.list().data]
         if settings.GROQ_MODEL not in available:
-            msg = f"Configured GROQ_MODEL '{settings.GROQ_MODEL}' is not available on Groq account! Available: {sorted(available)}"
+            msg = "Configured generation model unavailable."
             logfire.warning(f"⚠️ {msg}")
             warnings.append(msg)
         if settings.GUARDRAIL_MODEL not in available:
-            msg = f"Configured GUARDRAIL_MODEL '{settings.GUARDRAIL_MODEL}' is not available on Groq account! Available: {sorted(available)}"
+            msg = "Configured guard model unavailable."
             logfire.warning(f"⚠️ {msg}")
             warnings.append(msg)
-    except Exception as e:
+    except Exception:
         msg = "Could not query the model catalog at startup."
         logfire.warning(f"⚠️ {msg}")
         warnings.append(msg)
@@ -84,19 +85,28 @@ async def lifespan(app: FastAPI):
         raise RuntimeError("AUTH_MODE must be none or apikey.")
     if settings.AUTH_MODE == "apikey" and not settings.API_KEYS:
         raise RuntimeError("AUTH_MODE=apikey requires a nonempty API_KEYS allowlist.")
+    if "*" in settings.CORS_ORIGINS:
+        raise RuntimeError("Configure explicit CORS origins or disable cross-origin requests.")
     app.state.model_check = check_models_availability()
     if active_guard_mode in {"nemo", "combined"}:
         initialize_rails()
     init_embeddings()
-    get_checkpointer()
-    init_feedback_db()
-    yield
-    # Shutdown: Cleanly close persistent connection pools
-    close_checkpointer()
+    try:
+        get_checkpointer()
+        init_feedback_db()
+        yield
+    finally:
+        close_checkpointer()
 
 
 # Initialize FastAPI with Lifespan
 app = FastAPI(title="TrustRAG Enterprise API", lifespan=lifespan)
+
+
+@app.exception_handler(RequestValidationError)
+async def invalid_request(request, exc):
+    # Pydantic's default errors can include raw prompts and request bodies.
+    return JSONResponse(status_code=422, content={"detail": "Invalid request. Check field types and lengths."})
 
 
 @app.exception_handler(SQLiteUnavailable)
@@ -114,8 +124,9 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=settings.CORS_ORIGINS,
     allow_credentials=True,
-    allow_methods=["*"],
-    allow_headers=["*"],
+    allow_methods=["GET", "POST", "DELETE"],
+    allow_headers=["Content-Type", "X-API-Key", "X-Request-ID", "X-User-ID",
+                   "X-Eval-Trace", "X-Reranker-Margin", "X-Reranker-Min-Score", "X-Candidate-Limit"],
 )
 
 
@@ -125,8 +136,11 @@ async def add_request_id_and_logging(request: Request, call_next):
         request_id = str(uuid.UUID(request.headers.get("x-request-id", "")))
     except ValueError:
         request_id = str(uuid.uuid4())
+    request.state.request_id = request_id
     response = await call_next(request)
     response.headers["X-Request-ID"] = request_id
+    response.headers.setdefault("Cache-Control", "no-store")
+    response.headers["X-Content-Type-Options"] = "nosniff"
     return response
 
 
@@ -149,12 +163,12 @@ class QueryRequest(ChatStreamRequest):
     
 @app.get("/")
 def home():
-    return {"message": "Enterprise LangGraph RAG API is live."}
+    return {"message": "TrustRAG API is live."}
 
 
 @app.get("/ready")
 def ready():
-    """Check that the configured index exists and matches the running embedding backend."""
+    """Check local prerequisites without making a billable inference request."""
     from app.services.retrieval.qdrant_service import client
     from app.services.retrieval.embedding import get_embedding_dim
     try:
@@ -163,8 +177,15 @@ def ready():
         dense = vectors.get("dense") if isinstance(vectors, dict) else vectors
         if not collection.points_count or not dense or dense.size != get_embedding_dim():
             raise ValueError("Index and embedding configuration mismatch.")
+        if settings.HYBRID_SEARCH and "sparse" not in (collection.config.params.sparse_vectors or {}):
+            raise ValueError("Hybrid search requires a sparse index.")
     except Exception as exc:
         raise HTTPException(503, "Knowledge index unavailable or incompatible.") from exc
+    try:
+        with closing(get_connection()) as conn:
+            conn.execute("SELECT 1 FROM threads LIMIT 1").fetchone()
+    except Exception:
+        raise HTTPException(503, "Conversation storage unavailable.") from None
     return {"status": "ready"}
 
 
@@ -194,6 +215,8 @@ def get_graph_image(request: Request, response: Response):
     Returns the Mermaid image of the agent's workflow.
     """
     get_current_user(request, response)
+    if not settings.ENABLE_GRAPH_PREVIEW:
+        raise HTTPException(404, "Graph preview disabled.")
     from app.agents.graph import rag_agent
     try:
         png_bytes = rag_agent.get_graph().draw_mermaid_png()

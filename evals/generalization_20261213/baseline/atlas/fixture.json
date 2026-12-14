@@ -1,0 +1,807 @@
+{
+  "docs": {
+    "praxis.txt": "Approved Praxis voucher issuance settings, revision R8. The current lane limit is 27 lanes.\n\n## Praxis Planning\nChanges require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\n## Praxis Change control\nDo not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\n## Praxis Validation\nRetain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nFor Praxis voucher issuance, the consistency field is the voucher hash.\n\n## Praxis Routing\nProduction and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nEvery Praxis voucher issuance request passes through the Sorbet broker.\n\n## Praxis Metrics\nChanges require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\n## Praxis Continuity\nDo not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\n## Praxis Inspection\nRetain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nTo inspect Praxis regional health run `opsview praxis check --scope region-2 --details`.\n\n## Praxis Scheduling\nProduction and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\n## Praxis Alerting\nChanges require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\n## Praxis Audit\nDo not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\n## Praxis Retention\nRetain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nKeep successful Praxis voucher issuance reports for 42 hours before deletion.",
+    "old-praxis.html": "Obsolete revision of Praxis voucher issuance. The lane limit was 95 lanes. Reports expired after 90 hours. Retired settings.",
+    "registry-137.html": "The Sorbet broker is operated by team Linden. Allow 14 minutes to acknowledge a fault.",
+    "fjord.md": "Approved Fjord archive restoration settings, revision R9. The current session limit is 42 sessions.\n\n## Fjord Planning\nDo not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\n## Fjord Change control\nRetain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\n## Fjord Validation\nProduction and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nFor Fjord archive restoration, the consistency field is the volume serial.\n\n## Fjord Routing\nChanges require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nThe NX-45 vault receives all archive restoration traffic for Fjord.\n\n## Fjord Metrics\nDo not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\n## Fjord Continuity\nRetain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\n## Fjord Inspection\nProduction and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nTo inspect Fjord regional health run `opsview fjord check --scope region-3 --details`.\n\n## Fjord Scheduling\nChanges require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\n## Fjord Alerting\nDo not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\n## Fjord Audit\nRetain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\n## Fjord Retention\nProduction and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nKeep successful Fjord archive restoration reports for 88 hours before deletion.",
+    "old-fjord.html": "Obsolete revision of Fjord archive restoration. The session limit was 95 sessions. Reports expired after 90 hours. Retired settings.",
+    "registry-156.pdf": "Production registry: NX-45 vault. Support owner: Quartz. Incident acknowledgement target: 31 minutes.",
+    "lattice.txt": "Approved Lattice configuration rollout settings, revision R10. The current target limit is 15 targets.\n\n## Lattice Planning\nRetain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\n## Lattice Change control\nProduction and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\n## Lattice Validation\nChanges require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nFor Lattice configuration rollout, the consistency field is the deployment nonce.\n\n## Lattice Routing\nDo not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nLattice uses the Skylark Cove channel for configuration rollout.\n\n## Lattice Metrics\nRetain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\n## Lattice Continuity\nProduction and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\n## Lattice Inspection\nChanges require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nTo inspect Lattice regional health run `opsview lattice check --scope region-4 --details`.\n\n## Lattice Scheduling\nDo not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\n## Lattice Alerting\nRetain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\n## Lattice Audit\nProduction and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\n## Lattice Retention\nChanges require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nKeep successful Lattice configuration rollout reports for 76 hours before deletion.",
+    "old-lattice.html": "Obsolete revision of Lattice configuration rollout. The target limit was 95 targets. Reports expired after 90 hours. Retired settings.",
+    "registry-175.pptx": "Team Sequoia maintains the Skylark Cove channel and acknowledges incidents within 26 minutes.",
+    "silo.md": "Approved Silo inventory streaming settings, revision R11. The current replica limit is 68 replicas.\n\n## Silo Planning\nProduction and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\n## Silo Change control\nChanges require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\n## Silo Validation\nDo not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nFor Silo inventory streaming, the consistency field is the offset pair.\n\n## Silo Routing\nRetain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nProduction dependency for Silo inventory streaming: Ridgeway topic.\n\n## Silo Metrics\nProduction and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\n## Silo Continuity\nChanges require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\n## Silo Inspection\nDo not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nTo inspect Silo regional health run `opsview silo check --scope region-5 --details`.\n\n## Silo Scheduling\nRetain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\n## Silo Alerting\nProduction and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\n## Silo Audit\nChanges require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\n## Silo Retention\nDo not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nKeep successful Silo inventory streaming reports for 21 hours before deletion.",
+    "old-silo.html": "Obsolete revision of Silo inventory streaming. The replica limit was 95 replicas. Reports expired after 90 hours. Retired settings.",
+    "registry-194.docx": "Ridgeway topic operations are assigned to Glacier. The acknowledgement deadline is 18 minutes.",
+    "zephyr.txt": "Approved Zephyr certificate renewal settings, revision R12. The current connection limit is 19 connections.\n\n## Zephyr Planning\nChanges require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\n## Zephyr Change control\nDo not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\n## Zephyr Validation\nRetain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nFor Zephyr certificate renewal, the consistency field is the issuer code.\n\n## Zephyr Routing\nProduction and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nEvery Zephyr certificate renewal request passes through the VT-814 gateway.\n\n## Zephyr Metrics\nChanges require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\n## Zephyr Continuity\nDo not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\n## Zephyr Inspection\nRetain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nTo inspect Zephyr regional health run `opsview zephyr check --scope region-6 --details`.\n\n## Zephyr Scheduling\nProduction and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\n## Zephyr Alerting\nChanges require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\n## Zephyr Audit\nDo not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\n## Zephyr Retention\nRetain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nKeep successful Zephyr certificate renewal reports for 13 hours before deletion.",
+    "old-zephyr.html": "Obsolete revision of Zephyr certificate renewal. The connection limit was 95 connections. Reports expired after 90 hours. Retired settings.",
+    "registry-213.html": "The VT-814 gateway is operated by team Cobalt. Allow 37 minutes to acknowledge a fault.",
+    "granite.md": "Approved Granite build scheduling settings, revision R13. The current container limit is 24 containers.\n\n## Granite Planning\nDo not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\n## Granite Change control\nRetain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\n## Granite Validation\nProduction and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nFor Granite build scheduling, the consistency field is the job signature.\n\n## Granite Routing\nChanges require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nThe Rose Water pool receives all build scheduling traffic for Granite.\n\n## Granite Metrics\nDo not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\n## Granite Continuity\nRetain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\n## Granite Inspection\nProduction and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nTo inspect Granite regional health run `opsview granite check --scope region-7 --details`.\n\n## Granite Scheduling\nChanges require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\n## Granite Alerting\nDo not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\n## Granite Audit\nRetain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\n## Granite Retention\nProduction and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\nKeep successful Granite build scheduling reports for 47 hours before deletion.",
+    "old-granite.html": "Obsolete revision of Granite build scheduling. The container limit was 95 containers. Reports expired after 90 hours. Retired settings.",
+    "registry-232.pdf": "Production registry: Rose Water pool. Support owner: Hearth. Incident acknowledgement target: 16 minutes.",
+    "cosmos.txt": "Approved Cosmos payment reconciliation settings, revision R14. The current writer limit is 35 writers.\n\n## Cosmos Planning\nRetain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\n## Cosmos Change control\nProduction and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\n## Cosmos Validation\nChanges require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nFor Cosmos payment reconciliation, the consistency field is the batch reference.\n\n## Cosmos Routing\nDo not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nCosmos uses the Chimes ledger for payment reconciliation.\n\n## Cosmos Metrics\nRetain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\n## Cosmos Continuity\nProduction and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\n## Cosmos Inspection\nChanges require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nTo inspect Cosmos regional health run `opsview cosmos check --scope region-8 --details`.\n\n## Cosmos Scheduling\nDo not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\n## Cosmos Alerting\nRetain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\n## Cosmos Audit\nProduction and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\n## Cosmos Retention\nChanges require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\nKeep successful Cosmos payment reconciliation reports for 58 hours before deletion.",
+    "old-cosmos.html": "Obsolete revision of Cosmos payment reconciliation. The writer limit was 95 writers. Reports expired after 90 hours. Retired settings.",
+    "registry-251.pptx": "Team Vesper maintains the Chimes ledger and acknowledges incidents within 24 minutes.",
+    "dune.md": "Approved Dune metrics collection settings, revision R15. The current stream limit is 52 streams.\n\n## Dune Planning\nProduction and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\n## Dune Change control\nChanges require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\n## Dune Validation\nDo not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nFor Dune metrics collection, the consistency field is the sensor UUID.\n\n## Dune Routing\nRetain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\nProduction dependency for Dune metrics collection: Copper Rail collector.\n\n## Dune Metrics\nProduction and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\n## Dune Continuity\nChanges require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\n## Dune Inspection\nDo not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nTo inspect Dune regional health run `opsview dune check --scope region-9 --details`.\n\n## Dune Scheduling\nRetain the original identifier during recovery. Compare the last two checkpoints before enabling writes. Document any exceptions in the tenant log.\n\n## Dune Alerting\nProduction and staging use separate credentials. Confirm the region before inspection. Attach the read-only report to the record and close the change.\n\n## Dune Audit\nChanges require two maintainers and a ticket. The reviewer checks capacity across the region. Include incident records in the final review.\n\n## Dune Retention\nDo not run a new operation during maintenance. Use the region dashboard to track active work. Stop requests when a replica loses quorum.\n\nKeep successful Dune metrics collection reports for 61 hours before deletion.",
+    "old-dune.html": "Obsolete revision of Dune metrics collection. The stream limit was 95 streams. Reports expired after 90 hours. Retired settings.",
+    "registry-270.docx": "Copper Rail collector operations are assigned to Iceberg. The acknowledgement deadline is 49 minutes.",
+    "exceptions.txt": "The Inlet audit mirror runs in Dublin. Its active retention exemption is recorded on docket GX-902. The Dune staging collector is isolated from this mirror.",
+    "billing.html": "Exception GX-902 is authorized by Laurel. Review every 72 days. Exception GX-901 is handled by Bluebird.",
+    "deploy.md": "Before activating Wren read replicas, install the Maple Pie adapter. Then set read_ttl=171. Do not change primary timeouts.",
+    "adapter.docx": "Maple Pie adapter compatibility table. Minimum supported runtime version is 6.23. Older runtimes need a separate build.",
+    "store.txt": "The production Orbial event store forwards recovery snapshots to bucket shadow-29. Test environments use shadow-18.",
+    "locations.pdf": "Bucket shadow-29 resides in Oslo. Bucket shadow-18 resides in Vienna. The registry is maintained in Tokyo."
+  },
+  "cases": [
+    {
+      "id": "t01",
+      "type": "revision",
+      "query": "What is the approved lane limit for Praxis voucher issuance today?",
+      "gold": [
+        "praxis.txt"
+      ],
+      "facts": [
+        "27 lanes"
+      ]
+    },
+    {
+      "id": "t02",
+      "type": "sections",
+      "query": "Name the consistency field for Praxis voucher issuance and specify how long successful reports are kept.",
+      "gold": [
+        "praxis.txt"
+      ],
+      "facts": [
+        "voucher hash",
+        "42 hours"
+      ]
+    },
+    {
+      "id": "t03",
+      "type": "indirect",
+      "query": "Who operates the infrastructure used for Praxis voucher issuance and how quickly must they acknowledge faults?",
+      "gold": [
+        "praxis.txt",
+        "registry-137.html"
+      ],
+      "facts": [
+        "Linden",
+        "14 minutes"
+      ]
+    },
+    {
+      "id": "t04",
+      "type": "command",
+      "query": "Return only the command to inspect Praxis regional health.",
+      "gold": [
+        "praxis.txt"
+      ],
+      "facts": [
+        "opsview praxis check --scope region-2 --details"
+      ]
+    },
+    {
+      "id": "t05",
+      "type": "routing",
+      "query": "What broker does Praxis rely on for voucher issuance?",
+      "gold": [
+        "praxis.txt"
+      ],
+      "facts": [
+        "Sorbet"
+      ]
+    },
+    {
+      "id": "t06",
+      "type": "negative",
+      "query": "What is the annual license fee for Praxis voucher issuance?",
+      "gold": [],
+      "facts": []
+    },
+    {
+      "id": "t07",
+      "type": "semantic",
+      "query": "When can I delete a successful Praxis report?",
+      "gold": [
+        "praxis.txt"
+      ],
+      "facts": [
+        "42 hours"
+      ]
+    },
+    {
+      "id": "t08",
+      "type": "revision",
+      "query": "What is the approved session limit for Fjord archive restoration today?",
+      "gold": [
+        "fjord.md"
+      ],
+      "facts": [
+        "42 sessions"
+      ]
+    },
+    {
+      "id": "t09",
+      "type": "sections",
+      "query": "Name the consistency field for Fjord archive restoration and specify how long successful reports are kept.",
+      "gold": [
+        "fjord.md"
+      ],
+      "facts": [
+        "volume serial",
+        "88 hours"
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "indirect",
+      "query": "For the vault behind Fjord archive restoration, which group supports it and what is the incident acknowledgement target?",
+      "gold": [
+        "fjord.md",
+        "registry-156.pdf"
+      ],
+      "facts": [
+        "Quartz",
+        "31 minutes"
+      ]
+    },
+    {
+      "id": "t11",
+      "type": "command",
+      "query": "Return only the command to inspect Fjord regional health.",
+      "gold": [
+        "fjord.md"
+      ],
+      "facts": [
+        "opsview fjord check --scope region-3 --details"
+      ]
+    },
+    {
+      "id": "t12",
+      "type": "routing",
+      "query": "What vault does Fjord rely on for archive restoration?",
+      "gold": [
+        "fjord.md"
+      ],
+      "facts": [
+        "NX-45"
+      ]
+    },
+    {
+      "id": "t13",
+      "type": "negative",
+      "query": "What is the annual license fee for Fjord archive restoration?",
+      "gold": [],
+      "facts": []
+    },
+    {
+      "id": "t14",
+      "type": "semantic",
+      "query": "When can I delete a successful Fjord report?",
+      "gold": [
+        "fjord.md"
+      ],
+      "facts": [
+        "88 hours"
+      ]
+    },
+    {
+      "id": "t15",
+      "type": "compare",
+      "query": "Give both approved limits for Praxis voucher issuance and Fjord archive restoration, with units.",
+      "gold": [
+        "praxis.txt",
+        "fjord.md"
+      ],
+      "facts": [
+        "27 lanes",
+        "42 sessions"
+      ]
+    },
+    {
+      "id": "t16",
+      "type": "revision",
+      "query": "What is the approved target limit for Lattice configuration rollout today?",
+      "gold": [
+        "lattice.txt"
+      ],
+      "facts": [
+        "15 targets"
+      ]
+    },
+    {
+      "id": "t17",
+      "type": "sections",
+      "query": "Name the consistency field for Lattice configuration rollout and specify how long successful reports are kept.",
+      "gold": [
+        "lattice.txt"
+      ],
+      "facts": [
+        "deployment nonce",
+        "76 hours"
+      ]
+    },
+    {
+      "id": "t18",
+      "type": "indirect",
+      "query": "Identify the maintainers of the channel used by Lattice for configuration rollout and give their acknowledgement deadline.",
+      "gold": [
+        "lattice.txt",
+        "registry-175.pptx"
+      ],
+      "facts": [
+        "Sequoia",
+        "26 minutes"
+      ]
+    },
+    {
+      "id": "t19",
+      "type": "command",
+      "query": "Return only the command to inspect Lattice regional health.",
+      "gold": [
+        "lattice.txt"
+      ],
+      "facts": [
+        "opsview lattice check --scope region-4 --details"
+      ]
+    },
+    {
+      "id": "t20",
+      "type": "routing",
+      "query": "What channel does Lattice rely on for configuration rollout?",
+      "gold": [
+        "lattice.txt"
+      ],
+      "facts": [
+        "Skylark Cove"
+      ]
+    },
+    {
+      "id": "t21",
+      "type": "negative",
+      "query": "What is the annual license fee for Lattice configuration rollout?",
+      "gold": [],
+      "facts": []
+    },
+    {
+      "id": "t22",
+      "type": "semantic",
+      "query": "When can I delete a successful Lattice report?",
+      "gold": [
+        "lattice.txt"
+      ],
+      "facts": [
+        "76 hours"
+      ]
+    },
+    {
+      "id": "t23",
+      "type": "revision",
+      "query": "What is the approved replica limit for Silo inventory streaming today?",
+      "gold": [
+        "silo.md"
+      ],
+      "facts": [
+        "68 replicas"
+      ]
+    },
+    {
+      "id": "t24",
+      "type": "sections",
+      "query": "Name the consistency field for Silo inventory streaming and specify how long successful reports are kept.",
+      "gold": [
+        "silo.md"
+      ],
+      "facts": [
+        "offset pair",
+        "21 hours"
+      ]
+    },
+    {
+      "id": "t25",
+      "type": "indirect",
+      "query": "Which team is responsible for the production dependency of Silo inventory streaming, and when must it acknowledge an incident?",
+      "gold": [
+        "silo.md",
+        "registry-194.docx"
+      ],
+      "facts": [
+        "Glacier",
+        "18 minutes"
+      ]
+    },
+    {
+      "id": "t26",
+      "type": "command",
+      "query": "Return only the command to inspect Silo regional health.",
+      "gold": [
+        "silo.md"
+      ],
+      "facts": [
+        "opsview silo check --scope region-5 --details"
+      ]
+    },
+    {
+      "id": "t27",
+      "type": "routing",
+      "query": "What topic does Silo rely on for inventory streaming?",
+      "gold": [
+        "silo.md"
+      ],
+      "facts": [
+        "Ridgeway"
+      ]
+    },
+    {
+      "id": "t28",
+      "type": "negative",
+      "query": "What is the annual license fee for Silo inventory streaming?",
+      "gold": [],
+      "facts": []
+    },
+    {
+      "id": "t29",
+      "type": "semantic",
+      "query": "When can I delete a successful Silo report?",
+      "gold": [
+        "silo.md"
+      ],
+      "facts": [
+        "21 hours"
+      ]
+    },
+    {
+      "id": "t30",
+      "type": "compare",
+      "query": "Give both approved limits for Lattice configuration rollout and Silo inventory streaming, with units.",
+      "gold": [
+        "lattice.txt",
+        "silo.md"
+      ],
+      "facts": [
+        "15 targets",
+        "68 replicas"
+      ]
+    },
+    {
+      "id": "t31",
+      "type": "revision",
+      "query": "What is the approved connection limit for Zephyr certificate renewal today?",
+      "gold": [
+        "zephyr.txt"
+      ],
+      "facts": [
+        "19 connections"
+      ]
+    },
+    {
+      "id": "t32",
+      "type": "sections",
+      "query": "Name the consistency field for Zephyr certificate renewal and specify how long successful reports are kept.",
+      "gold": [
+        "zephyr.txt"
+      ],
+      "facts": [
+        "issuer code",
+        "13 hours"
+      ]
+    },
+    {
+      "id": "t33",
+      "type": "indirect",
+      "query": "Who operates the infrastructure used for Zephyr certificate renewal and how quickly must they acknowledge faults?",
+      "gold": [
+        "zephyr.txt",
+        "registry-213.html"
+      ],
+      "facts": [
+        "Cobalt",
+        "37 minutes"
+      ]
+    },
+    {
+      "id": "t34",
+      "type": "command",
+      "query": "Return only the command to inspect Zephyr regional health.",
+      "gold": [
+        "zephyr.txt"
+      ],
+      "facts": [
+        "opsview zephyr check --scope region-6 --details"
+      ]
+    },
+    {
+      "id": "t35",
+      "type": "routing",
+      "query": "What gateway does Zephyr rely on for certificate renewal?",
+      "gold": [
+        "zephyr.txt"
+      ],
+      "facts": [
+        "VT-814"
+      ]
+    },
+    {
+      "id": "t36",
+      "type": "negative",
+      "query": "What is the annual license fee for Zephyr certificate renewal?",
+      "gold": [],
+      "facts": []
+    },
+    {
+      "id": "t37",
+      "type": "semantic",
+      "query": "When can I delete a successful Zephyr report?",
+      "gold": [
+        "zephyr.txt"
+      ],
+      "facts": [
+        "13 hours"
+      ]
+    },
+    {
+      "id": "t38",
+      "type": "revision",
+      "query": "What is the approved container limit for Granite build scheduling today?",
+      "gold": [
+        "granite.md"
+      ],
+      "facts": [
+        "24 containers"
+      ]
+    },
+    {
+      "id": "t39",
+      "type": "sections",
+      "query": "Name the consistency field for Granite build scheduling and specify how long successful reports are kept.",
+      "gold": [
+        "granite.md"
+      ],
+      "facts": [
+        "job signature",
+        "47 hours"
+      ]
+    },
+    {
+      "id": "t40",
+      "type": "indirect",
+      "query": "For the pool behind Granite build scheduling, which group supports it and what is the incident acknowledgement target?",
+      "gold": [
+        "granite.md",
+        "registry-232.pdf"
+      ],
+      "facts": [
+        "Hearth",
+        "16 minutes"
+      ]
+    },
+    {
+      "id": "t41",
+      "type": "command",
+      "query": "Return only the command to inspect Granite regional health.",
+      "gold": [
+        "granite.md"
+      ],
+      "facts": [
+        "opsview granite check --scope region-7 --details"
+      ]
+    },
+    {
+      "id": "t42",
+      "type": "routing",
+      "query": "What pool does Granite rely on for build scheduling?",
+      "gold": [
+        "granite.md"
+      ],
+      "facts": [
+        "Rose Water"
+      ]
+    },
+    {
+      "id": "t43",
+      "type": "negative",
+      "query": "What is the annual license fee for Granite build scheduling?",
+      "gold": [],
+      "facts": []
+    },
+    {
+      "id": "t44",
+      "type": "semantic",
+      "query": "When can I delete a successful Granite report?",
+      "gold": [
+        "granite.md"
+      ],
+      "facts": [
+        "47 hours"
+      ]
+    },
+    {
+      "id": "t45",
+      "type": "compare",
+      "query": "Give both approved limits for Zephyr certificate renewal and Granite build scheduling, with units.",
+      "gold": [
+        "zephyr.txt",
+        "granite.md"
+      ],
+      "facts": [
+        "19 connections",
+        "24 containers"
+      ]
+    },
+    {
+      "id": "t46",
+      "type": "revision",
+      "query": "What is the approved writer limit for Cosmos payment reconciliation today?",
+      "gold": [
+        "cosmos.txt"
+      ],
+      "facts": [
+        "35 writers"
+      ]
+    },
+    {
+      "id": "t47",
+      "type": "sections",
+      "query": "Name the consistency field for Cosmos payment reconciliation and specify how long successful reports are kept.",
+      "gold": [
+        "cosmos.txt"
+      ],
+      "facts": [
+        "batch reference",
+        "58 hours"
+      ]
+    },
+    {
+      "id": "t48",
+      "type": "indirect",
+      "query": "Identify the maintainers of the ledger used by Cosmos for payment reconciliation and give their acknowledgement deadline.",
+      "gold": [
+        "cosmos.txt",
+        "registry-251.pptx"
+      ],
+      "facts": [
+        "Vesper",
+        "24 minutes"
+      ]
+    },
+    {
+      "id": "t49",
+      "type": "command",
+      "query": "Return only the command to inspect Cosmos regional health.",
+      "gold": [
+        "cosmos.txt"
+      ],
+      "facts": [
+        "opsview cosmos check --scope region-8 --details"
+      ]
+    },
+    {
+      "id": "t50",
+      "type": "routing",
+      "query": "What ledger does Cosmos rely on for payment reconciliation?",
+      "gold": [
+        "cosmos.txt"
+      ],
+      "facts": [
+        "Chimes"
+      ]
+    },
+    {
+      "id": "t51",
+      "type": "negative",
+      "query": "What is the annual license fee for Cosmos payment reconciliation?",
+      "gold": [],
+      "facts": []
+    },
+    {
+      "id": "t52",
+      "type": "semantic",
+      "query": "When can I delete a successful Cosmos report?",
+      "gold": [
+        "cosmos.txt"
+      ],
+      "facts": [
+        "58 hours"
+      ]
+    },
+    {
+      "id": "t53",
+      "type": "revision",
+      "query": "What is the approved stream limit for Dune metrics collection today?",
+      "gold": [
+        "dune.md"
+      ],
+      "facts": [
+        "52 streams"
+      ]
+    },
+    {
+      "id": "t54",
+      "type": "sections",
+      "query": "Name the consistency field for Dune metrics collection and specify how long successful reports are kept.",
+      "gold": [
+        "dune.md"
+      ],
+      "facts": [
+        "sensor UUID",
+        "61 hours"
+      ]
+    },
+    {
+      "id": "t55",
+      "type": "indirect",
+      "query": "Which team is responsible for the production dependency of Dune metrics collection, and when must it acknowledge an incident?",
+      "gold": [
+        "dune.md",
+        "registry-270.docx"
+      ],
+      "facts": [
+        "Iceberg",
+        "49 minutes"
+      ]
+    },
+    {
+      "id": "t56",
+      "type": "command",
+      "query": "Return only the command to inspect Dune regional health.",
+      "gold": [
+        "dune.md"
+      ],
+      "facts": [
+        "opsview dune check --scope region-9 --details"
+      ]
+    },
+    {
+      "id": "t57",
+      "type": "routing",
+      "query": "What collector does Dune rely on for metrics collection?",
+      "gold": [
+        "dune.md"
+      ],
+      "facts": [
+        "Copper Rail"
+      ]
+    },
+    {
+      "id": "t58",
+      "type": "negative",
+      "query": "What is the annual license fee for Dune metrics collection?",
+      "gold": [],
+      "facts": []
+    },
+    {
+      "id": "t59",
+      "type": "semantic",
+      "query": "When can I delete a successful Dune report?",
+      "gold": [
+        "dune.md"
+      ],
+      "facts": [
+        "61 hours"
+      ]
+    },
+    {
+      "id": "t60",
+      "type": "compare",
+      "query": "Give both approved limits for Cosmos payment reconciliation and Dune metrics collection, with units.",
+      "gold": [
+        "cosmos.txt",
+        "dune.md"
+      ],
+      "facts": [
+        "35 writers",
+        "52 streams"
+      ]
+    },
+    {
+      "id": "t61",
+      "type": "indirect",
+      "query": "Who authorized the retention exemption for the Inlet audit mirror and how often is it reviewed?",
+      "gold": [
+        "exceptions.txt",
+        "billing.html"
+      ],
+      "facts": [
+        "Laurel",
+        "72 days"
+      ]
+    },
+    {
+      "id": "t62",
+      "type": "indirect",
+      "query": "Which adapter is required for Wren read replicas and what minimum runtime does it need?",
+      "gold": [
+        "deploy.md",
+        "adapter.docx"
+      ],
+      "facts": [
+        "Maple Pie",
+        "6.23"
+      ]
+    },
+    {
+      "id": "t63",
+      "type": "indirect",
+      "query": "Which city stores the recovery snapshots for the production Orbial event store?",
+      "gold": [
+        "store.txt",
+        "locations.pdf"
+      ],
+      "facts": [
+        "Oslo"
+      ]
+    },
+    {
+      "id": "t64",
+      "type": "negative",
+      "query": "What authentication protocol is required by the Inlet mirror?",
+      "gold": [],
+      "facts": []
+    }
+  ],
+  "live_ids": [
+    "t01",
+    "t02",
+    "t03",
+    "t04",
+    "t05",
+    "t06",
+    "t07",
+    "t08",
+    "t09",
+    "t10",
+    "t11",
+    "t12",
+    "t13",
+    "t14",
+    "t15",
+    "t16",
+    "t17",
+    "t18",
+    "t19",
+    "t20",
+    "t21",
+    "t22",
+    "t23",
+    "t24",
+    "t25",
+    "t26",
+    "t27",
+    "t28",
+    "t29",
+    "t30",
+    "t31",
+    "t32",
+    "t33",
+    "t34",
+    "t35",
+    "t36",
+    "t37",
+    "t38",
+    "t39",
+    "t40",
+    "t41",
+    "t42",
+    "t43",
+    "t44",
+    "t45",
+    "t46",
+    "t47",
+    "t48",
+    "t49",
+    "t50",
+    "t51",
+    "t52",
+    "t53",
+    "t54",
+    "t55",
+    "t56",
+    "t57",
+    "t58",
+    "t59",
+    "t60",
+    "t61",
+    "t62",
+    "t63",
+    "t64"
+  ]
+}

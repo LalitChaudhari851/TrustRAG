@@ -1,0 +1,34 @@
+{
+  "release_20261213": {
+    "original": 0.3229166666666667,
+    "revised": 0.75,
+    "per_query": {
+      "seed_019": 1,
+      "seed_020": 1,
+      "seed_021": 0,
+      "seed_025": 0,
+      "seed_026": 1,
+      "seed_027": 1,
+      "seed_029": 1,
+      "seed_030": 1,
+      "seed_039": 0.5,
+      "seed_040": 1
+    }
+  },
+  "generalization_20261213": {
+    "original": 0.3229166666666667,
+    "revised": 0.75,
+    "per_query": {
+      "seed_019": 1,
+      "seed_020": 1,
+      "seed_021": 0,
+      "seed_025": 0,
+      "seed_026": 1,
+      "seed_027": 1,
+      "seed_029": 1,
+      "seed_030": 1,
+      "seed_039": 0.5,
+      "seed_040": 1
+    }
+  }
+}

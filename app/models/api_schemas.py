@@ -38,7 +38,7 @@ class ErrorPayload(BaseModel):
 
 
 class FeedbackRequest(BaseModel):
-    message_id: str = Field(..., description="ID of the assistant message being rated")
+    message_id: str = Field(..., min_length=1, max_length=128, description="ID of the assistant message being rated")
     rating: Literal["up", "down"] = Field(..., description="Feedback rating: up or down")
     comment: Optional[str] = Field(None, max_length=4000, description="Optional textual comment or critique")
 

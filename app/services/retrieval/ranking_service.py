@@ -1,15 +1,22 @@
 import os
 import tempfile
 import time
+from threading import Lock
 from typing import Union, List, Dict, Any
 import logfire
 from flashrank import Ranker, RerankRequest
 from app.config import settings
 
 _ranker = None
+_ranker_lock = Lock()
 
 
 def _get_ranker() -> Ranker:
+    with _ranker_lock:
+        return _init_ranker()
+
+
+def _init_ranker() -> Ranker:
     """
     Initializes the FlashRank engine lazily using a cross-platform cache directory.
     """
@@ -21,7 +28,7 @@ def _get_ranker() -> Ranker:
         try:
             _ranker = Ranker(cache_dir=cache_dir)
         except Exception as e:
-            logfire.warning(f"Failed to initialize Ranker with cache_dir={cache_dir}: {e}. Retrying default.")
+            logfire.warning("Failed to initialize Ranker with cache_dir=", error_type=type(e).__name__)
             _ranker = Ranker()
     return _ranker
 
@@ -109,5 +116,5 @@ def rerank_documents(
         return reranked_outputs
 
     except Exception as e:
-        logfire.error(f"❌ [Reranker] Semantic Reranking Failed: {e}")
+        logfire.error("❌ [Reranker] Semantic Reranking Failed", error_type=type(e).__name__)
         raise RuntimeError("Reranking service unavailable.") from e

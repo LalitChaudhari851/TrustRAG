@@ -1,0 +1,14 @@
+{
+  "history": {
+    "file hashes": 41,
+    "evaluation row with UUIDs": 8,
+    "redaction fixture": 2,
+    "guard input fixture": 2
+  },
+  "export": {
+    "file hashes": 47,
+    "evaluation row with UUIDs": 8,
+    "guard input fixture": 2,
+    "redaction fixture": 2
+  }
+}

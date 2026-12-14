@@ -1,5 +1,6 @@
 import os
 import time
+from threading import Lock
 import logfire
 from langchain_google_genai import GoogleGenerativeAIEmbeddings
 from app.config import settings
@@ -10,6 +11,8 @@ _GEMINI_DIM = 3072
 
 _active_model = None
 _model_type: str | None = None  # "gemini" or "fallback"
+_dense_lock = Lock()
+_sparse_lock = Lock()
 
 
 # ── Model initialisation ───────────────────────────────────────────────────────
@@ -28,7 +31,7 @@ def _probe_gemini():
         logfire.info("Gemini embeddings ready (gemini-embedding-2-preview, 3072-dim).")
         return model
     except Exception as e:
-        logfire.warning(f"Gemini probe failed: {e}. Will use sentence-transformers fallback.")
+        logfire.warning("Gemini probe failed", error_type=type(e).__name__)
         return None
 
 
@@ -40,6 +43,11 @@ def _load_fallback():
 
 def _init():
     """Initialise embedding model once per process. Called lazily on first use."""
+    with _dense_lock:
+        _init_dense()
+
+
+def _init_dense():
     global _active_model, _model_type
     if _active_model is not None:
         return
@@ -95,7 +103,7 @@ def _embed_batch(batch: list[str]) -> list[list[float]]:
                     )
                     time.sleep(wait)
                 else:
-                    logfire.error(f"Gemini embedding failed: {e}")
+                    logfire.error("Gemini embedding failed", error_type=type(e).__name__)
                     raise
         raise RuntimeError("Gemini rate limit persisted after 4 attempts.")
     else:
@@ -126,6 +134,11 @@ def embed_texts(texts: list[str]) -> list[list[float]]:
 _sparse_model = None
 
 def _get_sparse_model():
+    with _sparse_lock:
+        return _init_sparse()
+
+
+def _init_sparse():
     global _sparse_model
     if _sparse_model is None:
         from fastembed import SparseTextEmbedding

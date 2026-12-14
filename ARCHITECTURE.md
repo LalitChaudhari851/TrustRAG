@@ -1,293 +1,46 @@
-# TrustRAG architecture
-
-## Current serving path
+# TrustRAG runtime architecture
 
 ```mermaid
-flowchart LR
-    UI[Streamlit] --> API[FastAPI]
-    API --> Auth[Identity and request limits]
-    Auth --> Guard[Configured query guard]
-    Guard --> Route[Social or technical query]
-    Route -->|technical| Index[Authorized Qdrant dense or hybrid retrieval]
-    Index --> Rank[Passage selection and optional reranking]
-    Rank --> Ground[Numbered technical evidence]
-    Ground --> LLM[LiteLLM generation]
-    Route -->|social| LLM
-    API --> ChatDB[(SQLite or PostgreSQL threads and feedback)]
+flowchart TD
+  files[Operator-approved files] --> parse[Loaders and chunking]
+  parse --> encode[MPNet and BM25]
+  encode --> index[(Qdrant)]
+  encode --> manifest[Processed files and manifest]
+  reviewer --> ui[Streamlit]
+  ui --> api[FastAPI]
+  api --> policy[Key and source policy]
+  policy --> pipeline[execute_rag_pipeline]
+  pipeline <--> store[(Chat and feedback)]
+  pipeline --> guard[Guard and routing]
+  guard --> retrieve[Scoped retrieval]
+  index --> retrieve
+  retrieve --> rank[FlashRank and evidence selection]
+  rank --> generate[Answer and source IDs]
+  guard --> gateway[LiteLLM SDK]
+  generate --> gateway
+  gateway --> groq[Groq]
+  generate --> api
 ```
 
-The product routes use `app/agents/pipeline.py`. The synchronous route is stateless. Streaming loads bounded history for the current owner and persists turn state and replies. Restricted deployments apply source grants to each candidate search. PostgreSQL chat storage uses `CHAT_DATABASE_URL`. The separate LangGraph checkpointer uses `DATABASE_URL`. [Configuration and operating limits](DOCS/DOCUMENT_ACCESS_AND_RECOVERY.md) · [Measured release criteria](OPTIMIZATION_AND_READINESS.md)
+## Serving contract
 
-## Historical design
+1. A trusted operator runs [ingestion](app/ingestion/processor.py) offline. The loaders handle PDF, HTML, text and supported Office formats. A deterministic point key and manifest identify previously processed content. Keep input paths unique across the entire collection. A different embedding space requires rebuilding a separate index. The API has no public document upload route.
+2. FastAPI validates request shape and length. In the [Compose profile](compose.yaml) a distinct API key maps to a subject through a SHA-256 fingerprint. That subject's sorted source grants and name determine the conversation owner. This avoids exposing old messages when grants change. The same subject with the same grants intentionally shares history. Never reuse a subject across users.
+3. The stateless and streaming endpoints share [the Python pipeline](app/agents/pipeline.py). Policy refusals, unavailable guard service, casual conversation, missing evidence and generation have distinct paths. Only the chat API manages persistent turns. It checks thread ownership before streaming. Follow-up retrieval can use prior context. Incomplete turns must stay out of future model context.
+4. A restricted search applies a source filter in Qdrant and checks source eligibility again in application code. The dense and sparse candidates compete for a finite pool. Default TinyBERT reranking, evidence selection and exact-match handling aim to recover relevant passages within that pool. Read the [retrieval contract](DOCS/RETRIEVAL_AND_SAFETY.md) for tradeoffs.
+5. The model receives evidence and instructions through the in-process LiteLLM integration. The application maps inline numbers back to source cards and flags out-of-range references. A valid reference number cannot prove entailment. Stream consumers must handle error, interruption, refusal and abstention explicitly.
 
-The earlier design below provides context for the LangGraph and evaluation components. Its models, storage choices and routing differ from the current serving path.
+## Boundaries and persistence
 
-```mermaid
-graph LR
+| Component | Single-host profile | Important failure boundary |
+|---|---|---|
+| Streamlit | Separate non-root container, same network namespace as API | Key change clears UI identity. No provider key is required here. |
+| API | One Uvicorn worker, peer-address quota | A shared proxy can concentrate quotas. Startup checks the model catalog on a best-effort basis. |
+| Qdrant | Embedded index on persistent volume | Requires exclusive access. Authenticated mode refuses an unavailable configured remote endpoint. |
+| Chat and feedback | SQLite or PostgreSQL via CHAT_DATABASE_URL | Contains raw user data. Scope access and backups. |
+| Graph | SQLite or PostgreSQL via DATABASE_URL | Checkpointer still initialized by lifespan. Close it even if chat initialization fails. |
+| Provider | Groq via LiteLLM SDK | External transfer, latency, rate limits and model availability. No separate proxy to deploy. |
 
-    %% ── Interfaces ───────────────────────────────────────────────────────────
-    subgraph UI ["🖥️  Interface Layer"]
-        direction TB
-        CHAT["Streamlit\nChat UI"]
-        EVAL_UI["Streamlit\nEval App"]
-    end
+[LangGraph](app/agents/graph.py) and its nodes remain an experimental workflow and optional diagram. Neither query endpoint uses that graph as its request executor. The graph and the live pipeline may diverge. Do not use graph diagrams as proof of serving behavior. Preview is off because rendering can use an external service.
 
-    %% ── API + Safety ─────────────────────────────────────────────────────────
-    subgraph SAFETY ["🛡️  API + Safety"]
-        direction TB
-        API["⚡ FastAPI\n/query"]
-        GR{"NeMo\nGuardrails"}
-    end
-
-    %% ── LangGraph Agent ──────────────────────────────────────────────────────
-    subgraph AGENT ["🧠  LangGraph Agentic Core"]
-        direction TB
-        PL["🗺️ Planner\nIntent Classification"]
-        RT["🔍 Retriever\nVector Search"]
-        RS["💬 Responder\nAnswer Generation"]
-        MEM[("💾 MemorySaver\nConversation History")]
-    end
-
-    %% ── Retrieval ────────────────────────────────────────────────────────────
-    subgraph RETRIEVAL ["🔎  Retrieval Layer"]
-        direction TB
-        QD[("🗄️ Qdrant Cloud\nVector DB")]
-        FR["⚡ FlashRank\nLocal Reranker"]
-    end
-
-    %% ── LLM Gateway ──────────────────────────────────────────────────────────
-    subgraph GATEWAY ["🌐  LLM Gateway"]
-        direction TB
-        PK["🔀 LiteLLM\nUnified Gateway"]
-        G1["🦙 Groq Primary\nGROQ_MODEL"]
-        G2["🦙 Groq Fallback\nOptional GROQ_FALLBACK_MODELS"]
-    end
-
-    %% ── Ingestion ────────────────────────────────────────────────────────────
-    subgraph INGEST ["📥  Ingestion Pipeline"]
-        direction TB
-        LOADER["Document Loaders\nPDF · HTML · DOCX · PPTX · TXT"]
-        PARSED[("📁 processed_data/\nLocal JSON Chunks")]
-        EMB["🔢 Gemini Embeddings\ngemini-embedding-2-preview · 3072-dim"]
-    end
-
-    %% ── Observability ────────────────────────────────────────────────────────
-    subgraph OBS ["📡  Observability"]
-        direction LR
-        LF["🔥 Pydantic\nLogfire"]
-        LS["🦜 LangSmith\nTracing"]
-    end
-
-    %% ── Evals ────────────────────────────────────────────────────────────────
-    subgraph EVALS ["🧪  RAGAS Evaluation Suite"]
-        direction LR
-        GD[("📋 Golden Dataset\n15 Samples · 6 Guardrail Tests")]
-        RAGAS["RAGAS Metrics\nFaithfulness · Relevancy\nPrecision · Recall · Correctness"]
-        TC["Tool Correctness\nJaccard · Zero LLM"]
-        JUDGE["⚖️ Judge LLM\nGroq · JUDGE_GROQ Key"]
-    end
-
-    %% ── Main Query Flow ──────────────────────────────────────────────────────
-    CHAT -->|query| API
-    API --> GR
-    GR -->|"❌ blocked"| CHAT
-    GR -->|"✅ pass"| PL
-    PL -->|conversational| RS
-    PL -->|technical| RT
-    RT --> QD
-    QD --> FR
-    FR --> RS
-    RS --> PK
-    PL --> PK
-    PK --> G1
-    PK -.->|fallback| G2
-    RS -.-> MEM
-    MEM -.-> PL
-
-    %% ── Ingestion Flow ───────────────────────────────────────────────────────
-    LOADER --> PARSED
-    PARSED --> EMB
-    EMB --> QD
-
-    %% ── Eval Flow ────────────────────────────────────────────────────────────
-    EVAL_UI -->|phase 1| API
-    GD --> RAGAS
-    GD --> TC
-    RAGAS --> JUDGE
-
-    %% ── Observability Traces ─────────────────────────────────────────────────
-    API -.->|spans| LF
-    AGENT -.->|traces| LS
-
-    %% ── Colors ───────────────────────────────────────────────────────────────
-    classDef ui        fill:#3B82F6,stroke:#1D4ED8,color:#fff,rx:8
-    classDef safety    fill:#EF4444,stroke:#B91C1C,color:#fff,rx:8
-    classDef agent     fill:#8B5CF6,stroke:#6D28D9,color:#fff,rx:8
-    classDef retrieval fill:#10B981,stroke:#047857,color:#fff,rx:8
-    classDef gateway   fill:#F59E0B,stroke:#B45309,color:#fff,rx:8
-    classDef ingest    fill:#6366F1,stroke:#4338CA,color:#fff,rx:8
-    classDef obs       fill:#14B8A6,stroke:#0F766E,color:#fff,rx:8
-    classDef evals     fill:#EC4899,stroke:#BE185D,color:#fff,rx:8
-    classDef memory    fill:#7C3AED,stroke:#5B21B6,color:#fff,rx:8
-
-    class CHAT,EVAL_UI ui
-    class API,GR safety
-    class PL,RT,RS agent
-    class QD,FR retrieval
-    class PK,G1,G2 gateway
-    class LOADER,PARSED,EMB ingest
-    class LF,LS obs
-    class GD,RAGAS,TC,JUDGE evals
-    class MEM memory
-```
-
----
-
-## System Architecture — Portal View
-
-```mermaid
-graph TB
-
-    subgraph UI ["1. User Interface"]
-        direction LR
-        CHAT["Streamlit Chat UI"]
-        EAPP["Streamlit Eval App"]
-    end
-
-    subgraph SAFETY ["2. API + Safety Gate"]
-        direction LR
-        API["⚡ FastAPI  /query"]
-        GR{"🛡️ NeMo Guardrails\nBlocks · Jailbreak · Off-topic · Injection"}
-    end
-
-    subgraph AGENT ["3. Agent Engine  —  LangGraph"]
-        direction LR
-        PL["🗺️ Planner Node\nIntent Classification"]
-        RT["🔍 Retriever Node\nVector Search"]
-        RS["💬 Responder Node\nAnswer Generation"]
-        MEM[("💾 MemorySaver\nConversation History")]
-    end
-
-    subgraph KNOWLEDGE ["4. Knowledge & LLMs"]
-        direction LR
-        QD[("🗄️ Qdrant Cloud\nVector DB")]
-        FR["⚡ FlashRank\nLocal Reranker"]
-        PK["🔀 LiteLLM Gateway\nRouting + Fallback"]
-        G1["🦙 Groq Primary\nGROQ_MODEL"]
-        G2["🦙 Groq Fallback\nOptional GROQ_FALLBACK_MODELS"]
-    end
-
-    subgraph INGEST ["5. Data Ingestion"]
-        direction LR
-        LOAD["Document Loaders\nPDF · HTML · DOCX · PPTX · TXT"]
-        PROC[("📁 processed_data/\nLocal JSON Chunks")]
-        EMB["🔢 Gemini Embeddings\ngemini-embedding-2-preview · 3072-dim"]
-    end
-
-    subgraph EVALS ["6. Evaluation Suite  —  RAGAS"]
-        direction LR
-        GD[("📋 Golden Dataset\n15 RAG Samples · 6 Guardrail Tests")]
-        RAGAS["RAGAS Metrics\nFaithfulness · Relevancy · Precision\nRecall · Correctness"]
-        TC["Tool Correctness\nJaccard · Zero LLM Cost"]
-        JG["⚖️ Judge LLM\nGroq · Separate Key"]
-    end
-
-    subgraph OBS ["7. Monitoring & Observability"]
-        direction LR
-        LF["🔥 Pydantic Logfire\nDistributed Tracing"]
-        LS["🦜 LangSmith\nAgent Step Tracing"]
-    end
-
-    %% ── Query Flow ───────────────────────────────────────────────────────────
-    CHAT -->|user query| API
-    EAPP -->|phase 1 query| API
-    API --> GR
-    GR -->|"❌ blocked"| CHAT
-    GR -->|"✅ pass"| PL
-    PL -->|"technical"| RT
-    PL -->|"conversational"| RS
-    RT --> QD
-    QD --> FR
-    FR --> RS
-    RS --> PK
-    PL --> PK
-    PK --> G1
-    PK -.->|"fallback"| G2
-    RS -.-> MEM
-    MEM -.-> PL
-
-    %% ── Ingestion Flow ───────────────────────────────────────────────────────
-    LOAD --> PROC
-    PROC --> EMB
-    EMB --> QD
-
-    %% ── Eval Flow ────────────────────────────────────────────────────────────
-    GD --> RAGAS
-    GD --> TC
-    RAGAS --> JG
-
-    %% ── Observability ────────────────────────────────────────────────────────
-    API -.->|"spans"| LF
-    AGENT -.->|"traces"| LS
-
-    %% ── Colours ──────────────────────────────────────────────────────────────
-    classDef ui        fill:#2563EB,stroke:#1E40AF,color:#fff
-    classDef safety    fill:#DC2626,stroke:#991B1B,color:#fff
-    classDef agent     fill:#7C3AED,stroke:#5B21B6,color:#fff
-    classDef knowledge fill:#D97706,stroke:#92400E,color:#fff
-    classDef ingest    fill:#4F46E5,stroke:#3730A3,color:#fff
-    classDef evals     fill:#DB2777,stroke:#9D174D,color:#fff
-    classDef obs       fill:#0D9488,stroke:#0F766E,color:#fff
-    classDef memory    fill:#6D28D9,stroke:#4C1D95,color:#fff
-
-    class CHAT,EAPP ui
-    class API,GR safety
-    class PL,RT,RS agent
-    class QD,FR,PK,G1,G2 knowledge
-    class LOAD,PROC,EMB ingest
-    class GD,RAGAS,TC,JG evals
-    class LF,LS obs
-    class MEM memory
-```
-
----
-
-## System Architecture — Compact View
-
-```mermaid
-graph TB
-    A["🖥️ 1. Streamlit UI\nChat + Eval App"]
-    B["⚡ 2. FastAPI + 🛡️ NeMo Guardrails"]
-    C["🧠 3. LangGraph Agent\nPlanner → Retriever → Responder"]
-    D["🗄️ 4. Qdrant Cloud\n+ FlashRank Reranker"]
-    E["🌐 5. LiteLLM Gateway\nConfigured Groq models"]
-    F["📥 6. Data Ingestion\nLocal Parsers · Gemini Embeddings · processed_data/"]
-    G["🧪 7. RAGAS Evals\nFaithfulness · Precision · Recall · Correctness"]
-    H["📡 8. Monitoring\nLogfire · LangSmith"]
-
-    A --> B --> C
-    C --> D --> C
-    C --> E
-    F --> D
-    A -.-> G
-    B -.-> H
-    C -.-> H
-
-    classDef ui      fill:#2563EB,stroke:#1E40AF,color:#fff
-    classDef safety  fill:#DC2626,stroke:#991B1B,color:#fff
-    classDef agent   fill:#7C3AED,stroke:#5B21B6,color:#fff
-    classDef db      fill:#059669,stroke:#065F46,color:#fff
-    classDef llm     fill:#D97706,stroke:#92400E,color:#fff
-    classDef ingest  fill:#4F46E5,stroke:#3730A3,color:#fff
-    classDef evals   fill:#DB2777,stroke:#9D174D,color:#fff
-    classDef obs     fill:#0D9488,stroke:#0F766E,color:#fff
-
-    class A ui
-    class B safety
-    class C agent
-    class D db
-    class E llm
-    class F ingest
-    class G evals
-    class H obs
-```
+See [release validation](FINAL_VALIDATION_REPORT.md), [known limits](KNOWN_LIMITATIONS.md) and [deployment operations](AWS_DEPLOYMENT_GUIDE.md).

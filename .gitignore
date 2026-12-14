@@ -26,6 +26,13 @@ wheels/
 
 # Environment variables
 .env
+.env.*
+!.env.example
+*.secrets.env
+deploy/private/
+*.pem
+*.key
+.ruff_cache/
 
 # Local Vector Store
 index.faiss

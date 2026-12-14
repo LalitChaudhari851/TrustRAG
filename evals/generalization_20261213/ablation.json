@@ -1,0 +1,640 @@
+[
+  {
+    "id": "l01",
+    "kind": "revision",
+    "old": {
+      "sources": [
+        "mirage.txt",
+        "old-mirage.html"
+      ],
+      "all_gold": true,
+      "precision": 0.5,
+      "facts": true
+    },
+    "new": {
+      "sources": [
+        "mirage.txt"
+      ],
+      "all_gold": true,
+      "precision": 1.0,
+      "facts": true
+    }
+  },
+  {
+    "id": "l02",
+    "kind": "sections",
+    "old": {
+      "sources": [
+        "mirage.txt",
+        "mirage.txt",
+        "old-mirage.html"
+      ],
+      "all_gold": true,
+      "precision": 0.3333333333333333,
+      "facts": true
+    },
+    "new": {
+      "sources": [
+        "mirage.txt",
+        "mirage.txt"
+      ],
+      "all_gold": true,
+      "precision": 0.5,
+      "facts": true
+    }
+  },
+  {
+    "id": "l03",
+    "kind": "indirect",
+    "old": {
+      "sources": [],
+      "all_gold": false,
+      "precision": 0.0,
+      "facts": false
+    },
+    "new": {
+      "sources": [],
+      "all_gold": false,
+      "precision": 0.0,
+      "facts": false
+    }
+  },
+  {
+    "id": "l04",
+    "kind": "command",
+    "old": {
+      "sources": [
+        "mirage.txt"
+      ],
+      "all_gold": true,
+      "precision": 1.0,
+      "facts": true
+    },
+    "new": {
+      "sources": [
+        "mirage.txt"
+      ],
+      "all_gold": true,
+      "precision": 1.0,
+      "facts": true
+    }
+  },
+  {
+    "id": "l05",
+    "kind": "routing",
+    "old": {
+      "sources": [
+        "mirage.txt"
+      ],
+      "all_gold": true,
+      "precision": 1.0,
+      "facts": true
+    },
+    "new": {
+      "sources": [
+        "mirage.txt"
+      ],
+      "all_gold": true,
+      "precision": 1.0,
+      "facts": true
+    }
+  },
+  {
+    "id": "l06",
+    "kind": "negative",
+    "old": {
+      "sources": [
+        "mirage.txt",
+        "old-mirage.html"
+      ],
+      "all_gold": true,
+      "precision": 0.0,
+      "facts": true
+    },
+    "new": {
+      "sources": [
+        "mirage.txt"
+      ],
+      "all_gold": true,
+      "precision": 0.0,
+      "facts": true
+    }
+  },
+  {
+    "id": "l07",
+    "kind": "semantic",
+    "old": {
+      "sources": [
+        "mirage.txt"
+      ],
+      "all_gold": true,
+      "precision": 1.0,
+      "facts": true
+    },
+    "new": {
+      "sources": [
+        "mirage.txt"
+      ],
+      "all_gold": true,
+      "precision": 1.0,
+      "facts": true
+    }
+  },
+  {
+    "id": "l08",
+    "kind": "revision",
+    "old": {
+      "sources": [
+        "rivet.md",
+        "old-rivet.html"
+      ],
+      "all_gold": true,
+      "precision": 0.5,
+      "facts": true
+    },
+    "new": {
+      "sources": [
+        "rivet.md"
+      ],
+      "all_gold": true,
+      "precision": 1.0,
+      "facts": true
+    }
+  },
+  {
+    "id": "l09",
+    "kind": "sections",
+    "old": {
+      "sources": [
+        "rivet.md",
+        "rivet.md",
+        "old-rivet.html"
+      ],
+      "all_gold": true,
+      "precision": 0.3333333333333333,
+      "facts": true
+    },
+    "new": {
+      "sources": [
+        "rivet.md",
+        "rivet.md"
+      ],
+      "all_gold": true,
+      "precision": 0.5,
+      "facts": true
+    }
+  },
+  {
+    "id": "l10",
+    "kind": "indirect",
+    "old": {
+      "sources": [
+        "registry-156.pdf",
+        "rivet.md"
+      ],
+      "all_gold": true,
+      "precision": 1.0,
+      "facts": true
+    },
+    "new": {
+      "sources": [
+        "registry-156.pdf",
+        "rivet.md"
+      ],
+      "all_gold": true,
+      "precision": 1.0,
+      "facts": true
+    }
+  },
+  {
+    "id": "l11",
+    "kind": "command",
+    "old": {
+      "sources": [
+        "rivet.md"
+      ],
+      "all_gold": true,
+      "precision": 1.0,
+      "facts": true
+    },
+    "new": {
+      "sources": [
+        "rivet.md"
+      ],
+      "all_gold": true,
+      "precision": 1.0,
+      "facts": true
+    }
+  },
+  {
+    "id": "l12",
+    "kind": "routing",
+    "old": {
+      "sources": [
+        "rivet.md",
+        "rivet.md",
+        "rivet.md"
+      ],
+      "all_gold": true,
+      "precision": 0.3333333333333333,
+      "facts": true
+    },
+    "new": {
+      "sources": [
+        "rivet.md",
+        "rivet.md",
+        "rivet.md"
+      ],
+      "all_gold": true,
+      "precision": 0.3333333333333333,
+      "facts": true
+    }
+  },
+  {
+    "id": "l13",
+    "kind": "negative",
+    "old": {
+      "sources": [
+        "rivet.md",
+        "old-rivet.html"
+      ],
+      "all_gold": true,
+      "precision": 0.0,
+      "facts": true
+    },
+    "new": {
+      "sources": [
+        "rivet.md"
+      ],
+      "all_gold": true,
+      "precision": 0.0,
+      "facts": true
+    }
+  },
+  {
+    "id": "l14",
+    "kind": "semantic",
+    "old": {
+      "sources": [
+        "rivet.md"
+      ],
+      "all_gold": true,
+      "precision": 1.0,
+      "facts": true
+    },
+    "new": {
+      "sources": [
+        "rivet.md"
+      ],
+      "all_gold": true,
+      "precision": 1.0,
+      "facts": true
+    }
+  },
+  {
+    "id": "l15",
+    "kind": "compare",
+    "old": {
+      "sources": [
+        "mirage.txt",
+        "rivet.md"
+      ],
+      "all_gold": true,
+      "precision": 1.0,
+      "facts": true
+    },
+    "new": {
+      "sources": [
+        "mirage.txt",
+        "rivet.md"
+      ],
+      "all_gold": true,
+      "precision": 1.0,
+      "facts": true
+    }
+  },
+  {
+    "id": "l16",
+    "kind": "revision",
+    "old": {
+      "sources": [
+        "finch.txt",
+        "old-finch.html"
+      ],
+      "all_gold": true,
+      "precision": 0.5,
+      "facts": true
+    },
+    "new": {
+      "sources": [
+        "finch.txt"
+      ],
+      "all_gold": true,
+      "precision": 1.0,
+      "facts": true
+    }
+  },
+  {
+    "id": "l17",
+    "kind": "sections",
+    "old": {
+      "sources": [
+        "finch.txt",
+        "finch.txt",
+        "old-finch.html"
+      ],
+      "all_gold": true,
+      "precision": 0.3333333333333333,
+      "facts": true
+    },
+    "new": {
+      "sources": [
+        "finch.txt",
+        "finch.txt"
+      ],
+      "all_gold": true,
+      "precision": 0.5,
+      "facts": true
+    }
+  },
+  {
+    "id": "l18",
+    "kind": "indirect",
+    "old": {
+      "sources": [
+        "finch.txt",
+        "finch.txt",
+        "registry-194.docx"
+      ],
+      "all_gold": false,
+      "precision": 0.3333333333333333,
+      "facts": false
+    },
+    "new": {
+      "sources": [
+        "finch.txt",
+        "registry-175.pptx",
+        "finch.txt"
+      ],
+      "all_gold": true,
+      "precision": 0.6666666666666666,
+      "facts": true
+    }
+  },
+  {
+    "id": "l19",
+    "kind": "command",
+    "old": {
+      "sources": [
+        "finch.txt"
+      ],
+      "all_gold": true,
+      "precision": 1.0,
+      "facts": true
+    },
+    "new": {
+      "sources": [
+        "finch.txt"
+      ],
+      "all_gold": true,
+      "precision": 1.0,
+      "facts": true
+    }
+  },
+  {
+    "id": "l20",
+    "kind": "routing",
+    "old": {
+      "sources": [
+        "finch.txt"
+      ],
+      "all_gold": true,
+      "precision": 1.0,
+      "facts": true
+    },
+    "new": {
+      "sources": [
+        "finch.txt"
+      ],
+      "all_gold": true,
+      "precision": 1.0,
+      "facts": true
+    }
+  },
+  {
+    "id": "l21",
+    "kind": "negative",
+    "old": {
+      "sources": [
+        "finch.txt",
+        "old-finch.html"
+      ],
+      "all_gold": true,
+      "precision": 0.0,
+      "facts": true
+    },
+    "new": {
+      "sources": [
+        "finch.txt"
+      ],
+      "all_gold": true,
+      "precision": 0.0,
+      "facts": true
+    }
+  },
+  {
+    "id": "l22",
+    "kind": "semantic",
+    "old": {
+      "sources": [
+        "finch.txt"
+      ],
+      "all_gold": true,
+      "precision": 1.0,
+      "facts": true
+    },
+    "new": {
+      "sources": [
+        "finch.txt"
+      ],
+      "all_gold": true,
+      "precision": 1.0,
+      "facts": true
+    }
+  },
+  {
+    "id": "l23",
+    "kind": "revision",
+    "old": {
+      "sources": [
+        "haven.md",
+        "old-haven.html"
+      ],
+      "all_gold": true,
+      "precision": 0.5,
+      "facts": true
+    },
+    "new": {
+      "sources": [
+        "haven.md"
+      ],
+      "all_gold": true,
+      "precision": 1.0,
+      "facts": true
+    }
+  },
+  {
+    "id": "l24",
+    "kind": "sections",
+    "old": {
+      "sources": [
+        "haven.md",
+        "old-haven.html",
+        "haven.md"
+      ],
+      "all_gold": true,
+      "precision": 0.3333333333333333,
+      "facts": true
+    },
+    "new": {
+      "sources": [
+        "haven.md",
+        "haven.md"
+      ],
+      "all_gold": true,
+      "precision": 0.5,
+      "facts": true
+    }
+  },
+  {
+    "id": "l25",
+    "kind": "indirect",
+    "old": {
+      "sources": [
+        "haven.md",
+        "registry-156.pdf"
+      ],
+      "all_gold": false,
+      "precision": 0.5,
+      "facts": false
+    },
+    "new": {
+      "sources": [
+        "haven.md",
+        "registry-194.docx"
+      ],
+      "all_gold": true,
+      "precision": 1.0,
+      "facts": true
+    }
+  },
+  {
+    "id": "l26",
+    "kind": "command",
+    "old": {
+      "sources": [
+        "haven.md",
+        "rivet.md"
+      ],
+      "all_gold": true,
+      "precision": 0.5,
+      "facts": true
+    },
+    "new": {
+      "sources": [
+        "haven.md",
+        "rivet.md"
+      ],
+      "all_gold": true,
+      "precision": 0.5,
+      "facts": true
+    }
+  },
+  {
+    "id": "l27",
+    "kind": "routing",
+    "old": {
+      "sources": [
+        "haven.md",
+        "haven.md",
+        "haven.md"
+      ],
+      "all_gold": true,
+      "precision": 0.3333333333333333,
+      "facts": true
+    },
+    "new": {
+      "sources": [
+        "haven.md",
+        "haven.md",
+        "haven.md"
+      ],
+      "all_gold": true,
+      "precision": 0.3333333333333333,
+      "facts": true
+    }
+  },
+  {
+    "id": "l28",
+    "kind": "negative",
+    "old": {
+      "sources": [
+        "haven.md",
+        "old-haven.html"
+      ],
+      "all_gold": true,
+      "precision": 0.0,
+      "facts": true
+    },
+    "new": {
+      "sources": [
+        "haven.md"
+      ],
+      "all_gold": true,
+      "precision": 0.0,
+      "facts": true
+    }
+  },
+  {
+    "id": "l29",
+    "kind": "semantic",
+    "old": {
+      "sources": [
+        "haven.md"
+      ],
+      "all_gold": true,
+      "precision": 1.0,
+      "facts": true
+    },
+    "new": {
+      "sources": [
+        "haven.md"
+      ],
+      "all_gold": true,
+      "precision": 1.0,
+      "facts": true
+    }
+  },
+  {
+    "id": "l30",
+    "kind": "compare",
+    "old": {
+      "sources": [
+        "finch.txt",
+        "haven.md"
+      ],
+      "all_gold": true,
+      "precision": 1.0,
+      "facts": true
+    },
+    "new": {
+      "sources": [
+        "finch.txt",
+        "haven.md"
+      ],
+      "all_gold": true,
+      "precision": 1.0,
+      "facts": true
+    }
+  }
+]

@@ -1,4 +1,3 @@
-import time
 import logfire
 from app.agents.state import AgentState
 from app.config import settings

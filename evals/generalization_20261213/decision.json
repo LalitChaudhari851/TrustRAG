@@ -1,0 +1,105 @@
+{
+  "checks": {
+    "task": {
+      "count": 60,
+      "total": 64,
+      "threshold": 0.95,
+      "passed": false
+    },
+    "correct": {
+      "count": 52,
+      "total": 55,
+      "threshold": 0.95,
+      "passed": false
+    },
+    "relevant": {
+      "count": 52,
+      "total": 55,
+      "threshold": 0.95,
+      "passed": false
+    },
+    "multi": {
+      "count": 13,
+      "total": 15,
+      "threshold": 0.9,
+      "passed": false
+    },
+    "joins": {
+      "count": 9,
+      "total": 11,
+      "threshold": 0.9,
+      "passed": false
+    },
+    "appropriate": {
+      "count": 8,
+      "total": 9,
+      "threshold": 0.95,
+      "passed": false
+    },
+    "strict_factual_support": {
+      "count": 79,
+      "total": 79,
+      "threshold": 0.99,
+      "passed": true
+    },
+    "citation_accuracy": {
+      "count": 69,
+      "total": 70,
+      "threshold": 0.99,
+      "passed": false
+    },
+    "recall": {
+      "measured": 0.9818181818181818,
+      "threshold": 0.95,
+      "passed": true
+    },
+    "p95_ms": {
+      "measured": 3066.68,
+      "strict_upper_bound": 5000,
+      "passed": true
+    },
+    "release-gate": {
+      "passed": false
+    },
+    "deployment": {
+      "passed": true
+    },
+    "external_security_review": {
+      "passed": null
+    },
+    "customer_label_validation": {
+      "passed": null
+    },
+    "provider_data_approval": {
+      "passed": null
+    },
+    "distributed_limit_drill": {
+      "passed": null
+    },
+    "signed_promotion_rollback": {
+      "passed": null
+    },
+    "local_access": {
+      "tests": 6,
+      "passed": true
+    }
+  },
+  "failed": [
+    "task",
+    "correct",
+    "relevant",
+    "multi",
+    "joins",
+    "appropriate",
+    "citation_accuracy",
+    "release-gate"
+  ],
+  "unknown": [
+    "external_security_review",
+    "customer_label_validation",
+    "provider_data_approval",
+    "distributed_limit_drill",
+    "signed_promotion_rollback"
+  ],
+  "ready": false
+}
