@@ -4,5 +4,8 @@
 !requirements-prod.txt
 !app/
 !app/**
+!cloudflare/
+cloudflare/*
+!cloudflare/api_start.py
 **/__pycache__/
 **/*.pyc

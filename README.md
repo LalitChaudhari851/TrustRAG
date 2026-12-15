@@ -4,7 +4,9 @@ A document question-answering application with hybrid search, evidence-linked an
 
 **v1.0 portfolio release candidate · MVP · 14 December 2026**
 
-**Deployment is on hold**, including private AWS evaluation. The container security gate still fails. This portfolio project is available for code review.
+**Deployment remains on hold**, including private AWS evaluation. The original Debian release candidate failed the container gate. The replacement runtime images passed [local scans on 15 December](evals/cloudflare_20261215/checks.json). Hosted CI, deployment approval and live platform validation are still outstanding.
+
+The [Cloudflare build and deployment guide](CLOUDFLARE_DEPLOYMENT.md) covers the Python 3.11 fix, the two-container dry run and outstanding release gates. This checkout disables Cloudflare traffic.
 
 [Validation and release decision](FINAL_VALIDATION_REPORT.md) · [Architecture](ARCHITECTURE.md) · [Security audit](FINAL_SECURITY_AUDIT.md) · [AWS runbook](AWS_DEPLOYMENT_GUIDE.md) · [Limitations](KNOWN_LIMITATIONS.md)
 

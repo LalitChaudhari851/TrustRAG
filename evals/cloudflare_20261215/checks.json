@@ -1,0 +1,255 @@
+{
+  "database": {
+    "Version": 2,
+    "NextUpdate": "2026-12-16T01:13:46.649904345Z",
+    "UpdatedAt": "2026-12-15T01:13:46.649904606Z",
+    "DownloadedAt": "2026-12-15T05:12:03.498732924Z"
+  },
+  "scanner": "aquasec/trivy@sha256:bcc376de8d77cfe086a917230e818dc9f8528e3c852f7b1aff648949b6258d1c",
+  "date": "2026-12-15",
+  "architecture": "linux/amd64",
+  "python": "3.11.18",
+  "pytest": {
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "249",
+    "time": "210.386"
+  },
+  "ui_smoke": {
+    "image": "sha256:cd76c1663bda3f6788bba98333f1b8835b2dee22eb6d5e52e811b97ecbf9adb1",
+    "health": "healthy",
+    "states": {
+      "normal": "normal",
+      "interrupted": "error",
+      "invalid": "error",
+      "rate_limited": "rate_limited"
+    },
+    "identity_reset": true,
+    "redirects": false,
+    "uid": 10002
+  },
+  "release": "hold",
+  "deployment_performed": false,
+  "api": {
+    "osv": {
+      "image": "sha256:929c38b442ac03996bdd0e825b048705fbd53e3c366b3adccc4dd28d874c0b12",
+      "checked": 206,
+      "findings": [],
+      "exit_code": 0
+    },
+    "dependencies": [],
+    "uid": "10001",
+    "source_match": true,
+    "same_python_packages_as_bookworm": true,
+    "os": {
+      "Family": "amazon",
+      "Name": "2023.12.20261211 (Amazon Linux)"
+    },
+    "trivy_archive": {
+      "amazon": {},
+      "python-pkg": {}
+    },
+    "blocking_rows": [],
+    "bookworm_rootfs": {
+      "image": "sha256:06ebe1b48c3c32bfa99d613a893e3a40e35b627c33924b2b1141d82bf3a3b5f3",
+      "rows": 352,
+      "ids": 171,
+      "severity": {
+        "LOW": 120,
+        "MEDIUM": 145,
+        "HIGH": 69,
+        "UNKNOWN": 16,
+        "CRITICAL": 2
+      },
+      "fixes": 0,
+      "critical": [
+        "CVE-2023-45853",
+        "CVE-2025-7458"
+      ],
+      "high_packages": {
+        "gzip": 1,
+        "libacl1": 1,
+        "libgssapi-krb5-2": 14,
+        "libk5crypto3": 14,
+        "libkrb5-3": 14,
+        "libkrb5support0": 14,
+        "libncursesw6": 1,
+        "libsqlite3-0": 4,
+        "libsystemd0": 1,
+        "libtinfo6": 1,
+        "libudev1": 1,
+        "ncurses-base": 1,
+        "ncurses-bin": 1,
+        "perl-base": 1
+      }
+    },
+    "trixie_os_only": {
+      "recipe": "FROM python:3.11-slim-trixie@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34\nRUN apt-get update && apt-get upgrade -y && apt-get install -y --no-install-recommends libgomp1 && rm -rf /var/lib/apt/lists/*\n",
+      "image": "sha256:4ef4bef78898f31b7fea73c8c9a398bbfa2997e3ca1c46889ba6b4ea87d7a42f",
+      "trixie": {
+        "rows": 199,
+        "ids": 93,
+        "severity": {
+          "LOW": 69,
+          "HIGH": 47,
+          "MEDIUM": 67,
+          "UNKNOWN": 16
+        },
+        "fixes": 0,
+        "critical": [],
+        "high_packages": {
+          "bsdutils": 4,
+          "libacl1": 1,
+          "libblkid1": 4,
+          "liblastlog2-2": 4,
+          "libmount1": 4,
+          "libncursesw6": 1,
+          "libsmartcols1": 4,
+          "libsqlite3-0": 3,
+          "libsystemd0": 1,
+          "libtinfo6": 1,
+          "libudev1": 1,
+          "libuuid1": 4,
+          "login": 4,
+          "mount": 4,
+          "ncurses-base": 1,
+          "ncurses-bin": 1,
+          "perl-base": 1,
+          "util-linux": 4
+        }
+      }
+    },
+    "manifest_confirmed_in_dry_run": "sha256:c0a80de80b0f42cafac90897947fa7361648ffce6ff36e9064279ca0f0f1fe6c"
+  },
+  "ui": {
+    "osv": {
+      "image": "sha256:cd76c1663bda3f6788bba98333f1b8835b2dee22eb6d5e52e811b97ecbf9adb1",
+      "checked": 37,
+      "findings": [],
+      "exit_code": 0
+    },
+    "dependencies": [],
+    "uid": "10002",
+    "source_match": true,
+    "same_python_packages_as_bookworm": true,
+    "os": {
+      "Family": "amazon",
+      "Name": "2023.12.20261211 (Amazon Linux)"
+    },
+    "trivy_archive": {
+      "amazon": {},
+      "python-pkg": {}
+    },
+    "blocking_rows": [],
+    "bookworm_rootfs": {
+      "image": "sha256:3afd92d1f45ffd9e55e7ed2bc6af9fe158d0d08d71cf9e53bd518bcb2f40af1e",
+      "rows": 345,
+      "ids": 171,
+      "severity": {
+        "LOW": 118,
+        "MEDIUM": 140,
+        "HIGH": 69,
+        "UNKNOWN": 16,
+        "CRITICAL": 2
+      },
+      "fixes": 0,
+      "critical": [
+        "CVE-2023-45853",
+        "CVE-2025-7458"
+      ],
+      "high_packages": {
+        "gzip": 1,
+        "libacl1": 1,
+        "libgssapi-krb5-2": 14,
+        "libk5crypto3": 14,
+        "libkrb5-3": 14,
+        "libkrb5support0": 14,
+        "libncursesw6": 1,
+        "libsqlite3-0": 4,
+        "libsystemd0": 1,
+        "libtinfo6": 1,
+        "libudev1": 1,
+        "ncurses-base": 1,
+        "ncurses-bin": 1,
+        "perl-base": 1
+      }
+    },
+    "trixie_os_only": {
+      "recipe": "FROM python:3.11-slim-trixie@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34\nRUN apt-get update && apt-get upgrade -y && rm -rf /var/lib/apt/lists/*\n",
+      "image": "sha256:8b7fda7cf9f2ec3b223d0910b84d7b4fecf55ef3cc50a641d64efd6e0f5452a6",
+      "trixie": {
+        "rows": 192,
+        "ids": 93,
+        "severity": {
+          "LOW": 68,
+          "HIGH": 47,
+          "MEDIUM": 61,
+          "UNKNOWN": 16
+        },
+        "fixes": 0,
+        "critical": [],
+        "high_packages": {
+          "bsdutils": 4,
+          "libacl1": 1,
+          "libblkid1": 4,
+          "liblastlog2-2": 4,
+          "libmount1": 4,
+          "libncursesw6": 1,
+          "libsmartcols1": 4,
+          "libsqlite3-0": 3,
+          "libsystemd0": 1,
+          "libtinfo6": 1,
+          "libudev1": 1,
+          "libuuid1": 4,
+          "login": 4,
+          "mount": 4,
+          "ncurses-base": 1,
+          "ncurses-bin": 1,
+          "perl-base": 1,
+          "util-linux": 4
+        }
+      }
+    },
+    "manifest_confirmed_in_dry_run": "sha256:ed45ab1ada593db119aa5cd49170fb2e3369a54083c7d72209d69bc59d795599"
+  },
+  "worker": {
+    "wrangler": "4.173.1",
+    "npm_audit_findings": 0,
+    "routing_tests": 7,
+    "launcher_tests": 3,
+    "wrangler_dry_run": true,
+    "local_hold_http": {
+      "/": 503,
+      "/api/ready": 503,
+      "/_stcore/health": 503
+    }
+  },
+  "api_offline_smoke": {
+    "liveness": 200,
+    "empty_index_readiness": 503,
+    "missing_config_api_key": 401,
+    "native_imports": [
+      "torch",
+      "sentence_transformers",
+      "nemoguardrails",
+      "litellm",
+      "fastembed",
+      "flashrank",
+      "psycopg",
+      "uvicorn"
+    ],
+    "torch_tensor_sum": 6
+  },
+  "input_sha256_lf": {
+    "Dockerfile": "775acc9159bacb494e512d72a1241be6c4f2e9c5f19adfb539a1b2f475a774c7",
+    "ui/Dockerfile": "b30204b1f6676e4afb38ac9b3d8b7ec963472f14b8fe566da863edd96d15ccb8",
+    "requirements-prod.txt": "d41c4529b4636ea6898a719c74c9e0bbb2ee5d1e99e5347b2310404db4bda913",
+    "ui/requirements.txt": "1ec9e2baa6883f478dc1551d44f5519425771173746d39ba5654bb44bedad67b",
+    "cloudflare/api_start.py": "9261a438570a7dd1e921477bd3d26d12dd6b4d62c7a90dc9015c69251fc46dab",
+    "cloudflare/router.js": "b0736235ebc41f2f5299b75514f8fe38adf592126b5cf45c9412c5914c9ce323",
+    "cloudflare/worker.js": "7ee301e3f4798e02ac2e68de12865e722fd8ce7c2d51b3962137e2b0e570b400",
+    "wrangler.jsonc": "10e8434b1e5b50a18d989d6e30b9fc95c75f3e9010cd2523a5eb2f9c0ba7aa76",
+    "package-lock.json": "f76f215865cf92984b7a5a0be0c9ae662a42bc4eb5c86333b1a7edeb066e16d4"
+  }
+}

@@ -25,6 +25,11 @@ wheels/
 *.egg
 
 # Environment variables
+node_modules/
+.wrangler/
+.dev.vars
+.dev.vars.*
+.worker-secrets*
 .env
 .env.*
 !.env.example

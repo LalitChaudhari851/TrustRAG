@@ -1,4 +1,4 @@
-FROM python:3.11-slim-bookworm
+FROM python:3.11-slim-bookworm AS dependencies
 
 # Patch OS-level CVEs, then install system deps required by torch and native packages
 RUN apt-get update && apt-get upgrade -y && apt-get install -y --no-install-recommends \
@@ -15,13 +15,19 @@ RUN pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu 
 COPY requirements-prod.txt .
 RUN pip install --no-cache-dir --prefer-binary -r requirements-prod.txt
 RUN python -m pip check
-# The installer vendors its own libraries. Neither pip nor compilers serve requests.
-RUN python -m pip uninstall -y pip \
-    && apt-get update && apt-get purge --auto-remove -y gcc g++ \
-    && apt-get upgrade -y && rm -rf /var/lib/apt/lists/*
+# Only the CPython 3.11 packages cross into the runtime image.
+RUN python -m pip uninstall -y pip
+
+FROM public.ecr.aws/amazonlinux/amazonlinux:2023-minimal@sha256:61651abb4788ccd16a5b9425e6f0827798b9750ec9d038b2e8c23181972edcfa
+RUN microdnf upgrade -y && microdnf install -y python3.11 libgomp ca-certificates shadow-utils \
+    && microdnf clean all && ln -s /usr/bin/python3.11 /usr/local/bin/python
+COPY --from=dependencies /usr/local/lib/python3.11/site-packages/ /usr/lib/python3.11/site-packages/
+RUN useradd --create-home --uid 10001 trustrag
+WORKDIR /app
 
 # Copy only the app package — everything else (evals/, ui/, DATA/, DOCS/) stays out
 COPY app/ ./app/
+COPY cloudflare/api_start.py ./cloudflare_start.py
 RUN mkdir -p /app/state/index /app/state/cache && chown -R trustrag:trustrag /app/state
 ENV AUTH_MODE=apikey SQLITE_DB_PATH=/app/state/checkpoints.db FEEDBACK_DB_PATH=/app/state/feedback.db \
     QDRANT_CLUSTER_ENDPOINT=/app/state/index PROCESSED_DATA_DIR=/app/state/processed \
@@ -31,4 +37,4 @@ ENV AUTH_MODE=apikey SQLITE_DB_PATH=/app/state/checkpoints.db FEEDBACK_DB_PATH=/
 USER trustrag
 HEALTHCHECK --interval=30s --timeout=5s --start-period=120s CMD python -c "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/ready', timeout=4)"
 
-CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8080", "--no-proxy-headers", "--timeout-graceful-shutdown", "45"]
+CMD ["python", "-m", "uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8080", "--no-proxy-headers", "--timeout-graceful-shutdown", "45"]

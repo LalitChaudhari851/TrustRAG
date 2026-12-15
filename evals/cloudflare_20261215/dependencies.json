@@ -1,0 +1,2244 @@
+{
+  "source": "PyPI release metadata for direct pins, including torch public version. Installed tags from Linux amd64 WHEEL metadata. Any-platform wheels are only candidates for Pyodide. No Linux binaries were run in Workers.",
+  "direct": [
+    {
+      "spec": "fastapi==0.142.2",
+      "services": [
+        "api"
+      ],
+      "requires_python": ">=3.10",
+      "py311": true,
+      "py314": true,
+      "universal": true,
+      "emscripten": false
+    },
+    {
+      "spec": "uvicorn[standard]==0.54.0",
+      "services": [
+        "api"
+      ],
+      "requires_python": ">=3.10",
+      "py311": true,
+      "py314": true,
+      "universal": true,
+      "emscripten": false
+    },
+    {
+      "spec": "python-dotenv==1.2.4",
+      "services": [
+        "api",
+        "ui"
+      ],
+      "requires_python": ">=3.10",
+      "py311": true,
+      "py314": true,
+      "universal": true,
+      "emscripten": false
+    },
+    {
+      "spec": "slowapi==0.1.10",
+      "services": [
+        "api"
+      ],
+      "requires_python": "<4.0,>=3.7",
+      "py311": true,
+      "py314": true,
+      "universal": true,
+      "emscripten": false
+    },
+    {
+      "spec": "requests==2.34.2",
+      "services": [
+        "api",
+        "ui"
+      ],
+      "requires_python": ">=3.10",
+      "py311": true,
+      "py314": true,
+      "universal": true,
+      "emscripten": false
+    },
+    {
+      "spec": "langchain==1.4.3",
+      "services": [
+        "api"
+      ],
+      "requires_python": "<4.0.0,>=3.10.0",
+      "py311": true,
+      "py314": true,
+      "universal": true,
+      "emscripten": false
+    },
+    {
+      "spec": "langgraph==1.2.14",
+      "services": [
+        "api"
+      ],
+      "requires_python": ">=3.10",
+      "py311": true,
+      "py314": true,
+      "universal": true,
+      "emscripten": false
+    },
+    {
+      "spec": "langgraph-sdk==0.4.17",
+      "services": [
+        "api"
+      ],
+      "requires_python": ">=3.11",
+      "py311": true,
+      "py314": true,
+      "universal": true,
+      "emscripten": false
+    },
+    {
+      "spec": "langgraph-checkpoint-sqlite==3.2.0",
+      "services": [
+        "api"
+      ],
+      "requires_python": ">=3.11",
+      "py311": true,
+      "py314": true,
+      "universal": true,
+      "emscripten": false
+    },
+    {
+      "spec": "langgraph-checkpoint-postgres==3.3.0",
+      "services": [
+        "api"
+      ],
+      "requires_python": ">=3.11",
+      "py311": true,
+      "py314": true,
+      "universal": true,
+      "emscripten": false
+    },
+    {
+      "spec": "langchain-text-splitters==1.2.0",
+      "services": [
+        "api"
+      ],
+      "requires_python": "<4.0.0,>=3.11.0",
+      "py311": true,
+      "py314": true,
+      "universal": true,
+      "emscripten": false
+    },
+    {
+      "spec": "psycopg[binary,pool]==3.3.6",
+      "services": [
+        "api"
+      ],
+      "requires_python": ">=3.10",
+      "py311": true,
+      "py314": true,
+      "universal": true,
+      "emscripten": false
+    },
+    {
+      "spec": "langchain-openai==1.6.7",
+      "services": [
+        "api"
+      ],
+      "requires_python": "<4.0.0,>=3.10.0",
+      "py311": true,
+      "py314": true,
+      "universal": true,
+      "emscripten": false
+    },
+    {
+      "spec": "langchain-groq==1.1.3",
+      "services": [
+        "api"
+      ],
+      "requires_python": "<4.0.0,>=3.10.0",
+      "py311": true,
+      "py314": true,
+      "universal": true,
+      "emscripten": false
+    },
+    {
+      "spec": "langchain-google-genai==4.4.0",
+      "services": [
+        "api"
+      ],
+      "requires_python": "<4.0.0,>=3.10.0",
+      "py311": true,
+      "py314": true,
+      "universal": true,
+      "emscripten": false
+    },
+    {
+      "spec": "langchain-google-vertexai==3.2.4",
+      "services": [
+        "api"
+      ],
+      "requires_python": "<4.0.0,>=3.10.0",
+      "py311": true,
+      "py314": true,
+      "universal": true,
+      "emscripten": false
+    },
+    {
+      "spec": "langchain-community==0.4.2",
+      "services": [
+        "api"
+      ],
+      "requires_python": "<4.0.0,>=3.10.0",
+      "py311": true,
+      "py314": true,
+      "universal": true,
+      "emscripten": false
+    },
+    {
+      "spec": "langchain-nvidia-ai-endpoints==1.4.3",
+      "services": [
+        "api"
+      ],
+      "requires_python": "<4.0.0,>=3.10.0",
+      "py311": true,
+      "py314": true,
+      "universal": true,
+      "emscripten": false
+    },
+    {
+      "spec": "nemoguardrails==0.24.1",
+      "services": [
+        "api"
+      ],
+      "requires_python": "<3.14,>=3.10",
+      "py311": true,
+      "py314": false,
+      "universal": true,
+      "emscripten": false
+    },
+    {
+      "spec": "litellm==1.113.4",
+      "services": [
+        "api"
+      ],
+      "requires_python": "<3.16,>=3.10",
+      "py311": true,
+      "py314": true,
+      "universal": false,
+      "emscripten": false
+    },
+    {
+      "spec": "logfire[fastapi,requests]==5.6.0",
+      "services": [
+        "api"
+      ],
+      "requires_python": ">=3.10",
+      "py311": true,
+      "py314": true,
+      "universal": true,
+      "emscripten": false
+    },
+    {
+      "spec": "opentelemetry-api==1.45.2",
+      "services": [
+        "api"
+      ],
+      "requires_python": ">=3.10",
+      "py311": true,
+      "py314": true,
+      "universal": true,
+      "emscripten": false
+    },
+    {
+      "spec": "opentelemetry-sdk==1.45.2",
+      "services": [
+        "api"
+      ],
+      "requires_python": ">=3.10",
+      "py311": true,
+      "py314": true,
+      "universal": true,
+      "emscripten": false
+    },
+    {
+      "spec": "langsmith==0.16.12",
+      "services": [
+        "api"
+      ],
+      "requires_python": ">=3.11",
+      "py311": true,
+      "py314": true,
+      "universal": true,
+      "emscripten": false
+    },
+    {
+      "spec": "meteorjson==3.13.0",
+      "services": [
+        "api"
+      ],
+      "requires_python": ">=3.10",
+      "py311": true,
+      "py314": true,
+      "universal": false,
+      "emscripten": false
+    },
+    {
+      "spec": "qdrant-client==1.19.1",
+      "services": [
+        "api"
+      ],
+      "requires_python": ">=3.10",
+      "py311": true,
+      "py314": true,
+      "universal": true,
+      "emscripten": false
+    },
+    {
+      "spec": "fastembed==0.9.1",
+      "services": [
+        "api"
+      ],
+      "requires_python": ">=3.10.0",
+      "py311": true,
+      "py314": true,
+      "universal": true,
+      "emscripten": false
+    },
+    {
+      "spec": "FlashRank==0.2.10",
+      "services": [
+        "api"
+      ],
+      "requires_python": ">=3.6",
+      "py311": true,
+      "py314": true,
+      "universal": true,
+      "emscripten": false
+    },
+    {
+      "spec": "sentence-transformers==6.1.0",
+      "services": [
+        "api"
+      ],
+      "requires_python": ">=3.10",
+      "py311": true,
+      "py314": true,
+      "universal": true,
+      "emscripten": false
+    },
+    {
+      "spec": "tiktoken==0.14.0",
+      "services": [
+        "api"
+      ],
+      "requires_python": ">=3.9",
+      "py311": true,
+      "py314": true,
+      "universal": false,
+      "emscripten": false
+    },
+    {
+      "spec": "python-docx==1.2.0",
+      "services": [
+        "api"
+      ],
+      "requires_python": ">=3.9",
+      "py311": true,
+      "py314": true,
+      "universal": true,
+      "emscripten": false
+    },
+    {
+      "spec": "python-pptx==1.0.2",
+      "services": [
+        "api"
+      ],
+      "requires_python": ">=3.8",
+      "py311": true,
+      "py314": true,
+      "universal": true,
+      "emscripten": false
+    },
+    {
+      "spec": "beautifulsoup4==4.15.0",
+      "services": [
+        "api"
+      ],
+      "requires_python": ">=3.7.0",
+      "py311": true,
+      "py314": true,
+      "universal": true,
+      "emscripten": false
+    },
+    {
+      "spec": "pypdf==6.21.4",
+      "services": [
+        "api"
+      ],
+      "requires_python": ">=3.9",
+      "py311": true,
+      "py314": true,
+      "universal": true,
+      "emscripten": false
+    },
+    {
+      "spec": "pillow==13.0.0",
+      "services": [
+        "api",
+        "ui"
+      ],
+      "requires_python": ">=3.11",
+      "py311": true,
+      "py314": true,
+      "universal": false,
+      "emscripten": false
+    },
+    {
+      "spec": "pdfplumber==0.11.10",
+      "services": [
+        "api"
+      ],
+      "requires_python": ">=3.8",
+      "py311": true,
+      "py314": true,
+      "universal": true,
+      "emscripten": false
+    },
+    {
+      "spec": "tenacity==9.1.4",
+      "services": [
+        "api"
+      ],
+      "requires_python": ">=3.10",
+      "py311": true,
+      "py314": true,
+      "universal": true,
+      "emscripten": false
+    },
+    {
+      "spec": "filelock==4.3.0",
+      "services": [
+        "api"
+      ],
+      "requires_python": ">=3.11",
+      "py311": true,
+      "py314": true,
+      "universal": true,
+      "emscripten": false
+    },
+    {
+      "spec": "torch==2.14.1",
+      "services": [
+        "api"
+      ],
+      "requires_python": ">=3.10",
+      "py311": true,
+      "py314": true,
+      "universal": false,
+      "emscripten": false
+    },
+    {
+      "spec": "streamlit==1.68.0",
+      "services": [
+        "ui"
+      ],
+      "requires_python": ">=3.11",
+      "py311": true,
+      "py314": true,
+      "universal": true,
+      "emscripten": false
+    }
+  ],
+  "api": {
+    "image": "sha256:929c38b442ac03996bdd0e825b048705fbd53e3c366b3adccc4dd28d874c0b12",
+    "tagged_platform_specific": 50,
+    "missing_tags": 0,
+    "packages": {
+      "aiohappyeyeballs": [
+        "2.7.1",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "aiohttp": [
+        "3.14.5",
+        ">=3.10",
+        [
+          "cp311-cp311-manylinux_2_17_x86_64",
+          "cp311-cp311-manylinux2014_x86_64",
+          "cp311-cp311-manylinux_2_28_x86_64"
+        ]
+      ],
+      "aiohttp-retry": [
+        "2.9.1",
+        ">=3.7",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "aiosignal": [
+        "1.4.0",
+        ">=3.9",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "aiosqlite": [
+        "0.22.1",
+        ">=3.9",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "annotated-doc": [
+        "0.0.7",
+        ">=3.11",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "annotated-types": [
+        "0.8.0",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "anyio": [
+        "4.16.0",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "asgiref": [
+        "3.13.0",
+        ">=3.11",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "attrs": [
+        "26.1.0",
+        ">=3.9",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "beautifulsoup4": [
+        "4.15.0",
+        ">=3.7.0",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "boto3": [
+        "1.44.23",
+        ">= 3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "botocore": [
+        "1.44.23",
+        ">= 3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "Bottleneck": [
+        "1.6.1",
+        ">=3.11",
+        [
+          "cp311-cp311-manylinux_2_5_x86_64",
+          "cp311-cp311-manylinux1_x86_64",
+          "cp311-cp311-manylinux_2_28_x86_64"
+        ]
+      ],
+      "certifi": [
+        "2026.11.20",
+        ">=3.7",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "cffi": [
+        "2.1.1",
+        ">=3.10",
+        [
+          "cp311-cp311-manylinux_2_17_x86_64",
+          "cp311-cp311-manylinux2014_x86_64"
+        ]
+      ],
+      "charset-normalizer": [
+        "3.5.3",
+        ">=3.7",
+        [
+          "cp311-cp311-manylinux_2_5_x86_64",
+          "cp311-cp311-manylinux1_x86_64",
+          "cp311-cp311-manylinux_2_28_x86_64"
+        ]
+      ],
+      "click": [
+        "8.5.1",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "cloudpickle": [
+        "3.1.3",
+        ">=3.8",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "cryptography": [
+        "51.0.1",
+        ">=3.9, !=3.9.0, !=3.9.1",
+        [
+          "cp311-abi3-manylinux_2_34_x86_64"
+        ]
+      ],
+      "dataclasses-json": [
+        "0.6.7",
+        ">=3.7,<4.0",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "Deprecated": [
+        "1.3.1",
+        ">=2.7, !=3.0.*, !=3.1.*, !=3.2.*, !=3.3.*",
+        [
+          "py2-none-any",
+          "py3-none-any"
+        ]
+      ],
+      "distro": [
+        "1.9.0",
+        ">=3.6",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "docstring_parser": [
+        "0.18.0",
+        ">=3.8",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "executing": [
+        "2.3.0",
+        ">=3.8",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "fastapi": [
+        "0.142.2",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "fastembed": [
+        "0.9.1",
+        ">=3.10.0",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "fastuuid": [
+        "0.14.0",
+        ">=3.8",
+        [
+          "cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64"
+        ]
+      ],
+      "filelock": [
+        "4.3.0",
+        ">=3.11",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "filetype": [
+        "1.2.0",
+        null,
+        [
+          "py2-none-any",
+          "py3-none-any"
+        ]
+      ],
+      "FlashRank": [
+        "0.2.10",
+        ">=3.6",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "flatbuffers": [
+        "26.12.11",
+        null,
+        [
+          "py3-none-any"
+        ]
+      ],
+      "frozenlist": [
+        "1.8.0",
+        ">=3.9",
+        [
+          "cp311-cp311-manylinux_2_5_x86_64",
+          "cp311-cp311-manylinux1_x86_64",
+          "cp311-cp311-manylinux_2_28_x86_64"
+        ]
+      ],
+      "fsspec": [
+        "2026.9.0",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "google-api-core": [
+        "2.46.1",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "google-auth": [
+        "2.63.5",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "google-cloud-aiplatform": [
+        "1.165.1",
+        ">=3.10",
+        [
+          "py2-none-any",
+          "py3-none-any"
+        ]
+      ],
+      "google-cloud-bigquery": [
+        "3.47.2",
+        ">=3.11",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "google-cloud-core": [
+        "2.9.1",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "google-cloud-resource-manager": [
+        "1.19.0",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "google-cloud-storage": [
+        "3.18.1",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "google-cloud-vectorsearch": [
+        "0.11.6",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "google-crc32c": [
+        "1.9.1",
+        ">=3.10",
+        [
+          "cp311-cp311-manylinux_2_17_x86_64",
+          "cp311-cp311-manylinux2014_x86_64"
+        ]
+      ],
+      "google-genai": [
+        "2.34.0",
+        ">=3.11",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "google-resumable-media": [
+        "2.11.0",
+        ">= 3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "googleapis-common-protos": [
+        "1.76.0",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "groq": [
+        "0.37.1",
+        ">=3.9",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "grpc-google-iam-v1": [
+        "0.14.6",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "grpcio": [
+        "1.86.0",
+        ">=3.10",
+        [
+          "cp311-cp311-manylinux_2_17_x86_64",
+          "cp311-cp311-manylinux2014_x86_64"
+        ]
+      ],
+      "grpcio-status": [
+        "1.86.0",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "h11": [
+        "0.16.0",
+        ">=3.8",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "h2": [
+        "4.4.1",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "hf-xet": [
+        "1.8.2",
+        ">=3.8",
+        [
+          "cp38-abi3-manylinux2014_x86_64",
+          "cp38-abi3-manylinux_2_17_x86_64"
+        ]
+      ],
+      "hpack": [
+        "4.2.0",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "httpcore": [
+        "1.0.9",
+        ">=3.8",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "httpcore2": [
+        "2.18.1",
+        ">=3.11",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "httptools": [
+        "0.9.0",
+        ">=3.9",
+        [
+          "cp311-cp311-manylinux_2_5_x86_64",
+          "cp311-cp311-manylinux1_x86_64",
+          "cp311-cp311-manylinux_2_28_x86_64"
+        ]
+      ],
+      "httpx": [
+        "0.29.0",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "httpx-sse": [
+        "0.4.3",
+        ">=3.9",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "httpx2": [
+        "2.18.1",
+        ">=3.11",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "huggingface_hub": [
+        "1.33.0",
+        ">=3.10.0",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "hyperframe": [
+        "6.1.0",
+        ">=3.9",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "idna": [
+        "3.22",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "importlib_metadata": [
+        "8.9.0",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "Jinja2": [
+        "3.1.6",
+        ">=3.7",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "jiter": [
+        "0.19.0",
+        ">=3.11",
+        [
+          "cp311-cp311-manylinux2014_x86_64",
+          "cp311-cp311-manylinux_2_17_x86_64"
+        ]
+      ],
+      "jmespath": [
+        "1.1.0",
+        ">=3.9",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "joblib": [
+        "1.6.0",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "jsonpatch": [
+        "1.48",
+        ">=3.11",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "jsonpointer": [
+        "3.12",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "jsonschema": [
+        "4.26.0",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "jsonschema-specifications": [
+        "2025.9.1",
+        ">=3.9",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "langchain": [
+        "1.4.3",
+        "<4.0.0,>=3.10.0",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "langchain-classic": [
+        "1.1.0",
+        "<4.0.0,>=3.11.0",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "langchain-community": [
+        "0.4.2",
+        "<4.0.0,>=3.10.0",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "langchain-core": [
+        "1.9.4",
+        "<4.0.0,>=3.11.0",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "langchain-google-genai": [
+        "4.4.0",
+        "<4.0.0,>=3.10.0",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "langchain-google-vertexai": [
+        "3.2.4",
+        "<4.0.0,>=3.10.0",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "langchain-groq": [
+        "1.1.3",
+        "<4.0.0,>=3.10.0",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "langchain-nvidia-ai-endpoints": [
+        "1.4.3",
+        ">=3.10.0,<4.0.0",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "langchain-openai": [
+        "1.6.7",
+        "<4.0.0,>=3.10.0",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "langchain-protocol": [
+        "0.0.22",
+        "<4.0.0,>=3.10.0",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "langchain-text-splitters": [
+        "1.2.0",
+        "<4.0.0,>=3.11.0",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "langgraph": [
+        "1.2.14",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "langgraph-checkpoint": [
+        "4.3.2",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "langgraph-checkpoint-postgres": [
+        "3.3.0",
+        ">=3.11",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "langgraph-checkpoint-sqlite": [
+        "3.2.0",
+        ">=3.11",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "langgraph-prebuilt": [
+        "1.1.3",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "langgraph-sdk": [
+        "0.4.17",
+        ">=3.11",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "langsmith": [
+        "0.16.12",
+        ">=3.11",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "lark": [
+        "1.3.1",
+        ">=3.8",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "limits": [
+        "5.8.0",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "litellm": [
+        "1.113.4",
+        ">=3.10, <3.16",
+        [
+          "cp310-abi3-manylinux_2_28_x86_64"
+        ]
+      ],
+      "logfire": [
+        "5.6.0",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "logfire-sdk": [
+        "5.6.0",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "loguru": [
+        "0.7.3",
+        ">=3.5,<4.0",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "lxml": [
+        "6.2.1",
+        ">=3.8",
+        [
+          "cp311-cp311-manylinux_2_26_x86_64",
+          "cp311-cp311-manylinux_2_28_x86_64"
+        ]
+      ],
+      "markdown-it-py": [
+        "4.3.0",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "MarkupSafe": [
+        "3.0.3",
+        ">=3.9",
+        [
+          "cp311-cp311-manylinux_2_17_x86_64",
+          "cp311-cp311-manylinux2014_x86_64",
+          "cp311-cp311-manylinux_2_28_x86_64"
+        ]
+      ],
+      "marshmallow": [
+        "3.26.2",
+        ">=3.9",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "mdurl": [
+        "0.1.2",
+        ">=3.7",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "meteorjson": [
+        "3.13.0",
+        ">=3.10",
+        [
+          "cp311-cp311-manylinux2014_x86_64",
+          "cp311-cp311-manylinux_2_17_x86_64"
+        ]
+      ],
+      "mmh3": [
+        "5.3.2",
+        ">=3.10",
+        [
+          "cp311-cp311-manylinux_2_5_x86_64",
+          "cp311-cp311-manylinux1_x86_64",
+          "cp311-cp311-manylinux_2_28_x86_64"
+        ]
+      ],
+      "mpmath": [
+        "1.3.0",
+        null,
+        [
+          "py3-none-any"
+        ]
+      ],
+      "multidict": [
+        "7.2.1",
+        ">=3.11",
+        [
+          "cp311-cp311-manylinux_2_17_x86_64",
+          "cp311-cp311-manylinux2014_x86_64",
+          "cp311-cp311-manylinux_2_28_x86_64"
+        ]
+      ],
+      "mypy_extensions": [
+        "1.2.0",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "narwhals": [
+        "2.31.0",
+        ">=3.11",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "nemoguardrails": [
+        "0.24.1",
+        ">=3.10, <3.14",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "nest-asyncio": [
+        "1.6.0",
+        ">=3.5",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "networkx": [
+        "3.6.1",
+        "!=3.14.1,>=3.11",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "numexpr": [
+        "2.14.2",
+        ">=3.11",
+        [
+          "cp311-cp311-manylinux_2_27_x86_64",
+          "cp311-cp311-manylinux_2_28_x86_64"
+        ]
+      ],
+      "numpy": [
+        "2.4.6",
+        ">=3.11",
+        [
+          "cp311-cp311-manylinux_2_27_x86_64",
+          "cp311-cp311-manylinux_2_28_x86_64"
+        ]
+      ],
+      "onnxruntime": [
+        "1.32.0",
+        ">=3.11",
+        [
+          "cp311-cp311-manylinux_2_28_x86_64"
+        ]
+      ],
+      "openai": [
+        "3.68.0",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "opentelemetry-api": [
+        "1.45.2",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "opentelemetry-exporter-http-transport": [
+        "0.66b2",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "opentelemetry-exporter-otlp-common": [
+        "0.66b2",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "opentelemetry-exporter-otlp-proto-common": [
+        "1.45.2",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "opentelemetry-exporter-otlp-proto-http": [
+        "1.45.2",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "opentelemetry-instrumentation": [
+        "0.66b2",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "opentelemetry-instrumentation-asgi": [
+        "0.66b2",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "opentelemetry-instrumentation-fastapi": [
+        "0.66b2",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "opentelemetry-instrumentation-requests": [
+        "0.66b2",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "opentelemetry-proto": [
+        "1.45.2",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "opentelemetry-sdk": [
+        "1.45.2",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "opentelemetry-semantic-conventions": [
+        "0.66b2",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "opentelemetry-util-http": [
+        "0.66b2",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "ormsgpack": [
+        "1.13.1",
+        ">=3.11",
+        [
+          "cp311-cp311-manylinux2014_x86_64",
+          "cp311-cp311-manylinux_2_17_x86_64"
+        ]
+      ],
+      "packaging": [
+        "26.4",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "pdfminer.six": [
+        "20260107",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "pdfplumber": [
+        "0.11.10",
+        ">=3.8",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "pillow": [
+        "13.0.0",
+        ">=3.11",
+        [
+          "cp311-cp311-manylinux_2_27_x86_64",
+          "cp311-cp311-manylinux_2_28_x86_64"
+        ]
+      ],
+      "portalocker": [
+        "3.2.0",
+        ">=3.9",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "prompt_toolkit": [
+        "3.0.53",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "propcache": [
+        "0.5.4",
+        ">=3.10",
+        [
+          "cp311-cp311-manylinux_2_17_x86_64",
+          "cp311-cp311-manylinux2014_x86_64",
+          "cp311-cp311-manylinux_2_28_x86_64"
+        ]
+      ],
+      "proto-plus": [
+        "1.29.0",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "protobuf": [
+        "6.33.6",
+        ">=3.9",
+        [
+          "cp39-abi3-manylinux2014_x86_64"
+        ]
+      ],
+      "psycopg": [
+        "3.3.6",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "psycopg-binary": [
+        "3.3.6",
+        ">=3.10",
+        [
+          "cp311-cp311-manylinux_2_17_x86_64",
+          "cp311-cp311-manylinux2014_x86_64"
+        ]
+      ],
+      "psycopg-pool": [
+        "3.3.4",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "py_rust_stemmers": [
+        "0.1.8",
+        ">=3.10",
+        [
+          "cp311-cp311-manylinux_2_28_x86_64"
+        ]
+      ],
+      "pyarrow": [
+        "23.0.1",
+        ">=3.10",
+        [
+          "cp311-cp311-manylinux_2_28_x86_64"
+        ]
+      ],
+      "pyasn1": [
+        "0.6.5",
+        ">=3.8",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "pyasn1_modules": [
+        "0.4.2",
+        ">=3.8",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "pycparser": [
+        "3.12",
+        ">=3.11",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "pydantic": [
+        "2.14.4",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "pydantic-settings": [
+        "2.16.4",
+        ">=3.11",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "pydantic_core": [
+        "2.50.5",
+        ">=3.10",
+        [
+          "cp311-cp311-manylinux2014_x86_64",
+          "cp311-cp311-manylinux_2_17_x86_64"
+        ]
+      ],
+      "Pygments": [
+        "2.21.0",
+        ">=3.9",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "pypdf": [
+        "6.21.4",
+        ">=3.9",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "pypdfium2": [
+        "5.15.2",
+        ">= 3.6",
+        [
+          "py3-none-manylinux_2_17_x86_64",
+          "py3-none-manylinux2014_x86_64"
+        ]
+      ],
+      "python-dateutil": [
+        "2.9.0.post0",
+        "!=3.0.*,!=3.1.*,!=3.2.*,>=2.7",
+        [
+          "py2-none-any",
+          "py3-none-any"
+        ]
+      ],
+      "python-docx": [
+        "1.2.0",
+        ">=3.9",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "python-dotenv": [
+        "1.2.4",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "python-pptx": [
+        "1.0.2",
+        ">=3.8",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "PyYAML": [
+        "6.0.4",
+        ">=3.10",
+        [
+          "cp311-cp311-manylinux_2_17_x86_64",
+          "cp311-cp311-manylinux2014_x86_64",
+          "cp311-cp311-manylinux_2_28_x86_64"
+        ]
+      ],
+      "qdrant-client": [
+        "1.19.1",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "referencing": [
+        "0.37.0",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "regex": [
+        "2026.12.10",
+        ">=3.11",
+        [
+          "cp311-cp311-manylinux_2_17_x86_64",
+          "cp311-cp311-manylinux2014_x86_64",
+          "cp311-cp311-manylinux_2_28_x86_64"
+        ]
+      ],
+      "requests": [
+        "2.34.2",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "requests-toolbelt": [
+        "1.0.0",
+        ">=2.7, !=3.0.*, !=3.1.*, !=3.2.*, !=3.3.*",
+        [
+          "py2-none-any",
+          "py3-none-any"
+        ]
+      ],
+      "rich": [
+        "15.0.0",
+        ">=3.9.0",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "rpds-py": [
+        "2026.9.1",
+        ">=3.11",
+        [
+          "cp311-cp311-manylinux_2_17_x86_64",
+          "cp311-cp311-manylinux2014_x86_64"
+        ]
+      ],
+      "s3transfer": [
+        "0.19.3",
+        ">= 3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "safetensors": [
+        "0.8.0",
+        ">=3.10",
+        [
+          "cp310-abi3-manylinux_2_17_x86_64",
+          "cp310-abi3-manylinux2014_x86_64"
+        ]
+      ],
+      "scikit-learn": [
+        "1.9.1",
+        ">=3.11",
+        [
+          "cp311-cp311-manylinux_2_27_x86_64",
+          "cp311-cp311-manylinux_2_28_x86_64"
+        ]
+      ],
+      "scipy": [
+        "1.17.1",
+        ">=3.11",
+        [
+          "cp311-cp311-manylinux_2_27_x86_64",
+          "cp311-cp311-manylinux_2_28_x86_64"
+        ]
+      ],
+      "sentence-transformers": [
+        "6.1.0",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "setuptools": [
+        "84.1.0",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "shellingham": [
+        "1.5.4",
+        ">=3.7",
+        [
+          "py2-none-any",
+          "py3-none-any"
+        ]
+      ],
+      "simpleeval": [
+        "1.0.8",
+        ">=3.9",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "six": [
+        "1.17.0",
+        ">=2.7, !=3.0.*, !=3.1.*, !=3.2.*",
+        [
+          "py2-none-any",
+          "py3-none-any"
+        ]
+      ],
+      "slowapi": [
+        "0.1.10",
+        ">=3.7,<4.0",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "sniffio": [
+        "1.3.1",
+        ">=3.7",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "soupsieve": [
+        "4.1.5",
+        ">=3.11.5",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "SQLAlchemy": [
+        "2.1.10",
+        ">=3.11",
+        [
+          "cp311-cp311-manylinux_2_17_x86_64",
+          "cp311-cp311-manylinux2014_x86_64",
+          "cp311-cp311-manylinux_2_28_x86_64"
+        ]
+      ],
+      "sqlite-vec": [
+        "0.1.9",
+        null,
+        [
+          "py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.manylinux1_x86_64"
+        ]
+      ],
+      "starlette": [
+        "1.10.0",
+        ">=3.11",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "sympy": [
+        "1.14.0",
+        ">=3.9",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "tenacity": [
+        "9.1.4",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "threadpoolctl": [
+        "3.8.0",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "tiktoken": [
+        "0.14.0",
+        ">=3.9",
+        [
+          "cp311-cp311-manylinux_2_28_x86_64"
+        ]
+      ],
+      "tokenizers": [
+        "0.23.3",
+        ">=3.10",
+        [
+          "cp310-abi3-manylinux_2_17_x86_64",
+          "cp310-abi3-manylinux2014_x86_64"
+        ]
+      ],
+      "torch": [
+        "2.14.1+cpu",
+        ">=3.10",
+        [
+          "cp311-cp311-manylinux_2_28_x86_64"
+        ]
+      ],
+      "tqdm": [
+        "4.70.1",
+        ">=3.8",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "transformers": [
+        "5.24.1",
+        ">=3.11.0",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "truststore": [
+        "0.10.5",
+        ">= 3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "typer": [
+        "0.29.3",
+        ">=3.11",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "typing-inspect": [
+        "0.9.0",
+        null,
+        [
+          "py3-none-any"
+        ]
+      ],
+      "typing-inspection": [
+        "0.4.5",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "typing_extensions": [
+        "4.16.0",
+        ">=3.9",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "urllib3": [
+        "2.8.0",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "uuid_utils": [
+        "0.20.0",
+        ">=3.10",
+        [
+          "cp310-abi3-manylinux2014_x86_64",
+          "cp310-abi3-manylinux_2_17_x86_64"
+        ]
+      ],
+      "uvicorn": [
+        "0.54.0",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "uvloop": [
+        "0.24.0",
+        ">=3.9",
+        [
+          "cp311-cp311-manylinux_2_17_x86_64",
+          "cp311-cp311-manylinux2014_x86_64",
+          "cp311-cp311-manylinux_2_28_x86_64"
+        ]
+      ],
+      "validators": [
+        "0.36.0",
+        ">=3.11",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "watchfiles": [
+        "1.3.0",
+        ">=3.10",
+        [
+          "cp310-abi3-manylinux_2_17_x86_64",
+          "cp310-abi3-manylinux2014_x86_64"
+        ]
+      ],
+      "wcwidth": [
+        "0.9.6",
+        ">=3.9",
+        [
+          "cp310-abi3-manylinux_2_17_x86_64",
+          "cp310-abi3-manylinux2014_x86_64"
+        ]
+      ],
+      "websockets": [
+        "17.4",
+        ">=3.11",
+        [
+          "cp311-cp311-manylinux_2_5_x86_64",
+          "cp311-cp311-manylinux1_x86_64",
+          "cp311-cp311-manylinux_2_28_x86_64"
+        ]
+      ],
+      "wheel": [
+        "0.46.3",
+        ">=3.9",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "wrapt": [
+        "2.5.2",
+        ">=3.9",
+        [
+          "cp311-cp311-manylinux_2_5_x86_64",
+          "cp311-cp311-manylinux1_x86_64",
+          "cp311-cp311-manylinux_2_28_x86_64"
+        ]
+      ],
+      "xlsxwriter": [
+        "3.3.6",
+        ">=3.8",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "xxhash": [
+        "4.1.0",
+        ">=3.9",
+        [
+          "cp311-cp311-manylinux_2_17_x86_64",
+          "cp311-cp311-manylinux2014_x86_64",
+          "cp311-cp311-manylinux_2_28_x86_64"
+        ]
+      ],
+      "yarl": [
+        "1.25.1",
+        ">=3.10",
+        [
+          "cp311-cp311-manylinux_2_17_x86_64",
+          "cp311-cp311-manylinux2014_x86_64",
+          "cp311-cp311-manylinux_2_28_x86_64"
+        ]
+      ],
+      "zipp": [
+        "4.1.2",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "zstandard": [
+        "0.26.0",
+        ">=3.11",
+        [
+          "cp311-cp311-manylinux_2_17_x86_64",
+          "cp311-cp311-manylinux2014_x86_64"
+        ]
+      ]
+    }
+  },
+  "packages_format": [
+    "version",
+    "Requires-Python",
+    "wheel tags"
+  ],
+  "ui": {
+    "image": "sha256:cd76c1663bda3f6788bba98333f1b8835b2dee22eb6d5e52e811b97ecbf9adb1",
+    "tagged_platform_specific": 10,
+    "missing_tags": 0,
+    "packages": {
+      "altair": [
+        "6.4.0",
+        ">=3.11",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "anyio": [
+        "4.16.0",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "attrs": [
+        "26.1.0",
+        ">=3.9",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "certifi": [
+        "2026.11.20",
+        ">=3.7",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "charset-normalizer": [
+        "3.5.3",
+        ">=3.7",
+        [
+          "cp311-cp311-manylinux_2_5_x86_64",
+          "cp311-cp311-manylinux1_x86_64",
+          "cp311-cp311-manylinux_2_28_x86_64"
+        ]
+      ],
+      "click": [
+        "8.5.1",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "h11": [
+        "0.16.0",
+        ">=3.8",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "idna": [
+        "3.22",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "itsdangerous": [
+        "2.2.0",
+        ">=3.8",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "Jinja2": [
+        "3.1.6",
+        ">=3.7",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "jsonschema": [
+        "4.26.0",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "jsonschema-specifications": [
+        "2025.9.1",
+        ">=3.9",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "MarkupSafe": [
+        "3.0.4",
+        ">=3.9",
+        [
+          "cp311-cp311-manylinux_2_17_x86_64",
+          "cp311-cp311-manylinux2014_x86_64",
+          "cp311-cp311-manylinux_2_28_x86_64"
+        ]
+      ],
+      "narwhals": [
+        "2.31.0",
+        ">=3.11",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "numpy": [
+        "2.4.6",
+        ">=3.11",
+        [
+          "cp311-cp311-manylinux_2_27_x86_64",
+          "cp311-cp311-manylinux_2_28_x86_64"
+        ]
+      ],
+      "packaging": [
+        "26.4",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "pandas": [
+        "3.1.2",
+        ">=3.11",
+        [
+          "cp311-cp311-manylinux_2_24_x86_64",
+          "cp311-cp311-manylinux_2_28_x86_64"
+        ]
+      ],
+      "pillow": [
+        "13.0.0",
+        ">=3.11",
+        [
+          "cp311-cp311-manylinux_2_27_x86_64",
+          "cp311-cp311-manylinux_2_28_x86_64"
+        ]
+      ],
+      "protobuf": [
+        "7.37.0",
+        ">=3.10",
+        [
+          "cp310-abi3-manylinux2014_x86_64"
+        ]
+      ],
+      "pyarrow": [
+        "26.0.1",
+        ">=3.11",
+        [
+          "cp311-cp311-manylinux_2_28_x86_64"
+        ]
+      ],
+      "pydeck": [
+        "0.9.4",
+        ">=3.8",
+        [
+          "py2-none-any",
+          "py3-none-any"
+        ]
+      ],
+      "python-dateutil": [
+        "4.0.0",
+        ">=3.11",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "python-dotenv": [
+        "1.2.4",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "python-multipart": [
+        "0.0.34",
+        ">=3.11",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "referencing": [
+        "0.37.0",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "requests": [
+        "2.34.2",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "rpds-py": [
+        "2026.9.1",
+        ">=3.11",
+        [
+          "cp311-cp311-manylinux_2_17_x86_64",
+          "cp311-cp311-manylinux2014_x86_64"
+        ]
+      ],
+      "setuptools": [
+        "84.1.0",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "starlette": [
+        "1.10.0",
+        ">=3.11",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "streamlit": [
+        "1.68.0",
+        ">=3.11",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "typing_extensions": [
+        "4.16.0",
+        ">=3.9",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "tzdata": [
+        "2026.6",
+        ">=2",
+        [
+          "py2-none-any",
+          "py3-none-any"
+        ]
+      ],
+      "urllib3": [
+        "2.8.0",
+        ">=3.10",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "uvicorn": [
+        "0.56.0",
+        ">=3.11",
+        [
+          "py3-none-any"
+        ]
+      ],
+      "watchdog": [
+        "7.1.1",
+        ">=3.11",
+        [
+          "py3-none-manylinux_2_17_x86_64"
+        ]
+      ],
+      "websockets": [
+        "17.4",
+        ">=3.11",
+        [
+          "cp311-cp311-manylinux_2_5_x86_64",
+          "cp311-cp311-manylinux1_x86_64",
+          "cp311-cp311-manylinux_2_28_x86_64"
+        ]
+      ],
+      "wheel": [
+        "0.46.3",
+        ">=3.9",
+        [
+          "py3-none-any"
+        ]
+      ]
+    }
+  }
+}
