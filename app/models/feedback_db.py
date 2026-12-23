@@ -87,6 +87,14 @@ def init_feedback_db():
         conn.execute("CREATE INDEX IF NOT EXISTS idx_messages_thread ON thread_messages(thread_id);")
         conn.execute("CREATE INDEX IF NOT EXISTS idx_messages_recent ON thread_messages(thread_id, user_id, created_at DESC);")
         conn.execute("CREATE INDEX IF NOT EXISTS idx_feedback_msg ON feedback(message_id);")
+        conn.execute("""
+        CREATE TABLE IF NOT EXISTS managed_documents (
+            id TEXT PRIMARY KEY, owner TEXT NOT NULL, collection TEXT NOT NULL,
+            name TEXT NOT NULL, size INTEGER NOT NULL, received INTEGER NOT NULL DEFAULT 0,
+            created_at TEXT NOT NULL, status TEXT NOT NULL, chunks INTEGER NOT NULL DEFAULT 0,
+            digest TEXT, UNIQUE(owner, collection, digest), UNIQUE(owner, collection, name)
+        )
+        """)
         conn.commit()
 
 

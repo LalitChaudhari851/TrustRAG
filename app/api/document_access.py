@@ -10,12 +10,19 @@ from qdrant_client import models
 class DocumentPolicy:
     identities: dict[str, str]
     sources: dict[str, tuple[str, ...]]
+    uploaders: frozenset[str] = frozenset()
 
     @classmethod
     def load(cls, filename: str):
         policy = json.loads(Path(filename).read_text(encoding="utf-8"))
-        if set(policy) != {"keys", "subjects"} or not isinstance(policy["keys"], dict) or not isinstance(policy["subjects"], dict):
+        if (not isinstance(policy, dict)
+                or set(policy) - {"keys", "subjects", "upload_subjects"}
+                or not isinstance(policy.get("keys"), dict)
+                or not isinstance(policy.get("subjects"), dict)):
             raise ValueError("Document policy requires keys and subjects mappings.")
+        writers = policy.get("upload_subjects", [])
+        if not isinstance(writers, list) or any(not isinstance(s, str) or s not in policy["subjects"] for s in writers):
+            raise ValueError("Upload privileges require explicitly defined subjects.")
         owners = {}
         grants = {}
         for subject, names in policy["subjects"].items():
@@ -23,7 +30,8 @@ class DocumentPolicy:
                 raise ValueError("Subjects require an array of exact source names.")
             sources = tuple(sorted(set(names)))
             # A grant change isolates previously stored transcripts containing revoked evidence.
-            version = hashlib.sha256(json.dumps([subject, sources], ensure_ascii=False).encode()).hexdigest()
+            scope = [subject, sources, "uploads"] if subject in writers else [subject, sources]
+            version = hashlib.sha256(json.dumps(scope, ensure_ascii=False).encode()).hexdigest()
             owner = "scoped-" + version
             owners[subject] = owner
             grants[owner] = sources
@@ -32,10 +40,42 @@ class DocumentPolicy:
             if len(digest) != 64 or any(c not in "0123456789abcdef" for c in digest) or subject not in owners:
                 raise ValueError("Each SHA-256 key fingerprint must map to a configured subject.")
             identities[digest] = owners[subject]
-        return cls(identities, grants)
+        return cls(identities, grants, frozenset(owners[s] for s in writers))
+
+    def published(self, principal):
+        if principal not in self.uploaders:
+            return {}
+        from app.models.documents import published
+        return published(principal)
+
+    def permits(self, principal, documents):
+        uploads = None
+        for doc in documents:
+            kind = doc.get("source_type") or ""
+            if kind.startswith("managed:"):
+                if uploads is None:
+                    uploads = self.published(principal)
+                if kind not in uploads or uploads[kind] != doc.get("source"):
+                    return False
+            elif doc.get("source") not in self.sources.get(principal, ()):
+                return False
+        return True
 
     def filter_for(self, principal):
         sources = self.sources.get(principal, ())
-        if not sources:
-            return None
-        return models.Filter(must=[models.FieldCondition(key="source", match=models.MatchAny(any=list(sources)))])
+        choices = []
+        if sources:
+            choices.append(models.Filter(
+                must=[models.FieldCondition(key="source", match=models.MatchAny(any=list(sources)))],
+                must_not=[managed_marker()],
+            ))
+        uploads = self.published(principal)
+        if uploads:
+            choices.append(models.Filter(must=[
+                managed_marker(), models.FieldCondition(key="source_type", match=models.MatchAny(any=list(uploads))),
+            ]))
+        return models.Filter(should=choices) if choices else None
+
+
+def managed_marker():
+    return models.FieldCondition(key="managed_upload", match=models.MatchValue(value=True))

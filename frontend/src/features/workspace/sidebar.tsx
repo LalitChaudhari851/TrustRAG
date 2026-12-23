@@ -1,6 +1,7 @@
 import { useState } from "react"
 import { Link } from "react-router-dom"
 import {
+  Files,
   LogOut,
   MessageSquare,
   RefreshCw,
@@ -43,7 +44,7 @@ export function Sidebar({
   remove,
   busy,
 }: SidebarProps) {
-  const { signOut } = useAuth()
+  const { signOut, connection } = useAuth()
   const [search, setSearch] = useState("")
   const filtered = items.filter((item) =>
     item.title.toLowerCase().includes(search.trim().toLowerCase()),
@@ -70,6 +71,14 @@ export function Sidebar({
           New chat
         </Link>
       </Button>
+      {connection?.canManageDocuments && (
+        <Button asChild variant="ghost" className="mt-2 justify-start">
+          <Link to="/documents">
+            <Files aria-hidden />
+            Documents
+          </Link>
+        </Button>
+      )}
       <label className="filter">
         <Search aria-hidden size={16} />
         <input

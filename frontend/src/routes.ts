@@ -17,6 +17,7 @@ export const routes: RouteObject[] = [
         Component: Protected,
         children: [
           { path: "chat/:threadId?", Component: Workspace },
+          { path: "documents", lazy: () => import("@/features/documents/documents") },
           {
             Component: Shell,
             children: [

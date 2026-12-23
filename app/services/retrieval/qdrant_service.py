@@ -101,6 +101,10 @@ def search_enterprise_knowledge(
     Returns a list of dicts containing chunk content and rich document metadata.
     """
     use_hybrid = settings.HYBRID_SEARCH if hybrid is None else hybrid
+    # Unscoped callers (including shared mode) cannot see private uploads.
+    if query_filter is None:
+        from app.api.document_access import managed_marker
+        query_filter = models.Filter(must_not=[managed_marker()])
     collection = settings.QDRANT_COLLECTION
 
     t_embed_start = time.perf_counter()

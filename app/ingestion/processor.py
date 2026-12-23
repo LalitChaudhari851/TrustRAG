@@ -26,7 +26,8 @@ from app.ingestion.loaders.text import parse_text
 from app.ingestion.loaders.office import parse_docx, parse_pptx
 from app.ingestion.chunking.splitter import split_units
 
-logfire.configure(service_name="enterprise-ingestion-service")
+if __name__ == "__main__":
+    logfire.configure(service_name="enterprise-ingestion-service")
 
 PROCESSED_DATA_DIR = os.getenv("PROCESSED_DATA_DIR") or "processed_data"
 PROJECT_UUID_NAMESPACE = uuid.UUID(settings.PROJECT_UUID_NAMESPACE)
@@ -99,6 +100,11 @@ def ensure_collection_exists(
             field_name="source_type",
             field_schema=models.PayloadSchemaType.KEYWORD,
         )
+        client.create_payload_index(
+            collection_name=collection_name,
+            field_name="managed_upload",
+            field_schema=models.PayloadSchemaType.BOOL,
+        )
     except Exception as e:
         logfire.info("Payload index check", error_type=type(e).__name__)
 
@@ -165,7 +171,13 @@ def process_file(
         return _index_file(file_path, filename, source_type, client, collection_name, force_reindex)
 
 
-def _index_file(file_path, filename, source_type, client, collection_name, force_reindex):
+def index_upload(file_path, filename, document_id, client, collection_name):
+    """Use the same loaders, splitter, embeddings and writes without CLI files."""
+    ensure_collection_exists(client, collection_name)
+    return _index_file(file_path, filename, "managed:" + document_id, client, collection_name, True, managed=True)
+
+
+def _index_file(file_path, filename, source_type, client, collection_name, force_reindex, *, managed=False):
     target_client = client or qdrant_client
     target_collection = collection_name or settings.QDRANT_COLLECTION
     embedding_model_name = get_embedding_identity()
@@ -178,7 +190,7 @@ def _index_file(file_path, filename, source_type, client, collection_name, force
     ]
     revision = hashlib.sha256(json.dumps([file_hash, CHUNKING_CONFIG_VERSION, embedding_model_name]).encode()).hexdigest()
     revision_condition = models.FieldCondition(key="revision", match=models.MatchValue(value=revision))
-    manifest = load_manifest()
+    manifest = {} if managed else load_manifest()
 
     if not force_reindex and manifest_key in manifest:
         entry = manifest[manifest_key]
@@ -212,7 +224,11 @@ def _index_file(file_path, filename, source_type, client, collection_name, force
                 logfire.warning(f"Skipping unsupported file type: {filename}")
                 return []
 
+            if managed and sum(len(unit["text"]) for unit in units) > 250_000:
+                raise ValueError("Extracted document exceeds upload limit.")
             chunks = split_units(units, chunk_size=1200, chunk_overlap=200) if units else []
+            if managed and len(chunks) > 256:
+                raise ValueError("Too many document chunks.")
             if not chunks:
                 if target_client.count(target_collection, count_filter=models.Filter(must=source_conditions)).count:
                     raise ValueError("Replacement contains no extractable text. Existing index retained.")
@@ -236,6 +252,8 @@ def _index_file(file_path, filename, source_type, client, collection_name, force
                     "chunk_index": c["chunk_index"],
                     "section": c.get("section", "General"),
                 }
+                if managed:
+                    payload["managed_upload"] = True
                 if "page" in c:
                     payload["page"] = c["page"]
                     if "total_pages" in c:
@@ -290,6 +308,8 @@ def _index_file(file_path, filename, source_type, client, collection_name, force
                 ),
                 wait=True,
             )
+            if managed:
+                return chunks
             save_processed_locally({"filename": filename, "source_type": source_type, "chunks": chunks}, source_type, filename)
             # 8. Record in manifest
             manifest[manifest_key] = {

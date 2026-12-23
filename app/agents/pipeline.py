@@ -223,9 +223,7 @@ def execute_rag_pipeline(
             options["query_filter"] = allowed
         def authorized_search(text):
             results = search_func(text, **options)
-            if policy is not None and any(
-                doc.get("source") not in policy.sources.get(user_id, ()) for doc in results
-            ):
+            if policy is not None and not policy.permits(user_id, results):
                 raise RuntimeError("Document authorization check failed.")
             return results
 
@@ -267,9 +265,7 @@ def execute_rag_pipeline(
         if not literal_attempted and mode_used == "tinybert" and reranker_min_score is None and reranker_margin is None:
             support = complement(query, raw, selected)
             selected = select_context(query, raw, selected, support)
-        if policy is not auth.document_policy or (policy is not None and any(
-            doc.get("source") not in policy.sources.get(user_id, ()) for doc in selected
-        )):
+        if policy is not auth.document_policy or (policy is not None and not policy.permits(user_id, selected)):
             raise RuntimeError("Document authorization changed or selection out of scope.")
         return raw, selected
 

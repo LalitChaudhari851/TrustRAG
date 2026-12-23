@@ -94,6 +94,8 @@ async def lifespan(app: FastAPI):
     try:
         get_checkpointer()
         init_feedback_db()
+        from app.models.documents import recover_interrupted
+        recover_interrupted()
         yield
     finally:
         close_checkpointer()
@@ -126,7 +128,7 @@ app.add_middleware(
     allow_credentials=True,
     allow_methods=["GET", "POST", "DELETE"],
     allow_headers=["Content-Type", "X-API-Key", "X-Request-ID", "X-User-ID",
-                   "X-Eval-Trace", "X-Reranker-Margin", "X-Reranker-Min-Score", "X-Candidate-Limit"],
+                   "X-Eval-Trace", "X-Reranker-Margin", "X-Reranker-Min-Score", "X-Candidate-Limit", "X-File-Name"],
 )
 
 
@@ -148,10 +150,12 @@ async def add_request_id_and_logging(request: Request, call_next):
 from app.api.routes.chat import router as chat_router
 from app.api.routes.feedback import router as feedback_router
 from app.api.routes.threads import router as threads_router
+from app.api.routes.documents import router as documents_router
 
 app.include_router(chat_router)
 app.include_router(feedback_router)
 app.include_router(threads_router)
+app.include_router(documents_router)
 
 
 class QueryRequest(ChatStreamRequest):
@@ -192,10 +196,12 @@ def ready():
 @app.get("/config")
 def get_server_config(request: Request, response: Response):
     """Returns the live active runtime configuration for audit and eval verification."""
-    get_current_user(request, response)
+    from app.api import auth
+    principal = get_current_user(request, response)
     from app.guardrails.single_call import get_active_guard_model
     model_check = getattr(app.state, "model_check", {}) if hasattr(app, "state") else {}
     return {
+        "can_manage_documents": bool(auth.document_policy and principal in auth.document_policy.uploaders),
         "GROQ_MODEL": settings.GROQ_MODEL,
         "GUARD_MODE": settings.GUARD_MODE,
         "code_default_guard_mode": "single_call",

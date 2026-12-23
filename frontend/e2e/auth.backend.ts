@@ -80,6 +80,22 @@ test("FastAPI validates keys, streams, cancels and isolates conversations", asyn
     await expect(page.getByRole("link", { name: "hello", exact: true })).toHaveCount(0)
     await page.getByRole("button", { name: "Refresh conversations" }).click()
     await expect(page.getByRole("link", { name: "Compare indexing methods" })).toBeVisible()
+    await page.getByRole("link", { name: "Documents" }).click()
+    const file = {
+      name: "Guide 1.txt",
+      mimeType: "text/plain",
+      buffer: Buffer.from(
+        "The Meadow service stores all scheduled backup files in the secure Amber Vault for the next forty days.",
+      ),
+    }
+    await page.locator("input[type=file]").setInputFiles(file)
+    await expect(page.getByText("Guide 1.txt is ready for chat.")).toBeVisible({ timeout: 30000 })
+    await page.locator("input[type=file]").setInputFiles({ ...file, name: "Another.txt" })
+    await expect(page.getByRole("alert")).toContainText("duplicate file")
+    await page.getByRole("button", { name: "Delete Guide 1.txt" }).click()
+    await page.getByRole("button", { name: "Delete document", exact: true }).click()
+    await expect(page.getByText("No documents uploaded yet.")).toBeVisible()
+    await expect(page.getByRole("link", { name: "hello", exact: true })).toHaveCount(0)
   } finally {
     backend.stdin.end()
     await stopped

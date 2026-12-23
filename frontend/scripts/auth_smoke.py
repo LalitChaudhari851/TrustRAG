@@ -22,6 +22,7 @@ def run(directory: Path) -> None:
     policy.write_text(json.dumps({
         "keys": {hashlib.sha256(k.encode()).hexdigest(): s for k, s in zip(keys, subjects)},
         "subjects": {s: [] for s in subjects},
+        "upload_subjects": [subjects[0]],
     }), encoding="utf-8")
     os.environ.update(
         PYTHON_DOTENV_DISABLED="1",
