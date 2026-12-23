@@ -1,0 +1,155 @@
+.citation-chip,
+.ref-number {
+  display: inline-grid;
+  place-items: center;
+  min-width: 25px;
+  height: 25px;
+  padding: 0 6px;
+  border-radius: 7px;
+  background: var(--selection);
+  color: var(--primary);
+  font: 600 13px var(--font-mono);
+  line-height: 1;
+}
+.citation-chip {
+  margin-inline: 2px;
+  vertical-align: 2px;
+  cursor: pointer;
+}
+.citation-chip:hover,
+.passage .ref-number {
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
+.missing-citation {
+  color: var(--warning);
+  text-decoration: underline dotted;
+  text-underline-offset: 3px;
+}
+.answer-tools {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+.answer-tools .source-button {
+  color: var(--primary);
+  background: var(--selection);
+}
+.answer-tools .source-button:hover {
+  box-shadow: inset 0 0 0 1px var(--primary);
+}
+.evidence-pane {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+.evidence-pane h2 {
+  flex: none;
+}
+.evidence-list {
+  overflow-y: auto;
+  min-height: 0;
+  flex: 1;
+  overscroll-behavior: contain;
+  padding: 18px;
+}
+.context-question {
+  font-weight: 500;
+  line-height: 1.5;
+  font-size: 14px;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin: 0 2px 16px;
+}
+.passage {
+  padding: 16px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  border-radius: 13px;
+}
+.passage-label {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  color: var(--primary);
+  font-size: 13px;
+  font-weight: 560;
+  margin-bottom: 14px;
+}
+.passage .location,
+.evidence-id,
+.passage-link small {
+  font-size: 13px;
+  color: var(--muted-foreground);
+  font-weight: 400;
+  line-height: 1.5;
+}
+.passage blockquote {
+  white-space: pre-wrap;
+  font-size: var(--reading-size);
+  line-height: var(--leading);
+  margin: 16px 0 12px;
+  padding: 10px 12px;
+  background: color-mix(in srgb, var(--selection) 62%, var(--card));
+  border-left: 3px solid var(--primary);
+  border-radius: 0 7px 7px 0;
+}
+.evidence-id bdi {
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+.evidence-list h4 {
+  color: var(--muted-foreground);
+  font-size: 13px;
+  font-weight: 540;
+  margin: 24px 4px 10px;
+}
+.passage-link {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  border-top: 1px solid var(--border);
+  text-align: left;
+  padding: 14px 4px;
+  font-size: 14px;
+  font-weight: 540;
+}
+.passage-link:hover {
+  background: var(--muted);
+}
+.passage-link small {
+  display: block;
+  margin-top: 3px;
+}
+.passage-link .cited {
+  color: var(--primary);
+  font-weight: 540;
+}
+.passage-link svg {
+  color: var(--muted-foreground);
+  margin-left: auto;
+}
+.evidence-pane footer {
+  border-top: 1px solid var(--border);
+  padding: 12px 18px max(12px, env(safe-area-inset-bottom));
+}
+.evidence-pane footer button {
+  width: 100%;
+  height: 42px;
+}
+@media (pointer: coarse) {
+  .citation-chip {
+    min-width: 32px;
+    height: 32px;
+    vertical-align: 1px;
+  }
+  .answer-tools button {
+    min-height: 40px;
+  }
+}

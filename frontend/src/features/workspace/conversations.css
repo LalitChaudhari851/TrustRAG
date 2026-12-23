@@ -1,0 +1,119 @@
+.thread-row {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+.thread-row a {
+  min-width: 0;
+  flex: 1;
+}
+.thread-row .remove-thread {
+  width: 32px;
+  height: 36px;
+}
+.thread-row .remove-thread:hover {
+  color: var(--warning);
+}
+.thread-row .remove-thread:focus-visible {
+  outline-offset: -1px;
+}
+@media (hover: hover) and (pointer: fine) {
+  .thread-row:not(:hover, :focus-within):not(:has([aria-current])) .remove-thread {
+    opacity: 0;
+  }
+}
+.workspace-bar h1 {
+  font-size: 15px;
+  line-height: 1.45;
+  font-weight: 580;
+  letter-spacing: -0.02em;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.workspace-bar .health {
+  flex: none;
+}
+.modal.center:has(.conversation-form) {
+  width: min(440px, 94vw);
+  height: auto;
+  max-height: 94dvh;
+  border-radius: 16px;
+}
+.modal.center:has(.conversation-form) .modal-inner {
+  padding: 26px;
+}
+.conversation-form {
+  font-size: 14px;
+  line-height: 1.6;
+  text-align: left;
+}
+.conversation-form h2 {
+  font-size: 20px;
+  letter-spacing: -0.035em;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+.conversation-form p {
+  overflow-wrap: anywhere;
+  color: var(--muted-foreground);
+}
+.conversation-form textarea {
+  width: 100%;
+  display: block;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 12px;
+  margin-top: 6px;
+  resize: vertical;
+  font-size: 16px;
+}
+.conversation-form [role="alert"] {
+  color: var(--warning);
+  margin-top: 12px;
+}
+.conversation-form > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 22px;
+}
+.conversation-form .confirm-delete {
+  background: #b83131;
+  color: white;
+}
+.answer-tools .rate {
+  height: 34px;
+  width: 34px;
+}
+.rating-saved {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--primary);
+  font-size: 13px;
+}
+.sync-notice {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  font-size: 13px;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.history-error button {
+  margin: 16px 6px;
+}
+@media (pointer: coarse) {
+  .thread-row .remove-thread,
+  .answer-tools .rate {
+    min-width: 40px;
+    height: 42px;
+  }
+  .thread-row a {
+    min-height: 42px;
+  }
+}
