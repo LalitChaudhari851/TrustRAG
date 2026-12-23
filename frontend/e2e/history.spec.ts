@@ -111,15 +111,23 @@ test("switching from a pending send cannot append to the next thread", async ({ 
         '\n\nevent: done\ndata: {"message_id":"m","outcome":"generated"}\n\n',
     })
   })
-  const field = page.getByLabel("Draft a question")
-  await open(page, "Compare indexing methods")
-  await field.fill("First")
-  await field.press("Enter")
-  await expect(page.getByRole("button", { name: "Stop", exact: true })).toBeVisible()
-  await open(page, "Document retention policy")
-  await field.fill("Second")
-  await field.press("Enter")
-  release()
+  async function sendInThread(name: string, question: string) {
+    await open(page, name)
+    // The URL changes before React replaces the previous thread's composer.
+    await expect(page.getByRole("heading", { level: 1, name, exact: true })).toBeVisible()
+    const field = page.getByLabel("Draft a question")
+    await field.fill(question)
+    await field.press("Enter")
+  }
+  try {
+    await sendInThread("Compare indexing methods", "First")
+    await expect.poll(() => sent).toEqual([{ q: "First", thread_id: "one" }])
+    await expect(page.getByRole("button", { name: "Stop", exact: true })).toBeVisible()
+    await sendInThread("Document retention policy", "Second")
+    await expect.poll(() => sent).toHaveLength(2)
+  } finally {
+    release()
+  }
   await expect(page.getByText("Current result")).toBeVisible()
   await expect(page.getByText("Late result")).toHaveCount(0)
   expect(sent).toEqual([
