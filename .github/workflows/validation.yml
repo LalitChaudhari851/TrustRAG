@@ -5,6 +5,44 @@ permissions:
   contents: read
 
 jobs:
+  frontend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "22.19.0"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci --ignore-scripts
+      - run: npm audit --audit-level=low
+      - run: npm run lint
+      - run: npm run format:check
+      - run: npm run typecheck
+      - run: npm run api:check
+      - run: node scripts/evaluations.mjs --check
+      - run: npm test
+      - run: npm run build
+      - name: Test desktop, tablet and mobile using offline fixtures
+        env:
+          PLAYWRIGHT_CHANNEL: chrome
+        run: npm run test:e2e
+      - run: docker build -t trustrag-web-validation .
+      - run: docker run --rm --network none --read-only --tmpfs /tmp --cap-drop ALL --security-opt no-new-privileges --entrypoint nginx trustrag-web-validation -t
+      - name: Block release on high or critical web image findings
+        if: startsWith(github.ref, 'refs/tags/') || github.ref == 'refs/heads/main'
+        env:
+          TRIVY_IMAGE: aquasec/trivy@sha256:bcc376de8d77cfe086a917230e818dc9f8528e3c852f7b1aff648949b6258d1c
+        run: |
+          docker save -o "$RUNNER_TEMP/web.tar" trustrag-web-validation
+          docker run --rm --mount "type=bind,src=$RUNNER_TEMP/web.tar,dst=/image.tar,readonly" \
+            "$TRIVY_IMAGE" image --input /image.tar --scanners vuln --no-progress \
+            --severity HIGH,CRITICAL --exit-code 1
+
   cloudflare:
     runs-on: ubuntu-latest
     timeout-minutes: 40
@@ -45,6 +83,8 @@ jobs:
           python -m pip check
       - name: Validate container startup restrictions
         run: python -m unittest cloudflare.test_start
+      - name: Check browser schema against FastAPI
+        run: python frontend/scripts/export_openapi.py --check
       - name: Run offline API and retrieval tests
         run: >-
           python -m pytest -q
@@ -52,7 +92,7 @@ jobs:
           tests/test_release_controls.py tests/test_evidence_paths.py tests/test_v1_security.py
           tests/test_readiness.py tests/test_production_boundaries.py
           tests/test_v1_endpoints.py tests/test_retrieval_metrics.py
-          tests/test_retrieval_runner.py
+          tests/test_retrieval_runner.py tests/test_documents.py
       - run: docker build -t trustrag-validation .
       - run: docker build -t trustrag-ui-validation ui
       - name: Block main and release tags with unresolved image advisories

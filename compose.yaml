@@ -25,6 +25,7 @@ services:
     ports:
       - "127.0.0.1:8080:8080"
       - "127.0.0.1:8501:8501"
+      - "127.0.0.1:3000:8081"
     cap_drop: [ALL]
     security_opt: [no-new-privileges:true]
     logging: &logs
@@ -45,6 +46,22 @@ services:
     environment:
       AUTH_MODE: apikey
       BACKEND_URL: http://127.0.0.1:8080
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    logging: *logs
+  web:
+    build: ./frontend
+    image: trustrag-web:v1.1-review
+    init: true
+    restart: unless-stopped
+    network_mode: service:api
+    depends_on:
+      api:
+        condition: service_started
+        restart: true
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,nodev,size=16m,mode=1777
     cap_drop: [ALL]
     security_opt: [no-new-privileges:true]
     logging: *logs
