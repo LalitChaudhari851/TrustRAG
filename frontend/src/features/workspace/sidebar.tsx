@@ -1,6 +1,7 @@
 import { useState } from "react"
 import { Link } from "react-router-dom"
 import {
+  ChartNoAxesColumn,
   Files,
   LogOut,
   MessageSquare,
@@ -79,6 +80,12 @@ export function Sidebar({
           </Link>
         </Button>
       )}
+      <Button asChild variant="ghost" className="mt-2 justify-start">
+        <Link to="/evaluations">
+          <ChartNoAxesColumn aria-hidden />
+          Evaluations
+        </Link>
+      </Button>
       <label className="filter">
         <Search aria-hidden size={16} />
         <input

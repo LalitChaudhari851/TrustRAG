@@ -1,0 +1,239 @@
+.evaluations {
+  --baseline: #8393aa;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  padding-top: 26px;
+}
+.dark .evaluations {
+  --baseline: #8899b4;
+}
+.eval-title,
+.eval-title span,
+.eval-row,
+.evaluations .dataset,
+.evaluations .dataset label,
+.evaluations .keys,
+.evaluations .keys span,
+.evaluations .options,
+.evaluations .options button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.eval-title {
+  margin: 16px 0 6px;
+  gap: 14px;
+}
+.eval-title span {
+  padding: 4px 9px;
+  background: var(--selection);
+  color: var(--primary);
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 550;
+}
+.eval-row {
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.evaluations .report-line {
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--border);
+  color: var(--muted-foreground);
+  font-size: 13px;
+}
+.evaluations .dataset {
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.evaluations .dataset label {
+  position: relative;
+}
+.evaluations select {
+  appearance: none;
+  color: var(--foreground);
+  font-weight: 550;
+  background: var(--card);
+  padding: 9px 32px 9px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+.evaluations .dataset svg {
+  position: absolute;
+  right: 10px;
+  pointer-events: none;
+}
+.compare-bar {
+  margin: 18px 0 12px;
+}
+.evaluations .keys {
+  gap: 18px;
+  font-size: 13px;
+}
+.evaluations .keys span::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  background: var(--baseline);
+}
+.evaluations .keys span + span::before {
+  background: var(--primary);
+}
+.evaluations .options {
+  background: var(--rail);
+  border-radius: 9px;
+  padding: 3px;
+  gap: 2px;
+  border: 1px solid var(--border);
+}
+.evaluations .options button {
+  font-size: 13px;
+  padding: 6px 11px;
+  color: var(--muted-foreground);
+  border-radius: 6px;
+  font-weight: 500;
+}
+.evaluations .options button[aria-pressed="true"] {
+  background: var(--card);
+  box-shadow: 0 1px 4px #0b172526;
+  color: var(--foreground);
+}
+.eval-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr);
+  gap: 16px;
+}
+.eval-panel {
+  border: 1px solid var(--border);
+  background: var(--card);
+  border-radius: 14px;
+  min-width: 0;
+}
+.eval-grid .eval-panel,
+.cases .eval-row {
+  padding: 20px;
+}
+.evaluations h2 {
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+.eval-panel p,
+.methods p {
+  margin-top: 4px;
+  color: var(--muted-foreground);
+  font-size: 13px;
+  line-height: 1.55;
+}
+.plot {
+  margin-top: 16px;
+}
+.reading-note {
+  margin-top: 14px;
+  padding: 13px 16px;
+  background: var(--rail);
+  border-radius: 10px;
+}
+.reading-note strong {
+  font-weight: 600;
+}
+.methods {
+  margin: 14px 0 24px;
+  font-size: 13px;
+  color: var(--muted-foreground);
+}
+.methods summary {
+  cursor: pointer;
+  width: fit-content;
+  padding-block: 4px;
+}
+.methods summary:hover {
+  color: var(--foreground);
+}
+.evaluations table {
+  width: 100%;
+  text-align: left;
+  font-size: 13px;
+}
+.evaluations th,
+.evaluations td {
+  padding: 13px 20px;
+  border-top: 1px solid var(--border);
+}
+.evaluations th {
+  font-weight: 550;
+}
+.evaluations thead th {
+  color: var(--muted-foreground);
+  background: var(--rail);
+  padding-block: 9px;
+}
+.evaluations .numbers thead th {
+  border-top: 0;
+}
+.numbers {
+  overflow: hidden;
+}
+.numbers :is(th, td):not(:first-child) {
+  text-align: right;
+}
+.numbers small {
+  display: block;
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--muted-foreground);
+}
+.cases tbody th {
+  font-family: var(--font-mono);
+  color: var(--primary);
+}
+.cases td:last-child {
+  color: var(--muted-foreground);
+}
+@media (max-width: 840px) {
+  .eval-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 600px) {
+  main.evaluations {
+    padding: 20px 16px 44px;
+  }
+  .eval-grid .eval-panel,
+  .cases .eval-row {
+    padding: 15px 12px;
+  }
+  .evaluations .dataset {
+    gap: 8px;
+    width: 100%;
+  }
+  .evaluations .report-line,
+  .evaluations .keys {
+    font-size: 12px;
+    gap: 8px;
+  }
+  .evaluations .keys span {
+    gap: 5px;
+  }
+  .evaluations .options button {
+    padding: 8px;
+    font-size: 12px;
+    gap: 4px;
+  }
+  .evaluations th,
+  .evaluations td {
+    padding: 11px 8px;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+  }
+  .cases th:first-child {
+    width: 48px;
+  }
+  .cases th:nth-child(2) {
+    width: 25%;
+  }
+  .cases .eval-row {
+    gap: 12px;
+  }
+}

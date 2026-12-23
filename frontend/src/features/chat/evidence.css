@@ -109,6 +109,63 @@
   font-weight: 540;
   margin: 24px 4px 10px;
 }
+.insights {
+  width: 100%;
+  margin-top: 14px;
+  text-align: left;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--muted-foreground);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding-inline: 13px;
+}
+.insights summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--foreground);
+  font-weight: 550;
+  min-height: 44px;
+  cursor: pointer;
+  list-style: none;
+}
+.insights summary::-webkit-details-marker {
+  display: none;
+}
+.insights summary svg:last-child {
+  margin-left: auto;
+}
+.insights[open] summary svg:last-child {
+  transform: rotate(90deg);
+}
+.insights dl {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 7px 8px;
+  padding-block: 10px;
+  border-block: 1px solid var(--border);
+}
+.insights dd {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  color: var(--foreground);
+}
+.evidence-pane .insights p {
+  margin: 10px 0 14px;
+  font-size: 12px;
+}
+.evidence-pane > .evidence-empty:has(.insights) {
+  overflow-y: auto;
+  margin-top: 24px;
+}
+.evidence-pane > .evidence-empty .insights svg {
+  margin: 0;
+  color: inherit;
+}
+.evidence-pane > .evidence-empty .insights svg:last-child {
+  margin-left: auto;
+}
 .passage-link {
   width: 100%;
   display: flex;

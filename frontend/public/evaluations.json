@@ -1,0 +1,79 @@
+[
+  {
+    "dataset": "atlas",
+    "reported": "2026-12-14",
+    "baseline": {
+      "recall": 0.9272727272727272,
+      "correct": [45, 55],
+      "relevant": [45, 55],
+      "task": [52, 64],
+      "citations": [54, 56],
+      "support": [64, 65],
+      "latency": [744.12, 1443.86, 2415.45],
+      "failures": [
+        { "id": "t03", "outcome": "refusal", "invalid": 0 },
+        { "id": "t18", "outcome": "refusal", "invalid": 0 },
+        { "id": "t25", "outcome": "incorrect", "invalid": 1 },
+        { "id": "t33", "outcome": "refusal", "invalid": 0 },
+        { "id": "t36", "outcome": "wrong_reason", "invalid": 0 },
+        { "id": "t48", "outcome": "refusal", "invalid": 0 },
+        { "id": "t50", "outcome": "refusal", "invalid": 0 },
+        { "id": "t55", "outcome": "incorrect", "invalid": 1 },
+        { "id": "t58", "outcome": "wrong_reason", "invalid": 0 },
+        { "id": "t60", "outcome": "service_error", "invalid": 0 },
+        { "id": "t61", "outcome": "refusal", "invalid": 0 },
+        { "id": "t63", "outcome": "partial", "invalid": 0 }
+      ]
+    },
+    "candidate": {
+      "recall": 0.9818181818181818,
+      "correct": [52, 55],
+      "relevant": [52, 55],
+      "task": [60, 64],
+      "citations": [69, 70],
+      "support": [79, 79],
+      "latency": [728.85, 3066.68, 4408.24],
+      "failures": [
+        { "id": "t25", "outcome": "refusal", "invalid": 0 },
+        { "id": "t50", "outcome": "refusal", "invalid": 0 },
+        { "id": "t55", "outcome": "partial", "invalid": 0 },
+        { "id": "t58", "outcome": "wrong_reason", "invalid": 0 },
+        { "id": "t61", "outcome": "citation", "invalid": 1 }
+      ]
+    }
+  },
+  {
+    "dataset": "lab",
+    "reported": "2026-12-14",
+    "baseline": {
+      "recall": 0.9230769230769231,
+      "correct": [23, 26],
+      "relevant": [23, 26],
+      "task": [26, 30],
+      "citations": [30, 31],
+      "support": [36, 37],
+      "latency": [3992.99, 7798.45, 16312.46],
+      "failures": [
+        { "id": "l03", "outcome": "refusal", "invalid": 0 },
+        { "id": "l18", "outcome": "partial", "invalid": 0 },
+        { "id": "l21", "outcome": "wrong_reason", "invalid": 0 },
+        { "id": "l25", "outcome": "incorrect", "invalid": 1 }
+      ]
+    },
+    "candidate": {
+      "recall": 0.9615384615384616,
+      "correct": [25, 26],
+      "relevant": [25, 26],
+      "task": [26, 30],
+      "citations": [32, 32],
+      "support": [36, 36],
+      "latency": [1058.89, 3345.14, 4816.19],
+      "failures": [
+        { "id": "l03", "outcome": "refusal", "invalid": 0 },
+        { "id": "l06", "outcome": "wrong_reason", "invalid": 0 },
+        { "id": "l13", "outcome": "wrong_reason", "invalid": 0 },
+        { "id": "l21", "outcome": "wrong_reason", "invalid": 0 }
+      ]
+    }
+  }
+]

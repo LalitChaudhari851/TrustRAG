@@ -18,6 +18,7 @@ export const routes: RouteObject[] = [
         children: [
           { path: "chat/:threadId?", Component: Workspace },
           { path: "documents", lazy: () => import("@/features/documents/documents") },
+          { path: "evaluations", lazy: () => import("@/features/evaluations/evaluations") },
           {
             Component: Shell,
             children: [
