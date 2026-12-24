@@ -71,3 +71,41 @@ def test_budget_controls_generation(monkeypatch):
     monkeypatch.setattr(settings,"GROQ_API_KEY","fixture")
     with pytest.raises(TimeoutError):
         client._params("primary",[],deadline=0)
+
+
+def test_release_image_check_exact_advisory_deferral(monkeypatch):
+    import io
+    import json
+    from scripts import check_release_image
+
+    def fake_urlopen(req, timeout=30):
+        payload = json.loads(req.data.decode())
+        results = []
+        for q in payload["queries"]:
+            if q["package"]["name"] == "pillow":
+                results.append({"vulns": [{"id": "GHSA-rr9w-vmjp-9cg9"}]})
+            elif q["package"]["name"] == "other":
+                results.append({"vulns": [{"id": "GHSA-other"}]})
+            else:
+                results.append({})
+        return io.BytesIO(json.dumps({"results": results}).encode())
+
+    monkeypatch.setattr(check_release_image.urllib.request, "urlopen", fake_urlopen)
+    pkgs = [("fastapi", "1.0.0"), ("pillow", "13.0.0")]
+    deferred = check_release_image.parse_deferred(["pillow==13.0.0:GHSA-rr9w-vmjp-9cg9"])
+
+    # Default (release tags) MUST block.
+    blocking, skipped = check_release_image.check(pkgs)
+    assert blocking == [{"package": "pillow", "version": "13.0.0", "ids": ["GHSA-rr9w-vmjp-9cg9"]}]
+    assert skipped == []
+
+    # Exact deferral suppresses only the exact package, version, and advisory ID.
+    blocking, skipped = check_release_image.check(pkgs, deferred=deferred)
+    assert blocking == []
+    assert skipped == [{"package": "pillow", "version": "13.0.0", "ids": ["GHSA-rr9w-vmjp-9cg9"]}]
+
+    # Any version change or other advisory MUST still block.
+    blocking, _ = check_release_image.check([("fastapi", "1.0.0"), ("pillow", "13.0.1")], deferred=deferred)
+    assert blocking == [{"package": "pillow", "version": "13.0.1", "ids": ["GHSA-rr9w-vmjp-9cg9"]}]
+    blocking, _ = check_release_image.check(pkgs + [("other", "1.0.0")], deferred=deferred)
+    assert blocking == [{"package": "other", "version": "1.0.0", "ids": ["GHSA-other"]}]

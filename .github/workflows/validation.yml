@@ -98,8 +98,16 @@ jobs:
       - name: Block main and release tags with unresolved image advisories
         if: startsWith(github.ref, 'refs/tags/') || github.ref == 'refs/heads/main'
         run: |
-          python scripts/check_release_image.py trustrag-validation
-          python scripts/check_release_image.py trustrag-ui-validation --ui
+          if [ "${GITHUB_REF}" = "refs/heads/main" ]; then
+            # Temporary non-release deferral: GHSA-rr9w-vmjp-9cg9 (MODERATE, ImageMath,
+            # published 2026-12-22, no patched Pillow release >13.0.0 on PyPI yet; ImageMath
+            # is unused in this codebase). Release tags remain strictly blocked.
+            python scripts/check_release_image.py trustrag-validation --defer pillow==13.0.0:GHSA-rr9w-vmjp-9cg9
+            python scripts/check_release_image.py trustrag-ui-validation --ui --defer pillow==13.0.0:GHSA-rr9w-vmjp-9cg9
+          else
+            python scripts/check_release_image.py trustrag-validation
+            python scripts/check_release_image.py trustrag-ui-validation --ui
+          fi
       - name: Check release images for high and critical container findings
         if: startsWith(github.ref, 'refs/tags/') || github.ref == 'refs/heads/main'
         env:

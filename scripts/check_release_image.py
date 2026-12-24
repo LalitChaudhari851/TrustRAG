@@ -25,11 +25,27 @@ def inspect_image(ref):
     return image, json.loads(raw)
 
 
-def check(packages, *, ui=False):
+def parse_deferred(items):
+    """Parse exact package==version:ADVISORY_ID deferrals for non-release branches."""
+    deferred = set()
+    for item in items:
+        if "==" not in item or ":" not in item:
+            raise ValueError(f"Expected package==version:ADVISORY_ID, got {item!r}")
+        pkg_ver, advisory = item.rsplit(":", 1)
+        pkg, version = pkg_ver.split("==", 1)
+        if not pkg or not version or not advisory:
+            raise ValueError(f"Incomplete deferral entry: {item!r}")
+        deferred.add((pkg.strip().lower(), version.strip(), advisory.strip()))
+    return deferred
+
+
+def check(packages, *, ui=False, deferred=()):
     required = "streamlit" if ui else "fastapi"
     if not packages or not any(name == required for name, _ in packages):
         raise ValueError("Incomplete UI inventory" if ui else "Incomplete API inventory")
+    allowed = set(deferred)
     findings = []
+    deferred_findings = []
     for offset in range(0, len(packages), 60):
         batch = packages[offset:offset + 60]
         payload = {"queries": [{"package": {"name": name, "ecosystem": "PyPI"}, "version": version}
@@ -42,17 +58,34 @@ def check(packages, *, ui=False):
             if not isinstance(row, dict) or set(row) - {"vulns"}:
                 raise ValueError("Unexpected advisory result")
             ids = [item["id"] for item in row.get("vulns", [])]
-            if ids or (name == "orjson" and version in {"3.12.0", "3.13.0"}):
-                findings.append({"package": name, "version": version, "ids": ids})
-    return findings
+            orjson_risk = name == "orjson" and version in {"3.12.0", "3.13.0"}
+            blocking = [aid for aid in ids if (name, version, aid) not in allowed]
+            skipped = [aid for aid in ids if (name, version, aid) in allowed]
+            if skipped:
+                deferred_findings.append({"package": name, "version": version, "ids": skipped})
+            if blocking or orjson_risk:
+                findings.append({"package": name, "version": version, "ids": blocking})
+    return findings, deferred_findings
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("image")
     parser.add_argument("--ui", action="store_true", help="Require the Streamlit frontend inventory")
+    parser.add_argument(
+        "--defer",
+        action="append",
+        default=[],
+        metavar="PKG==VER:ID",
+        help="Non-release exact advisory deferral (still reported in output; never use on release tags)",
+    )
     args = parser.parse_args()
     image, packages = inspect_image(args.image)
-    findings = check(packages, ui=args.ui)
-    print(json.dumps(dict(image=image, checked=len(packages), findings=findings), indent=2))
+    findings, deferred_findings = check(packages, ui=args.ui, deferred=parse_deferred(args.defer))
+    print(json.dumps(dict(
+        image=image,
+        checked=len(packages),
+        findings=findings,
+        deferred=deferred_findings,
+    ), indent=2))
     sys.exit(1 if findings else 0)
