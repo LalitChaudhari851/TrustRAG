@@ -18,6 +18,7 @@ class Document(BaseModel):
     created_at: str
     status: Literal["uploading", "indexing", "ready", "failed", "cleanup_required"]
     chunks: int
+    suggestions: list[str] = []
 
 
 def published(owner):

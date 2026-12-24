@@ -18,7 +18,7 @@ test("suggestions, multiline send, follow-up ID and new chat", async ({ page }) 
     await route.fulfill({ headers, body: token + done })
   })
   const field = page.getByLabel("Draft a question")
-  await page.getByText("What are the prerequisites?").click()
+  await page.getByText("What requirements are documented?").click()
   await expect(field).toBeFocused()
   await field.press("Shift+Enter")
   await field.pressSequentially("Explain.")
@@ -32,12 +32,12 @@ test("suggestions, multiline send, follow-up ID and new chat", async ({ page }) 
   await page.getByRole("button", { name: "Send message" }).click()
   await expect(page.getByRole("button", { name: "Copy answer" })).toHaveCount(2)
   expect(calls).toEqual([
-    { q: "What are the prerequisites?\nExplain." },
+    { q: "What requirements are documented?\nExplain." },
     { q: "More", thread_id: "thread-123" },
   ])
   await menu(page)
   await page.getByRole("link", { name: "New chat" }).click()
-  await expect(page.getByText("What are the prerequisites?")).toBeVisible()
+  await expect(page.getByText("What requirements are documented?")).toBeVisible()
   await expect(page.getByText("Partial")).toHaveCount(0)
 })
 test("EOF without done never completes a turn", async ({ page }) => {

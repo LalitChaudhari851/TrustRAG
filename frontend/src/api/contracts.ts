@@ -13,6 +13,7 @@ export const documentItem = z.object({
   created_at: z.iso.datetime({ offset: true }),
   status: z.enum(["uploading", "indexing", "ready", "failed", "cleanup_required"]),
   chunks: z.number().int().nonnegative(),
+  suggestions: z.array(z.string()).default([]),
 }) satisfies z.ZodType<components["schemas"]["Document"]>
 export type LibraryItem = z.infer<typeof documentItem>
 export const fileTypes: Record<string, string> = {

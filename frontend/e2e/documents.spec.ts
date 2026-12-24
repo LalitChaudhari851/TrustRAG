@@ -10,6 +10,49 @@ const doc = {
   chunks: 0,
   status: "uploading",
 }
+test("suggestions use only ready uploads in the current workspace and draft a scoped question", async ({
+  page,
+}) => {
+  await mockApi(page)
+  await page.route("**/api/config", (route) =>
+    route.fulfill(
+      route.request().headers()["x-api-key"]
+        ? { json: { ...config, can_manage_documents: true } }
+        : { status: 401 },
+    ),
+  )
+  const ready = { ...doc, status: "ready", received: 1024, chunks: 1 }
+  await page.route("**/api/v1/documents", (route) =>
+    route.fulfill({
+      json:
+        route.request().headers()["x-api-key"] === "demo"
+          ? [
+              { ...ready, name: "Example_Resume.pdf" },
+              { ...ready, id: "b".repeat(32), name: "Leave Policy.docx" },
+              { ...doc, id: "c".repeat(32), name: "Pending.txt" },
+            ]
+          : [{ ...ready, name: "Notes.txt" }],
+    }),
+  )
+  await page.goto("/")
+  await signIn(page)
+  const picker = page.getByRole("combobox", { name: "Suggestions for" })
+  await expect(picker.locator("option")).toHaveText(["Example_Resume.pdf", "Leave Policy.docx"])
+  const draft = page.getByLabel("Draft a question")
+  await page.getByRole("button", { name: "Which skills are listed?" }).click()
+  await expect(draft).toHaveValue('In "Example_Resume.pdf", which skills are listed?')
+  await expect(draft).toBeFocused()
+  await picker.selectOption({ label: "Leave Policy.docx" })
+  await page.getByRole("button", { name: "Who does this apply to?" }).click()
+  await expect(draft).toHaveValue('In "Leave Policy.docx", who does this apply to?')
+  await menu(page)
+  await page.getByRole("button", { name: "Sign out" }).click()
+  await signIn(page, "other")
+  await expect(picker.locator("option")).toHaveText(["Notes.txt"])
+  await expect(draft).toHaveValue("")
+  await expect(page.getByRole("button", { name: "Summarize the main points." })).toBeVisible()
+})
+
 test("upload, progress, search and confirmed deletion are scoped to the signed-in workspace", async ({
   page,
 }, info) => {

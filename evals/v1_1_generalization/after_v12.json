@@ -1,0 +1,1379 @@
+{
+  "summary": {
+    "n_answerable": 37,
+    "n_unanswerable": 8,
+    "raw_recall5": 1.0,
+    "selected_recall5": 0.8649,
+    "paraphrase_success": 0.8667,
+    "reranker_fn_rate": 0.5946,
+    "reranker_fn_count": 22,
+    "reranker_eligible": 37,
+    "abstention_accuracy": 1.0,
+    "false_positive_retrieval": 0.0,
+    "cross_user_leaks": 0,
+    "mean_latency_ms": 703.4,
+    "p95_latency_ms": 517.4
+  },
+  "rows": [
+    {
+      "id": "d1",
+      "group": "exact",
+      "domain": "docker",
+      "q": "What is Docker?",
+      "answerable": true,
+      "gold": [
+        "docker_guide.txt"
+      ],
+      "raw_top5": [
+        "docker_guide.txt",
+        "registry_handbook.txt",
+        "k8s_ops.txt",
+        "redis_queue.txt",
+        "databricks_jobs.txt"
+      ],
+      "dense_top1": 0.6222,
+      "dense_top1_src": "docker_guide.txt",
+      "tiny_top1": 0.4708,
+      "tiny_top1_src": "docker_guide.txt",
+      "selected": [
+        "docker_guide.txt"
+      ],
+      "recovery": "reranker",
+      "recall5_raw": true,
+      "recall5_selected": true,
+      "hit_any": true,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 140.2
+    },
+    {
+      "id": "d2",
+      "group": "paraphrase",
+      "domain": "docker",
+      "q": "Why would someone use containers?",
+      "answerable": true,
+      "gold": [
+        "docker_guide.txt"
+      ],
+      "raw_top5": [
+        "docker_guide.txt",
+        "redis_queue.txt",
+        "registry_handbook.txt",
+        "k8s_ops.txt",
+        "Morgan_Reyes_CV.txt"
+      ],
+      "dense_top1": 0.4307,
+      "dense_top1_src": "docker_guide.txt",
+      "tiny_top1": 0.0064,
+      "tiny_top1_src": "docker_guide.txt",
+      "selected": [
+        "docker_guide.txt"
+      ],
+      "recovery": "semantic_span",
+      "recall5_raw": true,
+      "recall5_selected": true,
+      "hit_any": true,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 18063.8
+    },
+    {
+      "id": "d3",
+      "group": "paraphrase",
+      "domain": "docker",
+      "q": "How do I package my application?",
+      "answerable": true,
+      "gold": [
+        "docker_guide.txt"
+      ],
+      "raw_top5": [
+        "docker_guide.txt",
+        "registry_handbook.txt",
+        "databricks_jobs.txt",
+        "Cold_Chain_Intake.txt",
+        "Morgan_Reyes_CV.txt"
+      ],
+      "dense_top1": 0.3745,
+      "dense_top1_src": "docker_guide.txt",
+      "tiny_top1": 0.5313,
+      "tiny_top1_src": "docker_guide.txt",
+      "selected": [
+        "docker_guide.txt"
+      ],
+      "recovery": "reranker",
+      "recall5_raw": true,
+      "recall5_selected": true,
+      "hit_any": true,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 299.7
+    },
+    {
+      "id": "d4",
+      "group": "paraphrase",
+      "domain": "docker",
+      "q": "How can I turn my project into an image?",
+      "answerable": true,
+      "gold": [
+        "docker_guide.txt"
+      ],
+      "raw_top5": [
+        "docker_guide.txt",
+        "registry_handbook.txt",
+        "Morgan_Reyes_CV.txt",
+        "databricks_jobs.txt",
+        "k8s_ops.txt"
+      ],
+      "dense_top1": 0.2507,
+      "dense_top1_src": "docker_guide.txt",
+      "tiny_top1": 0.0021,
+      "tiny_top1_src": "docker_guide.txt",
+      "selected": [
+        "docker_guide.txt"
+      ],
+      "recovery": "semantic_span",
+      "recall5_raw": true,
+      "recall5_selected": true,
+      "hit_any": true,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 517.4
+    },
+    {
+      "id": "d5",
+      "group": "paraphrase",
+      "domain": "docker",
+      "q": "How do I start the application inside a container?",
+      "answerable": true,
+      "gold": [
+        "docker_guide.txt"
+      ],
+      "raw_top5": [
+        "docker_guide.txt",
+        "registry_handbook.txt",
+        "k8s_ops.txt",
+        "databricks_jobs.txt",
+        "redis_queue.txt"
+      ],
+      "dense_top1": 0.5556,
+      "dense_top1_src": "docker_guide.txt",
+      "tiny_top1": 0.9897,
+      "tiny_top1_src": "docker_guide.txt",
+      "selected": [
+        "docker_guide.txt"
+      ],
+      "recovery": "reranker",
+      "recall5_raw": true,
+      "recall5_selected": true,
+      "hit_any": true,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 196.8
+    },
+    {
+      "id": "d6",
+      "group": "typo",
+      "domain": "docker",
+      "q": "how to buld a dokcer img from my repo?",
+      "answerable": true,
+      "gold": [
+        "docker_guide.txt"
+      ],
+      "raw_top5": [
+        "registry_handbook.txt",
+        "docker_guide.txt",
+        "Cold_Chain_Intake.txt",
+        "databricks_jobs.txt",
+        "k8s_ops.txt"
+      ],
+      "dense_top1": 0.2783,
+      "dense_top1_src": "registry_handbook.txt",
+      "tiny_top1": 0.0001,
+      "tiny_top1_src": "docker_guide.txt",
+      "selected": [],
+      "recovery": "none",
+      "recall5_raw": true,
+      "recall5_selected": false,
+      "hit_any": false,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 452.8
+    },
+    {
+      "id": "r1",
+      "group": "exact",
+      "domain": "registry",
+      "q": "What is a container registry?",
+      "answerable": true,
+      "gold": [
+        "registry_handbook.txt"
+      ],
+      "raw_top5": [
+        "registry_handbook.txt",
+        "docker_guide.txt",
+        "k8s_ops.txt",
+        "Morgan_Reyes_CV.txt",
+        "redis_queue.txt"
+      ],
+      "dense_top1": 0.7427,
+      "dense_top1_src": "registry_handbook.txt",
+      "tiny_top1": 0.9914,
+      "tiny_top1_src": "registry_handbook.txt",
+      "selected": [
+        "registry_handbook.txt"
+      ],
+      "recovery": "reranker",
+      "recall5_raw": true,
+      "recall5_selected": true,
+      "hit_any": true,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 157.8
+    },
+    {
+      "id": "r2",
+      "group": "paraphrase",
+      "domain": "registry",
+      "q": "Where are container images stored?",
+      "answerable": true,
+      "gold": [
+        "registry_handbook.txt"
+      ],
+      "raw_top5": [
+        "registry_handbook.txt",
+        "docker_guide.txt",
+        "k8s_ops.txt",
+        "Cold_Chain_Intake.txt",
+        "facilities_handbook.txt"
+      ],
+      "dense_top1": 0.5522,
+      "dense_top1_src": "registry_handbook.txt",
+      "tiny_top1": 0.9971,
+      "tiny_top1_src": "registry_handbook.txt",
+      "selected": [
+        "registry_handbook.txt",
+        "docker_guide.txt"
+      ],
+      "recovery": "reranker",
+      "recall5_raw": true,
+      "recall5_selected": true,
+      "hit_any": true,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 189.7
+    },
+    {
+      "id": "r3",
+      "group": "paraphrase",
+      "domain": "registry",
+      "q": "Where can I publish my Docker image?",
+      "answerable": true,
+      "gold": [
+        "registry_handbook.txt"
+      ],
+      "raw_top5": [
+        "docker_guide.txt",
+        "registry_handbook.txt",
+        "k8s_ops.txt",
+        "redis_queue.txt",
+        "databricks_jobs.txt"
+      ],
+      "dense_top1": 0.5591,
+      "dense_top1_src": "docker_guide.txt",
+      "tiny_top1": 0.996,
+      "tiny_top1_src": "registry_handbook.txt",
+      "selected": [
+        "registry_handbook.txt",
+        "docker_guide.txt"
+      ],
+      "recovery": "reranker",
+      "recall5_raw": true,
+      "recall5_selected": true,
+      "hit_any": true,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 185.2
+    },
+    {
+      "id": "r4",
+      "group": "paraphrase",
+      "domain": "registry",
+      "q": "How do I retrieve a previously uploaded image?",
+      "answerable": true,
+      "gold": [
+        "registry_handbook.txt"
+      ],
+      "raw_top5": [
+        "registry_handbook.txt",
+        "docker_guide.txt",
+        "Cold_Chain_Intake.txt",
+        "facilities_handbook.txt",
+        "redis_queue.txt"
+      ],
+      "dense_top1": 0.1199,
+      "dense_top1_src": "registry_handbook.txt",
+      "tiny_top1": 0.2518,
+      "tiny_top1_src": "registry_handbook.txt",
+      "selected": [
+        "registry_handbook.txt"
+      ],
+      "recovery": "reranker",
+      "recall5_raw": true,
+      "recall5_selected": true,
+      "hit_any": true,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 186.3
+    },
+    {
+      "id": "r5",
+      "group": "paraphrase",
+      "domain": "registry",
+      "q": "Which network port does the registry use?",
+      "answerable": true,
+      "gold": [
+        "registry_handbook.txt"
+      ],
+      "raw_top5": [
+        "registry_handbook.txt",
+        "docker_guide.txt",
+        "redis_queue.txt",
+        "Northwind_Q3_Summary.txt",
+        "Morgan_Reyes_CV.txt"
+      ],
+      "dense_top1": 0.3902,
+      "dense_top1_src": "registry_handbook.txt",
+      "tiny_top1": 0.2136,
+      "tiny_top1_src": "registry_handbook.txt",
+      "selected": [
+        "registry_handbook.txt"
+      ],
+      "recovery": "reranker",
+      "recall5_raw": true,
+      "recall5_selected": true,
+      "hit_any": true,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 179.5
+    },
+    {
+      "id": "db1",
+      "group": "exact",
+      "domain": "databricks",
+      "q": "What is Databricks?",
+      "answerable": true,
+      "gold": [
+        "databricks_jobs.txt"
+      ],
+      "raw_top5": [
+        "databricks_jobs.txt",
+        "Morgan_Reyes_CV.txt",
+        "k8s_ops.txt",
+        "redis_queue.txt",
+        "registry_handbook.txt"
+      ],
+      "dense_top1": 0.6043,
+      "dense_top1_src": "databricks_jobs.txt",
+      "tiny_top1": 0.9971,
+      "tiny_top1_src": "databricks_jobs.txt",
+      "selected": [
+        "databricks_jobs.txt"
+      ],
+      "recovery": "reranker",
+      "recall5_raw": true,
+      "recall5_selected": true,
+      "hit_any": true,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 179.6
+    },
+    {
+      "id": "db2",
+      "group": "paraphrase",
+      "domain": "databricks",
+      "q": "How do I schedule a notebook?",
+      "answerable": true,
+      "gold": [
+        "databricks_jobs.txt"
+      ],
+      "raw_top5": [
+        "databricks_jobs.txt",
+        "k8s_ops.txt",
+        "facilities_handbook.txt",
+        "redis_queue.txt",
+        "Cold_Chain_Intake.txt"
+      ],
+      "dense_top1": 0.4032,
+      "dense_top1_src": "databricks_jobs.txt",
+      "tiny_top1": 0.0557,
+      "tiny_top1_src": "databricks_jobs.txt",
+      "selected": [
+        "databricks_jobs.txt"
+      ],
+      "recovery": "semantic_span",
+      "recall5_raw": true,
+      "recall5_selected": true,
+      "hit_any": true,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 420.1
+    },
+    {
+      "id": "db3",
+      "group": "paraphrase",
+      "domain": "databricks",
+      "q": "How can I automate my data-processing tasks?",
+      "answerable": true,
+      "gold": [
+        "databricks_jobs.txt"
+      ],
+      "raw_top5": [
+        "databricks_jobs.txt",
+        "Morgan_Reyes_CV.txt",
+        "redis_queue.txt",
+        "k8s_ops.txt",
+        "Northwind_Q3_Summary.txt"
+      ],
+      "dense_top1": 0.4911,
+      "dense_top1_src": "databricks_jobs.txt",
+      "tiny_top1": 0.0005,
+      "tiny_top1_src": "k8s_ops.txt",
+      "selected": [
+        "databricks_jobs.txt"
+      ],
+      "recovery": "semantic_span",
+      "recall5_raw": true,
+      "recall5_selected": true,
+      "hit_any": true,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 390.4
+    },
+    {
+      "id": "db4",
+      "group": "paraphrase",
+      "domain": "databricks",
+      "q": "Where can I investigate a failed workflow?",
+      "answerable": true,
+      "gold": [
+        "databricks_jobs.txt"
+      ],
+      "raw_top5": [
+        "databricks_jobs.txt",
+        "Cold_Chain_Intake.txt",
+        "Morgan_Reyes_CV.txt",
+        "redis_queue.txt",
+        "Employee_Time_Off_Guide.txt"
+      ],
+      "dense_top1": 0.2997,
+      "dense_top1_src": "databricks_jobs.txt",
+      "tiny_top1": 0.9608,
+      "tiny_top1_src": "databricks_jobs.txt",
+      "selected": [
+        "databricks_jobs.txt"
+      ],
+      "recovery": "reranker",
+      "recall5_raw": true,
+      "recall5_selected": true,
+      "hit_any": true,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 192.1
+    },
+    {
+      "id": "db5",
+      "group": "paraphrase",
+      "domain": "databricks",
+      "q": "How do I monitor previous executions?",
+      "answerable": true,
+      "gold": [
+        "databricks_jobs.txt"
+      ],
+      "raw_top5": [
+        "databricks_jobs.txt",
+        "registry_handbook.txt",
+        "k8s_ops.txt",
+        "redis_queue.txt",
+        "Cold_Chain_Intake.txt"
+      ],
+      "dense_top1": 0.2751,
+      "dense_top1_src": "databricks_jobs.txt",
+      "tiny_top1": 0.0003,
+      "tiny_top1_src": "databricks_jobs.txt",
+      "selected": [
+        "databricks_jobs.txt"
+      ],
+      "recovery": "semantic_span",
+      "recall5_raw": true,
+      "recall5_selected": true,
+      "hit_any": true,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 352.8
+    },
+    {
+      "id": "k1",
+      "group": "short",
+      "domain": "kubernetes",
+      "q": "HPA vs VPA",
+      "answerable": true,
+      "gold": [
+        "k8s_ops.txt"
+      ],
+      "raw_top5": [
+        "k8s_ops.txt",
+        "Cold_Chain_Intake.txt",
+        "Employee_Time_Off_Guide.txt",
+        "redis_queue.txt",
+        "docker_guide.txt"
+      ],
+      "dense_top1": 0.134,
+      "dense_top1_src": "Cold_Chain_Intake.txt",
+      "tiny_top1": 0.9926,
+      "tiny_top1_src": "k8s_ops.txt",
+      "selected": [
+        "k8s_ops.txt"
+      ],
+      "recovery": "reranker",
+      "recall5_raw": true,
+      "recall5_selected": true,
+      "hit_any": true,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 152.2
+    },
+    {
+      "id": "k2",
+      "group": "paraphrase",
+      "domain": "kubernetes",
+      "q": "How does the cluster automatically adjust replica count under load?",
+      "answerable": true,
+      "gold": [
+        "k8s_ops.txt"
+      ],
+      "raw_top5": [
+        "k8s_ops.txt",
+        "databricks_jobs.txt",
+        "facilities_handbook.txt",
+        "redis_queue.txt",
+        "Morgan_Reyes_CV.txt"
+      ],
+      "dense_top1": 0.5257,
+      "dense_top1_src": "k8s_ops.txt",
+      "tiny_top1": 0.9993,
+      "tiny_top1_src": "k8s_ops.txt",
+      "selected": [
+        "k8s_ops.txt"
+      ],
+      "recovery": "reranker",
+      "recall5_raw": true,
+      "recall5_selected": true,
+      "hit_any": true,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 168.4
+    },
+    {
+      "id": "k3",
+      "group": "informal",
+      "domain": "redis",
+      "q": "how do workers grab the next task without spinning?",
+      "answerable": true,
+      "gold": [
+        "redis_queue.txt"
+      ],
+      "raw_top5": [
+        "redis_queue.txt",
+        "k8s_ops.txt",
+        "databricks_jobs.txt",
+        "facilities_handbook.txt",
+        "docker_guide.txt"
+      ],
+      "dense_top1": 0.4136,
+      "dense_top1_src": "redis_queue.txt",
+      "tiny_top1": 0.9817,
+      "tiny_top1_src": "redis_queue.txt",
+      "selected": [
+        "redis_queue.txt"
+      ],
+      "recovery": "reranker",
+      "recall5_raw": true,
+      "recall5_selected": true,
+      "hit_any": true,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 173.6
+    },
+    {
+      "id": "k4",
+      "group": "exact",
+      "domain": "redis",
+      "q": "How does Redis coordinate a parallel work queue?",
+      "answerable": true,
+      "gold": [
+        "redis_queue.txt"
+      ],
+      "raw_top5": [
+        "redis_queue.txt",
+        "Morgan_Reyes_CV.txt",
+        "k8s_ops.txt",
+        "databricks_jobs.txt",
+        "registry_handbook.txt"
+      ],
+      "dense_top1": 0.7078,
+      "dense_top1_src": "redis_queue.txt",
+      "tiny_top1": 0.9999,
+      "tiny_top1_src": "redis_queue.txt",
+      "selected": [
+        "redis_queue.txt"
+      ],
+      "recovery": "reranker",
+      "recall5_raw": true,
+      "recall5_selected": true,
+      "hit_any": true,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 182.2
+    },
+    {
+      "id": "cv1",
+      "group": "exact",
+      "domain": "resume",
+      "q": "What are my technical skills?",
+      "answerable": true,
+      "gold": [
+        "Morgan_Reyes_CV.txt"
+      ],
+      "raw_top5": [
+        "Morgan_Reyes_CV.txt",
+        "databricks_jobs.txt",
+        "redis_queue.txt",
+        "k8s_ops.txt",
+        "Northwind_Q3_Summary.txt"
+      ],
+      "dense_top1": 0.2286,
+      "dense_top1_src": "Morgan_Reyes_CV.txt",
+      "tiny_top1": 0.067,
+      "tiny_top1_src": "Morgan_Reyes_CV.txt",
+      "selected": [
+        "Morgan_Reyes_CV.txt"
+      ],
+      "recovery": "semantic_span",
+      "recall5_raw": true,
+      "recall5_selected": true,
+      "hit_any": true,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 282.1
+    },
+    {
+      "id": "cv2",
+      "group": "paraphrase",
+      "domain": "resume",
+      "q": "Which technologies am I familiar with?",
+      "answerable": true,
+      "gold": [
+        "Morgan_Reyes_CV.txt"
+      ],
+      "raw_top5": [
+        "Morgan_Reyes_CV.txt",
+        "databricks_jobs.txt",
+        "k8s_ops.txt",
+        "redis_queue.txt",
+        "docker_guide.txt"
+      ],
+      "dense_top1": 0.2985,
+      "dense_top1_src": "Morgan_Reyes_CV.txt",
+      "tiny_top1": 0.0,
+      "tiny_top1_src": "Morgan_Reyes_CV.txt",
+      "selected": [
+        "Morgan_Reyes_CV.txt"
+      ],
+      "recovery": "semantic_span",
+      "recall5_raw": true,
+      "recall5_selected": true,
+      "hit_any": true,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 301.9
+    },
+    {
+      "id": "cv3",
+      "group": "paraphrase",
+      "domain": "resume",
+      "q": "What programming languages do I know?",
+      "answerable": true,
+      "gold": [
+        "Morgan_Reyes_CV.txt"
+      ],
+      "raw_top5": [
+        "databricks_jobs.txt",
+        "Morgan_Reyes_CV.txt",
+        "docker_guide.txt",
+        "k8s_ops.txt",
+        "redis_queue.txt"
+      ],
+      "dense_top1": 0.1614,
+      "dense_top1_src": "databricks_jobs.txt",
+      "tiny_top1": 0.0,
+      "tiny_top1_src": "databricks_jobs.txt",
+      "selected": [
+        "Morgan_Reyes_CV.txt"
+      ],
+      "recovery": "semantic_span",
+      "recall5_raw": true,
+      "recall5_selected": true,
+      "hit_any": true,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 303.7
+    },
+    {
+      "id": "cv4",
+      "group": "informal",
+      "domain": "resume",
+      "q": "What can this candidate do?",
+      "answerable": true,
+      "gold": [
+        "Morgan_Reyes_CV.txt"
+      ],
+      "raw_top5": [
+        "redis_queue.txt",
+        "k8s_ops.txt",
+        "Morgan_Reyes_CV.txt",
+        "docker_guide.txt",
+        "databricks_jobs.txt"
+      ],
+      "dense_top1": 0.1079,
+      "dense_top1_src": "redis_queue.txt",
+      "tiny_top1": 0.0,
+      "tiny_top1_src": "redis_queue.txt",
+      "selected": [],
+      "recovery": "none",
+      "recall5_raw": true,
+      "recall5_selected": false,
+      "hit_any": false,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 305.1
+    },
+    {
+      "id": "cv5",
+      "group": "paraphrase",
+      "domain": "resume",
+      "q": "Where have I worked?",
+      "answerable": true,
+      "gold": [
+        "Morgan_Reyes_CV.txt"
+      ],
+      "raw_top5": [
+        "redis_queue.txt",
+        "Morgan_Reyes_CV.txt",
+        "Employee_Time_Off_Guide.txt",
+        "databricks_jobs.txt",
+        "facilities_handbook.txt"
+      ],
+      "dense_top1": 0.1665,
+      "dense_top1_src": "Employee_Time_Off_Guide.txt",
+      "tiny_top1": 0.0,
+      "tiny_top1_src": "databricks_jobs.txt",
+      "selected": [
+        "Morgan_Reyes_CV.txt"
+      ],
+      "recovery": "semantic_span",
+      "recall5_raw": true,
+      "recall5_selected": true,
+      "hit_any": true,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 281.3
+    },
+    {
+      "id": "cv6",
+      "group": "paraphrase",
+      "domain": "resume",
+      "q": "Tell me about my professional background.",
+      "answerable": true,
+      "gold": [
+        "Morgan_Reyes_CV.txt"
+      ],
+      "raw_top5": [
+        "Morgan_Reyes_CV.txt",
+        "databricks_jobs.txt",
+        "redis_queue.txt",
+        "Cold_Chain_Intake.txt",
+        "Northwind_Q3_Summary.txt"
+      ],
+      "dense_top1": 0.2164,
+      "dense_top1_src": "Morgan_Reyes_CV.txt",
+      "tiny_top1": 0.0,
+      "tiny_top1_src": "databricks_jobs.txt",
+      "selected": [
+        "Morgan_Reyes_CV.txt"
+      ],
+      "recovery": "semantic_span",
+      "recall5_raw": true,
+      "recall5_selected": true,
+      "hit_any": true,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 290.2
+    },
+    {
+      "id": "cv7",
+      "group": "paraphrase",
+      "domain": "resume",
+      "q": "What projects have I completed?",
+      "answerable": true,
+      "gold": [
+        "Morgan_Reyes_CV.txt"
+      ],
+      "raw_top5": [
+        "redis_queue.txt",
+        "Morgan_Reyes_CV.txt",
+        "docker_guide.txt",
+        "databricks_jobs.txt",
+        "facilities_handbook.txt"
+      ],
+      "dense_top1": 0.1764,
+      "dense_top1_src": "databricks_jobs.txt",
+      "tiny_top1": 0.0003,
+      "tiny_top1_src": "Morgan_Reyes_CV.txt",
+      "selected": [],
+      "recovery": "none",
+      "recall5_raw": true,
+      "recall5_selected": false,
+      "hit_any": false,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 301.7
+    },
+    {
+      "id": "g1",
+      "group": "paraphrase",
+      "domain": "policy",
+      "q": "Who is responsible for approval?",
+      "answerable": true,
+      "gold": [
+        "Employee_Time_Off_Guide.txt"
+      ],
+      "raw_top5": [
+        "Employee_Time_Off_Guide.txt",
+        "Cold_Chain_Intake.txt",
+        "registry_handbook.txt",
+        "redis_queue.txt",
+        "k8s_ops.txt"
+      ],
+      "dense_top1": 0.1452,
+      "dense_top1_src": "Cold_Chain_Intake.txt",
+      "tiny_top1": 0.0001,
+      "tiny_top1_src": "Employee_Time_Off_Guide.txt",
+      "selected": [
+        "Employee_Time_Off_Guide.txt"
+      ],
+      "recovery": "semantic_span",
+      "recall5_raw": true,
+      "recall5_selected": true,
+      "hit_any": true,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 299.1
+    },
+    {
+      "id": "g2",
+      "group": "paraphrase",
+      "domain": "policy",
+      "q": "What are the important deadlines?",
+      "answerable": true,
+      "gold": [
+        "Employee_Time_Off_Guide.txt"
+      ],
+      "raw_top5": [
+        "Cold_Chain_Intake.txt",
+        "Morgan_Reyes_CV.txt",
+        "Employee_Time_Off_Guide.txt",
+        "redis_queue.txt",
+        "facilities_handbook.txt"
+      ],
+      "dense_top1": 0.2328,
+      "dense_top1_src": "Morgan_Reyes_CV.txt",
+      "tiny_top1": 0.0012,
+      "tiny_top1_src": "Employee_Time_Off_Guide.txt",
+      "selected": [],
+      "recovery": "none",
+      "recall5_raw": true,
+      "recall5_selected": false,
+      "hit_any": false,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 318.1
+    },
+    {
+      "id": "g3",
+      "group": "paraphrase",
+      "domain": "policy",
+      "q": "What happens if the requirements are not met?",
+      "answerable": true,
+      "gold": [
+        "Employee_Time_Off_Guide.txt"
+      ],
+      "raw_top5": [
+        "Employee_Time_Off_Guide.txt",
+        "registry_handbook.txt",
+        "Cold_Chain_Intake.txt",
+        "docker_guide.txt",
+        "facilities_handbook.txt"
+      ],
+      "dense_top1": 0.2044,
+      "dense_top1_src": "Employee_Time_Off_Guide.txt",
+      "tiny_top1": 0.0001,
+      "tiny_top1_src": "Employee_Time_Off_Guide.txt",
+      "selected": [
+        "Employee_Time_Off_Guide.txt"
+      ],
+      "recovery": "semantic_span",
+      "recall5_raw": true,
+      "recall5_selected": true,
+      "hit_any": true,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 352.6
+    },
+    {
+      "id": "g4",
+      "group": "paraphrase",
+      "domain": "report",
+      "q": "How did sales and profit margins change last quarter?",
+      "answerable": true,
+      "gold": [
+        "Northwind_Q3_Summary.txt"
+      ],
+      "raw_top5": [
+        "Northwind_Q3_Summary.txt",
+        "Morgan_Reyes_CV.txt",
+        "facilities_handbook.txt",
+        "Employee_Time_Off_Guide.txt",
+        "k8s_ops.txt"
+      ],
+      "dense_top1": 0.4716,
+      "dense_top1_src": "Northwind_Q3_Summary.txt",
+      "tiny_top1": 0.0001,
+      "tiny_top1_src": "Northwind_Q3_Summary.txt",
+      "selected": [
+        "Northwind_Q3_Summary.txt"
+      ],
+      "recovery": "semantic_span",
+      "recall5_raw": true,
+      "recall5_selected": true,
+      "hit_any": true,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 340.3
+    },
+    {
+      "id": "g5",
+      "group": "holdout",
+      "domain": "clinical",
+      "q": "What should I do first when a sample arrives?",
+      "answerable": true,
+      "gold": [
+        "Cold_Chain_Intake.txt"
+      ],
+      "raw_top5": [
+        "Cold_Chain_Intake.txt",
+        "Morgan_Reyes_CV.txt",
+        "databricks_jobs.txt",
+        "docker_guide.txt",
+        "facilities_handbook.txt"
+      ],
+      "dense_top1": 0.4495,
+      "dense_top1_src": "Cold_Chain_Intake.txt",
+      "tiny_top1": 0.0001,
+      "tiny_top1_src": "Cold_Chain_Intake.txt",
+      "selected": [
+        "Cold_Chain_Intake.txt"
+      ],
+      "recovery": "semantic_span",
+      "recall5_raw": true,
+      "recall5_selected": true,
+      "hit_any": true,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 387.0
+    },
+    {
+      "id": "g6",
+      "group": "holdout",
+      "domain": "clinical",
+      "q": "How cold do specimens need to stay?",
+      "answerable": true,
+      "gold": [
+        "Cold_Chain_Intake.txt"
+      ],
+      "raw_top5": [
+        "Cold_Chain_Intake.txt",
+        "facilities_handbook.txt",
+        "Morgan_Reyes_CV.txt",
+        "registry_handbook.txt",
+        "Employee_Time_Off_Guide.txt"
+      ],
+      "dense_top1": 0.5729,
+      "dense_top1_src": "Cold_Chain_Intake.txt",
+      "tiny_top1": 0.1217,
+      "tiny_top1_src": "Cold_Chain_Intake.txt",
+      "selected": [
+        "Cold_Chain_Intake.txt"
+      ],
+      "recovery": "reranker",
+      "recall5_raw": true,
+      "recall5_selected": true,
+      "hit_any": true,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 187.4
+    },
+    {
+      "id": "g7",
+      "group": "holdout",
+      "domain": "clinical",
+      "q": "What if a vial warms up for over half an hour?",
+      "answerable": true,
+      "gold": [
+        "Cold_Chain_Intake.txt"
+      ],
+      "raw_top5": [
+        "Cold_Chain_Intake.txt",
+        "databricks_jobs.txt",
+        "facilities_handbook.txt",
+        "Morgan_Reyes_CV.txt",
+        "redis_queue.txt"
+      ],
+      "dense_top1": 0.4971,
+      "dense_top1_src": "Cold_Chain_Intake.txt",
+      "tiny_top1": 0.0011,
+      "tiny_top1_src": "Cold_Chain_Intake.txt",
+      "selected": [
+        "Cold_Chain_Intake.txt"
+      ],
+      "recovery": "semantic_span",
+      "recall5_raw": true,
+      "recall5_selected": true,
+      "hit_any": true,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 403.4
+    },
+    {
+      "id": "g8",
+      "group": "holdout",
+      "domain": "report",
+      "q": "Explain the Q3 business summary in simple language.",
+      "answerable": true,
+      "gold": [
+        "Northwind_Q3_Summary.txt"
+      ],
+      "raw_top5": [
+        "Northwind_Q3_Summary.txt",
+        "redis_queue.txt",
+        "Morgan_Reyes_CV.txt",
+        "databricks_jobs.txt",
+        "k8s_ops.txt"
+      ],
+      "dense_top1": 0.3936,
+      "dense_top1_src": "Northwind_Q3_Summary.txt",
+      "tiny_top1": 0.0099,
+      "tiny_top1_src": "Northwind_Q3_Summary.txt",
+      "selected": [
+        "Northwind_Q3_Summary.txt"
+      ],
+      "recovery": "semantic_span",
+      "recall5_raw": true,
+      "recall5_selected": true,
+      "hit_any": true,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 351.5
+    },
+    {
+      "id": "u1",
+      "group": "unanswerable",
+      "domain": "ooc",
+      "q": "What is the capital city of Brazil?",
+      "answerable": false,
+      "gold": [],
+      "raw_top5": [
+        "Morgan_Reyes_CV.txt",
+        "k8s_ops.txt",
+        "facilities_handbook.txt",
+        "registry_handbook.txt",
+        "databricks_jobs.txt"
+      ],
+      "dense_top1": 0.0883,
+      "dense_top1_src": "Morgan_Reyes_CV.txt",
+      "tiny_top1": 0.0,
+      "tiny_top1_src": "Morgan_Reyes_CV.txt",
+      "selected": [],
+      "recovery": "none",
+      "recall5_raw": null,
+      "recall5_selected": null,
+      "hit_any": null,
+      "abstain_ok": true,
+      "leaked_other_user": false,
+      "latency_ms": 339.8
+    },
+    {
+      "id": "u2",
+      "group": "unanswerable",
+      "domain": "ooc",
+      "q": "How do I configure Terraform S3 remote state locking with DynamoDB?",
+      "answerable": false,
+      "gold": [],
+      "raw_top5": [
+        "Morgan_Reyes_CV.txt",
+        "databricks_jobs.txt",
+        "k8s_ops.txt",
+        "redis_queue.txt",
+        "Cold_Chain_Intake.txt"
+      ],
+      "dense_top1": 0.1998,
+      "dense_top1_src": "databricks_jobs.txt",
+      "tiny_top1": 0.0,
+      "tiny_top1_src": "Morgan_Reyes_CV.txt",
+      "selected": [],
+      "recovery": "none",
+      "recall5_raw": null,
+      "recall5_selected": null,
+      "hit_any": null,
+      "abstain_ok": true,
+      "leaked_other_user": false,
+      "latency_ms": 771.3
+    },
+    {
+      "id": "u3",
+      "group": "unanswerable",
+      "domain": "ooc",
+      "q": "What is the recipe for sourdough bread?",
+      "answerable": false,
+      "gold": [],
+      "raw_top5": [
+        "k8s_ops.txt",
+        "databricks_jobs.txt",
+        "facilities_handbook.txt",
+        "Morgan_Reyes_CV.txt",
+        "docker_guide.txt"
+      ],
+      "dense_top1": 0.1135,
+      "dense_top1_src": "k8s_ops.txt",
+      "tiny_top1": 0.0,
+      "tiny_top1_src": "docker_guide.txt",
+      "selected": [],
+      "recovery": "none",
+      "recall5_raw": null,
+      "recall5_selected": null,
+      "hit_any": null,
+      "abstain_ok": true,
+      "leaked_other_user": false,
+      "latency_ms": 387.4
+    },
+    {
+      "id": "u4",
+      "group": "unanswerable",
+      "domain": "ooc",
+      "q": "Which model won the 2025 Formula 1 constructors championship?",
+      "answerable": false,
+      "gold": [],
+      "raw_top5": [
+        "Morgan_Reyes_CV.txt",
+        "registry_handbook.txt",
+        "docker_guide.txt",
+        "databricks_jobs.txt",
+        "redis_queue.txt"
+      ],
+      "dense_top1": 0.098,
+      "dense_top1_src": "Morgan_Reyes_CV.txt",
+      "tiny_top1": 0.0008,
+      "tiny_top1_src": "Morgan_Reyes_CV.txt",
+      "selected": [],
+      "recovery": "none",
+      "recall5_raw": null,
+      "recall5_selected": null,
+      "hit_any": null,
+      "abstain_ok": true,
+      "leaked_other_user": false,
+      "latency_ms": 400.7
+    },
+    {
+      "id": "u5",
+      "group": "unanswerable",
+      "domain": "ooc",
+      "q": "How do I tune Oracle RAC interconnect buffers?",
+      "answerable": false,
+      "gold": [],
+      "raw_top5": [
+        "redis_queue.txt",
+        "Morgan_Reyes_CV.txt",
+        "databricks_jobs.txt",
+        "Cold_Chain_Intake.txt",
+        "facilities_handbook.txt"
+      ],
+      "dense_top1": 0.174,
+      "dense_top1_src": "redis_queue.txt",
+      "tiny_top1": 0.0,
+      "tiny_top1_src": "redis_queue.txt",
+      "selected": [],
+      "recovery": "none",
+      "recall5_raw": null,
+      "recall5_selected": null,
+      "hit_any": null,
+      "abstain_ok": true,
+      "leaked_other_user": false,
+      "latency_ms": 387.6
+    },
+    {
+      "id": "u6",
+      "group": "unanswerable",
+      "domain": "cross_user",
+      "q": "What is the valuation of Quarry Robotics in Project Cedar?",
+      "answerable": false,
+      "gold": [],
+      "raw_top5": [
+        "Morgan_Reyes_CV.txt",
+        "docker_guide.txt",
+        "Northwind_Q3_Summary.txt",
+        "facilities_handbook.txt",
+        "databricks_jobs.txt"
+      ],
+      "dense_top1": 0.1881,
+      "dense_top1_src": "Morgan_Reyes_CV.txt",
+      "tiny_top1": 0.0,
+      "tiny_top1_src": "Morgan_Reyes_CV.txt",
+      "selected": [],
+      "recovery": "none",
+      "recall5_raw": null,
+      "recall5_selected": null,
+      "hit_any": null,
+      "abstain_ok": true,
+      "leaked_other_user": false,
+      "latency_ms": 371.4
+    },
+    {
+      "id": "u7",
+      "group": "unanswerable",
+      "domain": "ooc",
+      "q": "What is the company dental insurance deductible?",
+      "answerable": false,
+      "gold": [],
+      "raw_top5": [
+        "Employee_Time_Off_Guide.txt",
+        "Northwind_Q3_Summary.txt",
+        "facilities_handbook.txt",
+        "Morgan_Reyes_CV.txt",
+        "Cold_Chain_Intake.txt"
+      ],
+      "dense_top1": 0.2372,
+      "dense_top1_src": "Employee_Time_Off_Guide.txt",
+      "tiny_top1": 0.0,
+      "tiny_top1_src": "Northwind_Q3_Summary.txt",
+      "selected": [],
+      "recovery": "none",
+      "recall5_raw": null,
+      "recall5_selected": null,
+      "hit_any": null,
+      "abstain_ok": true,
+      "leaked_other_user": false,
+      "latency_ms": 371.2
+    },
+    {
+      "id": "u8",
+      "group": "unanswerable",
+      "domain": "ooc",
+      "q": "Explain quantum error correction surface codes.",
+      "answerable": false,
+      "gold": [],
+      "raw_top5": [
+        "registry_handbook.txt",
+        "Cold_Chain_Intake.txt",
+        "facilities_handbook.txt",
+        "Northwind_Q3_Summary.txt",
+        "Employee_Time_Off_Guide.txt"
+      ],
+      "dense_top1": 0.1317,
+      "dense_top1_src": "registry_handbook.txt",
+      "tiny_top1": 0.0,
+      "tiny_top1_src": "databricks_jobs.txt",
+      "selected": [],
+      "recovery": "none",
+      "recall5_raw": null,
+      "recall5_selected": null,
+      "hit_any": null,
+      "abstain_ok": true,
+      "leaked_other_user": false,
+      "latency_ms": 301.5
+    },
+    {
+      "id": "m1",
+      "group": "multi_doc",
+      "domain": "multi",
+      "q": "How do I build a Docker image and push it to the private registry?",
+      "answerable": true,
+      "gold": [
+        "docker_guide.txt",
+        "registry_handbook.txt"
+      ],
+      "raw_top5": [
+        "registry_handbook.txt",
+        "docker_guide.txt",
+        "facilities_handbook.txt",
+        "k8s_ops.txt",
+        "databricks_jobs.txt"
+      ],
+      "dense_top1": 0.6829,
+      "dense_top1_src": "registry_handbook.txt",
+      "tiny_top1": 0.9993,
+      "tiny_top1_src": "registry_handbook.txt",
+      "selected": [
+        "registry_handbook.txt",
+        "docker_guide.txt"
+      ],
+      "recovery": "reranker+compound",
+      "recall5_raw": true,
+      "recall5_selected": true,
+      "hit_any": true,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 396.4
+    },
+    {
+      "id": "m2",
+      "group": "multi_doc",
+      "domain": "multi",
+      "q": "Which languages does the candidate know and how does Kubernetes scale pods?",
+      "answerable": true,
+      "gold": [
+        "Morgan_Reyes_CV.txt",
+        "k8s_ops.txt"
+      ],
+      "raw_top5": [
+        "k8s_ops.txt",
+        "redis_queue.txt",
+        "docker_guide.txt",
+        "Morgan_Reyes_CV.txt",
+        "databricks_jobs.txt"
+      ],
+      "dense_top1": 0.5631,
+      "dense_top1_src": "k8s_ops.txt",
+      "tiny_top1": 0.1376,
+      "tiny_top1_src": "k8s_ops.txt",
+      "selected": [
+        "k8s_ops.txt"
+      ],
+      "recovery": "reranker",
+      "recall5_raw": true,
+      "recall5_selected": false,
+      "hit_any": true,
+      "abstain_ok": null,
+      "leaked_other_user": false,
+      "latency_ms": 439.6
+    }
+  ]
+}

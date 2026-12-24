@@ -61,15 +61,23 @@ class DocumentPolicy:
                 return False
         return True
 
-    def filter_for(self, principal):
+    def filter_for(self, principal, *, document_names=None):
         sources = self.sources.get(principal, ())
+        uploads = self.published(principal)
+        if document_names:
+            # Resolve every requested file inside the current grants. A missing or
+            # ambiguous name must never broaden the search to the whole library.
+            sources = tuple(name for name in sources if name.casefold() in document_names)
+            uploads = {uid: name for uid, name in uploads.items() if name.casefold() in document_names}
+            matches = [name.casefold() for name in (*sources, *uploads.values())]
+            if len(matches) != len(document_names) or set(matches) != document_names:
+                return None
         choices = []
         if sources:
             choices.append(models.Filter(
                 must=[models.FieldCondition(key="source", match=models.MatchAny(any=list(sources)))],
                 must_not=[managed_marker()],
             ))
-        uploads = self.published(principal)
         if uploads:
             choices.append(models.Filter(must=[
                 managed_marker(), models.FieldCondition(key="source_type", match=models.MatchAny(any=list(uploads))),

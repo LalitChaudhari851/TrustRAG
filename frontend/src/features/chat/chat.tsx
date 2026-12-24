@@ -1,16 +1,7 @@
 import { ResponseState } from "./response-state"
+import { Suggestions } from "./suggestions"
 import { lazy, useEffect, memo, Suspense, useLayoutEffect, useRef, useState } from "react"
-import {
-  ArrowDown,
-  ArrowUp,
-  BookOpen,
-  FileSearch,
-  Square,
-  LoaderCircle,
-  RefreshCw,
-  PencilLine,
-  Terminal,
-} from "lucide-react"
+import { ArrowDown, ArrowUp, Square, LoaderCircle, RefreshCw, PencilLine } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { chatRequest, type Thread } from "@/api/contracts"
 import { useChat, type Turn } from "./use-chat"
@@ -61,11 +52,6 @@ const Exchange = memo(function Exchange({ turn, open }: { turn: Turn; open: Open
     </article>
   )
 })
-const suggestions = [
-  [BookOpen, "Summarize the setup instructions."],
-  [FileSearch, "What are the prerequisites?"],
-  [Terminal, "How do I verify the installation?"],
-] as const
 
 export function Chat({
   onCreated,
@@ -302,21 +288,12 @@ export function Chat({
           </div>
         </form>
         {empty && (
-          <div className="suggestions">
-            {suggestions.map(([Icon, label]) => (
-              <button
-                key={label}
-                type="button"
-                onClick={() => {
-                  setText(label)
-                  input.current?.focus()
-                }}
-              >
-                <Icon size={17} aria-hidden />
-                {label}
-              </button>
-            ))}
-          </div>
+          <Suggestions
+            onDraft={(question) => {
+              setText(question)
+              input.current?.focus()
+            }}
+          />
         )}
       </div>
     </section>

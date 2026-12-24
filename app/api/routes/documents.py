@@ -18,6 +18,7 @@ from app.api.ratelimit import limiter
 from app.config import settings
 from app.models import documents as store
 from app.services.retrieval import qdrant_service
+from app.services.retrieval.suggestions import cached_suggestions
 
 router = APIRouter(prefix="/v1/documents", tags=["Documents"])
 logger = logging.getLogger(__name__)
@@ -137,9 +138,33 @@ def ingest(owner, uid, name, path):
         store.update(owner, uid, "failed")
 
 
+def attach_suggestions(docs):
+    client, collection = qdrant_service.client, settings.QDRANT_COLLECTION
+    enriched = []
+    for item in docs:
+        if item.status == "ready" and item.chunks > 0:
+            def load_payloads(uid=item.id):
+                if not client.collection_exists(collection):
+                    return []
+                points, _ = client.scroll(
+                    collection_name=collection,
+                    scroll_filter=vector_filter(uid),
+                    limit=16,
+                    with_payload=True,
+                    with_vectors=False,
+                )
+                return [p.payload or {} for p in points]
+
+            suggestions = cached_suggestions(item.id, item.chunks, load_payloads)
+            enriched.append(item.model_copy(update={"suggestions": suggestions}))
+        else:
+            enriched.append(item)
+    return enriched
+
+
 @router.get("", response_model=list[store.Document])
 def list_documents(request: Request):
-    return store.inventory(owner_for(request))
+    return attach_suggestions(store.inventory(owner_for(request)))
 
 
 @router.get("/{document_id}", response_model=store.Document)
@@ -147,7 +172,7 @@ def document_status(request: Request, document_id: str):
     rows = store.inventory(owner_for(request), document_id)
     if not rows:
         raise HTTPException(404, "Document unavailable.")
-    return rows[0]
+    return attach_suggestions(rows)[0]
 
 
 @router.post("", response_model=store.Document, status_code=201,

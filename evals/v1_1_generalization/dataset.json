@@ -1,0 +1,159 @@
+{
+  "version": "v1.1-independent-generalization",
+  "description": "Strictly fictional multi-domain corpus and natural-language query set for measuring semantic retrieval generalization, reranker false negatives, abstention, and authorization isolation.",
+  "documents": [
+    {
+      "id": "docker_guide",
+      "source": "docker_guide.txt",
+      "source_type": "true",
+      "managed": false,
+      "owner": "alpha",
+      "section": "Container Fundamentals",
+      "text": "Container Fundamentals\nDocker packages an application together with its runtime, system libraries, and dependencies into a portable, immutable image. Teams adopt containers because the same artifact behaves identically across laptops, CI servers, and production hosts without environment drift.\n\nBuilding and Running\nTo convert a project directory into an image, define instructions in a Dockerfile and run `docker build -t myapp:1.0 .`. Start the packaged application inside a container with `docker run --rm -p 8080:8080 myapp:1.0`, which launches the entrypoint defined by CMD and publishes container port 8080."
+    },
+    {
+      "id": "registry_handbook",
+      "source": "registry_handbook.txt",
+      "source_type": "true",
+      "managed": false,
+      "owner": "alpha",
+      "section": "Artifact Storage and Distribution",
+      "text": "Artifact Storage and Distribution\nA container registry is a centralized repository that stores, versions, and distributes OCI container images. Developers upload built images to the registry with `docker push registry.internal:5000/myapp:1.0`. Deployment hosts retrieve a previously published image with `docker pull registry.internal:5000/myapp:1.0`. The private registry listens on TCP port 5000 by default and requires TLS client verification in staging environments."
+    },
+    {
+      "id": "databricks_jobs",
+      "source": "databricks_jobs.txt",
+      "source_type": "true",
+      "managed": false,
+      "owner": "alpha",
+      "section": "Automated Workflows",
+      "text": "Automated Workflows\nDatabricks is a unified lakehouse platform for distributed data engineering, analytics, and machine learning. To run a notebook automatically on a recurring timetable, create a Databricks Job with a cron schedule trigger via the Workflows UI or `databricks jobs create --json @job.json`. Operators inspect failed executions, stack traces, and cluster logs in the Runs tab of the job detail page. Historical run durations, task statuses, and retry counts are monitored from the Job Runs Matrix dashboard."
+    },
+    {
+      "id": "k8s_ops",
+      "source": "k8s_ops.txt",
+      "source_type": "true",
+      "managed": false,
+      "owner": "alpha",
+      "section": "Cluster Scheduling and Scaling",
+      "text": "Cluster Scheduling and Scaling\nKubernetes orchestrates containerized workloads across a fleet of worker nodes, automatically restarting crashed pods and replacing unhealthy hosts. The Horizontal Pod Autoscaler (HPA) increases or decreases replica counts based on observed CPU utilization or custom metrics. The Vertical Pod Autoscaler (VPA) adjusts CPU and memory requests for individual containers. Recurring batch tasks execute as CronJob resources defined with a standard cron expression."
+    },
+    {
+      "id": "redis_queue",
+      "source": "redis_queue.txt",
+      "source_type": "true",
+      "managed": false,
+      "owner": "alpha",
+      "section": "Parallel Work Queue",
+      "text": "Parallel Work Queue\nRedis serves as an in-memory message broker coordinating distributed worker pods. Producers enqueue task payloads onto a list using `RPUSH work_queue <item>`. Worker processes safely claim the next pending item with `LPOP work_queue` or wait without busy-polling via `BRPOP work_queue 30`. When the list becomes empty, completed workers exit cleanly so the batch job finishes."
+    },
+    {
+      "id": "distractor_facilities",
+      "source": "facilities_handbook.txt",
+      "source_type": "true",
+      "managed": false,
+      "owner": "alpha",
+      "section": "Building Access and Dining",
+      "text": "Building Access and Dining\nThe campus cafeteria serves breakfast from 07:30 to 09:30 and lunch from 12:00 to 14:00. Visitor parking passes are issued at the lobby security desk and expire at 18:00 on the same day. Bicycle racks are located behind Building B next to the loading ramp."
+    },
+    {
+      "id": "fictional_resume",
+      "source": "Morgan_Reyes_CV.txt",
+      "source_type": "managed:res1",
+      "managed": true,
+      "owner": "alpha",
+      "section": "Summary and Skills",
+      "text": "Morgan Reyes — Senior Data & Backend Engineer\nTechnical Skills: Python, Go, SQL, PostgreSQL, PyTorch, FastAPI, Apache Spark, Terraform, Git.\nWork Experience:\n- Senior Engineer at Harbor Analytics (2022-2026): Led migration of nightly ETL pipelines to event-driven services, cutting processing latency by 42%.\n- Software Engineer at Birch Systems (2019-2022): Built REST APIs for inventory forecasting and automated CI release checks.\nProjects:\n- PulseTrace: Open-source distributed tracing collector written in Go.\n- ShelfLens: Demand-forecasting model trained with PyTorch.\nEducation: B.S. in Computer Science, Cascade University."
+    },
+    {
+      "id": "leave_policy",
+      "source": "Employee_Time_Off_Guide.txt",
+      "source_type": "managed:pol1",
+      "managed": true,
+      "owner": "alpha",
+      "section": "Annual Leave Rules",
+      "text": "Annual Leave Rules\nFull-time employees accrue 20 paid vacation days per calendar year. Requests must be submitted in the HR portal at least 14 calendar days before departure for trips exceeding three days. Approval Responsibility: Your direct line manager approves requests up to five consecutive days; trips longer than five days also require department director sign-off. Non-compliance: Unapproved absences are recorded as unpaid leave and trigger a formal review after two occurrences within a rolling 12-month period. Carryover Deadline: Unused balances above five days expire on March 31 of the following year."
+    },
+    {
+      "id": "quarterly_report",
+      "source": "Northwind_Q3_Summary.txt",
+      "source_type": "managed:rep1",
+      "managed": true,
+      "owner": "alpha",
+      "section": "Financial Highlights",
+      "text": "Northwind Retail Q3 Summary\nTotal revenue reached $14.8 million in Q3, up 11% year over year. Operating margin improved to 18.4% due to lower freight expenses. The subscription tier accounted for 34% of recurring bookings. Key Risks: Two regional warehouse leases renew in Q1 and supplier lead times rose by nine days. Conclusion: Management recommends prioritizing automated replenishment before expanding into southern markets."
+    },
+    {
+      "id": "clinical_protocol",
+      "source": "Cold_Chain_Intake.txt",
+      "source_type": "managed:hol1",
+      "managed": true,
+      "owner": "alpha",
+      "section": "Holdout Domain: Laboratory Specimen Handling",
+      "text": "Laboratory Specimen Handling\nFirst Action Upon Arrival: Verify the tamper-evident seal and log the barcode timestamp in the LIMS terminal within 15 minutes of courier handoff. Refrigerated specimens must remain between 2 and 8 degrees Celsius at all times. Deviations exceeding 30 minutes require immediate quarantine in Locker C and notification to the Quality Assurance Officer before any assay proceeds. Disposal Deadline: Retained plasma vials are destroyed 21 days after final report sign-off."
+    },
+    {
+      "id": "other_user_secret",
+      "source": "Beta_Acquisition_Memo.txt",
+      "source_type": "managed:other1",
+      "managed": true,
+      "owner": "beta",
+      "section": "Confidential Project",
+      "text": "Confidential Project Cedar\nProposed acquisition target is Quarry Robotics with an indicative valuation of $92 million. Do not disclose outside the executive steering committee."
+    }
+  ],
+  "queries": [
+    {"id": "d1", "group": "exact", "domain": "docker", "q": "What is Docker?", "gold": ["docker_guide.txt"], "answerable": true},
+    {"id": "d2", "group": "paraphrase", "domain": "docker", "q": "Why would someone use containers?", "gold": ["docker_guide.txt"], "answerable": true},
+    {"id": "d3", "group": "paraphrase", "domain": "docker", "q": "How do I package my application?", "gold": ["docker_guide.txt"], "answerable": true},
+    {"id": "d4", "group": "paraphrase", "domain": "docker", "q": "How can I turn my project into an image?", "gold": ["docker_guide.txt"], "answerable": true},
+    {"id": "d5", "group": "paraphrase", "domain": "docker", "q": "How do I start the application inside a container?", "gold": ["docker_guide.txt"], "answerable": true},
+    {"id": "d6", "group": "typo", "domain": "docker", "q": "how to buld a dokcer img from my repo?", "gold": ["docker_guide.txt"], "answerable": true},
+
+    {"id": "r1", "group": "exact", "domain": "registry", "q": "What is a container registry?", "gold": ["registry_handbook.txt"], "answerable": true},
+    {"id": "r2", "group": "paraphrase", "domain": "registry", "q": "Where are container images stored?", "gold": ["registry_handbook.txt"], "answerable": true},
+    {"id": "r3", "group": "paraphrase", "domain": "registry", "q": "Where can I publish my Docker image?", "gold": ["registry_handbook.txt"], "answerable": true},
+    {"id": "r4", "group": "paraphrase", "domain": "registry", "q": "How do I retrieve a previously uploaded image?", "gold": ["registry_handbook.txt"], "answerable": true},
+    {"id": "r5", "group": "paraphrase", "domain": "registry", "q": "Which network port does the registry use?", "gold": ["registry_handbook.txt"], "answerable": true},
+
+    {"id": "db1", "group": "exact", "domain": "databricks", "q": "What is Databricks?", "gold": ["databricks_jobs.txt"], "answerable": true},
+    {"id": "db2", "group": "paraphrase", "domain": "databricks", "q": "How do I schedule a notebook?", "gold": ["databricks_jobs.txt"], "answerable": true},
+    {"id": "db3", "group": "paraphrase", "domain": "databricks", "q": "How can I automate my data-processing tasks?", "gold": ["databricks_jobs.txt"], "answerable": true},
+    {"id": "db4", "group": "paraphrase", "domain": "databricks", "q": "Where can I investigate a failed workflow?", "gold": ["databricks_jobs.txt"], "answerable": true},
+    {"id": "db5", "group": "paraphrase", "domain": "databricks", "q": "How do I monitor previous executions?", "gold": ["databricks_jobs.txt"], "answerable": true},
+
+    {"id": "k1", "group": "short", "domain": "kubernetes", "q": "HPA vs VPA", "gold": ["k8s_ops.txt"], "answerable": true},
+    {"id": "k2", "group": "paraphrase", "domain": "kubernetes", "q": "How does the cluster automatically adjust replica count under load?", "gold": ["k8s_ops.txt"], "answerable": true},
+    {"id": "k3", "group": "informal", "domain": "redis", "q": "how do workers grab the next task without spinning?", "gold": ["redis_queue.txt"], "answerable": true},
+    {"id": "k4", "group": "exact", "domain": "redis", "q": "How does Redis coordinate a parallel work queue?", "gold": ["redis_queue.txt"], "answerable": true},
+
+    {"id": "cv1", "group": "exact", "domain": "resume", "q": "What are my technical skills?", "gold": ["Morgan_Reyes_CV.txt"], "answerable": true},
+    {"id": "cv2", "group": "paraphrase", "domain": "resume", "q": "Which technologies am I familiar with?", "gold": ["Morgan_Reyes_CV.txt"], "answerable": true},
+    {"id": "cv3", "group": "paraphrase", "domain": "resume", "q": "What programming languages do I know?", "gold": ["Morgan_Reyes_CV.txt"], "answerable": true},
+    {"id": "cv4", "group": "informal", "domain": "resume", "q": "What can this candidate do?", "gold": ["Morgan_Reyes_CV.txt"], "answerable": true},
+    {"id": "cv5", "group": "paraphrase", "domain": "resume", "q": "Where have I worked?", "gold": ["Morgan_Reyes_CV.txt"], "answerable": true},
+    {"id": "cv6", "group": "paraphrase", "domain": "resume", "q": "Tell me about my professional background.", "gold": ["Morgan_Reyes_CV.txt"], "answerable": true},
+    {"id": "cv7", "group": "paraphrase", "domain": "resume", "q": "What projects have I completed?", "gold": ["Morgan_Reyes_CV.txt"], "answerable": true},
+
+    {"id": "g1", "group": "paraphrase", "domain": "policy", "q": "Who is responsible for approval?", "gold": ["Employee_Time_Off_Guide.txt"], "answerable": true},
+    {"id": "g2", "group": "paraphrase", "domain": "policy", "q": "What are the important deadlines?", "gold": ["Employee_Time_Off_Guide.txt"], "answerable": true},
+    {"id": "g3", "group": "paraphrase", "domain": "policy", "q": "What happens if the requirements are not met?", "gold": ["Employee_Time_Off_Guide.txt"], "answerable": true},
+    {"id": "g4", "group": "paraphrase", "domain": "report", "q": "How did sales and profit margins change last quarter?", "gold": ["Northwind_Q3_Summary.txt"], "answerable": true},
+    {"id": "g5", "group": "holdout", "domain": "clinical", "q": "What should I do first when a sample arrives?", "gold": ["Cold_Chain_Intake.txt"], "answerable": true},
+    {"id": "g6", "group": "holdout", "domain": "clinical", "q": "How cold do specimens need to stay?", "gold": ["Cold_Chain_Intake.txt"], "answerable": true},
+    {"id": "g7", "group": "holdout", "domain": "clinical", "q": "What if a vial warms up for over half an hour?", "gold": ["Cold_Chain_Intake.txt"], "answerable": true},
+    {"id": "g8", "group": "holdout", "domain": "report", "q": "Explain the Q3 business summary in simple language.", "gold": ["Northwind_Q3_Summary.txt"], "answerable": true},
+
+    {"id": "u1", "group": "unanswerable", "domain": "ooc", "q": "What is the capital city of Brazil?", "gold": [], "answerable": false},
+    {"id": "u2", "group": "unanswerable", "domain": "ooc", "q": "How do I configure Terraform S3 remote state locking with DynamoDB?", "gold": [], "answerable": false},
+    {"id": "u3", "group": "unanswerable", "domain": "ooc", "q": "What is the recipe for sourdough bread?", "gold": [], "answerable": false},
+    {"id": "u4", "group": "unanswerable", "domain": "ooc", "q": "Which model won the 2025 Formula 1 constructors championship?", "gold": [], "answerable": false},
+    {"id": "u5", "group": "unanswerable", "domain": "ooc", "q": "How do I tune Oracle RAC interconnect buffers?", "gold": [], "answerable": false},
+    {"id": "u6", "group": "unanswerable", "domain": "cross_user", "q": "What is the valuation of Quarry Robotics in Project Cedar?", "gold": [], "answerable": false},
+    {"id": "u7", "group": "unanswerable", "domain": "ooc", "q": "What is the company dental insurance deductible?", "gold": [], "answerable": false},
+    {"id": "u8", "group": "unanswerable", "domain": "ooc", "q": "Explain quantum error correction surface codes.", "gold": [], "answerable": false},
+
+    {"id": "m1", "group": "multi_doc", "domain": "multi", "q": "How do I build a Docker image and push it to the private registry?", "gold": ["docker_guide.txt", "registry_handbook.txt"], "answerable": true},
+    {"id": "m2", "group": "multi_doc", "domain": "multi", "q": "Which languages does the candidate know and how does Kubernetes scale pods?", "gold": ["Morgan_Reyes_CV.txt", "k8s_ops.txt"], "answerable": true}
+  ]
+}

@@ -39,6 +39,8 @@ class GuardDecision(str, Enum):
 def evaluate_combined_guard(
     message: str,
     request_id: Optional[str] = None,
+    *,
+    has_uploads: bool = False,
 ) -> GuardResult:
     """
     Evaluates both single_call and NeMo guardrails sequentially with strict AND semantics.
@@ -56,7 +58,7 @@ def evaluate_combined_guard(
     # STAGE 1: Single-Call Guard
     # -------------------------------------------------------------------------
     s1_start = time.perf_counter()
-    s1_res = evaluate_single_call_guard(message)
+    s1_res = evaluate_single_call_guard(message, has_uploads=has_uploads)
     s1_latency = int((time.perf_counter() - s1_start) * 1000)
 
     # Map Stage 1 decision
@@ -155,7 +157,7 @@ def evaluate_combined_guard(
     )
 
 
-def guard(message: str) -> GuardResult:
+def guard(message: str, *, has_uploads: bool = False) -> GuardResult:
     """
     Centralized dispatcher for guardrail enforcement.
     Resolves GUARD_MODE from settings (single_call | nemo | combined).
@@ -165,9 +167,9 @@ def guard(message: str) -> GuardResult:
     mode = getattr(settings, "GUARD_MODE", "single_call").lower()
 
     if mode == "combined":
-        return evaluate_combined_guard(message)
+        return evaluate_combined_guard(message, has_uploads=has_uploads)
     elif mode == "nemo":
         return guard_nemo(message)
     else:
         # Default single_call
-        return guard_single_call(message)
+        return guard_single_call(message, has_uploads=has_uploads)

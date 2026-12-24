@@ -259,6 +259,11 @@ export interface components {
             status: "uploading" | "indexing" | "ready" | "failed" | "cleanup_required";
             /** Chunks */
             chunks: number;
+            /**
+             * Suggestions
+             * @default []
+             */
+            suggestions: string[];
         };
         /** FeedbackRequest */
         FeedbackRequest: {

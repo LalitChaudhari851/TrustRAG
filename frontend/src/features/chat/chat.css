@@ -56,6 +56,28 @@
   color: var(--muted-foreground);
   opacity: 1;
 }
+.suggestion-source {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+  color: var(--muted-foreground);
+  font-size: 13px;
+  white-space: nowrap;
+}
+.suggestion-source select {
+  min-width: 0;
+  max-width: 100%;
+  padding: 6px 8px;
+  background: var(--rail);
+  color: var(--foreground);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  text-overflow: ellipsis;
+}
+.suggestion-source + .suggestions {
+  margin-top: 10px;
+}
 .suggestions {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));

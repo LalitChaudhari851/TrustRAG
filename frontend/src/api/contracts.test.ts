@@ -52,6 +52,7 @@ describe("TrustRAG contracts", () => {
       chunks: 1,
       status: "ready",
       created_at: "2026-12-01T10:00:00Z",
+      suggestions: [],
     }
     expect(documentItem.parse(row)).toEqual(row)
     expect(documentItem.safeParse({ ...row, id: "../other" }).success).toBe(false)

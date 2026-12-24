@@ -603,6 +603,14 @@
           "chunks": {
             "type": "integer",
             "title": "Chunks"
+          },
+          "suggestions": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Suggestions",
+            "default": []
           }
         },
         "type": "object",
