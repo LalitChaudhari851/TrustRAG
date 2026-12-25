@@ -267,6 +267,16 @@ def test_deterministic_evaluator_seed010():
     )
     assert v == "CORRECT"
 
+    # Must return INCORRECT directly instead of falling through to the generic overlap fallback
+    v_miss, reason = evaluator.evaluate_question(
+        "seed_010",
+        "q",
+        "Use helm install metrics-server from the repository.",
+        "Use helm install metrics-server from the repository."
+    )
+    assert v_miss == "INCORRECT"
+    assert "components.yaml" in reason
+
 
 # ==============================================================================
 # 5. RETRIEVAL METRICS TESTS
@@ -535,4 +545,56 @@ def test_infra_error_excluded_from_pass_rate_denominator():
     answer_pass_rate = (float(count_correct) / float(evaluable_denominator)) * 100.0
     assert evaluable_denominator == 8
     assert answer_pass_rate == 100.0
+
+
+def test_batch_eval_separates_answerable_and_unanswerable_rates():
+    """Ensures answerable pass rate and unanswerable abstention rate are reported separately."""
+    with tempfile.TemporaryDirectory() as tmp_dir:
+        config = BatchEvalConfig(
+            dataset_path="evals/data/retrieval_golden_seed_v1.json",
+            explicit_ids=["seed_001", "seed_041"],
+            base_url="http://127.0.0.1:8000",
+            output_dir=tmp_dir,
+        )
+        runner = BatchEvalRunner(config)
+
+        def mock_request(question):
+            if "Redis" in question:
+                return {
+                    "is_infra_error": False,
+                    "error_category": "none",
+                    "error_message": "",
+                    "latency_ms": 100,
+                    "answer": "Completely wrong answer.",
+                    "status": "ok",
+                    "sources": [],
+                    "retrieved_chunks": [],
+                    "context_sent_to_llm": "",
+                    "model_used": "test-model",
+                }
+            return {
+                "is_infra_error": False,
+                "error_category": "none",
+                "error_message": "",
+                "latency_ms": 100,
+                "answer": "I cannot answer this question as the required information is not found in the documentation.",
+                "status": "insufficient_context",
+                "sources": [],
+                "retrieved_chunks": [],
+                "context_sent_to_llm": "",
+                "model_used": "test-model",
+            }
+
+        with patch.object(runner.client, "execute_request", side_effect=mock_request):
+            with patch.object(runner.client, "ping_config", return_value={"GROQ_MODEL": "test-model"}):
+                summary = runner.run()
+
+        assert summary["answer_denominator"] == 2
+        assert summary["answer_pass_rate_pct"] == 50.0
+        assert summary["answerable_correct"] == 0
+        assert summary["answerable_denominator"] == 1
+        assert summary["answerable_pass_rate_pct"] == 0.0
+        assert summary["unanswerable_correct"] == 1
+        assert summary["unanswerable_denominator"] == 1
+        assert summary["unanswerable_abstention_rate_pct"] == 100.0
 

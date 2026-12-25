@@ -265,6 +265,19 @@ class TestAbstentionAndMacroIsolation:
         assert sig_good["should_abstain_at_retrieval"] is False
         assert sig_good["reason"] == "proceed"
 
+        # 4. Explicit rerank_score == 0.0 must NOT fall back to higher vector score
+        zero_rerank_docs = [{"id": "uuid1", "rerank_score": 0.0, "score": 0.72}]
+        sig_zero = retrieval_abstention_signal(zero_rerank_docs, score_floor=0.08)
+        assert sig_zero["should_abstain_at_retrieval"] is True
+        assert sig_zero["reason"] == "below_score_floor"
+        assert sig_zero["top_score"] == 0.0
+
+        # 5. Missing rerank_score still falls back to score
+        fallback_docs = [{"id": "uuid1", "rerank_score": None, "score": 0.5}]
+        sig_fallback = retrieval_abstention_signal(fallback_docs, score_floor=0.08)
+        assert sig_fallback["should_abstain_at_retrieval"] is False
+        assert sig_fallback["top_score"] == 0.5
+
     def test_unanswerable_isolation_in_aggregate(self):
         # 2 answerable queries + 1 unanswerable query
         # Query 1: Perfect retrieval (Recall=1.0, P=1.0)

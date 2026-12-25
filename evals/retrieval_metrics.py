@@ -304,11 +304,16 @@ def retrieval_abstention_signal(
             "candidate_count": 0,
         }
 
-    # Extract score if candidate is a dict
+    # Extract score if candidate is a dict (do not use `or`, since 0.0 is a valid score)
     first = retrieved_candidates[0]
     top_score = None
     if isinstance(first, dict):
-        top_score = float(first.get("rerank_score") or first.get("score") or 0.0)
+        if first.get("rerank_score") is not None:
+            top_score = float(first["rerank_score"])
+        elif first.get("score") is not None:
+            top_score = float(first["score"])
+        else:
+            top_score = 0.0
 
     if len(retrieved_candidates) < min_candidates:
         return {

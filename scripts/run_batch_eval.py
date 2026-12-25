@@ -673,6 +673,7 @@ class DeterministicEvaluator:
                 return "CORRECT", "Provides the official kubectl apply command with components.yaml manifest."
             elif has_components:
                 return "PARTIALLY_CORRECT", "Mentions components.yaml but missing kubectl apply command."
+            return "INCORRECT", "Did not provide the kubectl apply command with components.yaml."
         # Seed 014: Worker node container agent
         if record_id == "seed_014":
             if "kubelet" in ans_lower:
@@ -1007,8 +1008,16 @@ class BatchEvalRunner:
         evaluable_denominator = total_q - count_infra
         answer_pass_rate = (float(count_correct) / float(evaluable_denominator)) * 100.0 if evaluable_denominator > 0 else 0.0
 
+        # Separate answerable accuracy from unanswerable abstention accuracy so the combined rate is not misleading
+        evaluable_answerable = [q for q in question_results if q["query_type"] != "unanswerable" and q["verdict"] != "INFRASTRUCTURE_ERROR"]
+        evaluable_unanswerable = [q for q in question_results if q["query_type"] == "unanswerable" and q["verdict"] != "INFRASTRUCTURE_ERROR"]
+        answerable_correct = sum(1 for q in evaluable_answerable if q["verdict"] == "CORRECT")
+        unanswerable_correct = sum(1 for q in evaluable_unanswerable if q["verdict"] == "CORRECT")
+        answerable_pass_rate = (float(answerable_correct) / float(len(evaluable_answerable))) * 100.0 if evaluable_answerable else 0.0
+        unanswerable_abstention_rate = (float(unanswerable_correct) / float(len(evaluable_unanswerable))) * 100.0 if evaluable_unanswerable else 0.0
+
         # Retrieval Metrics Aggregation (Eligible answerable queries)
-        eligible_answerable = [q for q in question_results if q["query_type"] != "unanswerable" and not q["verdict"] == "INFRASTRUCTURE_ERROR"]
+        eligible_answerable = evaluable_answerable
         denom_retrieval = len(eligible_answerable)
 
         macro_retrieval = {}
@@ -1049,6 +1058,12 @@ class BatchEvalRunner:
             },
             "answer_pass_rate_pct": round(answer_pass_rate, 2),
             "answer_denominator": evaluable_denominator,
+            "answerable_correct": answerable_correct,
+            "answerable_denominator": len(evaluable_answerable),
+            "answerable_pass_rate_pct": round(answerable_pass_rate, 2),
+            "unanswerable_correct": unanswerable_correct,
+            "unanswerable_denominator": len(evaluable_unanswerable),
+            "unanswerable_abstention_rate_pct": round(unanswerable_abstention_rate, 2),
             "retrieval_denominator": denom_retrieval,
             "macro_retrieval_metrics": macro_retrieval,
             "questions": question_results,
@@ -1125,7 +1140,9 @@ class BatchEvalRunner:
 | **Abstained** | **{c['abstained']}** | Grounding refusal ("Not Found in Documentation") |
 | **Infrastructure Errors** | **{c['infrastructure_errors']}** | Network / Timeout / 5xx failures |
 | **Not Evaluable** | **{c['not_evaluable']}** | Incomplete response or missing reference |
-| **Answer Pass Rate** | **{summary['answer_pass_rate_pct']:.1f}%** | `{c['correct']}/{summary['answer_denominator']} evaluable queries` |
+| **Answer Pass Rate (Combined)** | **{summary['answer_pass_rate_pct']:.1f}%** | `{c['correct']}/{summary['answer_denominator']} evaluable queries` |
+| **Answerable Pass Rate** | **{summary.get('answerable_pass_rate_pct', 0.0):.1f}%** | `{summary.get('answerable_correct', 0)}/{summary.get('answerable_denominator', 0)} answerable queries` |
+| **Unanswerable Abstention Rate** | **{summary.get('unanswerable_abstention_rate_pct', 0.0):.1f}%** | `{summary.get('unanswerable_correct', 0)}/{summary.get('unanswerable_denominator', 0)} unanswerable queries` |
 
 > [!NOTE]
 > Infrastructure failures ({c['infrastructure_errors']}) are isolated and excluded from the answer accuracy denominator to prevent hiding systemic service outages inside model answer failures.
